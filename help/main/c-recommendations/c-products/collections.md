@@ -41,7 +41,7 @@ When you are creating or editing a [!DNL Recommendations] activity, the collecti
 >
 >* Collection rules apply to recommendation items generated after the criteria run. They affect only Entity Recommendations (ERs) in the output, not the key.
 >
->* Collections are not applied when using the [!UICONTROL Recently Viewed Items] recommendation key.
+>* The [!UICONTROL Recently Viewed Items] recommendation key respects the collection that you select for the activity. Items that are not in the selected collection are not displayed.
 
 ## Create a Collection {#task_1256DFF6842141FCAADD9E1428EF7F08}
 
