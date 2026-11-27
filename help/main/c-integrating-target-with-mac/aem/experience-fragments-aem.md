@@ -154,7 +154,7 @@ You can consume [!UICONTROL Experience Fragments] in [!DNL Target] activities us
 
 **To consume [!UICONTROL Experience Fragments] using the [!UICONTROL Form-based Experience Composer]:**
 
-1. In [!DNL Target], while creating or editing an experience in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), select the location on the page where you want to insert [!DNL AEM] content, click the **[!UICONTROL More Details]** icon ( ![More Details icon](/help/main/assets/icons/MoreSmall.svg) ), then select **[!UICONTROL Change Experience Fragment]** to display the [!UICONTROL Change Experience Fragment] dialog box.
+1. In [!DNL Target], while creating or editing an experience in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), select the location on the page where you want to insert [!DNL AEM] content, click the **[!UICONTROL More Details]** icon ( ![More Details icon](/help/main/assets/icons/MoreSmall.svg) ), then select **[!UICONTROL Change Experience Fragment]** to display the [!UICONTROL Change Experience Fragment] dialog box.
 
    ![experience_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 
