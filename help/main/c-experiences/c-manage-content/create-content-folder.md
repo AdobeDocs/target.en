@@ -1,7 +1,7 @@
 ---
 keywords: content;create folder;assets;move folder;copy folder;delete folder;download folder;folder
-description: How do I create folders in the [!UICONTROL Offers] library?
-title: Learn how to create folders in the [!UICONTROL Offers] library to hold code and image offers, as well as other folders.
+description: Learn how to create folders in the [!UICONTROL Offers] library to hold code offers, image offers and other folders.
+title: Create offer folders
 feature: Experiences and Offers
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 TQID: 'https://experienceleague.adobe.com/Z-iggfiOB-GEAhHr-J-IpK6qD9T-TGoASkVwcVMP3oY'
@@ -18,46 +18,50 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Create offer folders
+# Create offer folders {#create-offer-folders}
 
-Create folders in the [!DNL Adobe Target] [!UICONTROL Offer] library to hold code offers, image offers. You can also create folders to create a sub-folder structure.
+>[!BEGINSHADEBOX]
 
-The process to create folders for code offers and image offers differs slightly. The following sections contain more information.
+**On this page:** Learn how to create folders in the [!UICONTROL Offers] library of [!DNL Adobe Target] to organize code offers, image offers and other folders.
+
+>[!ENDSHADEBOX]
+
+Folders in the [!UICONTROL Offers] library hold code offers and image offers. A folder can also hold other folders, which builds a sub-folder structure.
+
+Code offers and image offers use slightly different steps, which the following sections describe.
 
 ## [!UICONTROL Code Offer] folders
 
-1. Click **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]**.
+Code offer folders organize the code offers of the [!UICONTROL Code Offers] tab. To create one:
 
+1. Click **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]**.
 1. Click **[!UICONTROL Create Folder]**.
 
-1. Provide a descriptive name for the folder.
+  ![Offers page](assets/offers-1.png)
 
-1. (Conditional) If you have a [Target Premium](/help/main/c-intro/intro.md#premium) account and use [workspaces](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC), select a workspace.
-
+1. Enter a name that describes the folder.
+1. (Conditional) When the account is [Target Premium](/help/main/c-intro/intro.md#premium) and uses [workspaces](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), select the workspace of the folder.
 1. Click **[!UICONTROL Create]**.
 
-For information about the tasks you can perform on offers and folders, see [Work with content in the Asset library](/help/main/c-experiences/c-manage-content/assets-working.md).
+For the tasks available on offers and folders, see [Work with content in the library](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Image Offer] folders
 
+Image offer folders organize the image offers of the [!UICONTROL Image Offers] tab. To create one:
+
 1. Click **[!UICONTROL Offers]** > **[!UICONTROL Image Offers]**.
-
 1. Click **[!UICONTROL Create]** > **[!UICONTROL Folder]**.
+1. Enter a **[!UICONTROL Title]** that describes the folder, for example the type of content that it holds.
 
-1. Specify a descriptive **[!UICONTROL Title]** for the folder. 
+   The title cannot contain any of the following characters: percent sign `%`, forward slash `/`, backslash `\`, colon `:`, asterisk `*`, question mark `?`, double quotes `"`, square brackets `[` and `]`, plus sign `+`, pipe `|`, period `.`, number sign `#`, curly brackets `{` and `}`, caret `^` or semicolon `;`. A hyphen ( `-` ) can replace any of these characters.
 
-   For example, you could include the type of content it holds. 
-
-   The name cannot contain the following characters: Percent sign `%`,Forward slash `/`,Backslash `\`, Colon `:`, Asterisk `*`, Question mark `?`, Double quotes `"`, Square bracket `[`, Square bracket `]`, Plus sign: `+`, Pipe: `|`, Period: `.`, Number sign: `#`, Curly bracket: `{`, Curly bracket `}`, Caret `^`, or Semicolon `;`. You can use a hyphen ( `- `) instead of these characters.
-
-1. (Optional) Specify a descriptive **[!UICONTROL Name]**.
-1. (Optional) Select **[!UICONTROL Private]** to specify that the folder is private so only you can see it and its contents.
-1. (Optional) Select **[!UICONTROL Reorder-able in List View]** to specify that you and others can reorder the folder's position in the [!UICONTROL List View].
-
+1. (Optional) Enter a **[!UICONTROL Name]** for the folder.
+1. (Optional) Select **[!UICONTROL Private]** to make the folder and its contents visible only to its creator.
+1. (Optional) Select **[!UICONTROL Reorder-able in List View]** to let its creator and others change the position of the folder in the [!UICONTROL List View].
 1. Click **[!UICONTROL Create]**.
 
 >[!NOTE]
 >
 >Image offers are not part of the [Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) model.
 
-For information about the tasks you can perform on offers and folders, see [Work with content in the Asset library](/help/main/c-experiences/c-manage-content/assets-working.md).
+For the tasks available on offers and folders, see [Work with content in the library](/help/main/c-experiences/c-manage-content/assets-working.md).

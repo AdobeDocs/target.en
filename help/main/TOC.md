@@ -252,7 +252,7 @@ feature-set: Target
    + Offers {#offers}
       + [Get started with offers](c-experiences/c-manage-content/manage-content.md)
       + [Create offer folder](c-experiences/c-manage-content/create-content-folder.md)
-      + [Upload content](c-experiences/c-manage-content/assets-upload.md)
+      + [Upload or delete image offers](c-experiences/c-manage-content/assets-upload.md)
       + [Create redirect offers](c-experiences/c-manage-content/offer-redirect.md)
       + [Create remote offers](c-experiences/c-manage-content/about-remote-offers.md)
       + [Create JSON offers](c-experiences/c-manage-content/create-json-offer.md)
