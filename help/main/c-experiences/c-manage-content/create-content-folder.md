@@ -37,7 +37,7 @@ Code offer folders organize the code offers of the [!UICONTROL Code Offers] tab.
 1. Click **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]**.
 1. Click **[!UICONTROL Create Folder]**.
 
-  ![Offers page](assets/offers-1.png)
+    ![Offers page](assets/offers-1.png)
 
 1. Enter a name that describes the folder.
 1. (Conditional) When the account is [Target Premium](/help/main/c-intro/intro.md#premium) and uses [workspaces](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), select the workspace of the folder.
