@@ -3,6 +3,8 @@ keywords: experience template;custom code;banner;lightbox;carousel;countdown;rib
 description: Learn how to use Experience Templates, which are pre-coded samples with configurable inputs to be used to execute common marketer use-cases in Adobe Target.
 title: Which Experience Templates Are Available in Target?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate
 exl-id: 83bee583-656f-47d4-8892-e41b6629696f
 TQID: 'https://experienceleague.adobe.com/0FXZ1swtrMyiz9mT8tvb9VIQxIIXsBrW0HelZ3sygm8'
 product_v2:

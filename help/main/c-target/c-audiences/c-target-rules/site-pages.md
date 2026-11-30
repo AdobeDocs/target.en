@@ -3,6 +3,8 @@ keywords: site pages;target site pages;targeting;current page;target current pag
 description: Learn how to target visitors using [!DNL Adobe Target] who are on a specific page on your site.
 title: Can I Target Visitors Based on Site Pages?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 4c770b7b-775f-4483-aced-43f18a9a68c1
 TQID: https://experienceleague.adobe.com/ROMKabnbH3yE-W61IQk9CtNpKMg7zA6-qdxu272EVOI
 product_v2:

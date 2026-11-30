@@ -3,6 +3,8 @@ keywords: visual experience composer;visual experience composer best practices;v
 description: Learn best practices to make your experiences work as expected when using the [!UICONTROL Visual Experience Composer] (VEC).
 title: What Are [!UICONTROL Visual Experience Composer] Best Practices and Limitations?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: cf51bfec-d7fa-4ec1-a5dc-35edefefd3e4
 TQID: 'https://experienceleague.adobe.com/upZDSyuS9VqUmYskNXrlYazhwRHmZGBpSR-cR-qliRs'
 product_v2:

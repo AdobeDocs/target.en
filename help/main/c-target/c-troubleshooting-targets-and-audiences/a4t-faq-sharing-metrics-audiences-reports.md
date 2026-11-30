@@ -3,6 +3,8 @@ keywords: Faq,Frequently Asked Questions,Analytics For Target,Segments,A4T,Share
 description: Find FAQs about sharing metrics, audiences, and reports when using Analytics for [!DNL Target] (A4T). A4T lets you use Analytics reporting for Adobe [!DNL Target] activities.
 title: Where Can Find FAQs Sharing Metrics, Audiences, and Reports in A4T?
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Intermediate
 exl-id: 59084e19-dfac-4796-a0b4-1da27ca9d43a
 TQID: 'https://experienceleague.adobe.com/eCcPdeeOZ2h9wDrkT-wZxN2meh5dD0QW9rNsQU1ytLA'
 product_v2:

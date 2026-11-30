@@ -3,6 +3,8 @@ keywords: create experience;experience create;priority;audience;experience;visua
 description: Learn how to use the [!DNL Adobe Target] [!UICONTROL Visual Experience Composer] (VEC) to create and edit experiences on your page in an [!UICONTROL Experience Targeting] (XT) activity.
 title: How Do I Create Experiences in an [!UICONTROL Experience Targeting] Activity?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: ec3fcd93-5557-4f69-8f9c-4d00569188ad
 TQID: 'https://experienceleague.adobe.com/neRp-1hK4qnksT5dJA-A3HD-ShbbpuL2bjkB4He8qPQ'
 product_v2:

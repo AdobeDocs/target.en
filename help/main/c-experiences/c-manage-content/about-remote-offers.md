@@ -3,6 +3,8 @@ keywords: remote offer;cached content;dynamic content;url type
 description: Learn how to create remote offers that deliver content hosted outside of [!DNL Target], and how to choose between cached and dynamic remote offers.
 title: Create remote offers
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:

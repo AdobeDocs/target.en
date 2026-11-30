@@ -3,6 +3,8 @@ keywords: mvt;multivariate test;location contribution report
 description: Learn how to use the Location Contribution report for Adobe [!DNL Target] [!UICONTROL Experience Targeting] activities that show the performance of each element and each offer.
 title: How Do I Use the [!UICONTROL Location Contribution] Report for [!UICONTROL Multivariate Test] activities?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2fb7d2b3-d981-44fd-9bb2-021903605a09
 TQID: 'https://experienceleague.adobe.com/oS9GtjO8wG2bcAWQWj3IWtwAgtfGHnHMYwPd-8u0zjc'
 product_v2:

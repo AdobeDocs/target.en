@@ -4,6 +4,8 @@ description: Learn how to interpret the Auto-Target Summary report in Adobe Targ
 title: How Do I Use the Auto-Target Summary Report?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 098fcc0e-8e17-4898-ab2f-ec74472562ff
 TQID: 'https://experienceleague.adobe.com/de9ST0undYRSL-BMmwEhvbU7PsfHgYieNAWY-qsQ-Z8'
 product_v2:

@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Read tips from our panel of experts about using Adobe [!DNL Target] as part of your testing and personalization efforts.
 title: Where Can I Find Tips and Tricks for Using Target?
 feature: Overview
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 86437ad1-83ea-4670-b503-6c3c1fff0c16
 TQID: 'https://experienceleague.adobe.com/c7wWYsy-0l8BCAlmPxtqthYjD1R6CiCsHEBrTYCjOR0'
 product_v2:

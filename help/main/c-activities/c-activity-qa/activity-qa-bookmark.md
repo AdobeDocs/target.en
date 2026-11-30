@@ -3,6 +3,8 @@ keywords: qa;preview;bookmarklet;preview links
 description: Learn how to use the Adobe [!DNL Target] QA bookmarklet to force [!DNL Target] to release you from QA mode.
 title: How Do I use the Activity QA Bookmarklet?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: dbfe59eb-6853-4909-abf1-e5630e979a98
 TQID: 'https://experienceleague.adobe.com/kOQcdF2WgiAGkOS3rrLWfDSFTvRJX8jb-IeaahWnM0c'
 product_v2:

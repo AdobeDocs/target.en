@@ -4,6 +4,8 @@ description: Learn how to select the criteria (rules that determine which produc
 title: How Do I Select Criteria for A Recommendations Activity?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 119227ec-88c3-4de9-b2cf-f7d5fa2e98f6
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

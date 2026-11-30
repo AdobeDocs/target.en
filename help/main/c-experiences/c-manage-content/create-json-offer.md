@@ -3,6 +3,8 @@ keywords: json offer;create json offer
 description: Learn how to create JSON offers in [!DNL Adobe Target] and how to retrieve their content in a page or an application.
 title: Create JSON offers
 feature: Experiences and Offers
+role: User, Developer
+level: Experienced
 exl-id: 793665a4-4cd6-458f-8225-ba23e503a115
 TQID: 'https://experienceleague.adobe.com/BI7N44iK4Ce2xOiz1vgh4O9efGZFAvK83RsL1368ItU'
 product_v2:

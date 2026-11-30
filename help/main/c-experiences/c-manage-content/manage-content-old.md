@@ -3,6 +3,8 @@ keywords: content;assets;manage content;offers;manage assets;enter selection mod
 description: Learn how to manage code and image offers by using the Offers library in Adobe Target.
 title: How Do I Manage Code and Image Offers?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: d8c24656-64d6-4a4b-a5f2-bcde57180007
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

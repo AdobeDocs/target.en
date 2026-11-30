@@ -3,6 +3,8 @@ keywords: mvt;multivariate test;multivariate test create;multivariate test creat
 description: Learn how to use the [!UICONTROL Visual Experience Composer] (VEC) in [!DNL Adobe Target] to create a [!UICONTROL Multivariate Test] (MVT).
 title: How Do I Create a [!UICONTROL Multivariate Test]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 7712b747-543a-4e19-b689-bea36c44805c
 TQID: 'https://experienceleague.adobe.com/gxrnY43A7OWsiW48Rlq1Orp7ZxBswdAPZEAbRQrCDZA'
 product_v2:

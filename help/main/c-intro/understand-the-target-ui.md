@@ -3,6 +3,8 @@ keywords: target user interface;user interface;ui;announcements;events;notificat
 description: Familiarize yourself with the user interface and find links to more in-depth information to help you get the most out of [!DNL Target].
 title: How Do I Use the [!DNL Target] UI?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:

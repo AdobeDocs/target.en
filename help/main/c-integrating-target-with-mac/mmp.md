@@ -3,6 +3,8 @@ keywords: Experience Cloud Audiences;audiences
 description: Learn how Adobe Experience Cloud Audiences let Experience Cloud applications communicate and share information about website visitors with other Adobe applications.
 title: How Do I Use Adobe Experience Cloud Audiences in Target?
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 4502e77d-1310-41f3-8d14-ba69692df1af
 TQID: https://experienceleague.adobe.com/p56TdIW44Ben1VdjbBBJptKai9pHhPx4ptc8IzmbtiE
 product_v2:

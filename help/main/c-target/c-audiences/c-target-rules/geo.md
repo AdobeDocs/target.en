@@ -3,6 +3,8 @@ keywords: targeting;a4t;geo;geotargeting;geotargeting accuracy;country;state;cit
 description: Learn how to create audiences in [!DNL Adobe Target] to target users based on their geographical location.
 title: Can I Target Visitors Based on Location?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U

@@ -3,6 +3,8 @@ keywords: Visual Experience Composer;VEC;carousel
 description: Learn how to create a carousel that can be edited in the Adobe [!DNL Target] Visual Experience Composer (VEC).
 title: How Do I Create Carousels in the Visual Experience Composer?
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 50bc11d2-c9fc-4b53-8218-49842b59269a
 TQID: 'https://experienceleague.adobe.com/RN04MJgC49BI2-h2e-i-kgSRTejpLHzKACm-hOv2VCE'
 product_v2:

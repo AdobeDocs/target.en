@@ -3,6 +3,8 @@ keywords: capture score;score
 description: Learn about the Capture Score engagement metric in Adobe [!DNL Target] that calculates an aggregated score based on the value assigned to pages visited on the site.
 title: What Is the Capture Score metric?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:

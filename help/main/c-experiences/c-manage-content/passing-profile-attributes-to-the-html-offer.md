@@ -3,6 +3,8 @@ keywords: dynamic data;assets;data;offers;personalized offers;personal offers;to
 description: Learn how to display visitor and activity information in offers with dynamic values that [!DNL Adobe Target] replaces on the server side.
 title: Pass dynamic data into offers
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:

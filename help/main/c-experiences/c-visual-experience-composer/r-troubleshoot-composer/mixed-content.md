@@ -3,6 +3,8 @@ keywords: mixed content;secure;insecure;chrome;troubleshooting;vec;visual experi
 description: Learn how to enable mixed content in [!DNL Chrome], [!DNL Firefox], and [!DNL Edge].
 title: How to Enable Mixed Content in my Browser
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:

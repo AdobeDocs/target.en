@@ -3,6 +3,8 @@ keywords: form-based experience composer;form-based composer;refinements
 description: Learn how to use the Adobe [!DNL Target] Form-Based Experience Composer for non-visual experience creation. Use this composer when the VEC is not available or not practical to use.
 title: How Do I Use the Form-Based Experience Composer?
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 TQID: 'https://experienceleague.adobe.com/X67IwQIWaOUNZECFjyXCAFsxEr3-FunVIhlRugKsWm8'
 product_v2:

@@ -4,6 +4,7 @@ description: Learn how to use the [!DNL Adobe Admin Console] to manage users and
 title: How Do I Add Users and Manage Permissions for a [!DNL Target Standard] Account?
 feature: Administration & Configuration
 role: Admin
+level: Beginner, Intermediate
 exl-id: 535c28c7-179d-4edc-b140-880b9dfe1d59
 TQID: https://experienceleague.adobe.com/DdNQ81TpmyIRuPkmy4OIOq43CXwaMtm-uH2HtPjdx10
 product_v2:

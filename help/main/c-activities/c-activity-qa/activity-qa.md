@@ -3,6 +3,8 @@ keywords: qa;qa mode; activity qa;qa url;qa urls;preview url;preview urls
 description: Learn how to use Adobe [!DNL Target] QA URLs to perform easy end-to-end activity QA with preview links that never change, optional audience targeting, and QA reporting that stays segmented from live activity data.
 title: How Do I QA Activities?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:

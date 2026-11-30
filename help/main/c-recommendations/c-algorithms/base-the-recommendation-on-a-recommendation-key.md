@@ -3,6 +3,8 @@ keywords: recommendation key;recommendation logic;current category;custom attrib
 description: Learn how to use recommendations based on keys that use visitor behavior context to show relevant results in [!UICONTROL Recommendations] activities.
 title: How Do I Base the [!UICONTROL Recommendation] on a [!UICONTROL Recommendation Key]?
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'

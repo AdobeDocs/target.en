@@ -3,6 +3,8 @@ keywords: faq;frequently asked questions;analytics for target;a4t;provisioning;p
 description: Find answers to questions that are frequently asked about provisioning Analytics for [!DNL Target] (A4T), which lets you use Analytics reporting for [!DNL Target] activities.
 title: Where Can I Find Information about A4T Initial Provisioning?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:

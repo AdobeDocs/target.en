@@ -3,6 +3,8 @@ keywords: content;assets;manage content;offers;manage assets;enter selection mod
 description: Learn how to manage code and image offers in the [!UICONTROL Offers] library of [!DNL Adobe Target].
 title: Get started with offers
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: d8c24656-64d6-4a4b-a5f2-bcde57180007
 TQID: 'https://experienceleague.adobe.com/A8ZLHW-FrWHGPJR7P-mhl2pO6SPoDc--LWpFEjtQzBY'
 product_v2:

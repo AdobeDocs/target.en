@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Ust the Executive Summary Results template to help you communicate your successes with your Adobe [!DNL Target] activities.
 title: How Can I Share the Results of My [!DNL Target] Actities with My Organization?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 35dd83d6-30fd-4568-a59e-b5748b192eb9
 TQID: 'https://experienceleague.adobe.com/mO9F-HaF2IvFvB4m9uILZOondvs-POKUUGeb6Oq24EQ'
 product_v2:

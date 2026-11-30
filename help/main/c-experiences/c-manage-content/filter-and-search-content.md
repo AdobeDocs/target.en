@@ -3,6 +3,8 @@ keywords: content library;assets;search;filter
 description: Learn how to search for code offers and image offers by keyword in the [!UICONTROL Offers] library, and how to refine the results with filters.
 title: Search and filter content
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 68ff0da5-4556-493e-b6b3-7bcbba320d57
 TQID: 'https://experienceleague.adobe.com/xtTQAyp8W-kfGyICiennKS-122Ltte2bZr-i0o7nkYw'
 product_v2:

@@ -3,6 +3,8 @@ keywords: spa vec;react;angular;react.js;spa visual experience composer;spa expe
 description: Learn how to use the SPA VEC in Adobe [!DNL Target] to create tests and personalize content on SPAs in a do-it-yourself fashion without continuous development dependencies.
 title: How Do I Use the Single Page App Visual Experience Composer (SPA VEC)?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: fd3dcfaa-e5c6-45a1-8229-9c206562e5b0
 TQID: 'https://experienceleague.adobe.com/SilMhoqEp7o5GvyO2vzBt83e8EmiULUvo14Y-E-PcJA'
 product_v2:

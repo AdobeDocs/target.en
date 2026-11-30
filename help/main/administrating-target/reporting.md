@@ -4,6 +4,7 @@ description: Use [!DNL Target], [!DNL Adobe Analytics], or [!DNL Adobe Customer 
 title: How Do I Configure Reporting in [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: fd83e60e-64a6-4d0e-909f-480d13bac32b
 TQID: 'https://experienceleague.adobe.com/Vdi1o6bvCbgrhWUrJfCOyxqN3JkhEe3Rd9J-3NmLVyY'
 product_v2:

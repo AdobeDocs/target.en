@@ -3,6 +3,8 @@ keywords: vec;visual experience composer; vec;iframe;extension;browser
 description: Discover why some websites might not open reliably in the [!UICONTROL Visual Experience Composer] (VEC). The VEC Helper browser extension lets you load websites reliably within the VEC.
 title: How Do I Use the [!UICONTROL Visual Experience Composer] (VEC) Helper Extension?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 3f38db69-046d-42c9-8c09-eca11d404b12
 TQID: 'https://experienceleague.adobe.com/lqZGGWG1NVtKDzNGPq5k2bDPzxDfNWqPtJ-bYfLCr3Q'
 product_v2:

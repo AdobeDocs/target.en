@@ -3,6 +3,8 @@ keywords: redirect offer;create redirect offer;add html offer;Pass all URL param
 description: Learn how to create redirect offers that send visitors to a different page, and how to apply them in activities.
 title: Create redirect offers
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 TQID: 'https://experienceleague.adobe.com/-kFkgCCbzb34aNAxW-Q1CqmyK9rETL0qVMQeEP9JtrY'
 product_v2:

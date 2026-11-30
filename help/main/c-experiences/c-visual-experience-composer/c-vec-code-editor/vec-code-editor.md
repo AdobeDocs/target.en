@@ -3,6 +3,8 @@ keywords: css selector;custom code;code editor;Mobile Web Experience Editor
 description: Learn how to use the Modifications panel in Adobe [!DNL Target] to view page modifications and to add additional modifications (CSS Selector, Mbox, and Custom Code).
 title: What Modifications Can I Make to My Page?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: 23456a4b-9457-4f05-989e-a7c39ce17cc2
 TQID: 'https://experienceleague.adobe.com/sOgNlejLNcnSwKf46-AHRXTLkM5Y6laB7QMLu5oYBUU'
 product_v2:

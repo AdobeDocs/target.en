@@ -3,6 +3,8 @@ keywords: audience;propensity;profile attribute;compare;comparison;create audien
 description: Learn how to define an audience to compare two profile attributes.
 title: Can I Compare Two Profile Attributes for Use in Audiences?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 033e90f1-5a05-4fce-a520-68826860a908
 TQID: https://experienceleague.adobe.com/ri17ME4xHa-HoBjcwOg4fnG7QwIoy2r9Pa3-tB-ECJ8
 product_v2:

@@ -3,6 +3,8 @@ keywords: target user interface;user interface;ui;frequently asked questions;faq
 description: Questions and answers about the updated [!DNL Target]t user interface.
 title: Where Can I find FAQs about the updated [!DNL Target] UI?
 feature: Overview
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
 TQID: 'https://experienceleague.adobe.com/yMMNq7GL-lvpzJL9nw9mPm8QHmp0A0hgDK3spB1Z2r0'
 product_v2:

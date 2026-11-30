@@ -3,6 +3,8 @@ keywords: Target;reports;report settings;environment;lift;lift bound;variance;co
 description: Learn how to interpret Adobe [!DNL Target] reports, that include data points and visualization representations to help you understand the lift bounds and confidence level of your activities.
 title: How Do I View Average Lift, Lift Bounds, and Confidence Interval?
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

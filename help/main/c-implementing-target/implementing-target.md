@@ -6,6 +6,7 @@ short-description: Before you start using Adobe Target, you must implement it on
 title: How Do I Implement [!DNL Target]?
 feature: Implementation
 role: Developer
+level: Intermediate
 exl-id: 2ad3d33c-467c-48fc-8aa2-4d5c21708a71
 TQID: https://experienceleague.adobe.com/pEZjyHqDzkSlDyOpKIqcYs8ru3j5s5hOjPYrWC18woo
 product_v2:

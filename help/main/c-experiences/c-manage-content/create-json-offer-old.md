@@ -3,6 +3,8 @@ keywords: json offer;create json offer
 description: Learn how to create JSON offers in for use in the [!UICONTROL Form-Based Experience Composer].
 title: How Do I Create JSON Offers?
 feature: Experiences and Offers
+role: User, Developer
+level: Experienced
 exl-id: 793665a4-4cd6-458f-8225-ba23e503a115
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

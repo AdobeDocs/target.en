@@ -3,6 +3,8 @@ keywords: targeting;collisions;conflicts
 description: Prevent content delivery collisions on the same page by configuring activities correctly in Adobe Target.
 title: How Can I Avoid Activity Collisions?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 1af90dd1-69c9-41ec-8785-095dcc557b32
 TQID: 'https://experienceleague.adobe.com/R6cwp4KnoYPO9Wxr47HswtBX6jKPJ0i-UGdtA1ZHawU'
 product_v2:

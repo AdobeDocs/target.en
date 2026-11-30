@@ -3,6 +3,8 @@ keywords: multivariate test;mvt;full factorial;mvt or a/b;multivariate a/b;traff
 description: Learn how to use a [!UICONTROL Multivariate Test] (MVT) in [!DNL Adobe Target] to compare combinations of offers in elements on a page to determine which combination performs the best.
 title: What is a [!UICONTROL Multivariate Test]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:

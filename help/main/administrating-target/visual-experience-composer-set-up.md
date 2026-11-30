@@ -4,6 +4,7 @@ description: Learn how to configure the Adobe [!DNL Target] Visual Experience Co
 title: How Do I Configure the Visual Experience Composer (VEC)?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: cf6c9ece-6745-477e-81ac-a3e9a9fddb09
 TQID: https://experienceleague.adobe.com/E1ck4-aG4txqaFLs3t3-8bN-BQIoY8stRASTRJfhZMY
 product_v2:

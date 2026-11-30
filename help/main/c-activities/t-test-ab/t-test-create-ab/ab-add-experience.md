@@ -3,6 +3,8 @@ keywords: Targeting;experience;add experience;experience add
 description: Use the [!UICONTROL Visual Experience Composer] (VEC) to add experiences to activities.
 title: How Do I Add Experiences in an A/B Activity?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: c0f1b5a7-07b0-46c2-97f3-95dcc0fcbe3d
 TQID: 'https://experienceleague.adobe.com/7qEiUXkfMbPmtB2eMio0LztOYM3naHxG-WRQZOyMmlU'
 product_v2:

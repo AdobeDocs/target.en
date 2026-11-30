@@ -3,6 +3,8 @@ keywords: priority;experience create;priority;experience;audience;experience;swi
 description: Learn how visitors can switch between experiences in an [!DNL Adobe Target] [!UICONTROL Experience Targeting] (XT) activity as their profiles evolve.
 title: Can Visitors Switch Experiences in an [!UICONTROL Experience Targeting] Activity?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:

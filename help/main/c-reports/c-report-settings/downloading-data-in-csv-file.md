@@ -3,6 +3,8 @@ keywords: reports;download reports;csv;success metrics;order details
 description: Learn how to download data from Adobe [!DNL Target] activities in a CVS format for quick import into Excel, Access, or other data analysis programs.
 title: How Do I Download Report Data In A CSV File?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:

@@ -2,6 +2,8 @@
 description: What do different terms used in Adobe [!DNL Target] mean? Find definitions of common terms to help you get more out [!DNL Target].
 title: Where Can I Find Terms and Definitions Used in Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 7385844a-1472-409c-aca2-dd9f4bf95534
 TQID: 'https://experienceleague.adobe.com/3NVue96KdaSn9GJq8xVn-3wijCZofXzQzV4NYn8uDPQ'
 product_v2:

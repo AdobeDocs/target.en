@@ -3,6 +3,8 @@ keywords: Experience Targeting;xt;create
 description: Learn how to use the [!UICONTROL Visual Experience Composer] (VEC) in [!DNL Adobe Target] to create an [!UICONTROL Experience Targeting] (XT) activity.
 title: How Do I Create an [!UICONTROL Experience Targeting] Activity?
 feature: Experience Targeting
+role: User
+level: Beginner, Intermediate
 exl-id: fc7fc37f-40bf-4947-a4d0-e51fa09b6c56
 TQID: 'https://experienceleague.adobe.com/RKSF7zTO3lb4hs1VaJuTUR9v8AnOlCjHkp-whqBIcKo'
 product_v2:

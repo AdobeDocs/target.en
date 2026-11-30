@@ -3,6 +3,8 @@ keywords: Adobe Experience Platform Web SDK;aep web sdk;aep sdk;search engine op
 description: Learn how [!DNL Adobe Target] works, including information about JavaScript libraries (AEP Web SDK at.js), server-call usage strategies, usage, Adobe data centers, SEO testing, and bots.
 title: How Does [!DNL Target] Work?
 feature: Overview
+role: User, Developer
+level: Intermediate
 exl-id: 8a93e061-0be7-4ecc-b511-2210094547f2
 TQID: 'https://experienceleague.adobe.com/KZR3HivCPj0FVhB7fmt-WEjsniUsupTK1-52UqwtbKE'
 product_v2:
