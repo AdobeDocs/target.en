@@ -211,7 +211,7 @@ Use our [powerful QA Mode feature](/help/main/c-activities/c-activity-qa/activit
 **How can I use [!DNL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
 
 +++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
+Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) to meet your goal.
 
 +++
 
@@ -405,7 +405,7 @@ Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-
 **Can I use [!UICONTROL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
 
 +++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
+Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) to meet your goal.
 
 +++
 

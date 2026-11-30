@@ -1,7 +1,7 @@
 ---
 keywords: dynamic data;assets;data;offers;personalized offers;personal offers;token replace
-description: Learn how to pass dynamic data into Offers in [!DNL Adobe Target].
-title: How Do I Pass Dynamic Data into Offers?
+description: Learn how to display visitor and activity information in offers with dynamic values that [!DNL Adobe Target] replaces on the server side.
+title: Pass dynamic data into offers
 feature: Experiences and Offers
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
@@ -22,28 +22,44 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Pass dynamic data into offers
+# Pass dynamic data into offers {#pass-dynamic-data}
 
-You can dynamically display visitor information that is stored in the [!DNL Adobe Target] profile. Similarly, activity information (such as the name of the activity or the name of the experience) can also be used to create a single offer that dynamically returns personalized content based on the visitor's interests, past behavior, and overall profile.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to display visitor and activity information in offers with dynamic values that [!DNL Adobe Target] replaces on the server side.
+
+>[!ENDSHADEBOX]
+
+Offers can display visitor information stored in the [!DNL Adobe Target] profile. Activity information, such as the name of the activity or of the experience, can be used in the same way. A single offer then returns personalized content based on the interests, past behavior, and overall profile of each visitor.
+
+Preferences, behaviors, and status of a visitor can be stored in the profile, so the message can be repeated on the next visits. Dynamic offers also scale: a single offer within an activity displays personalized messages for all visitors. As the intent of a visitor changes, the content of the website reflects those changes automatically.
 
 ## Business cases
 
-* Promote a discounted offer to "refill" or "replenish" the last product purchased. Instead of creating a separate offer for every item in your catalog, you can create an offer with dynamic text that reads the "last product purchased" from the profile and displays a link in the offer.
-* A visitor arrives on your landing page with `keyword=world` `cup`. You display the term *World cup* in the offer.
-* Personalize a recommendations label with information, such as (1) the last item added to a visitor's cart (Nike Air Max 1000s), (2) the visitor's color preference (black) and (3) the visitor's favorite non-shoe category (hoodies). Example: "Accessorize your 'Nike Air Max 1000s' with these cool 'black' 'hoodies'!"
-
-## Technical advantages
-
-Because visitor-specific preferences, behaviors, status, can be stored in the visitor's profile, you can repeat this message on their next visits. Dynamic offers enable greater scale by allowing you to set up a single offer within an activity that displays personalized messages for all your visitors. As the visitor's intent changes, your website content automatically reflects those changes.
+* Promote a discounted offer to "refill" or "replenish" the last product purchased. Instead of a separate offer for every item in the catalog, one offer with dynamic text reads the "last product purchased" from the profile and displays a link in the offer.
+* A visitor arrives on the landing page with `keyword=world cup`. The offer displays the term *World cup*.
+* Personalize a recommendations label with information such as (1) the last item added to the cart of the visitor (Nike Air Max 1000s), (2) the color preference of the visitor (black), and (3) the favorite non-shoe category of the visitor (hoodies). Example: "Accessorize your 'Nike Air Max 1000s' with these cool 'black' 'hoodies'!"
 
 ## Example
 
-* `mboxCreate("landingpage"`, `"profile.keyword=World Cup");` 
+With at.js 2.x, the profile parameter is passed in the page load request with [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html):
 
-* HTML Offer code: `Get your ${profile.keyword} information here!` 
-* Visitor sees: Get your World Cup information here!
+```javascript
+targetPageParams = function() {
+  return {
+    "profile.keyword": "World Cup"
+  };
+};
+```
 
-The following values can be "token replaced":
+The offer then uses the parameter:
+
+* HTML offer code: `Get your ${profile.keyword} information here!`
+* Text displayed to the visitor: Get your World Cup information here!
+
+## Values available for token replacement {#token-values}
+
+The following values can be replaced by their content in an offer:
 
 |Value|Examples|
 |--- |--- |
@@ -51,45 +67,57 @@ The following values can be "token replaced":
 |Script profile parameters|`${user.lifetimeSpend}`|
 |Mbox parameters|`${mbox.favoriteColor}`|
 |Campaign information|`${campaign.name}`, `${campaign.recipe.name}`, `${campaign.id}`, `${campaign.recipe.id}`, and `${campaign.recipe.trafficType}`|
-|Unique visitor id|`${user.pcId}`|
-|Unique session id|`${user.sessionId}`|
-|Visitor's first session (true or false)|`${user.isFirstSession}`|
+|Unique visitor ID|`${user.pcId}`|
+|Unique session ID|`${user.sessionId}`|
+|First session of the visitor (true or false)|`${user.isFirstSession}`|
 |Past behavior|`${user.endpoint.lastPurchasedEntity}`, `${user.endpoint.lastViewedEntity}`, `${user.endpoint.mostViewedEntity}`, `${user.endpoint.categoryAffinity}`|
 
-Log information in the console for debugging purposes, such as `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}`, `${offer.id}`, `${campaign.name}`
+For debugging purposes, information such as `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}`, and `${offer.id}` can be logged in the console.
 
-For [!DNL Recommendations] designs, see additional examples in [Design Overview](/help/main/c-recommendations/c-design-overview/design-overview.md).
+For [!DNL Recommendations] designs, see the additional examples in [Design Overview](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
 ## Implementation
 
-For profile parameters passed into an mbox, use the syntax:
+Profile parameters passed into an mbox use the following syntax:
 
-`${profile.parameter}` 
+```text
+${profile.parameter}
+```
 
-For profile parameters created in a profile script, use the syntax:
+Profile parameters created in a profile script use the following syntax:
 
-`${user.parameter}`
+```text
+${user.parameter}
+```
 
-When using dynamic attributes in a [!DNL Recommendations] design, you must insert a backslash ( &#92; ) before the dollar sign ( $ ) for the dynamic value to render properly: 
+In a [!DNL Recommendations] design, a dynamic attribute renders properly only with a backslash ( &#92; ) before the dollar sign ( $ ):
 
-`\${user.endpoint.lastViewedEntity}`
+```text
+\${user.endpoint.lastViewedEntity}
+```
 
-These variables are replaced with the value on the server side, so no quotes or other JavaScript is required for the proper display. 
+These variables are replaced with their value on the server side, so the display requires no quotes or other JavaScript.
 
-Default values can also be specified for values you want to expose to offers. The syntax is like this:
+Values exposed to offers can also have a default value, with the following syntax:
 
-`${user.testAttribute default="All Items!"}`
+```text
+${user.testAttribute default="All Items!"}
+```
 
-When `testAttribute` does not exist or is blank, "All Items!" is written out. If an empty attribute value is valid, and you want to write it out instead of showing the default, you can use:
+When `testAttribute` does not exist or is blank, "All Items!" is written out. When an empty attribute value is valid and must be written out instead of the default, use:
 
-`${user.testAttribute default="All Items!" show_blank="true"}`
+```text
+${user.testAttribute default="All Items!" show_blank="true"}
+```
 
-You can also escape and unescape values to be displayed. If your value has an apostrophe, for example, you can escape the value so it does not break the JavaScript on the page. (Offers are written in JavaScript, so a single apostrophe can be confused for a quote.) For example:
+Displayed values can also be escaped and unescaped. For example, a value with an apostrophe can be escaped so that it does not break the JavaScript on the page: offers are written in JavaScript, so a single apostrophe can be confused with a quote. For example:
 
-`${user.encodedValue encode="unescape"}`
+```text
+${user.encodedValue encode="unescape"}
+```
 
-`${user.unencodedValue encode="escape"}`
+```text
+${user.unencodedValue encode="escape"}
+```
 
-For offer parameters (offer.name, offer.id) used in an offer's content:
-
-If that offer is one of several offers set on an experience, the value of the last added offer populates the parameter's value. Meaning, these parameters are evaluated on the experience level.
+Offer parameters (`offer.name`, `offer.id`) used in the content of an offer are evaluated at the experience level. When the offer is one of several offers set on an experience, the parameter takes the value of the last added offer.

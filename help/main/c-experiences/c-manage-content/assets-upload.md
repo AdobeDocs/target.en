@@ -37,7 +37,7 @@ Uploading an image adds it to the library as an image offer. To upload an image:
 1. Browse to the image to add, select it, then click **[!UICONTROL Open]**.
 1. If necessary, edit the filename of the image, then click **[!UICONTROL Upload]**.
 
-## Delete image offers or folders
+## Delete image offers or folders {#delete-image-offers}
 
 Deleting removes an image offer or a folder from the library. To delete an image offer or a folder:
 
@@ -48,3 +48,5 @@ Deleting removes an image offer or a folder from the library. To delete an image
     * In the [!UICONTROL List View], click the thumbnail on the left side of the list.
 
 1. Click the **[!UICONTROL Delete]** icon ( ![Delete icon](/help/main/assets/icons/DeleteOutline.svg) ).
+
+Before deleting a folder, see [Considerations when deleting items](/help/main/c-experiences/c-manage-content/assets-working.md#delete).

@@ -75,7 +75,7 @@ The following options customize a redirect offer:
 
 ## Create a redirect offer from the [!UICONTROL Code Offers] page {#create-from-code-offers}
 
-Redirect offers can be created directly on the [!UICONTROL Code Offers] page.
+A redirect offer created on the [!UICONTROL Code Offers] page sends visitors to a different page, for example to compare two completely different pages in an A/B test.
 
 1. Click **[!UICONTROL Offers]**, then select the **[!UICONTROL Code Offers]** tab.
 
@@ -99,7 +99,7 @@ Redirect offers can be created directly on the [!UICONTROL Code Offers] page.
 
 ## Create a redirect offer in the [!UICONTROL Form-Based Experience Composer] {#create-from-form-composer}
 
-Redirect offers can also be created while an activity is built in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
+A redirect offer can also be created while an activity is built in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md), to send the visitors of a location in that activity to a different page.
 
 1. While creating the activity, select the location to display the **[!UICONTROL Content]** section.
 
