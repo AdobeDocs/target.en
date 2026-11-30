@@ -81,7 +81,7 @@ Redirect offers can be created directly on the [!UICONTROL Code Offers] page.
 
 1. Click **[!UICONTROL Create Offer]** > **[!UICONTROL Redirect Offer]**.
 
-    ![Offers page](assets/offer_redirect_1.png)
+    ![Code Offers tab of the Offers page with the Create Offer menu open and Redirect Offer highlighted](assets/offer_redirect_1.png)
 
 1. Enter a descriptive name for the offer.
 
@@ -93,7 +93,7 @@ Redirect offers can be created directly on the [!UICONTROL Code Offers] page.
 
 1. Select the options to customize the redirect offer. See [Redirect URL and options](#redirect-url-and-options).
 
-    ![Offers page](assets/offer_redirect_2.png)
+    ![Create Redirect Offer dialog with the Name, Workspace and Redirect URL fields, and the Include all URL parameters and Pass mbox session ID toggles highlighted](assets/offer_redirect_2.png)
 
 1. Click **[!UICONTROL Create]**.
 
@@ -103,13 +103,13 @@ Redirect offers can also be created while an activity is built in the [Form-Base
 
 1. While creating the activity, select the location to display the **[!UICONTROL Content]** section.
 
-1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL List]** icon ( ![List](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
+1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
 
-    ![Offers page](assets/offer_redirect_3.png)
+    ![Content menu of a location in the Form-Based Experience Composer with Change Redirect Offer highlighted](assets/offer_redirect_3.png)
 
 1. Click **[!UICONTROL Create Offer]** > **[!UICONTROL Redirect Offer]**.
 
-    ![Offers page](assets/offer_redirect_4.png)
+    ![Change Redirect Offer dialog with the Create Offer menu open and Redirect Offer highlighted](assets/offer_redirect_4.png)
 
 1. Enter a descriptive name for the offer.
 
@@ -119,7 +119,7 @@ Redirect offers can also be created while an activity is built in the [Form-Base
 
 1. Select the options to customize the redirect offer. See [Redirect URL and options](#redirect-url-and-options).
 
-    ![Offers page](assets/offer_redirect_2.png)
+    ![Create Redirect Offer dialog with the Name, Workspace and Redirect URL fields, and the Include all URL parameters and Pass mbox session ID toggles highlighted](assets/offer_redirect_2.png)
 
 1. Click **[!UICONTROL Create]**.
 
@@ -133,12 +133,12 @@ Redirect offers are applied with the [[!UICONTROL Form-Based Experience Composer
 
 1. Specify the location and add any audience refinements that are necessary.
 
-1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL List]** icon ( ![List](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
+1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
 
-    ![Offers page](assets/offer_redirect_3.png)
+    ![Content menu of a location in the Form-Based Experience Composer with Change Redirect Offer highlighted](assets/offer_redirect_3.png)
 
-1. Select the redirect offer in the [!UICONTROL Select Redirect Offer] dialog box, then click **[!UICONTROL Add]**.
+1. Select the redirect offer in the **[!UICONTROL Change Redirect Offer]** dialog box, then click **[!UICONTROL Add]**.
 
-    ![Offers page](assets/offer_redirect_5.png)
+    ![Change Redirect Offer dialog with one redirect offer selected and the Add button](assets/offer_redirect_5.png)
 
 1. Finish configuring the activity.
