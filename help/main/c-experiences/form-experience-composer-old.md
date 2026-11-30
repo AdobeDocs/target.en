@@ -71,7 +71,7 @@ If you are creating a [!UICONTROL Recommendations] activity, there are no experi
 
    **Change JSON offer:** Choose a json offer.
 
-   **Change Experience Fragment:** Choose an Experience Fragment. For more information, see [Experience Fragment](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+   **Change Experience Fragment:** Choose an Experience Fragment. For more information, see [Experience Fragment](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 
    **Change Redirect Offer:** Choose a redirect offer. For more information, see [Create redirect offers](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 

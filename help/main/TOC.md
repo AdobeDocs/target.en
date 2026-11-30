@@ -259,7 +259,6 @@ feature-set: Target
       + [Work with content in the library](c-experiences/c-manage-content/assets-working.md)
       + [Search and filter content](c-experiences/c-manage-content/filter-and-search-content.md)
       + [Pass dynamic data into offers](c-experiences/c-manage-content/passing-profile-attributes-to-the-html-offer.md)
-      + [AEM Experience and Content Fragments](c-experiences/c-manage-content/aem-experience-fragments.md)
 + Reports {#reports}
    + [Get started with reports](c-reports/reports.md)
    + Report settings {#settings}

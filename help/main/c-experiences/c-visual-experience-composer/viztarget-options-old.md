@@ -241,7 +241,7 @@ Include recommendations inside A/B Test (including Auto-Allocate and Auto-Target
 
 ### [!UICONTROL Experience Fragment]
 
-Insert experience fragments created in [!DNL Adobe Experience Manager] (AEM) in [!DNL Target] activities to aid optimization or personalization. For more information, see [AEM Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+Insert experience fragments created in [!DNL Adobe Experience Manager] (AEM) in [!DNL Target] activities to aid optimization or personalization. For more information, see [AEM Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 
 ## [!UICONTROL Insert After]
 
@@ -273,7 +273,7 @@ Include recommendations inside A/B Test (including Auto-Allocate and Auto-Target
 
 ### [!UICONTROL Experience Fragment]
 
-Insert experience fragments created in [!DNL Adobe Experience Manager] (AEM) in [!DNL Target] activities to aid optimization or personalization. For more information, see [AEM Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+Insert experience fragments created in [!DNL Adobe Experience Manager] (AEM) in [!DNL Target] activities to aid optimization or personalization. For more information, see [AEM Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 
 ## [!UICONTROL Replace Content]
 
@@ -319,7 +319,7 @@ Include recommendations inside A/B Test (including Auto-Allocate and Auto-Target
 
 ### [!UICONTROL Experience Fragment]
 
-Insert experience fragments created in [!DNL Adobe Experience Manager] (AEM) in [!DNL Target] activities to aid optimization or personalization. For more information, see [AEM Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+Insert experience fragments created in [!DNL Adobe Experience Manager] (AEM) in [!DNL Target] activities to aid optimization or personalization. For more information, see [AEM Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 
 ## [!UICONTROL Layout]
 

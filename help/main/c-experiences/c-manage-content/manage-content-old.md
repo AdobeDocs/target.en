@@ -26,7 +26,7 @@ Use the [!UICONTROL Offers] library in [!DNL Adobe Target] to manage your code o
 
    ![Offers page showing the Code Offers and Image Offers tabs](/help/main/c-experiences/c-manage-content/assets/offers-page.png)
 
-1. (Optional) Click the **[!UICONTROL Type]** drop-down list to filter offers by type (HTML Offer, [Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md), [Redirect Offer](/help/main/c-experiences/c-manage-content/offer-redirect.md), [Remote Offer](/help/main/c-experiences/c-manage-content/about-remote-offers.md), [JSON Offers](/help/main/c-experiences/c-manage-content/create-json-offer.md), and [Folders](/help/main/c-experiences/c-manage-content/create-content-folder.md)).
+1. (Optional) Click the **[!UICONTROL Type]** drop-down list to filter offers by type (HTML Offer, [Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md), [Redirect Offer](/help/main/c-experiences/c-manage-content/offer-redirect.md), [Remote Offer](/help/main/c-experiences/c-manage-content/about-remote-offers.md), [JSON Offers](/help/main/c-experiences/c-manage-content/create-json-offer.md), and [Folders](/help/main/c-experiences/c-manage-content/create-content-folder.md)).
 
    ![offers_filter image](assets/offers_filter.png)
 
@@ -85,7 +85,7 @@ The following information is available:
 
 Click the [!UICONTROL View Full Details] link to view the offer content and the activities that reference a code offer. This way you can avoid impact to other activities while editing offers. Information includes [!UICONTROL Live Activities] and [!UICONTROL Inactive Activities]. 
 
-The available information on each card varies depending on the offer type: HTML Offer, [Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md), [Redirect Offer](/help/main/c-experiences/c-manage-content/offer-redirect.md), [Remote Offer](/help/main/c-experiences/c-manage-content/about-remote-offers.md), or [JSON Offers](/help/main/c-experiences/c-manage-content/create-json-offer.md).
+The available information on each card varies depending on the offer type: HTML Offer, [Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md), [Redirect Offer](/help/main/c-experiences/c-manage-content/offer-redirect.md), [Remote Offer](/help/main/c-experiences/c-manage-content/about-remote-offers.md), or [JSON Offers](/help/main/c-experiences/c-manage-content/create-json-offer.md).
 
 The offer-details functionality does not apply to image offers.
 
