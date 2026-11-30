@@ -27,11 +27,17 @@ level_v2:
 ---
 # [!DNL Adobe Target] MCP server tools reference {#target-mcp-tools-reference}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn which tools the [!DNL Adobe Target] MCP server exposes, with the parameters, return value, and an example prompt for each tool.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
 >The [!DNL Adobe Target] MCP server is available to all customers in **Public Beta**. It is currently supported in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor**, and **ChatGPT**.
 
-This page is a complete reference for all tools exposed by the [!DNL Adobe Target] MCP server. For each tool you will find a description, parameter details, return value, and an example natural-language prompt. For setup instructions and use cases, see [Get started](target-mcp-get-started.md) and [Use cases and walkthroughs](target-mcp-use-cases.md).
+This reference describes all the tools exposed by the [!DNL Adobe Target] MCP server. Each tool has a description, its parameters, its return value, and an example natural-language prompt. For setup instructions and use cases, see [Get started](target-mcp-get-started.md) and [Use cases and walkthroughs](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -43,11 +49,11 @@ This page is a complete reference for all tools exposed by the [!DNL Adobe Targe
 
 ## Prerequisites {#tools-prerequisites}
 
-Your [!DNL Adobe Target] role determines which tools are available to you:
+The [!DNL Adobe Target] role of the user determines which tools are available:
 
 * **Observer** role or higher: access to all read-only tools
-* **Editor** role or higher: access to read tools plus write tools (create, update)
-* **Approver** role: access to all tools including activation and deactivation
+* **Editor** role or higher: access to the read tools and the write tools (create, update)
+* **Approver** role: access to all tools, including activation and deactivation
 
 For full setup instructions, see [Get started](target-mcp-get-started.md).
 
@@ -80,7 +86,7 @@ Retrieves a paginated list of activities. All filters are applied server-side by
 |---|---|---|---|
 | `limit` | integer | No | Maximum number of activities to return (server max: 200) |
 | `offset` | integer | No | Number of activities to skip for pagination |
-| `sort_by` | string | No | Field to sort by. Prefix with `-` for descending order (e.g., `-modifiedAt`). Options: `id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
+| `sort_by` | string | No | Field to sort by. Prefix with `-` for descending order (for example, `-modifiedAt`). Options: `id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
 | `state` | string | No | Filter by activity state: `approved` (live/active), `deactivated` (inactive), `paused`, `saved` (draft) |
 | `activity_type` | string | No | Filter by type: `ab` (A/B Test), `xt` (Experience Targeting), `abt` (Automated Personalization), `auto_allocate` (Auto-Allocate), `mvt` (Multivariate Test), `recs` (Recommendations) |
 | `name_contains` | string | No | Filter activities whose name contains this string (case-insensitive) |
@@ -180,7 +186,7 @@ Creates an XT activity that delivers different experiences to different audience
 
 Update an existing A/B Test, Experience Targeting, or Automated Personalization activity.
 
-Uses a read-modify-write pattern: fetches the current state, merges your changes, validates, and sends the update. Supports A/B Test, Experience Targeting, and Automated Personalization activities; Auto-Allocate, Multivariate Test, and Recommendations activities are read-only. The structured `goal`, `audience_ids`, and `additional_metrics` parameters are supported for A/B Test and Experience Targeting only; Automated Personalization activities accept plain field-merge updates.
+Uses a read-modify-write pattern: fetches the current state, merges the requested changes, validates, and sends the update. Supports A/B Test, Experience Targeting, and Automated Personalization activities; Auto-Allocate, Multivariate Test, and Recommendations activities are read-only. The structured `goal`, `audience_ids`, and `additional_metrics` parameters are supported for A/B Test and Experience Targeting only; Automated Personalization activities accept plain field-merge updates.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -362,7 +368,7 @@ Removes the experience, cleans up orphaned options, and rebalances traffic evenl
 
 **Tool:** `list_target_offers`
 
-List all offers in your [!DNL Target] tenant.
+List all offers in the [!DNL Target] tenant.
 
 Retrieves a paginated list of content offers with optional filtering.
 
@@ -455,7 +461,7 @@ Update an existing offer.
 
 **Tool:** `list_target_audiences`
 
-List all audiences in your [!DNL Target] tenant.
+List all audiences in the [!DNL Target] tenant.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -511,7 +517,7 @@ Create a new audience with targeting rules.
 
 **Tool:** `list_target_mboxes`
 
-List all mboxes in your [!DNL Target] tenant.
+List all mboxes in the [!DNL Target] tenant.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -562,7 +568,7 @@ No parameters required.
 
 **Tool:** `list_target_properties`
 
-List all properties in your [!DNL Target] tenant.
+List all properties in the [!DNL Target] tenant.
 
 Properties organize activities and control access.
 
@@ -587,7 +593,7 @@ Retrieves conversion rates, lift, and confidence levels. Supports A/B Test, Expe
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `activity_id` | integer | Yes | The unique identifier of the activity |
-| `report_interval` | string | No | Time period for the report (e.g., `last7days`, `last30days`, or a custom date range) |
+| `report_interval` | string | No | Time period for the report (for example, `last7days`, `last30days`, or a custom date range) |
 
 **Returns:** Experience-level metrics (visitors, conversions, conversion rate), lift calculations, statistical confidence levels, and revenue metrics (if configured).
 
@@ -620,7 +626,7 @@ Supports A/B Test, Experience Targeting, Automated Personalization, Auto-Allocat
 
 Search for an activity by name and get its performance report.
 
-Useful when you know the activity name but not its ID.
+Useful when the activity name is known but not its ID.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -644,7 +650,7 @@ Validates the A4T configuration for the activity, then executes GraphQL queries 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `activity_id` | integer | Yes | The unique identifier of the [!DNL Target] activity |
-| `report_interval` | string | No | Time period for the report (e.g., `last7days`, `last30days`, or a custom date range) |
+| `report_interval` | string | No | Time period for the report (for example, `last7days`, `last30days`, or a custom date range) |
 
 **Returns:** Analytics-side metrics for the activity including visitor counts, conversions, revenue, and lift by experience, sourced directly from [!DNL Adobe Analytics].
 
@@ -680,7 +686,7 @@ Creates clickable preview links that force specific experiences to display, bypa
 
 **Tool:** `list_target_response_tokens`
 
-List all response tokens in your [!DNL Target] tenant.
+List all response tokens in the [!DNL Target] tenant.
 
 Retrieves all configured response tokens, both built-in and custom.
 
@@ -786,10 +792,10 @@ Criteria are rules that determine which items to recommend, based on a predeterm
 | `name` | string | Yes (create) | Unique name of the criteria |
 | `criteriaTitle` | string | No | Display title used in the design via `$criteria.title` |
 | `description` | string | No | Description of the criteria |
-| `key` | string | Yes (create/update, most types) | Recommendation key (e.g. `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
-| `type` | string | Yes (create/update, most types) | Recommendation logic (e.g. `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
+| `key` | string | Yes (create/update, most types) | Recommendation key (for example, `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
+| `type` | string | Yes (create/update, most types) | Recommendation logic (for example, `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
 | `configuration` | object | Yes (create/update) | Inclusion rules, attribute weighting, price filter, and other family-specific settings |
-| `daysCount` | string | Varies | Historical time range considered (e.g. `ONE_DAY` through `TWO_MONTHS`) |
+| `daysCount` | string | Varies | Historical time range considered (for example, `ONE_DAY` through `TWO_MONTHS`) |
 
 `list_target_criteria` and `get_target_criteria` return minimal, cross-family criteria metadata (`id`, `name`, `criteriaTitle`, `criteriaGroup`). Use `list_target_criteria_by_type` / `get_target_criteria_by_type` (or `create_target_criteria` / `update_target_criteria`) with a `criteria_type` to work with the full, type-specific configuration. Field requirements differ per family — see the [!DNL Adobe] [Recommendations API Reference](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"} for the complete per-type schema.
 
@@ -892,7 +898,7 @@ Read-only tools for inspecting the Recommendations product/content catalog. Ther
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `catalog_entity_id` | string | Yes (get) | The catalog entity ID (e.g. SKU) |
+| `catalog_entity_id` | string | Yes (get) | The catalog entity ID (for example, SKU) |
 | `environment_id` | string | No | Environment to look up the entity in |
 | `query` | object | Yes (search) | A `meta` block (requires `environmentId`, optional `displayFields`) plus a `query` block (`simple` or `compound`); simple queries use `queryFields`, an `operator` (`eq`, `lt`, `gt`, `le`, `ge`, `contains`), and a `matchValue` |
 
@@ -922,5 +928,5 @@ Read-only tools for inspecting the Recommendations product/content catalog. Ther
 
 ## Related resources {#tools-related}
 
-* [Work with MCP clients](target-mcp.md)
+* [Overview](target-mcp.md)
 * [[!DNL Adobe Target] Admin API reference](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
