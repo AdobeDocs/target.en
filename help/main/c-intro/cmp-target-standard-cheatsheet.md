@@ -3,6 +3,8 @@ keywords: Target Standard;faq;frequently asked questions;cheat sheet;cheatsheet
 description: Explore a list of frequently asked questions about using the features in [!DNL Target], along with information and links for more information.
 title: Where Can I Find Answers to My Optimization and Personalization Questions?
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:

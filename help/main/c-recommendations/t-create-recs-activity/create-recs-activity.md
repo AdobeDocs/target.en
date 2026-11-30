@@ -4,6 +4,8 @@ description: Learn how to use the [!DNL Target] [!UICONTROL Visual Experience Co
 title: Create a [!DNL Recommendations] activity
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: c83073d5-f852-4f09-8343-e4658fbf6f43
 TQID: 'https://experienceleague.adobe.com/rb9any1dsbk-E-ELV56A2D6X5f0z0cTziscrajmbYDA'
 product_v2:

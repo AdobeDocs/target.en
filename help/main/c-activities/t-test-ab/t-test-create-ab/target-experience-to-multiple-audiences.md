@@ -3,6 +3,8 @@ keywords: multiple audiences;experience versions;target experience versions
 description: Discover how to target different audience segments with versions of the same experience in A/B activities.
 title: Can I Use Multiple Experience Versions in an A/B Activity?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:

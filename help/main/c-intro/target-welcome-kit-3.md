@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Learn six steps that outline a proven process for improving your testing and personalization ideas before creating activities in Adobe Target.
 title: How Can I Develop My Testing and Personalization Ideas?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 1f1af086-70bf-43ab-80aa-36d98d8d8d8f
 TQID: 'https://experienceleague.adobe.com/jjs7B9nDwYBr7b6TYl2mG3f7wfO1pmgJSfV8NY5-UfU'
 product_v2:

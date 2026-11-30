@@ -4,6 +4,7 @@ description: Estimate the lift you might achieve if every visitor sees the winni
 title: What Do I Estimate Lift in Revenue?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: a3c5e20e-f5d5-4b6f-b169-59d5916584ab
 TQID: 'https://experienceleague.adobe.com/eWWLgz5vRvlFKz5k52nASWHGRx4uzbxbPqcWD8sSzBE'
 product_v2:

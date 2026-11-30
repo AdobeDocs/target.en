@@ -3,6 +3,8 @@ keywords: Analytics as reporting source;a4t;A4T;requirements
 description: Learn how to configure the user account requirements necessary to create an Adobe Analytics-based activity in Adobe [!DNL Target] using Analytics for [!DNL Target] (A4T).
 title: Which User Permission Requirements Are Needed for A4T?
 feature: Analytics for Target (A4T)
+role: Admin
+level: Intermediate
 solution: Target,Analytics
 exl-id: f56fc525-92da-4814-86c1-18b3a2765f37
 TQID: 'https://experienceleague.adobe.com/SGNIoARqe3yN4WvKF4JPIp0t0JCMiSgj--zrjt-ZXJQ'

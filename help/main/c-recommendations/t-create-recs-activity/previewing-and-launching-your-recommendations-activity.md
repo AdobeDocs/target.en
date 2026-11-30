@@ -3,6 +3,8 @@ keywords: Recommendations;offer;preview;launch;status;criteria;algorithm
 description: Learn how to preview your Adobe [!DNL Target] Recommendations activity to ensure results are available before launching the activity.
 title: How Do I Preview and Launch a Recommendations Activity?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:

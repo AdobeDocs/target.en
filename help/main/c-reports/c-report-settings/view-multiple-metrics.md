@@ -3,6 +3,8 @@ keywords: Target;reports;report settings;multiple metrics;metrics;shown metrics;
 description: Learn how to select multiple metrics to view in a report using Adobe Target.
 title: How Do I View Multiple Metrics in a Report?
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:

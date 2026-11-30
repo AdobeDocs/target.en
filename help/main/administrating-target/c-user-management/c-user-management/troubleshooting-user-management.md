@@ -4,6 +4,7 @@ description: Troubleshooting information about managing users in Adobe Target.
 title: How Can I Troubleshoot Problems with User Management?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 4848b811-04f8-4857-8309-f5d3f9086197
 TQID: 'https://experienceleague.adobe.com/EnqgqdxG6QiRrLCzhgq2oErL-PNsHBcXRfMbp094cxI'
 product_v2:

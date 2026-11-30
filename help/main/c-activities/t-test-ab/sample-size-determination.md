@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;sample size;sample size calculator;auto-allocate;auto al
 description: Learn how long to run an A/B test. A successful A/B test in [!DNL Adobe Target] requires enough visitors (sample size) to improve your conversion rate.
 title: How Long Should I Run an A/B Test?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 4f4ce387-bbbe-44af-965b-affc3ee09d74
 TQID: 'https://experienceleague.adobe.com/KZ0Egi-KsoAgR7NBXsTXFXhanum8OgFEZz94lGaIQjs'
 product_v2:

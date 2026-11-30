@@ -3,6 +3,8 @@ keywords: visual experience composer;vec;wysiwyg
 description: Understand the changes introduced in the Visual Experience Composer (VEC) in the Adobe Target 25.2.1 release (February 17, 2025).
 title: What changes are introduced in the new Visual Experience Composer (VEC)?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 4c7a5657-93d9-4355-9d2b-c992b36bcb50
 TQID: 'https://experienceleague.adobe.com/PZaKHKs1-GPnR1U-E0d3YQVNWhinmt9ctjOSnIbNrE0'
 product_v2:

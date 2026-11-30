@@ -3,6 +3,8 @@ keywords: visual experience composer options;experience composer options;experie
 description: Explore the options available in the [!DNL Adobe Target] [!UICONTROL Visual Experience Composer] (VEC).
 title: Visual Experience Composer options
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 50993d6c-5025-488a-8b33-9ed7c142de6e
 TQID: 'https://experienceleague.adobe.com/pC9GSE2Uf3f-WCG72O6gUxVwgYY18y6frQ0VCk-jvpA'
 product_v2:

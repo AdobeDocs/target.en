@@ -3,6 +3,8 @@ keywords: analytics for target;a4t;analytics as the reporting source;analytics
 description: Learn how to use Analytics for [!DNL Target] (A4T). A4T provides access to Analytics reports for [!DNL Target] activities that use Analytics metrics and audience segments.
 title: How Do I Use Reporting in A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: cab5dc5f-166a-468e-8382-ae734684afdd
 TQID: 'https://experienceleague.adobe.com/oYF9-9IHLmdxfWV-k3FLYd26rkXgOE9CddNTldF9TSY'
 product_v2:

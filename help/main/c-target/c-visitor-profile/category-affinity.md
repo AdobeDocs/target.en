@@ -3,6 +3,8 @@ keywords: affinity;category affinity
 description: Learn about category affinity in [!DNL Adobe Target] that automatically captures categories a user visits and then calculates the user's affinity for the category so it can be targeted and segmented on.
 title: What Is Category Affinity?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:

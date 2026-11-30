@@ -3,6 +3,8 @@ keywords: AI insights;Experimentation Accelerator;opportunities;activity overvie
 description: Learn how to use AI-generated insights and optimization opportunities from Experimentation Accelerator in the Adobe Target Activity Overview.
 title: AI insights in the Activity Overview
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
 ---
 # AI insights {#ai-insights}

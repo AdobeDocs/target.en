@@ -3,6 +3,8 @@ keywords: visitor profile;target visitor profile
 description: Learn how to create audiences in [!DNL Adobe Target] to target visitors who meet specific profile parameters such as new or returning visitor, category affinity, and more.
 title: Can I Target Visitors Who Meet Specific Profile Parameters?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:

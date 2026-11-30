@@ -3,6 +3,8 @@ keywords: content;create folder;assets;move folder;copy folder;delete folder;dow
 description: Learn how to create folders in the [!UICONTROL Offers] library to hold code offers, image offers and other folders.
 title: Create offer folders
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 TQID: 'https://experienceleague.adobe.com/Z-iggfiOB-GEAhHr-J-IpK6qD9T-TGoASkVwcVMP3oY'
 product_v2:

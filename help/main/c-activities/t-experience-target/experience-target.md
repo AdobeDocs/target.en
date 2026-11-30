@@ -3,6 +3,8 @@ keywords: Targeting;experience targeting;xt;landing page;landing page campaign
 description: Learn how to use [!UICONTROL Experience Targeting] (XT) activities in [!DNL Adobe Target] to deliver content to a specific audience based on a set of marketer-defined rules and criteria.
 title: What Is an [!UICONTROL Experience Targeting] (XT) Activity?
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:

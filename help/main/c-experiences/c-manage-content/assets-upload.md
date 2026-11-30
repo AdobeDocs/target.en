@@ -3,6 +3,8 @@ keywords: content;update content;assets;upload content;upload asset;delete conte
 description: Learn how to upload images to use as image offers, and how to delete image offers or folders in the [!UICONTROL Image Offers] library.
 title: Upload or delete image offers
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 TQID: 'https://experienceleague.adobe.com/3bsdqJBJekyAbxUUe1bbWEcxRFzYWMcVKLlQ4Lqe4Ns'
 product_v2:

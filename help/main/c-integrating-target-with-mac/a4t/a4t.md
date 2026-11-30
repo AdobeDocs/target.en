@@ -3,6 +3,8 @@ keywords: a4t;analytics;analytics for target;analytics reporting source;adobe an
 description: Use [!DNL Analytics] for [!DNL Target] (A4T) to create activities based on [!DNL Analytics] conversion metrics and audience segments and use [!DNL Analytics] reports to examine results.
 title: What is [!DNL Analytics] for [!DNL Target] (A4T)?
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 5bb80b03-8209-4932-a838-0e11c5865133
 TQID: 'https://experienceleague.adobe.com/KZaqBS6BDJwdXJ3x1ltBoRS6eeCr4POuSp9Bkhqt1-8'
 product_v2:

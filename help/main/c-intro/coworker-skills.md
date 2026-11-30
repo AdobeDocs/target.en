@@ -3,6 +3,8 @@ keywords: Adobe Target;Coworker;AI;skills;experimentation;Recommendations
 title: Coworker skills for Adobe Target
 description: Learn about the Coworker skills available for Adobe Target, including activity discovery, test creation, analysis, audience composition, and Recommendations troubleshooting.
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target

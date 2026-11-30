@@ -3,6 +3,8 @@ kewords: redirect;redirect url;send to different page
 description: Learn how to use the Redirect to URL option in Adobe [!DNL Target] when you want to send the visitor to a different page rather than showing content on the same page.
 title: Can I Redirect a Page to a Different URL?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

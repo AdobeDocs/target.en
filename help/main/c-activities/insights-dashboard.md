@@ -3,6 +3,8 @@ keywords: activities;activity;insights dashboard
 description: The [!UICONTROL Adobe Target Dashboard] gives a high-level view of how your organization uses [!DNL Target] over time, surfacing adoption, activity volume, and experimentation usage at a glance.
 title: Adobe Target Insights Dashboard
 feature: Activities
+role: User, Leader
+level: Beginner
 exl-id: 042befcd-025b-4592-a6b2-5dc0b952b031
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

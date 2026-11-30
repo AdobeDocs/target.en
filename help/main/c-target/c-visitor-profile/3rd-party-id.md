@@ -3,6 +3,8 @@ keywords: mbox;mbox3rdPartyId;profile syncing;profile synch;PCID
 description: Learn how to use the mbox3rdPartyId, which is your organization's visitor ID, such as membership ID or your organization's loyalty program.
 title: How Do I Use Real-Time Profile Syncing for mbox3rdPartyId?
 feature: Audiences
+role: Developer
+level: Intermediate, Experienced
 exl-id: ed409225-fa35-49da-87d1-1770221f2ae0
 TQID: https://experienceleague.adobe.com/72tenrUdLD52p36hO1O70-zhr1Cg0jTVLfKXUR7iNhU
 product_v2:

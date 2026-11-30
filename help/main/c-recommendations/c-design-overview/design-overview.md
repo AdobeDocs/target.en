@@ -3,6 +3,8 @@ keywords: recommendations design;template;create design;delivery;output
 description: Learn how to use designs in Adobe [!DNL Target] Recommendations to define how recommendations appear on a page (1X4, 1X6, 2X2, and so forth).
 title: Get started with designs
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 348b1d77-49c9-4a6b-ba85-7ba051713d5b
 TQID: 'https://experienceleague.adobe.com/08jboJLkp6MhgXiISjkVzh2kVze5DRrxO8BbQBFLeA4'
 product_v2:

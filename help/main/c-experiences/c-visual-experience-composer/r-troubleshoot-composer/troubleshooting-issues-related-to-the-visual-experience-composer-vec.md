@@ -3,6 +3,8 @@ keywords: Targeting;visual experience composer;vec;troubleshoot visual experienc
 description: Learn how to troubleshoot problems in the [!UICONTROL Visual Experience Composer] (VEC).
 title: How Do I Troubleshoot Issues Related to the [!UICONTROL Visual Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:

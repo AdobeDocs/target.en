@@ -3,6 +3,8 @@ keywords: segments;audiences;aam;audience manager;adobe audience manager;integra
 description: Learn how to use the Target/Audience Manager integration to send Audience Manager (AAM) segments to Adobe Target.
 title: How Do I Integrate [!DNL Target] with Adobe Audience Manager (AAM)?
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 6dd93d39-c4f6-4048-9433-76ddc6763bfd
 TQID: https://experienceleague.adobe.com/zypQwyOuzg2yHCl2SLKpUMtbYE6HIyrIeNGEROqghhs
 product_v2:

@@ -3,6 +3,8 @@ keywords: responsive;mobile viewports;viewport;devices;mobile;responsive web des
 description: Mobile viewports help you see how your Adobe [!DNL Target] activities look on Screens of various sizes. Find a list of popular device viewport sizes and resolutions.
 title: How Do I Use Mobile Viewports for Responsive Experiences?
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:

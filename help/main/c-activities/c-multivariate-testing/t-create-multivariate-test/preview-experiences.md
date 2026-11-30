@@ -3,6 +3,8 @@ keywords: multivariate;mvt;preview;experiences
 description: Learn how to preview each experience in a [!UICONTROL Multivariate Test] (MVT) activity in [!DNL Adobe Target] using the [!UICONTROL Visual Experience Composer] (VEC).
 title: How Can I Preview Experiences for a [!UICONTROL Multivariate Test] (MVT)?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:

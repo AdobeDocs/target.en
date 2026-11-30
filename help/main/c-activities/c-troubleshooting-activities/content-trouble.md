@@ -3,6 +3,8 @@ keywords: debug mbox;troubleshoot mbox;mbox issues;flicker;mboxDebug;mboxTrace;t
 description: Find suggestions to help remedy issues if your page does not display the expected content. Learn how to debug content delivery in Adobe Target.
 title: How Can I Troubleshoot Content Delivery?
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:

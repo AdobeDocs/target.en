@@ -4,6 +4,8 @@ description: Learn how to use Adobe Recommendations as an offer in A/B Tests (in
 title: How Do I Use Recommendations as an Offer in Other Activity Types?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: ec520555-b439-46a9-ab2d-f0981532bffb
 TQID: 'https://experienceleague.adobe.com/ZMOb5RdY6bES331INSM7VF-w4be-5Xmjqon0YvfuNG4'
 product_v2:

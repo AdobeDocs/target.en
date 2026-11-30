@@ -3,6 +3,8 @@ keywords: exclusions
 description: Learn how to create exclusions in [!DNL Target Recommendations] to prevent products or content from being recommended to visitors.
 title: How Do I Use Exclusions in [!UICONTROL Recommendations] Activities?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e41487c7-6d47-4958-8e4b-616a2ad56b3c
 TQID: 'https://experienceleague.adobe.com/6-PWkqq5eXAwyLcGGbSqSZmFdJa85yU3x7FPNEt8-2o'
 product_v2:

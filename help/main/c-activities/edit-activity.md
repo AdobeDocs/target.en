@@ -3,6 +3,8 @@ keywords: activities;activity;activity types;edit activity;edit;copy
 description: Learn about the different ways that you can edit an existing activity.
 title: How Do I Edit an Activity?
 feature: Activities
+role: User
+level: Beginner
 exl-id: 5f2a930a-9950-430e-a898-50af1f917ec1
 TQID: 'https://experienceleague.adobe.com/joqYeCK6Zy6Xz27eRKodA4M1kfPMi-AJu84wNXsGgQA'
 product_v2:

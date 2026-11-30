@@ -3,6 +3,8 @@ keywords: Targeting;analytics;tracking server;analytics for target;a4t
 description: Learn how to configure an activity in [!DNL Adobe Target] to use [!DNL Adobe Analytics] as the reporting source (A4T).
 title: How Can I Use [!DNL Analytics] Data in [!DNL Target]?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:

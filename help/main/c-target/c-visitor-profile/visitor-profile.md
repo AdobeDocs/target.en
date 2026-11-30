@@ -3,6 +3,8 @@ keywords: Overview and Reference
 description: Learn about visitor profiles that contain information about how your visitors use your pages and other optimized content locations.
 title: What Are Visitor Profiles?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 199085a6-1519-4c73-8189-33b4ea4fff24
 TQID: https://experienceleague.adobe.com/oE6rx35AP7WCsWB00kFckBb0rRQ0DGeKHZIXlZmbye0
 product_v2:

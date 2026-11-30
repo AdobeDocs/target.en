@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;compare experiences;Targeting;compare content;auto-targe
 description: Explore the A/B Test activities in [!DNL Target] - [!UICONTROL Manual], [!UICONTROL Auto-Allocate], and [!UICONTROL Auto-Target].
 title: Discover the A/B Test Activities Available in [!DNL Target].
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:

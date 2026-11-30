@@ -3,6 +3,8 @@ keywords: training videos;youtube;videos;video training;tutorial;tutorials;video
 description: Watch training videos to help you get the most out of [!DNL Target] Standard and [!DNL Target] Premium.
 title: Where Can I Find [!DNL Target] Training Videos?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 649eaf48-210c-4192-b727-53f0d146a1e2
 TQID: 'https://experienceleague.adobe.com/-jBPe4kOv1SBOEooHqskLy5s0DC5PiAGMTEjk4SkLCs'
 product_v2:

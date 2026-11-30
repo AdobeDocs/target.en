@@ -3,6 +3,8 @@ keywords: faq;frequently asked questions;analytics for target;a4T;classification
 description: Find answers to questions about classifications and using [!UICONTROL Analytics for Target] (A4T).
 title: Where Can I Find Information About Classifications with A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 875f6c1c-1bda-40a9-96f2-d58c00d91d20
 TQID: 'https://experienceleague.adobe.com/-BIklVbPaO9QGmnjN0eQdbLFXGA7c2sR-3s6OUli8BM'
 product_v2:

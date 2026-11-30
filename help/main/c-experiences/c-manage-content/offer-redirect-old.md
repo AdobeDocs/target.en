@@ -3,6 +3,8 @@ keywords: redirect offer;create redirect offer;add html offer;Pass all URL param
 description: Learn how to create redirect offers in Adobe [!DNL Target] to cause a browser to redirect to a new page.
 title: How Do I Create Redirect Offers?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

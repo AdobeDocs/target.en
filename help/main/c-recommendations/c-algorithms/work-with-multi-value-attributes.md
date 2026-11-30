@@ -3,6 +3,8 @@ keywords: multi-value;attributes;recommendations;multi value;multivalue;multi-va
 description: Learn how to work with a multi-value field in [!DNL Target Recommendations] using special multi-value operators.
 title: Work with multi-value attributes
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 82018a9a-0983-458c-9387-3602dab4409b
 TQID: 'https://experienceleague.adobe.com/FrjVxvYfGh2o-qomXRbVh6WS6f65Mja41gBMhejEPlE'
 product_v2:

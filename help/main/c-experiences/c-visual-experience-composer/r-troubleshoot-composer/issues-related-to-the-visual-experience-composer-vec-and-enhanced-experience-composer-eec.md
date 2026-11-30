@@ -3,6 +3,8 @@ keywords: Targeting;visual experience composer;whitelist;white list;allowlist;al
 description: Learn how to troubleshoot problems that sometimes occur in the [!DNL Target] [!UICONTROL Visual Experience Composer] (VEC) and the [!UICONTROL Enhanced Experience Composer] (EEC) under certain conditions.
 title: How Do I Troubleshoot Issues Related to the [!UICONTROL Visual Experience Composer] and [!UICONTROL Enhanced Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d829cd63-950f-4bb4-aa58-0247f85de383
 TQID: 'https://experienceleague.adobe.com/4v7Qe-Yzjke-GceUSRDO2SMZGkxvrkdsSXQt8TR-bic'
 product_v2:

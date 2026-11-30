@@ -3,6 +3,8 @@ keywords: Targeting;eec;visual experience composer;troubleshoot enhanced experie
 description: Learn how to troubleshoot problems that sometimes occur in the [!DNL Adobe Target] [!UICONTROL Enhanced Experience Composer] (EEC) under certain conditions.
 title: How Do I Troubleshoot Issues Related to the [!UICONTROL Enhanced Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:

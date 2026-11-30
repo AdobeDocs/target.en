@@ -3,6 +3,8 @@ keywords: mvt;multivariate test;multivariate test best practices;mvt best practi
 description: Learn how to improve performance, avoid issues, and correct known issues that might occur when creating and running [!UICONTROL Multivariate Test] activities in [!DNL Adobe Target].
 title: What Are the Best Practices for a [!UICONTROL Multivariate Test] Activity?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:

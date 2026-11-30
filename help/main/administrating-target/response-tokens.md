@@ -4,6 +4,7 @@ description: Learn how to use response tokens in [!DNL Adobe Target] to output-s
 title: What are Response Tokens and How Do I Use Them?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
