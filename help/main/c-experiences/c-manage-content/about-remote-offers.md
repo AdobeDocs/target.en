@@ -3,6 +3,8 @@ keywords: remote offer;cached content;dynamic content;url type
 description: Discover how to leverage remote offers in [!DNL Target] to host external content from a CMS or other systems.
 title: How Do I Create Remote Offers?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:

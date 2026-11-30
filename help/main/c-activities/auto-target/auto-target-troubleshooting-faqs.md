@@ -4,6 +4,8 @@ description: Explore troubleshooting topics and Frequently Asked Questions about
 title: How Can I Troubleshoot [!UICONTROL Auto-Target] Activities?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate, Experienced
 exl-id: 934f738e-560a-4847-9608-432ecfa2afe7
 TQID: 'https://experienceleague.adobe.com/LXOa1Ma0y8VbncCPN1Az33p-GDsd-bW-BDqJjSGbVQU'
 product_v2:

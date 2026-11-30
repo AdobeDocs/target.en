@@ -3,6 +3,8 @@ keywords: troubleshooting;metric discrepancies;FAQ;reports;new visitor;new visit
 description: Explore a list of frequently asked questions and answers about Adobe [!DNL Target] reporting.
 title: Where Can I Find Answers to Questions About [!DNL Target] Reporting?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:

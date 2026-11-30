@@ -4,6 +4,7 @@ description: Learn how to manage users in Adobe [!DNL Target] Standard and manag
 title: How Do I Configure User Management?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: 3bf0c23c-7382-43d2-af54-734221063872
 TQID: 'https://experienceleague.adobe.com/07Lay5EQLeUlmi4I5N097q936tXWXCFt7I9VZ7dfNvQ'
 product_v2:

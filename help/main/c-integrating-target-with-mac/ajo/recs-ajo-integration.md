@@ -3,6 +3,8 @@ keywords: ajo;adobe journey optimizer;adobe journey optimizer target integration
 description: Integrate [!DNL Adobe Target Recommendations] with [!DNL Adobe Journey Optimizer].
 title: How do I use [!DNL Target Recommendations] in customer journeys using [!DNL Adobe Journey Optimizer]?
 feature: Integrations
+role: User
+level: Intermediate
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#beta newtab=true" tooltip="What are Beta features in [!DNL Adobe Target]."
 hide: true

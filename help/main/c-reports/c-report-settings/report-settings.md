@@ -3,6 +3,8 @@ keywords: Target;reports;report settings;preset;target preset;metric;audience;da
 description: Learn how to configure report settings in Adobe Target, including metrics, audiences, date ranges, and more.
 title: How Do I Configure Report Settings?
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:

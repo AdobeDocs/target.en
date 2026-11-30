@@ -4,6 +4,8 @@ description: Frequently asked questions (FAQs) and their answers about [!DNL Tar
 title: Design FAQ
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: e970f734-9bc7-43b8-af1b-75e527d6353c
 TQID: 'https://experienceleague.adobe.com/xRu0XEnc8wX8PZngba7CO67mFdja7HALL-1OSnhAmuY'
 product_v2:

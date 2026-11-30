@@ -3,6 +3,8 @@ keywords: Overview and Reference
 description: Learn more about when a visitor profile expires in [!DNL Adobe Target].
 title: What Is the Visitor Profile Lifetime and Can I Extend It?
 feature: Audiences
+role: Admin
+level: Beginner
 exl-id: 70cb5e3b-ed6d-450d-8c6e-f1bfe8d26e54
 TQID: https://experienceleague.adobe.com/yMfacKgQthOmpfhFiuO-jGGPWZh5VrliOSi0TQ-uis0
 product_v2:

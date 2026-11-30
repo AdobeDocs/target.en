@@ -3,6 +3,8 @@ keywords: a/b;a/a;aa;
 description: Learn what an A/A test is, why you might want to perform an A/A test, how long you should run the test, and how to interpret the results.
 title: What is A/A Testing?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 7489f4f5-3655-45f9-a743-651ba1c23c53
 TQID: 'https://experienceleague.adobe.com/-kLz0mG8LaFqEbB-9M89vJWTFjfypupbcOQ3MjQz-jQ'
 product_v2:

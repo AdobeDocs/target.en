@@ -3,6 +3,8 @@ keywords: Target Standard;faq;frequently asked questions;cheat sheet;cheatsheet
 description: Explore a list of frequently asked questions about using the features in [!DNL Target], along with information and links for more information.
 title: Where Can I Find Answers to My Optimization and Personalization Questions?
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -211,7 +213,7 @@ Use our [powerful QA Mode feature](/help/main/c-activities/c-activity-qa/activit
 **How can I use [!DNL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
 
 +++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
+Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
 
 +++
 
@@ -305,7 +307,7 @@ Try loading the page with the [Enhanced Experience Composer](/help/main/c-experi
 +++See details
 Try out the [troubleshooting information](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) outlined in our help page. Reach out to [Adobe Support](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) if none of these approaches work.
 
-We also have [form-based approach](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) which can unblock you.
+We also have [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) which can unblock you.
 
 Also read when and why the [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) can be useful. You might have to reach out to your IT department to [allowlist Adobe's proxy servers](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices) as well.
 
@@ -367,7 +369,7 @@ Use the [!UICONTROL Compose] and [!UICONTROL Browse] features to navigate to the
 **I am a former [!DNL Target Classic] user. Can I leverage my mboxes for certain use cases?**
 
 +++See detail
-Use [form-based approach](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) to create activities.
+Use [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) to create activities.
 
 +++
 
@@ -405,7 +407,7 @@ Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-
 **Can I use [!UICONTROL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
 
 +++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
+Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
 
 +++
 

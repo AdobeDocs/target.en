@@ -3,6 +3,8 @@ keywords: activities guide;activities;activity;activity types;activity actions
 description: Download an interactive PDF that describes the different activity types in [!DNL Adobe Target].
 title: Which Activity Types Are Available in [!DNL Target]?
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:

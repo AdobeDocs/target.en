@@ -3,6 +3,8 @@ keywords: character limit;mbox parameters;batch delivery api;profile parameters;
 description: View a list of character limits and other limits that affect activities and other elements in [!DNL Adobe Target].
 title: What are the various character, size, and other limits in [!DNL Adobe Target]?
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'

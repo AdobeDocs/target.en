@@ -4,6 +4,8 @@ description: View a list of IP addresses used in [!DNL Target] Recommendations f
 title: What IP Addresses Do Recommendations Feed-Processing Servers Use?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Recommendations
+role: Admin
+level: Intermediate
 exl-id: a666cfc4-ed74-44e8-9ff5-212e4fd65c03
 TQID: 'https://experienceleague.adobe.com/-EhfjK6jTuHX33utQig-XYhf-nzkWlxb58VRmK9fLWo'
 product_v2:

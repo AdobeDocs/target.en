@@ -6,6 +6,7 @@ short-description: Configure Scene7 Configuration in Administration to enable im
 title: How Do I Configure the Dynamic Media Classic (Scene7) Integration?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 315670ca-a4d1-4808-b3ec-f2ac195c281a
 TQID: 'https://experienceleague.adobe.com/LKbjwlGIxrgaU-2i6Ddn1wi-VjsSmpQPAxYkFHRNOYQ'
 product_v2:

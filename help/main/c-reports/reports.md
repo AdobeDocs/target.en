@@ -3,6 +3,8 @@ keywords: reports;block ip address;block visitor from ip address;download report
 description: Optimize your activities by mastering [!DNL Adobe Target]'s reporting features to enhance decision-making and boost ROI.
 title: How Do I View Reports?
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:

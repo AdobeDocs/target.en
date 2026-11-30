@@ -3,6 +3,8 @@ keywords: analytics tracking server;A4T;analytics segments;report suites;incorre
 description: Explore common issues customers have encountered when using Analytics for [!DNL Target] (A4T).
 title: How Do I Troubleshoot the Analytics and [!DNL Target] Integration (A4T)
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 7d155cbe-e799-43b5-afc2-1aea43f432ba
 TQID: 'https://experienceleague.adobe.com/R-gDENE45OcDN1OmptsqpH3iMF9f2pllHJbJl2Vmk2o'
 product_v2:

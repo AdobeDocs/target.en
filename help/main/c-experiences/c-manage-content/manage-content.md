@@ -1,8 +1,10 @@
 ---
 keywords: content;assets;manage content;offers;manage assets;enter selection mode;selection mode
-description: Discover how to efficiently manage code and image offers using the [!UICONTROL Offers] library.
-title: How Do I Manage Code and Image Offers?
+description: Learn how to manage code and image offers in the [!UICONTROL Offers] library of [!DNL Adobe Target].
+title: Get started with offers
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: d8c24656-64d6-4a4b-a5f2-bcde57180007
 TQID: 'https://experienceleague.adobe.com/A8ZLHW-FrWHGPJR7P-mhl2pO6SPoDc--LWpFEjtQzBY'
 product_v2:
@@ -18,78 +20,91 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Get started with offers
+# Get started with offers {#manage-offers}
 
-Discover how to efficiently manage code and image offers using the [!UICONTROL Offers] library in [!DNL Adobe Target]. 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to manage code and image offers in the [!UICONTROL Offers] library of [!DNL Adobe Target]: browse, filter and search offers, and perform quick actions on them.
+
+>[!ENDSHADEBOX]
 
 To display the [!UICONTROL Offers] library, click the **[!UICONTROL Offers]** tab at the top of the [!DNL Target] UI.
 
-![Offers page](/help/main/c-experiences/c-manage-content/assets/offers-page-new.png) 
+![Offers page](assets/offers-page-new.png)
 
-The [!UICONTROL Offers] library contains offers that have been set up via [!DNL Target Standard/Premium], [!DNL Target Classic], [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe Mobile Services] (AMS), and APIs. Offers created in [!DNL Target Classic] or other solutions are editable in [!DNL Target Standard/Premium]. Offers created via the [!DNL Adobe Target] API or the [!DNL Adobe Target] MCP server can also be edited in the [!DNL Target] UI.
+The [!UICONTROL Offers] library contains the offers set up through [!DNL Target Standard/Premium], [!DNL Target Classic], [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe Mobile Services] (AMS) and APIs. Offers created in [!DNL Target Classic] or other solutions are editable in [!DNL Target Standard/Premium]. Offers created through the [!DNL Adobe Target] API or the [!DNL Adobe Target] MCP server can also be edited in the [!DNL Target] UI.
 
-The [!UICONTROL Offers] library provides an overview of all code and image offers and lets you perform various actions:
+The library gives an overview of all code and image offers, with the following elements, which are numbered in the screenshot:
 
-| Element | Description |
-|--- |--- |
-|Left-navigation rail|Switch between displaying [!UICONTROL Code Offers] or [!UICONTROL Image Offers].|
-|[!UICONTROL Show Folders] / [!UICONTROL Hide Folders]<P>![Show Filters/Hide Filters icon](/help/main/assets/icons/RailLeft.svg)|Click the **[!UICONTROL Show Folders]** or **[!UICONTROL Hide Folders]** icon to toggle between displaying your offers folder structure or not displaying your folder structure.<P>For more information, see [Create offer folders](/help/main/c-experiences/c-manage-content/create-content-folder.md).|
-|[!UICONTROL Show filters] icon<P>![Show Filters icon](/help/main/assets/icons/Filter.svg)|Click the **[!UICONTROL Show filters]** icon to filter offers by [!UICONTROL Type], [!UICONTROL Source], and [!UICONTROL AEM Type].<P>For more information, see [Apply filters to the Offers list](#filters) below.|
-|Search fields|Use the **[!UICONTROL Search in]** fields to quickly find an offer or to reduce the number of offers displayed in the [!UICONTROL Offers] library. You can search by [!UICONTROL Offer Name], [!UICONTROL AEM Paths], or [!UICONTROL AEM Tags]. Search options are session-persistent.|
-|[!UICONTROL Create Folder]|Click **[!UICONTROL Create Folder]** to create folders in the [!UICONTROL Offer] library to hold code offers, image offers, as well as other folders to create a sub-folder structure.<P>For more information, see [Create offer folders](/help/main/c-experiences/c-manage-content/create-content-folder.md).|
-|[!UICONTROL [!UICONTROL Create Offer]]|Click **[!UICONTROL Create Offer]** to create an offer.<P>For more information about creating the various offer types, see: <ul><li>HTML Offer</li><li>[JSON Offer](/help/main/c-experiences/c-manage-content/create-json-offer.md)</li><li>[Redirect Offer](/help/main/c-experiences/c-manage-content/offer-redirect.md)</li><li>[Remote Offer](/help/main/c-experiences/c-manage-content/about-remote-offers.md)</li></ul>|
-|Bulk operations checkboxes<P>![Bulk Operations icon](/help/main/assets/icons/Rectangle.svg)|Click the [!UICONTROL Bulk Operations] checkboxes to perform bulk operations on all offers or on selected offers.<P>For a list of actions that are available (depending on your permissions and the offer status), see [Perform quick actions](#quick-actions) below.|
-|[!UICONTROL Name]|The name of each offer.<P>Click the **[!UICONTROL Quick Info]** icon ( ![Quick Info icon](/help/main/assets/icons/InfoOutline.svg) ) next to each offer name to view more information about that offer in a pop-up card, including the offer ID, type, date the offer was last modified and by whom, and more.<p>Click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ) next to each offer name to open a menu that lets you perform quick actions on an activity. The following actions are available (depending on your permissions and the offer status): [!UICONTROL Edit], [!UICONTROL Copy], [!UICONTROL Delete], and [!UICONTROL Move]. For more information about each action, see [Perform quick actions](#quick-actions) below.<P>Click the table header to sort the list alphabetically in ascending or descending order by name.|
-|[!UICONTROL Type]|The offer type: [!UICONTROL HTML Offers], [[!UICONTROL Redirect Offers]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Remote Offers]](/help/main/c-experiences/c-manage-content/about-remote-offers.md), and [[!UICONTROL JSON Offers]](/help/main/c-experiences/c-manage-content/create-json-offer.md).|
-|[!UICONTROL Source]|Shows where the offer was created: [!DNL Adobe Target], [!DNL Adobe Target Classic], and [!DNL Adobe Experience Manager].|
-|[!UICONTROL Last updated]|Displays the date and time that the offer was last modified and by whom.<P>Click the table header to sort the list in ascending or descending order by date.|
+1. **Left-navigation rail**: Switches between the display of [!UICONTROL Code Offers] and [!UICONTROL Image Offers].
+1. **[!UICONTROL Show Folders] / [!UICONTROL Hide Folders]** icon ( ![Show Filters/Hide Filters icon](/help/main/assets/icons/RailLeft.svg) ): Toggles the display of the offers folder structure. For more information, see [Create offer folders](/help/main/c-experiences/c-manage-content/create-content-folder.md).
+1. **[!UICONTROL Show filters]** icon ( ![Show Filters icon](/help/main/assets/icons/Filter.svg) ): Filters offers by [!UICONTROL Type], [!UICONTROL Source] and [!UICONTROL AEM Type]. For more information, see [Filter the Offers library](#filters).
+1. **Search fields**: The **[!UICONTROL Search in]** fields find an offer quickly or reduce the number of offers displayed in the library. The search covers [!UICONTROL Offer Name], [!UICONTROL AEM Paths] and [!UICONTROL AEM Tags]. Search options are session-persistent.
+1. **[!UICONTROL Create Folder]**: Creates folders to hold code offers, image offers and other folders, which builds a sub-folder structure. For more information, see [Create offer folders](/help/main/c-experiences/c-manage-content/create-content-folder.md).
+1. **[!UICONTROL Create Offer]**: Creates an offer. For more information about each offer type, see:
 
-## Apply filters to the Offers library {#filters}
+    * HTML Offer
+    * [JSON Offer](/help/main/c-experiences/c-manage-content/create-json-offer.md)
+    * [Redirect Offer](/help/main/c-experiences/c-manage-content/offer-redirect.md)
+    * [Remote Offer](/help/main/c-experiences/c-manage-content/about-remote-offers.md)
 
-Click the **[!UICONTROL Show filters]** icon ( ![Show Filters icon on the Offers page](/help/main/assets/icons/Filter.svg)) to filter offers by [!UICONTROL Type], [!UICONTROL Source], and [!UICONTROL AEM Type].
+1. **Bulk operations checkboxes** ( ![Bulk Operations icon](/help/main/assets/icons/Rectangle.svg) ): Select all offers or specific offers to perform bulk operations on them. The available actions depend on the permissions and on the offer status. For more information, see [Perform quick actions](#quick-actions).
+1. **[!UICONTROL Name]**: The name of each offer. Click the table header to sort the list alphabetically in ascending or descending order by name. Two icons sit next to each name:
 
-The **[!UICONTROL Show filters]** icon lets you filter offers by the following categories:
+    * The **[!UICONTROL Quick Info]** icon ( ![Quick Info icon](/help/main/assets/icons/InfoOutline.svg) ) displays more information about the offer in a pop-up card.
+    * The **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ) opens a menu of quick actions: [!UICONTROL Edit], [!UICONTROL Copy], [!UICONTROL Delete] and [!UICONTROL Move], depending on the permissions and on the offer status.
 
-* **[!UICONTROL Type]**: [!UICONTROL HTML Offer], [[!UICONTROL Redirect Offer]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Remote Offer]](/help/main/c-experiences/c-manage-content/about-remote-offers.md), and [[!UICONTROL JSON Offer]](/help/main/c-experiences/c-manage-content/create-json-offer.md). 
+    For more information, see [Perform quick actions](#quick-actions).
 
-* **[!UICONTROL Source]**: [!DNL Adobe Target], [!DNL Adobe Target Classic], and [!DNL Adobe Experience Manager].
+1. **[!UICONTROL Type]**: The offer type: [!UICONTROL HTML Offers], [[!UICONTROL Redirect Offers]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Remote Offers]](/help/main/c-experiences/c-manage-content/about-remote-offers.md) and [[!UICONTROL JSON Offers]](/help/main/c-experiences/c-manage-content/create-json-offer.md).
+1. **[!UICONTROL Source]**: The place where the offer was created: [!DNL Adobe Target], [!DNL Adobe Target Classic] or [!DNL Adobe Experience Manager].
+1. **[!UICONTROL Last updated]**: The date and time of the last modification of the offer, and the person who made it. Click the table header to sort the list in ascending or descending order by date.
 
-* **AEM Type**: [Content Fragments](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md) and [Experience Fragments](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md). For more information about the different fragment types, see [AEM Experience Fragments and Content Fragments overview](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
+## Filter the Offers library {#filters}
+
+The **[!UICONTROL Show filters]** icon ( ![Show Filters icon on the Offers page](/help/main/assets/icons/Filter.svg) ) filters offers by the following categories:
+
+* **[!UICONTROL Type]**: [!UICONTROL HTML Offer], [[!UICONTROL Redirect Offer]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Remote Offer]](/help/main/c-experiences/c-manage-content/about-remote-offers.md) and [[!UICONTROL JSON Offer]](/help/main/c-experiences/c-manage-content/create-json-offer.md).
+* **[!UICONTROL Source]**: [!DNL Adobe Target], [!DNL Adobe Target Classic] and [!DNL Adobe Experience Manager].
+* **AEM Type**: [Content Fragments](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md) and [Experience Fragments](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md). For more information about the fragment types, see [AEM Experience Fragments and Content Fragments overview](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 
 Filters are session-persistent.
 
 ## Perform quick actions {#quick-actions}
 
-You can perform the following quick actions by clicking the appropriate icon:
+Quick actions are available through the icons next to each offer.
 
-### Quick Info
+### Quick Info {#section_6B059DD121434E6292CAB393507D010E}
 
-Click the **[!UICONTROL Quick Info]** icon ( ![Quick Info icon](/help/main/assets/icons/InfoOutline.svg) ) next to each offer name to view more information about that offer in a pop-up card, including the offer ID, type, date the offer was last modified and by whom, and more. The available options depend on the offer type: [!UICONTROL HTML Offer], [[!UICONTROL JSON Offer]](/help/main/c-experiences/c-manage-content/create-json-offer.md), [[!UICONTROL Redirect Offer]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Remote Offer]](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
+The **[!UICONTROL Quick Info]** icon ( ![Quick Info icon](/help/main/assets/icons/InfoOutline.svg) ) next to an offer name displays the definition of the offer in a pop-up card, without opening the offer. The card shows the following information, and the available options depend on the offer type ([!UICONTROL HTML Offer], [[!UICONTROL JSON Offer]](/help/main/c-experiences/c-manage-content/create-json-offer.md), [[!UICONTROL Redirect Offer]](/help/main/c-experiences/c-manage-content/offer-redirect.md) or [[!UICONTROL Remote Offer]](/help/main/c-experiences/c-manage-content/about-remote-offers.md)):
+
+* [!UICONTROL Name]
+* [!UICONTROL Offer ID]
+* [!UICONTROL Type]
+* [!UICONTROL Last Modified]
+
+The [!UICONTROL View Full Details] link of the card displays the attributes of a code offer and the activities that reference it, including the [!UICONTROL Live Activities] and [!UICONTROL Inactive Activities]. This information helps avoid an impact on other activities when an offer is edited. It does not apply to image offers.
 
 ### More Actions
 
-The actions available for [!UICONTROL Code Offers] and for [!UICONTROL Image Offers] differ slightly. The following sections contain more information:
+The actions available for [!UICONTROL Code Offers] and for [!UICONTROL Image Offers] differ slightly.
 
 #### [!UICONTROL Code Offer] options
 
-Click the **[!UICONTROL More actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ) next to each offer name to open a menu that lets you perform quick actions on an activity. 
-
-The following actions are available (depending on your permissions and the offer status):
+The **[!UICONTROL More actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ) next to an offer name opens a menu of quick actions. The following actions are available, depending on the permissions and on the offer status:
 
 * [!UICONTROL Edit]
 * [!UICONTROL Copy]
 * [!UICONTROL Delete]
-* [!UICONTROL Move] (For example, to move one or more items into a folder, click **[!UICONTROL Move]** next to the desired item, click the desired folder, then click **[!UICONTROL Move]**.)
+* [!UICONTROL Move]: To move one or more items into a folder, click **[!UICONTROL Move]** next to the item, click the folder, then click **[!UICONTROL Move]**.
 
-Depending on your permissions, you might not see icons for all options. For example, a user with [!UICONTROL Observer] permissions does not have the rights to use the [!UICONTROL Copy] option.
+The permissions determine which options display. For example, a user with [!UICONTROL Observer] permissions does not have the rights to use the [!UICONTROL Copy] option.
 
-For detailed information about the tasks you can perform on offers and folders, see [Work with content in the Asset library](/help/main/c-experiences/c-manage-content/assets-working.md).
+For detailed information about the tasks available for offers and folders, see [Work with content in the library](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 #### [!UICONTROL Image Offer] options
 
-Perform additional tasks by hovering over the desired image offer or folder on the [!UICONTROL Image Offers] tab, then by clicking the desired icon.
-
-Options include:
+On the [!UICONTROL Image Offers] tab, hover over the image offer or folder, then click the icon of the task. The following options are available:
 
 * [!UICONTROL Select]
 * [!UICONTROL Download]
@@ -99,21 +114,8 @@ Options include:
 * [!UICONTROL Annotate]
 * [!UICONTROL Copy]
 
-For detailed information about the tasks you can perform on offers and folders, see [Work with content in the Asset library](/help/main/c-experiences/c-manage-content/assets-working.md).
+For detailed information about the tasks available for offers and folders, see [Work with content in the library](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 >[!NOTE]
 >
 >Image offers are not part of the [Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) model.
-
-## Viewing offer definitions {#section_6B059DD121434E6292CAB393507D010E}
-
-To view offer definition details on a pop-up card in the [!UICONTROL Offers] library without opening the offer, click the ( ![Quick Info icon](/help/main/assets/icons/InfoOutline.svg) ).
-
-The following information is available:
-
-* [!UICONTROL Name] 
-* [!UICONTROL Offer ID ] 
-* [!UICONTROL Type]
-* [!UICONTROL Last Modified]
-
-Click the [!UICONTROL View Full Details] link to view the offer's attributes and activities that reference a code offer in each offer's definition pop-up card. This functionality does not apply to image offers. This way you can avoid impact to other activities while editing offers. Information includes details for [!UICONTROL Live Activities] and [!UICONTROL Inactive Activities].

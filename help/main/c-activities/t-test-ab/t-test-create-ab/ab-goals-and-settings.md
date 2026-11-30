@@ -3,6 +3,8 @@ keywords: activity settings;A/B goals and settings;reporting settings;goal metri
 description: Discover how to use the [!UICONTROL Goals and Settings] page to define A/B activity goals.
 title: How Do I Specify Goals and Settings in a [!DNL Target] A/B Activity?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 6c970289-a897-46bc-a8d2-ba8c045abe12
 TQID: 'https://experienceleague.adobe.com/X3JDvfXDHM2rAOodEY5N9TVO-tBpz4vNDUvhOpC0XZ4'
 product_v2:

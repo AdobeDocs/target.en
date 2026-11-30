@@ -3,6 +3,8 @@ keywords: content library;assets;search;filter
 description: Learn how to search for code and image offers in the Adobe [!DNL Target] Offers library.
 title: How Do I Search for Content in the Offers Library?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 68ff0da5-4556-493e-b6b3-7bcbba320d57
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

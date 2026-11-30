@@ -3,6 +3,8 @@ keywords: time frame;start date;end date;start/end dates;timeframe;target schedu
 description: Learn how to use start and end dates and times to target users who visit your site during a specific time frame.
 title: Can I Target Visitors Who Visit My Site at Specific Times?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:

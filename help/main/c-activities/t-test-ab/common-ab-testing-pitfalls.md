@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;mistakes;pitfalls;mistake;pitfall;significance;winner;st
 description: Learn how to avoid the most common pitfalls and mistakes that companies make when performing A/B testing in [!DNL Adobe Target] and other testing solutions.
 title: How Do I Avoid Common A/B Testing Mistakes?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:

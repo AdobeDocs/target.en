@@ -3,6 +3,8 @@ keywords: remote offer;remote offer selection matrix;cached content;dynamic cont
 description: Learn how to use remote offers in Adobe [!DNL Target] to host outside content (content in a CMS or other system). Discover why you might want to use remote offers.
 title: How Do I Create Remote Offers?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

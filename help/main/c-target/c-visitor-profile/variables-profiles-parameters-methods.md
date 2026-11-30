@@ -3,6 +3,8 @@ keywords: variables;profiles;parameters;built in profiles;methods;url variables;
 description: View a list of various profiles, variables, and parameters that are useful in profile scripts in Adobe Target.
 title: Which Profiles, Variables, and Parameters Are Used in [!DNL Target]?
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:

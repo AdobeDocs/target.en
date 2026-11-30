@@ -4,6 +4,8 @@ description: Learn how to use the [!DNL Recommendations] [!UICONTROL Catalog Sea
 title: How Do I Use the [!DNL Recommendations] [!UICONTROL Catalog Search]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 925fea97-e2c5-4883-84e3-fd357a8ee8d9
 TQID: 'https://experienceleague.adobe.com/en3hkFsDjEE86Tc-3vPSiZFy0K47SftZMN6RW0INNic'
 product_v2:

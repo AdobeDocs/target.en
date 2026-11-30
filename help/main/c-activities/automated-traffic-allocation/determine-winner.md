@@ -3,6 +3,8 @@ keywords: automated traffic allocation;targeting;winner;statistical guarantee;co
 description: Discover how to interpret [!UICONTROL Auto-Allocate] A/B activity results, focusing on key indicators like lift and confidence.
 title: How Do I Interpret [!UICONTROL Auto-Allocate] Reports?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:

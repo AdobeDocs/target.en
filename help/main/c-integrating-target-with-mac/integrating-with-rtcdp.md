@@ -3,6 +3,8 @@ keywords: Real-Time Customer Data Platform;rtcdp;personalization;aep audiences;a
 description: Learn how to use the [!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) integration to provide richer customer data and more impactful personalization.
 title: How Do I Integrate [!DNL Target] with the [!DNL Real-Time Customer Data Platform]?
 feature: Integrations
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 1c066b62-91a2-4b8c-807a-3cc56fca7778
 TQID: https://experienceleague.adobe.com/0Zw98ulFxHFH-PdV8tmocpOXYCKR2ciKtqFKwD44iiM
 product_v2:

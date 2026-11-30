@@ -4,6 +4,7 @@ description: Perform the first tasks Adobe Target administrators should take aft
 title: Where Do I Get Started Administering [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:

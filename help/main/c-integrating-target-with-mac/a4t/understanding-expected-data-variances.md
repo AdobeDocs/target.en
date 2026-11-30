@@ -3,6 +3,8 @@ keywords: data variances;analytics;differences;variance;a4t;analytics for target
 description: Learn about the expected data variances between Adobe [!DNL Target] and Analytics when not using Analytics for [!DNL Target] (A4T), which eliminates data variance altogether.
 title: What Is the Expected Data Variance between Analytics and A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:

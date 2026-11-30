@@ -3,6 +3,8 @@ keywords: summary
 description: View a [!UICONTROL Multivariate Test] (MVT) activity's summary that provides a visual overview of your activity in [!DNL Adobe Target].
 title: How Can I View a [!UICONTROL Multivariate Test] (MVT) Activity's Summary?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8fcbd296-a1a9-42a1-ae46-edc861fc036a
 TQID: 'https://experienceleague.adobe.com/qPe34s7dkRzaGLO-ZUhiTxu3Dz5NUpVk7nBRLQBz7ZM'
 product_v2:

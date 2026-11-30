@@ -3,6 +3,8 @@ keywords: multi-page;journey testing;multipage activity
 description: Learn how to create a multipage activity in Adobe [!DNL Target] lets you create a story over multiple pages, with a design that is specific to each page.
 title: How Do I Create a Multipage Activity?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: d000cc73-4729-4ce0-ab30-756dd3ca8545
 TQID: 'https://experienceleague.adobe.com/ZFqgbNp-sLF-ahG-uXKvWY0XPcxO0oZScGkpNX8hDHY'
 product_v2:

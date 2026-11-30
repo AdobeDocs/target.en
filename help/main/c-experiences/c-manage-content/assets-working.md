@@ -3,6 +3,8 @@ keywords: content library;assets;annotate;copy;delete asset;download asset;edit 
 description: Organizing and optimizing your code and image offers within the [!UICONTROL Offers] library.
 title: Explore Content Management in the [!UICONTROL Offers] Library
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 TQID: 'https://experienceleague.adobe.com/xETbt9jN1zca-gyeKLFVxPvcYEQVBJn-N1zoimiDJko'
 product_v2:

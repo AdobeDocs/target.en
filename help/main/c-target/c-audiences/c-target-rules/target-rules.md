@@ -3,6 +3,8 @@ keywords: Targeting;target categories;target conditions;audience manager;custom 
 description: Learn how to use categories (such as Browser, Geo, Network, Operating System, Visitor Profile) to target content.
 title: What Are the Categories for Audiences?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 37d6435d-4139-47c5-a871-6595e089d052
 TQID: https://experienceleague.adobe.com/gdwPSImsbXfvaX2Z4bL9-hGyLwo0b0q-At0fokUfYN8
 product_v2:

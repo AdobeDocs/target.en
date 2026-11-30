@@ -3,6 +3,8 @@ keywords: activity change log;change log
 description: Access an activity's change log in Adobe [!DNL Target] to view a record of who changed your activities and when the changes occurred.
 title: How Can I See an Activities Change Log?
 feature: Activities
+role: User, Developer
+level: Beginner
 exl-id: 72a901c1-4fba-4044-b72b-393cab56b936
 TQID: 'https://experienceleague.adobe.com/YmadzVwbj4Hy1bk3Q7a0hp9oZ7-lSgl12ImQaEsiDwU'
 product_v2:

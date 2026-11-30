@@ -3,6 +3,8 @@ keywords: sample size calculator;A/B;Auto Allocate;statistical significance;traf
 description: Use the Adobe Target Sample Size Calculator to estimate experiment duration, traffic volume, or minimum detectable effect.
 title: Sample Size Calculator
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
 ---
 # Sample Size Calculator {#sample-size-calculator}

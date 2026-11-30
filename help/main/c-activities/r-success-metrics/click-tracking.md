@@ -3,6 +3,8 @@ keywords: Click tracking;track clicks;clicks;AppMeasurement
 description: Learn how [!DNL Adobe Target] lets you track clicks on any element as a success metric.
 title: What is Click Tracking?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:

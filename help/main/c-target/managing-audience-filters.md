@@ -3,6 +3,8 @@ keywords: Targeting;audience filter;audiences;filter
 description: Learn how to use audience filters in [!DNL Adobe Target] to view data from visitors who share characteristics.
 title: Can I Use Audience Filters for Reporting?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: af8dae97-4b10-4edb-a0e6-0d8daf2f0d22
 TQID: https://experienceleague.adobe.com/7h16ay64Y1IVu2CbkEJny-rnGms80q8X7G6gOM1P900
 product_v2:

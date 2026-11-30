@@ -3,6 +3,8 @@ keywords: Targeting;audience;reporting;success metric
 description: Learn how to choose a success metric in [!DNL Adobe Target] that qualifies the user for the reporting audience.
 title: Can I Apply a Reporting Audience To A Success Metric?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 6b2f6669-6178-4da4-850d-8b1ce796a50d
 TQID: 'https://experienceleague.adobe.com/n3iyCzlY5oDOrCEqvo6nO51PvknlySPCMasQZ0JfIEM'
 product_v2:
