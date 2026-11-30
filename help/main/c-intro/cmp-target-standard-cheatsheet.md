@@ -384,7 +384,7 @@ Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-
 
 
 +++See details
-We have [Redirect URL feature](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94) that lets you redirect users to the page of choice (with or without the current query parameters).
+We have [Redirect URL feature](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) that lets you redirect users to the page of choice (with or without the current query parameters).
 
 +++
 
