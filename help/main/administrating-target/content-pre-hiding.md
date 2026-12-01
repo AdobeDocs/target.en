@@ -28,7 +28,7 @@ Here is how content pre-hiding works, from the account default through your page
 
 1. [!DNL Target] builds a rule set from live [!UICONTROL Visual Experience Composer] and [!UICONTROL Enhanced Experience Composer] activities. The rule set lists selectors and regions that delivery may change. 
 
-    Note that [!UICONTROL Form-Based Composer] activities are not supported.
+    [!UICONTROL Form-Based Composer] activities, custom code and redirect experiences are not supported.
 
 1. The library fetches that rule set from the Adobe CDN and pre-hides matching elements only while personalized content is still loading.
 
