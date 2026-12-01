@@ -80,7 +80,7 @@ Release notes for previous [!DNL Adobe Target] releases, including release notes
 
 Release notes are listed in descending order by month and year of release. 
 
-[!BADGE New]{type=Positive} marks a new capability or an enhancement. The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
+The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 
 >[!NOTE]
 >
