@@ -147,7 +147,7 @@ After the [!DNL Target] activity is created, [!DNL Customer Journey Analytics] m
 
 1. In [!DNL Customer Journey Analytics], go to **[!UICONTROL Data Management]** > **[!UICONTROL Connections]**, then click **[!UICONTROL Create a new connection]**.
 
-   ![Create new connection link in [!DNL Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/assets/create-connEction.png)
+   ![Create new connection link in [!DNL Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/assets/create-connection.png)
 
 1. Configure the [connection and data settings](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/overview){target=_blank} with the correct information, including the same [!DNL Adobe Experience Platform] sandbox that was selected for the activity.
 
