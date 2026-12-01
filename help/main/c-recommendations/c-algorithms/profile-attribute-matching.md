@@ -77,3 +77,5 @@ Recommendations based on viewing more small fans on the website:
 Recommendations based on viewing more large fans on the website:
 
 ![large fans recommendations](/help/main/c-recommendations/c-algorithms/assets/large-fans.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-profile-attribute-matching.md}}

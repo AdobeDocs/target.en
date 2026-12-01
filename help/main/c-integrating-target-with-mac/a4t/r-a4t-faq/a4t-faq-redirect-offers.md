@@ -191,3 +191,5 @@ No, you must use a built-in redirect offer for activities that use [!DNL Analyti
 No, you must use a built-in redirect offer for activities that use A4T. From the [!DNL Target] perspective, HTML offers are opaque. [!DNL Target] cannot know that a particular piece of HTML contains JavaScript that instantiates a redirect.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

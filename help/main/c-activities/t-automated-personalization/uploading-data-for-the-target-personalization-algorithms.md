@@ -63,3 +63,5 @@ Follow these best practices when you upload data for the [!DNL Target] personali
 * Review what data [!DNL Target] automatically collects ([Data Collection for Target Personalization Algorithms](/help/main/c-activities/t-automated-personalization/ap-data.md)) so that you do not send duplicate information. For example, [!DNL Target] uses IP addresses to determine the ZIP codes of visitors. It is not necessary to pass this information as a separate variable.
 * Do not pass multiple values in the same attribute or variable. If multiple variables are concatenated, the [!DNL Target] personalization algorithms treat each string as a unique value, which reduces the value of the information for personalization.
 * Use a memorable and meaningful naming convention to make your [Personalization Insights Reports](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) more understandable.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

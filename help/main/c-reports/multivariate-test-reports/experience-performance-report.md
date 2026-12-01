@@ -48,3 +48,5 @@ Below the graph, a table shows how many entrants saw each experience, as well as
 This video demonstrates how to create a multivariate test using the Target three-step guided workflow. The Experience Performance report is described beginning at 8:20.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

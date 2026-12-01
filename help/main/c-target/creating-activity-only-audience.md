@@ -61,3 +61,5 @@ Keep the following information in mind as you work with activity-only audiences:
 
   * [Create and use a library audience](/help/main/c-target/c-audiences/create-audience.md) instead of an activity-only audience.
   * [Combine multiple](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) (up to 20) library audiences into an activity-only audience. When combining audiences, include and exclude rules in individual library audiences can be used even when the combined audience is saved as an activity-only audience.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

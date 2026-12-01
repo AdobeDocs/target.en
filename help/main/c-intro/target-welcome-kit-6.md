@@ -48,3 +48,5 @@ The good thing about starting your optimization and personalization program now 
 |Receiving negative or flat results from a [!DNL Target] activity.|Confirm that the activity is worth testing.|
 |Not hard coding the winning experience.|Use activity data to show value to get buy-in for hard-coding.|
 |Not sharing results beyond the testing team.|Expand communications to include lunch and learns, develop a program dashboard, and schedule stakeholder meetings.|
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

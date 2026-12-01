@@ -89,3 +89,5 @@ And
 Static Filter
 IsHouseBrand - equals - true
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-entity-attribute-matching.md}}

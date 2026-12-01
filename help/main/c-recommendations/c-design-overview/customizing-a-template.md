@@ -288,3 +288,5 @@ The following HTML snippet replaces the existing HTML portion in the 4x2 default
   </div>
 </div>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-customizing-a-template.md}}

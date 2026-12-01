@@ -102,3 +102,5 @@ Template rules can render the same activity across the entire domain, for exampl
 1. From the **[!UICONTROL Choose evaluator]** drop-down, select **[!UICONTROL Contains]**, then specify the domain.
 
     ![Activities](assets/vec_edit_3.png) 
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-temtest.md}}

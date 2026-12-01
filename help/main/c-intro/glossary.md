@@ -414,3 +414,5 @@ In Target Standard, a WYSIWYG user interface that lets you easily create and tes
 **winning experience**
 
 The best performing experience in a test.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-glossary.md}}

@@ -89,3 +89,5 @@ This video includes information about creating audiences.
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

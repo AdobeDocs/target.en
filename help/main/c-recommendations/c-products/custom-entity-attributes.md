@@ -198,3 +198,5 @@ When `entity.genre=["genre1","genre2"]` is referenced in a design as `$entity<N>
 ## Related topics
 
 * [Entity Attributes](/help/main/c-recommendations/c-products/entity-attributes.md#entity-attributes)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-custom-entity-attributes.md}}

@@ -93,3 +93,5 @@ For example, an activity has a conversion metric (C1) and an additional metric (
 * If you changed any content, regenerate the Experience URL links and share the new links with your teammates.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-trouble.md}}

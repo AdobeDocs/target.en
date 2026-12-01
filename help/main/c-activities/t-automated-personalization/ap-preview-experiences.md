@@ -52,3 +52,5 @@ topic_v2:
    * To exclude one experience, click the **[!UICONTROL More Actions]** icon (![More Actions icon](/help/main/assets/icons/MoreSmallList.svg)) next to the experience, then click **[!UICONTROL Exclude]**.
    * To exclude multiple experiences, select the check boxes for the experiences, then click **[!UICONTROL Exclude]**.
    * To include multiple experiences that were excluded, select the check boxes for the experiences, then click **[!UICONTROL Include]**.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

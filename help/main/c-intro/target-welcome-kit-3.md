@@ -108,3 +108,5 @@ Do this by:
 * Defining and executing the plan to implement the winning experience.
 
 For example, if your lightbox activity succeeded in increasing first-time visitor purchases, you might want to keep this activity going. Be sure to communicate the value the test drove to stakeholders and executives using the executive summary template included in the welcome kit. And consider how you can reapply this learning; perhaps you can target those first-time buyers with a second offer to get more value from each customer.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

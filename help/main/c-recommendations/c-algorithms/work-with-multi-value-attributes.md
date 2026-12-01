@@ -167,3 +167,5 @@ This call is paired with JavaScript on the page that passes in the content of th
    mboxCreate('myMbox','entity.id=<key>','favorites=["a","b","c"]');
 </script>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-work-with-multi-value-attributes.md}}

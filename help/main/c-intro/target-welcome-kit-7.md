@@ -125,3 +125,5 @@ Your activity results often provide insights into actions that you should take n
 ## Open [!DNL Target] and create and launch your activity
 
 You have filled out your Activity Planner. Now it is time to get into the solution and build your activity. [!DNL Target] makes it super easy to modify your web page in the [!UICONTROL Visual Experience Composer].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

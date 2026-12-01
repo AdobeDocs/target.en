@@ -138,3 +138,5 @@ This video includes information about using audiences.
 * Use audiences for passive reporting in an activity
 
 >[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

@@ -252,3 +252,5 @@ This video explains how to create workspaces.
   * Email, set top box, or API calls
 
 >[!VIDEO](https://video.tv.adobe.com/v/18990/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-properties-overview.md}}

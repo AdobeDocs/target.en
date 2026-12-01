@@ -99,3 +99,5 @@ To minimize these "orphaned" hits, you can create a [virtual report suite](https
 ## What does this mean for my [!DNL Target] reporting? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Once this change occurs, you might see a decrease in new visitors and visits to live tests because [!DNL Adobe] does not process incoming partial data. Conversions and hits to other [!DNL Analytics] metrics will not change.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

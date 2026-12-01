@@ -76,3 +76,5 @@ When viewing the [!UICONTROL Image Offers] page, you can perform the following a
 * You can delete an entire folder containing any number of assets and sub-folders inside. This feature is available in the [!DNL Target] UI as well in the [!DNL Adobe Experience Cloud Assets] UI.
 * If you delete a folder with a large number of images, the process running behind the scenes can take several minutes before the UI refreshes to show the final state. The amount of time necessary is a function of the number of images, not the size of the images. A good estimate is ten minutes for 2,000 images. You can proceed with other work and check the final state later to verify the deletion.
 * Non-empty folders in the [!UICONTROL Image Offer library] can be deleted. If all images within the folder are not referenced in any activity, the entire folder and its contents are deleted. If some images within the folder are referenced in any activity, all unreferenced images are deleted. Referenced images and folders containing those images are retained.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

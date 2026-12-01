@@ -86,3 +86,5 @@ Creating a [!DNL Target] activity that uses [!DNL Analytics] as the reporting so
 ## A4T and Auto-Allocate and Auto-Target activities
 
 For more information, see [A4T support for Auto-Allocate and Auto-Target activities](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

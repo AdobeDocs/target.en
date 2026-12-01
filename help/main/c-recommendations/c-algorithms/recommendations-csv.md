@@ -89,3 +89,5 @@ Custom criteria are created from the **[!UICONTROL Create New Criteria]** screen
   |Credentials Error|Provide a valid user and password for an active account on the server.|
   |Directory Not Found|Provide a directory that exists on the server.|
   |File Not Found|Provide the name of a file that exists on the server in the specified directory.|
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-csv.md}}

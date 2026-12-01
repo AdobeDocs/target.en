@@ -85,3 +85,5 @@ The sort order of the promoted items depends on the promotion type, as the follo
 * **[!UICONTROL Promote by Attribute]** and **[!UICONTROL Promote a Collection]**: The default order is based on the `entity.value` attribute, in descending numeric order. Randomizing the order is not applicable.
 
 If the entities do not have an `entity.value` attribute (for example, the business does not sell products), a numeric value such as the publishing date can be passed into the `entity.value` attribute. The promoted items are then ordered by the most recent publishing date, in descending order. The `entity.value` attribute is of type double and does not accept strings. 
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}

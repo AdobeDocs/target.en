@@ -64,3 +64,5 @@ Consider the following as you work with AEM [!UICONTROL Experience Fragments] an
 [!DNL Adobe Experience Manager] [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] might seem similar on the surface, but each fragment type plays key roles in different use cases. 
 
 For more information about how [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are similar, different, and when and how to use each see [Understand [!UICONTROL Content Fragments] and [!UICONTROL Experience Fragments]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html){target=_blank} in the [AEM Sites videos and tutorials guide](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/overview.html){target=_blank}.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

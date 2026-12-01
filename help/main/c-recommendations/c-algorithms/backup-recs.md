@@ -60,3 +60,5 @@ Backup recommendations are enabled by default and fill the extra slots in a desi
 The use of backup recommendations is usually part of the discussion with the implementation team during the initial setup. To change the backup recommendation setting after implementation, contact the account manager.
 
 When **[!UICONTROL Partial Design Rendering]** (see [Backup Content](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)) is not enabled and the design cannot be filled, backup recommendations (when enabled) or default content are displayed instead.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

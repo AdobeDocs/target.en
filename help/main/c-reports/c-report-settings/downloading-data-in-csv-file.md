@@ -97,3 +97,5 @@ The following information applies to the [!UICONTROL Download] option:
 * Experiences with no associated data are not recorded in the downloaded report.
 * Audiences applied in the [!DNL Target] reporting UI do not carry over to the download report.
 * Reports generated for download as .csv files are inconsistent if the activity uses more than one metric. The downloadable report is generated based on the report settings only and considers the same value for any other metrics used. The source of truth is always the displayed report in the [!DNL Target] UI.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

@@ -61,3 +61,5 @@ A manual A/B test is the most applicable option when you must rank-order how eve
 ## Get started {#get-started}
 
 Ready to launch your first **[!UICONTROL Auto-Allocate]** activity? See [Create an Auto-Allocate activity](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md) and the [Auto-Allocate overview](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-faster-results-higher-revenue.md}}

@@ -98,3 +98,5 @@ The product variables are mapped in [!DNL Target] to provide a continuous supply
 1. Click **[!UICONTROL Save]**.
 
 For more information about creating a feed, see [Create a feed](/help/main/c-recommendations/c-products/feeds.md#steps).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-adobe-analytics-with-recommendations.md}}

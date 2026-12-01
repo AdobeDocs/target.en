@@ -186,3 +186,5 @@ Set up a recommendation as usual, but choose **download only** in the presentati
 With this option, the recommendations server cannot directly track the performance of a recommendation or split traffic across multiple algorithm and template combinations. Also, the recommendations are not tied to a visitor profile.
 
 For more information about the download API, see [Legacy APIs > Download](/help/main/assets/adobe-recommendations-classic.pdf). 
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

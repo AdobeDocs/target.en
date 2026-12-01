@@ -151,3 +151,5 @@ This video is a recording of " [Office Hours](/help/main/cmp-resources-and-conta
 >* [Redirect offers - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
 >* [What is Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html): Contains overview information about the Platform Web SDK.
 >* [Target overview](https://experienceleague.adobe.com/docs/experience-platform/edge/personalization/adobe-target/target-overview.html): Contains information specific to [!DNL Target] and the [!DNL Platform Web SDK].
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t.md}}

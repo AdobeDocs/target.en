@@ -121,3 +121,5 @@ This video provides information about using the **[!UICONTROL Experience Targeti
 * Change the layout of a page
 
 >[!VIDEO](https://video.tv.adobe.com/v/17399)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-add-experience.md}}

@@ -72,3 +72,5 @@ Test multiple HTML offers within a location to determine which offer is most suc
 Each HTML offer becomes a separate experience in that location.
 
 For recommendations on how many combinations to include and how to review them before you launch the test, see [Multivariate Test best practices](/help/main/c-activities/c-multivariate-testing/best-practices.md#create).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-add-offers.md}}

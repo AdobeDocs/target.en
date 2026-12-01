@@ -69,3 +69,5 @@ For more information about which of these **[!UICONTROL A/B Test]** activities i
 >[!NOTE]
 >
 >You can include recommendations inside **[!UICONTROL A/B Test]**, **[!UICONTROL Auto-Allocate]**, and **[!UICONTROL Auto-Target]** activities (and **[!UICONTROL Experience Targeting]** (XT) activities). For more information, see [Recommendations as an offer](/help/main/c-recommendations/recommendations-as-an-offer.md). This functionality requires that you have a [Target Premium license](/help/main/c-intro/intro.md#premium).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-test-ab.md}}

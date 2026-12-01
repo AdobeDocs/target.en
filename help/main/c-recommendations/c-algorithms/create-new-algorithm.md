@@ -281,3 +281,5 @@ For example, a higher weighting can be applied to on-sale items so they appear m
 When finished, click **[!UICONTROL Create]**.
 
 When a new **[!UICONTROL Recommendations]** activity is created or an existing one is edited, the **[!UICONTROL Save criteria for later]** check box is selected by default. To prevent the use of the criteria in other activities, clear the check box before saving.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

@@ -100,3 +100,5 @@ This video contains the following information:
 * Create an exclusion
 
 >[!VIDEO](https://video.tv.adobe.com/v/27689)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

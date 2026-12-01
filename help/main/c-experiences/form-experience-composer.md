@@ -148,3 +148,5 @@ This video demonstrates the following topics:
 * Use refinements to target a location.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17390)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

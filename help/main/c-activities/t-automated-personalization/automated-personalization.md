@@ -92,3 +92,5 @@ This video explains the activity types available in [!DNL Target]. **[!UICONTROL
 * Describe the three-step guided workflow that applies to all activity types
 
 >[!VIDEO](https://video.tv.adobe.com/v/17386)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization.md}}

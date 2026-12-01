@@ -140,3 +140,5 @@ The AI assistant uses the `update_activity_schedule` tool to apply the new start
 * [MCP server tools reference](target-mcp-tools-reference.md)
 * [Model Context Protocol documentation](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target] Admin API reference](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-use-cases.md}}

@@ -163,3 +163,5 @@ Consider the following ideas before we move on to the next chapter: "Develop you
 * Assuming we know why something is or is not working. Assuming we do not need to test something. For example, we always list hotel rooms in order of highest to lowest priced as the default.
 * Are you acting on assumptions? We do not need to test that, we've checked analytics. (Yes, but there may be more to the story than analytics reveals.)
 * Or do you have an optimization mindset? We test everything.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

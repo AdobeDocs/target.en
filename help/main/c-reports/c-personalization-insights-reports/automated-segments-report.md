@@ -192,3 +192,5 @@ At this time, [!UICONTROL Personalization Insights] is available only for conver
 **Is there any logic to the order that attributes appear in a segment card?**
 
 No, the order of the cards is based only on a ranking described above. The order of the attributes within a card is not based on any logic.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-automated-segments-report.md}}

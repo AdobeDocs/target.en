@@ -158,3 +158,5 @@ If this issue occurs:
    * For italic text, change `<em>` elements to `<i>`. 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md}}

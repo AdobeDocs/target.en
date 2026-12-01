@@ -79,3 +79,5 @@ For more information, see the [Automated Segments report](/help/main/c-reports/c
 This report shows how, in different activities, different attributes are more (or less) important to how the model decides to personalize. This report shows the top attributes that influenced the model and their relative importance.
 
 For more information, see the [Important Attributes report](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-auto-target-summary-report.md}}

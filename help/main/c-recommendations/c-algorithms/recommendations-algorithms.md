@@ -207,3 +207,5 @@ The "recently viewed" algorithm provides in-session personalization of recommend
 ## Custom criteria
 
 Custom criteria allow customers to [upload their own recommendations to Target](/help/main/c-recommendations/c-algorithms/recommendations-csv.md), which provides flexibility and allows "bring your own model" capabilities. Custom criteria replace the offline training portion of **[!UICONTROL Item-Based]** recommendations. During online content delivery, they behave like the Item-Based algorithms: a single key is used to retrieve recommendations, and business rules and filters are then applied.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

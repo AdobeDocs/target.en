@@ -81,3 +81,5 @@ Audience targeting rules control which visitors can see each offer, which allows
 1. Click **[!UICONTROL Done]**.
 
 The targeting rules now apply to the selected offers, so only visitors who belong to the assigned audiences can see them.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

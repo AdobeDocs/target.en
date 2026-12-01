@@ -167,3 +167,5 @@ This video explains how to use audiences in [!DNL Target Standard/Premium].
 * Use audiences for passive reporting in an activity
 
 >[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-key-concepts.md}}

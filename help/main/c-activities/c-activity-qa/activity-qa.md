@@ -217,3 +217,5 @@ The following table lists the various activity types and indicates whether **[!U
 |[!UICONTROL Experience Targeting] (XT)|Yes|Yes|Yes|
 |[!UICONTROL Multivariate Test] (MVT)|Yes|Yes|Yes|
 |[!UICONTROL Recommendations]|Yes|Yes|Yes|
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

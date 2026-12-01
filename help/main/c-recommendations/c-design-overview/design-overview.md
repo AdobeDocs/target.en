@@ -43,3 +43,5 @@ Designs determine:
 * How many items are shown in a recommendation
 * How the items are displayed (in a row, column, grid, or table)
 * Whether visitors see only the specified number of items or can scroll through several items
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-design-overview.md}}

@@ -225,3 +225,5 @@ This setting is displayed only when **[!UICONTROL Bayesian]** is selected as the
 ## Other Metadata {#section_2E8917BEFB954480A4206B9E9E917F80}
 
 The **[!UICONTROL Other Metadata]** section of the **[!UICONTROL Goals & Settings]** page lets you specify any information about your activity that is useful to keep on hand for yourself or other team members.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-goals-and-settings.md}}

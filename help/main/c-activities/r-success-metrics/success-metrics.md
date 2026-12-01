@@ -160,3 +160,5 @@ Choose the desired behavior:
 * Once per entrant
 * On every impression (Excluding page refreshes)
 * On every impression
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-success-metrics.md}}

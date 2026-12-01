@@ -129,3 +129,5 @@ Exclude default content when you do not want it to be part of your AP activity, 
 
    ![exclude_content_form_3 image](assets/exclude_content_form_3.png)
 -->
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-managing-exclusions.md}}
