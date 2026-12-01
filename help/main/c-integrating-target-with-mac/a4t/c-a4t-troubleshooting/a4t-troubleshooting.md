@@ -72,7 +72,7 @@ Lift and confidence details are not available in Analytics. They are, however, a
 
 ## Activities do not appear in Analytics reports. {#section_F7001EB4670F4B3497CC7DA60BBDA6D5}
 
-A4T activities require an analytics tracking server to be specified. See [Using an Analytics Tracking Server](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823) to make sure that your Analytics Tracking Server is set up correctly.
+A4T activities require an analytics tracking server to be specified. See [Using an Analytics Tracking Server](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#analytics-tracking-server) to make sure that your Analytics Tracking Server is set up correctly.
 
 >[!NOTE]
 >
@@ -115,6 +115,6 @@ If you have not installed the debugger, see [Introduction to the Adobe Experienc
 
 If there is no supplemental data ID in the [!DNL Target] call, confirm that the [!DNL VisitorAPI.js] file is loaded before [!DNL at.js]. If there is no supplemental data ID in the [!DNL Analytics] call, confirm that the [!DNL Target] call fires before the [!DNL Analytics] call.
 
-For more information, see [Analytics for Target Implementation](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A) or contact [Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+For more information, see [Analytics for Target Implementation](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#a4t-implementation) or contact [Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}
