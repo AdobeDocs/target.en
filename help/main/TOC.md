@@ -245,7 +245,10 @@ feature-set: Target
       + [Redirect to a URL](c-experiences/c-visual-experience-composer/redirect-offer.md)
       + [Creating carousels that work in the Visual Experience Composer](c-experiences/c-visual-experience-composer/vec-carousels.md)
    + [Form-Based Experience Composer](c-experiences/form-experience-composer.md)
-   + [Single Page App (SPA) Visual Experience Composer](c-experiences/spa-visual-experience-composer.md)
+   + Single Page App (SPA) Visual Experience Composer {#spa-vec-group}
+      + [Get started with the SPA Visual Experience Composer](c-experiences/spa-visual-experience-composer.md)
+      + [Implement Views for the SPA VEC](c-experiences/spa-implement-views.md)
+      + [Advanced topics for the SPA VEC](c-experiences/spa-advanced-topics.md)
    + Offers {#offers}
       + [Get started with offers](c-experiences/c-manage-content/manage-content.md)
       + [Create offer folder](c-experiences/c-manage-content/create-content-folder.md)
