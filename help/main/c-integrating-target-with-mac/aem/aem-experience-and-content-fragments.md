@@ -1,7 +1,7 @@
 ---
 keywords: aem;experience manager;adobe experience manager;integrate;integration;experience fragments;content fragments
 description: Learn how to use [!DNL Adobe Experience Manager] experience and content fragments in [!DNL Adobe Target] activities.
-title: How Do I Use [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments]?
+title: Get started with AEM [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments]
 feature: Integrations
 role: User
 level: Beginner, Intermediate
@@ -27,42 +27,51 @@ topic_v2:
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
 ---
-# Get started with AEM [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments]
+# Get started with AEM [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] {#aem-fragments}
 
-Use [!UICONTROL Experience Fragments] (XFs) and [!UICONTROL Content Fragments] (CFs) created in [!DNL Adobe Experience Manager] (AEM) in [!DNL Target] activities to aid optimization and personalization.
+>[!BEGINSHADEBOX]
 
-Using [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] created in [!DNL AEM] in [!DNL Target] activities let you combine the ease-of-use and power of [!DNL AEM] with powerful Artificial Intelligence (AI) and Machine Learning (ML) capabilities in [!DNL Target] to test and personalize experiences at scale.
+**On this page:** Learn how [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are used in [!DNL Target] activities, and where each fragment type is available.
 
-[!DNL AEM] brings together all of your content and assets in a central location to fuel your personalization strategy. [!DNL AEM] lets you easily create content for desktops, tablets, and mobile devices in one location without writing code. There is no need to create pages for every device. [!DNL AEM] automatically adjusts each experience for each device using your content.
+>[!ENDSHADEBOX]
 
-[!DNL Target] lets you deliver personalized experiences at scale based on a combination of rules-based and AI-driven machine learning approaches that incorporate behavioral, contextual, and offline variables.
+[!UICONTROL Experience Fragments] (XFs) and [!UICONTROL Content Fragments] (CFs) created in [!DNL Adobe Experience Manager] (AEM) can be used in [!DNL Target] activities to aid optimization and personalization.
 
-[!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] represent a huge step forward to link the content/experience creators and managers to the optimization and personalization professionals who are driving business outcomes using [!DNL Target].
+## Overview {#overview}
 
-## Considerations
+Using [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] created in [!DNL AEM] in [!DNL Target] activities combines the ease of use and power of [!DNL AEM] with the Artificial Intelligence (AI) and Machine Learning (ML) capabilities of [!DNL Target], to test and personalize experiences at scale.
 
-Consider the following as you work with AEM [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] in [!DNL Target]:
-* These features require that you are an [!DNL Adobe Experience Manager] (AEM) customer. Ensure that you meet the requirements for each fragment type: [Experience Fragment](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) or [Content Fragment](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements).
-* [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are available for the following activity types: 
+[!DNL AEM] brings together all content and assets in a central location, which fuels the personalization strategy. [!DNL AEM] makes it possible to create content for desktops, tablets, and mobile devices in one location without writing code. There is no need to create pages for every device, because [!DNL AEM] automatically adjusts each experience for each device using the content.
 
-  * [[!UICONTROL A/B Test]](/help/main/c-activities/t-test-ab/test-ab.md)
-  * [[!UICONTROL Auto-Allocate]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
-  * [[!UICONTROL Auto-Target]](/help/main/c-activities/auto-target/auto-target-to-optimize.md)
-  * [[!UICONTROL Automated Personalization] (AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md)
-  * [[!UICONTROL Experience Targeting] (XT)](/help/main/c-activities/t-experience-target/experience-target.md)
-  
-* [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are not available for the following activity types:
-  
-  * [[!UICONTROL Multivariate Test] (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md)
-  * [[!UICONTROL Recommendations]](/help/main/c-recommendations/recommendations.md)
+[!DNL Target] delivers personalized experiences at scale based on a combination of rules-based and AI-driven machine learning approaches that incorporate behavioral, contextual, and offline variables.
 
-* You can consume [!UICONTROL Experience Fragments] in [!DNL Target] activities using the [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) and the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
-* You can consume [!UICONTROL Content Fragments] in [!DNL Target] activities using the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) only.
+[!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] link the content and experience creators and managers to the optimization and personalization professionals who drive business outcomes using [!DNL Target].
 
-## What is the difference between [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments]?
+## Availability and requirements {#availability}
 
-[!DNL Adobe Experience Manager] [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] might seem similar on the surface, but each fragment type plays key roles in different use cases. 
+These features require an [!DNL Adobe Experience Manager] (AEM) customer account. The requirements and the composers differ for each fragment type.
 
-For more information about how [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are similar, different, and when and how to use each see [Understand [!UICONTROL Content Fragments] and [!UICONTROL Experience Fragments]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html){target=_blank} in the [AEM Sites videos and tutorials guide](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/overview.html){target=_blank}.
+| Fragment type | Requirements | Composers that can consume the fragment |
+|---|---|---|
+| [!UICONTROL Experience Fragments] | [Experience Fragment requirements](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) | The [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) and the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) |
+| [!UICONTROL Content Fragments] | [Content Fragment requirements](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements) | The [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) only |
+
+The availability of [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] depends on the activity type.
+
+| Activity type | Available |
+|---|---|
+| [**[!UICONTROL A/B Test]**](/help/main/c-activities/t-test-ab/test-ab.md) | Yes |
+| [**[!UICONTROL Auto-Allocate]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Yes |
+| [**[!UICONTROL Auto-Target]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Yes |
+| [**[!UICONTROL Automated Personalization]** (AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Yes |
+| [**[!UICONTROL Experience Targeting]** (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Yes |
+| [**[!UICONTROL Multivariate Test]** (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | No |
+| [**[!UICONTROL Recommendations]**](/help/main/c-recommendations/recommendations.md) | No |
+
+## Difference between Experience Fragments and Content Fragments {#difference}
+
+[!DNL Adobe Experience Manager] [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] might seem similar on the surface, but each fragment type plays key roles in different use cases.
+
+For more information about how [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are similar and different, and when and how to use each, see [Understand [!UICONTROL Content Fragments] and [!UICONTROL Experience Fragments]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html){target=_blank}.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

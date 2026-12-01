@@ -1,7 +1,7 @@
 ---
 keywords: Faq,Frequently Asked Questions,Analytics For Target,Segments,A4T,Share Reports
-description: Find FAQs about sharing metrics, audiences, and reports when using Analytics for [!DNL Target] (A4T). A4T lets you use Analytics reporting for Adobe [!DNL Target] activities.
-title: Where Can Find FAQs Sharing Metrics, Audiences, and Reports in A4T?
+description: Find FAQs about sharing metrics, audiences, and reports when using Analytics for [!DNL Target] (A4T). A4T enables Analytics reporting for [!DNL Target] activities.
+title: Share metrics, audiences, and reports - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -25,24 +25,28 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 ---
-# Share metrics, audiences, and reports - A4T FAQ
+# Share metrics, audiences, and reports - A4T FAQ {#a4t-faq-sharing-metrics-audiences-reports}
 
-This topic contains answers to questions that are frequently asked about sharing metrics, audiences, and reports when using Analytics as the reporting source for Target (A4T).
+>[!BEGINSHADEBOX]
 
-## How can I curate a report for my users? {#section_24176388591A488C86F972213CD6A123}
+**On this page:** Learn the answers to frequently asked questions about sharing metrics, audiences and reports when [!DNL Analytics] is used as the reporting source for [!DNL Target] (A4T).
 
-+++Answer
-Often, you want to create a view of a test for different groups of users to make it easier for them to look at the test results. In Analytics, it is possible to create a bookmark that will save the current view of a report, including metrics, date ranges, segments, and other data.
+>[!ENDSHADEBOX]
+
+This page answers frequently asked questions about sharing metrics, audiences and reports when [!DNL Adobe Analytics] is used as the reporting source for [!DNL Adobe Target] (A4T).
+
++++ Curating a report for different groups of users
+
+A view of a test is often created for different groups of users to make it easier for them to look at the test results. In [!DNL Analytics], a bookmark can be created to save the current view of a report, including metrics, date ranges, segments and other data.
 
 For more information, see [Bookmark manager](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html).
 
 +++
 
-## How can I make sure metrics and segments are shared with my optimization team? {#section_38BCA134A2F64C21B670CBD4491B7099}
++++ Sharing metrics and segments with the optimization team
 
-+++Answer
-If you are using special metrics and segments with a test, you might consider creating a user group for your optimization team. Share those metrics and segments with the group instead of individual members to make sure they all have access to the segments and metrics. Only Admins can share with groups.
+When special metrics and segments are used with a test, consider creating a user group for the optimization team. Share those metrics and segments with the group instead of individual members, to make sure that all members have access to the segments and metrics. Only Admins can share with groups.
 
-See [Sharing segments](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) and [Sharing calculated metrics](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
+For more information, see [Sharing segments](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) and [Sharing calculated metrics](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
 
 +++
