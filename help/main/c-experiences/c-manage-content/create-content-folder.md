@@ -67,3 +67,5 @@ Image offer folders organize the image offers of the [!UICONTROL Image Offers] t
 >Image offers are not part of the [Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) model.
 
 For the tasks available on offers and folders, see [Work with content in the library](/help/main/c-experiences/c-manage-content/assets-working.md).
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-content-folder.md}}

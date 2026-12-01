@@ -71,3 +71,5 @@ Suppose you have reporting Audience1 set on "Entry" and reporting Audience2 set 
 | --- | --- | --- | --- | --- | --- |
 |Audience1|Applied|Applied|Applied|Applied|Applied|
 |Audience2|Not applied|Not applied|Applied|Applied|Applied|
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-apply-reporting-audience-success-metric.md}}

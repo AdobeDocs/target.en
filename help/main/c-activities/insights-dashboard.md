@@ -120,3 +120,4 @@ Use these metrics to understand how frequently A/B testing is being used and to 
 
 The **[!UICONTROL Activities Over Time]** graph tracks the number of activities created, modified, and published across the selected time range, so that you can identify trends, spikes, or quiet periods in your experimentation program.
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

@@ -90,3 +90,5 @@ By default, [!DNL Firefox] blocks pages that mix secure and insecure content, so
 1. Scroll to **[!UICONTROL Insecure content]** and click it.
 1. Next to **[!UICONTROL Allow]**, click **[!UICONTROL Add]**, enter the site on which to allow insecure content, then click **[!UICONTROL Add]**.
 1. Reload the VEC page. 
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

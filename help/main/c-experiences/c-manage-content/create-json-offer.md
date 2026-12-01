@@ -150,3 +150,5 @@ adobe.target.getOffer({
   } 
 });
 ```
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-json-offer.md}}

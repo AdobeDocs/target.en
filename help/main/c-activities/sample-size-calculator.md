@@ -178,3 +178,5 @@ The **[!UICONTROL Result]** panel displays the estimate after you complete the r
 ![](assets/calculator-cja-analytics-4.png)
 
 The calculator provides an estimate for planning an experiment. Use the result together with your experiment design, expected traffic, baseline performance, and statistical requirements when deciding how long to run the activity.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

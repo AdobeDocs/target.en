@@ -94,3 +94,5 @@ Specifying a specific experience as the control gives the personalized traffic a
 1. Continue with the **[!UICONTROL Goals & Settings]** page.
 
 Once the activity is live, its reports compare the personalized traffic with the control experience that you selected. Review the [considerations](#considerations) before you change a live activity, as some changes automatically reset the control to randomly served experiences.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

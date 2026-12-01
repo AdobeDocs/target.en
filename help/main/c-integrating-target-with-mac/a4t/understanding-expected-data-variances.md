@@ -71,3 +71,5 @@ The following can cause data variances based on business differences:
 * Activity priorities can include some visitors and exclude others on a page 
 * Visitors who have converted once can be counted again when they reenter the activity 
 * [!DNL Analytics] counts all conversions for all visits and visitors, but [!DNL Target] counts conversions only for those visits and visitors that are included in the activity
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

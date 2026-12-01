@@ -56,3 +56,5 @@ Calculated metrics let you create custom metrics that are derived from segments 
 Yes, using the "Full Allocation" setting.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-metric-definition.md}}

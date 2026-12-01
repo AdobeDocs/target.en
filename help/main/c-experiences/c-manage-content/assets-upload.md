@@ -52,3 +52,5 @@ Deleting removes an image offer or a folder from the library. To delete an image
 1. Click the **[!UICONTROL Delete]** icon ( ![Delete icon](/help/main/assets/icons/DeleteOutline.svg) ).
 
 Before deleting a folder, see [Considerations when deleting items](/help/main/c-experiences/c-manage-content/assets-working.md#delete).
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

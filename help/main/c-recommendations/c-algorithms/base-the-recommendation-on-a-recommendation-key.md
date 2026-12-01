@@ -241,3 +241,5 @@ As another example, an online retailer can recommend items in subsequent visits 
 A weak site affinity might give the best results for customers with diverse product collections and diverse site behaviors.
 
 This logic can be used with the following recommendation keys: **[!UICONTROL Current Item]**, **[!UICONTROL Last Purchased Item]**, **[!UICONTROL Last Viewed Item]**, **[!UICONTROL Most Viewed Item]**.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

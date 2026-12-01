@@ -22,6 +22,7 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
+
 # Work with content in the library {#work-with-offers}
 
 >[!BEGINSHADEBOX]
@@ -83,3 +84,5 @@ The following points apply when offers and folders are deleted. For the steps, s
 * An entire folder can be deleted, with any number of assets and subfolders inside. This feature is available in the [!DNL Target] UI and in the [!DNL Adobe Experience Cloud Assets] UI.
 * When a folder with a large number of images is deleted, the background process can take several minutes before the UI refreshes and shows the final state. The time depends on the number of images, not on their size: a good estimate is ten minutes for 2,000 images. Other work can continue in the meantime, and the final state can be checked later to verify the deletion.
 * Non-empty folders in the [!UICONTROL Image Offers] library can be deleted. When no image in the folder is referenced in an activity, the entire folder and its contents are deleted. When some images in the folder are referenced in an activity, all the unreferenced images are deleted, and the referenced images and the folders that contain them are retained.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

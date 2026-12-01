@@ -445,3 +445,5 @@ Although **[!UICONTROL Browse]** mode is available for click tracking in the VEC
 For example: video, audio tags, embed, iFrames, and frames. 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-experience-composer-best-practices.md}}

@@ -104,3 +104,5 @@ You can consume [!UICONTROL Content Fragments] in [!DNL Target] activities using
 * The [!UICONTROL Content Fragment] is imported into [!DNL Target] as a JSON offer. The [!UICONTROL Content Fragment] "primary" version remains in [!DNL AEM]. You cannot edit the [!UICONTROL Content Fragment] in [!DNL Target].
 * You cannot create [!UICONTROL Content Fragments] using [!DNL Adobe I/O]. Create [!UICONTROL Content Fragments] using AEM, as explained above.
 * If you update your [!UICONTROL Content Fragment] in AEM, the [!UICONTROL Content Fragment] must be published and exported to [!DNL Target] again so [!DNL Target] can use the latest changes.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

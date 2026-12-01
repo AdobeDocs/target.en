@@ -113,3 +113,5 @@ The [!UICONTROL Environment] filter is available from the following places in th
 * Update Collection dialog box ([!UICONTROL Recommendations > Collections > Edit])
 * Create Exclusion dialog box ([!UICONTROL Recommendations > Exclusions > Create New])
 * Update Exclusion dialog box ([!UICONTROL Recommendations > Exclusions > Edit])
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

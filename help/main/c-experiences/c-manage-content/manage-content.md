@@ -119,3 +119,5 @@ For detailed information about the tasks available for offers and folders, see [
 >[!NOTE]
 >
 >Image offers are not part of the [Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) model.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-manage-content.md}}

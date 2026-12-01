@@ -288,3 +288,5 @@ For known bot traffic, when using [!UICONTROL Analytics for Target] (A4T), [!DNL
 For known bot traffic when using `client_side` logging, [!DNL Target] does not return:
 
 * `tnta payload`
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-how-target-works.md}}

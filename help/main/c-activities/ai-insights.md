@@ -140,3 +140,4 @@ The **[!UICONTROL Opportunities]** panel shows AI-generated recommendations desi
 
     ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

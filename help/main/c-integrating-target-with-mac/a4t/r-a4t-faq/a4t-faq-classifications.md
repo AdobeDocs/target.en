@@ -55,3 +55,5 @@ activityId:experienceId:targettype:algorithmId|event
 You can import the classification file on a frequent basis from the UI using a [browser import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) or an [FTP import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). You can also engage with Engineering Services to obtain the file as a lookup table along with a clickstream data feed.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

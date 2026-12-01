@@ -68,3 +68,5 @@ A keyword search on the [!UICONTROL Image Offers] page locates image offers, and
    | **[!UICONTROL Usage Score]** | **[!UICONTROL Minimum]** to **[!UICONTROL Maximum]** |
    | **[!UICONTROL Impression Score]** | **[!UICONTROL Minimum]** to **[!UICONTROL Maximum]** |
    | **[!UICONTROL Click Score]** | **[!UICONTROL Minimum]** to **[!UICONTROL Maximum]** |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}

@@ -74,3 +74,5 @@ Additional rules can be based on any of the following:
 * Custom
 
 Additional rules can be joined to the activity URL with AND or OR. All rules you add are evaluated against each other with AND.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

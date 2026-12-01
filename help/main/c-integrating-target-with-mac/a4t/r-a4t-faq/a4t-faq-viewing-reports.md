@@ -242,3 +242,5 @@ To view activity impressions in [!DNL Analysis Workspace]:
 1. Select **[!UICONTROL Same Touch Model]** > **[!UICONTROL Apply]**.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-viewing-reports.md}}

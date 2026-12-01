@@ -152,3 +152,5 @@ A domain appears in this list if a request to [!DNL Target] is made from the dom
 **My [!DNL Target] request returns /&#42; no display - unauthorized mbox host &#42;/.**
 
 If a [!DNL Target] request is made on an unauthorized host, the request responds with /&#42; no display - unauthorized mbox host &#42;/.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

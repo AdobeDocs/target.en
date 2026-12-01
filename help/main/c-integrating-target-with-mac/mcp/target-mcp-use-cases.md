@@ -5,7 +5,6 @@ title: Use cases and walkthroughs for the Adobe Target MCP server
 description: Explore common use cases and step-by-step prompt walkthroughs for the Adobe Target MCP server.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -147,3 +146,5 @@ The AI assistant uses the `update_activity_schedule` tool to apply the new start
 * [MCP server tools reference](target-mcp-tools-reference.md)
 * [Model Context Protocol documentation](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target] Admin API reference](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-use-cases.md}}

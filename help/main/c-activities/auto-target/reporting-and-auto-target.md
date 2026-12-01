@@ -46,3 +46,5 @@ topic_v2:
 |[Important Attributes report](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)|The **[!UICONTROL Important Attributes]** report shows how, in different activities, different attributes are more (or less) important to how the model decides to personalize. It shows the top attributes that influenced the model and their relative importance.|
 
 For general reporting information, see [Reports](/help/main/c-reports/reports.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

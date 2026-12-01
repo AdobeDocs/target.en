@@ -5,7 +5,6 @@ title: Adobe Target MCP server tools reference
 description: Complete parameter reference for all tools exposed by the Adobe Target MCP server, including read and write operations.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: Developer, User
 level: Intermediate, Experienced
 product_v2:
@@ -930,3 +929,5 @@ Read-only tools for inspecting the Recommendations product/content catalog. Ther
 
 * [Overview](target-mcp.md)
 * [[!DNL Adobe Target] Admin API reference](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

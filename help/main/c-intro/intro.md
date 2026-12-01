@@ -201,3 +201,4 @@ The following video explains the activity types available in [!DNL Target Standa
 >[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

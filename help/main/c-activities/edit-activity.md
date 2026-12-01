@@ -123,3 +123,5 @@ The **[!UICONTROL Activities]** list displays activities created in various sour
 * **[!UICONTROL Delete]**
 
 A [!DNL Recommendations] activity cannot be edited directly. To edit it, create a copy of the activity by using [!DNL Target Premium] and save the new activity, which can then be edited as necessary.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-edit-activity.md}}

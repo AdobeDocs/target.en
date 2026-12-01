@@ -53,3 +53,5 @@ Be aware of the following information as you work with multiple metrics in repor
    You can expand only one metric/column at a time. Click the arrow again to collapse the columns. 
 
 1. (Conditional) While viewing the report in the [!UICONTROL Graph View], you can select individual metrics to display from the drop-down list.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

@@ -85,3 +85,5 @@ This update supports the following use cases:
    |Editor|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
    |Observer|Can view activities, but cannot create or edit them.|
    |Publisher|Similar to the Observer role (can view activities, but cannot create or edit them). However, the Publisher role has the additional permission to activate activities.|
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-configure-adobe-io-integration.md}}

@@ -192,3 +192,5 @@ To check the TLS version of a website in Firefox (other browsers have similar st
 Make sure that the proxy IP addresses are not blocked in the environment. The addresses are listed in [Allowlist the IP addresses of the EEC proxy](#eec-ip-addresses). 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}

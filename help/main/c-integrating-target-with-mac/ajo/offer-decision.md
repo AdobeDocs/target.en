@@ -125,3 +125,5 @@ Consider the following information as you work with offer decisions:
 * [!DNL Target] reporting does not provide offer-decision level reporting.
 
 * Visualizing [QA links](/help/main/c-activities/c-activity-qa/activity-qa.md) for [!DNL Target] experiences that contain offer decisions affects frequency capping set in [!DNL Adobe Journey Optimizer] for those offer decisions.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

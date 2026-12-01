@@ -74,3 +74,5 @@ To use A4T on a given report suite, you must have access to that report suite an
 ## Adobe [!DNL Target] {#section_26BA212D8D40443E9EE2AB327091425C}
 
 No additional privileges are required.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-account-reqs.md}}

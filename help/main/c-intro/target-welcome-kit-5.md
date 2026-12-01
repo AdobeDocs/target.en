@@ -94,3 +94,5 @@ Consider the following ideas before we move on to the next chapter: "Easily avoi
 * Minimum Results Confidence Level: Run a test activity until results reach a minimum of 90% confidence.
 * Minimum Conversion Per Experience: Run a test activity until there are at least 500 conversions per experience.
 * Consistency in Results: Confirm results are consistent and stable by viewing them in the graph view in [!DNL Target].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

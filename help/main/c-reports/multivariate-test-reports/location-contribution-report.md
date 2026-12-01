@@ -46,3 +46,5 @@ The second table provides an offer-level report. It shows the conversion rate, l
 This video demonstrates how to create a multivariate test using the [!DNL Target] three-step guided workflow. The Location Contribution report is described beginning at 8:45.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

@@ -162,3 +162,5 @@ The following demo video includes information about using the Visual Experience 
 This video includes information about setting up mobile viewports, beginning at 4:40 in the video.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17379) 
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

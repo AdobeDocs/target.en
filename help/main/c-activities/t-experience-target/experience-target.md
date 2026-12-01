@@ -55,3 +55,5 @@ An [!UICONTROL Experience Targeting] activity lets you target these three audien
 >[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
 After you watch the video, continue with [Create an Experience Targeting activity](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

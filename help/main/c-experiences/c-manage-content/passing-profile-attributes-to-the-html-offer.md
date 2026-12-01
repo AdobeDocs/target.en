@@ -123,3 +123,5 @@ ${user.unencodedValue encode="escape"}
 ```
 
 Offer parameters (`offer.name`, `offer.id`) used in the content of an offer are evaluated at the experience level. When the offer is one of several offers set on an experience, the parameter takes the value of the last added offer.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

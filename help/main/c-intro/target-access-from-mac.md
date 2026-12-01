@@ -89,3 +89,5 @@ The [!DNL Target] documentation is available in the following languages:
 * Chinese Simplified
 * Chinese Traditional
 * Korean
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

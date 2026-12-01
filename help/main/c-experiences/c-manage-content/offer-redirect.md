@@ -144,3 +144,5 @@ Redirect offers are applied with the [[!UICONTROL Form-Based Experience Composer
     ![Change Redirect Offer dialog with one redirect offer selected and the Add button](assets/offer_redirect_5.png)
 
 1. Finish configuring the activity.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

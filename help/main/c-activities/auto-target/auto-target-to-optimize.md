@@ -166,3 +166,5 @@ The following rules of thumb help to understand the traffic requirements:
 **[!UICONTROL Auto-Target]** also provides an extensive online testing framework. The multi-armed bandit is part of a larger online-testing framework that allows [!DNL Adobe] data scientists and researchers to understand the benefits of their continual improvements in real-world conditions. In the future, this test bed will allow [!DNL Adobe] to open its machine learning platform to data-savvy clients, so that they can bring in their own models to augment the [!DNL Target] models.
 
 For more information about reporting, see [Reporting and Auto-Target](/help/main/c-activities/auto-target/reporting-and-auto-target.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

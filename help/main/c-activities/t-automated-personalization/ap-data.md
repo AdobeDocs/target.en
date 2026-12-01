@@ -154,3 +154,5 @@ For more information, see [Models API (Blocklisting) Overview](https://experienc
 |Visitor Profile - Total Visits to Activity|Specifies the number of visits to a particular activity. If there is no previous visit, returns 0 (zero).|Double (Only integer positive number) 1, 2, 3, and so on.|SES_PREVIOUS_VISIT_COUNT|
 |Visitor Profile - Total Visits to Activity with Conversion|Specifies the number of visits/sessions to a particular activity when there was at least one conversion during the visit.|Double|SES_CUMULATIVE_SUCCESSES|
 |Visitor Profile - Visits to Activity with No Conversion|Number of visits/sessions with no conversions to a particular activity. This value is reset to zero after conversion, or -1 if conversion never happened.|Double (Only integer positive number) 1, 2, 3, and so on.|SES_SUCCESS_RECENCY|
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-data.md}}

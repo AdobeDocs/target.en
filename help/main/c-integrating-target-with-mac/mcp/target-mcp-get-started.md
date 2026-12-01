@@ -5,7 +5,6 @@ title: Get started with the Adobe Target MCP server
 description: Learn how to connect the Adobe Target MCP server to an AI assistant, including prerequisites, client configuration, and troubleshooting.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -159,3 +158,5 @@ OAuth tokens are validated against Adobe IMS on each request and are not stored 
 * [MCP server tools reference](target-mcp-tools-reference.md)
 * [Model Context Protocol documentation](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target] Admin API reference](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-get-started.md}}

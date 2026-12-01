@@ -300,3 +300,5 @@ This video includes information about using and creating profile scripts.
 * Enable and disable profile scripts
 
 >[!VIDEO](https://video.tv.adobe.com/v/17394)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

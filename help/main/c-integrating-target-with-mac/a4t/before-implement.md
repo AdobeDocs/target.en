@@ -135,3 +135,5 @@ When you request [!UICONTROL Shared Audiences], you enable [!UICONTROL Target] a
 >[!IMPORTANT]
 >
 >This integration between [!UICONTROL Target] and AAM comes with extra costs. You are billed for each [!UICONTROL Target] call in AAM.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

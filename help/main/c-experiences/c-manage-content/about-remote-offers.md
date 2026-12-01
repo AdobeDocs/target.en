@@ -188,3 +188,5 @@ Remote offers are applied with the [[!UICONTROL Form-Based Experience Composer]]
 1. Select the remote offer in the **[!UICONTROL Change Remote Offer]** dialog box, then click **[!UICONTROL Add]**.
 
 1. Finish configuring the activity.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

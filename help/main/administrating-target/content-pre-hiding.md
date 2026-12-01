@@ -29,7 +29,7 @@ Here is how content pre-hiding works, from the account default through your page
 
 1. [!DNL Target] builds a rule set from live [!UICONTROL Visual Experience Composer] and [!UICONTROL Enhanced Experience Composer] activities. The rule set lists selectors and regions that delivery may change. 
 
-    Note that [!UICONTROL Form-Based Composer] activities are not supported.
+    [!UICONTROL Form-Based Composer] activities, custom code and redirect experiences are not supported.
 
 1. The library fetches that rule set from the Adobe CDN and pre-hides matching elements only while personalized content is still loading.
 
@@ -82,3 +82,5 @@ When you create or edit an activity:
 After you save and as activities go live or are deactivated, the rule set is updated so pre-hiding stays aligned with what is actually delivering, without edits to your page code for each launch.
 
 On the visitor side, the library retrieves that rule set from the Adobe CDN on each page load and pre-hides matching elements only when needed until personalized content is ready.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}

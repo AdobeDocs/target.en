@@ -226,3 +226,5 @@ Consider the following ideas before we move on to the next chapter: "Inspiration
 * Consider the motivation for conversion.
 * Address the result of conversion.
 * Make sure CTAs are seen!
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

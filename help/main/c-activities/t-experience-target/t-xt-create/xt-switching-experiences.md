@@ -92,3 +92,5 @@ If this is undesirable, you can create a new audience that is explicitly defined
 With a single-experience **[!UICONTROL Experience Targeting]** activity, visitors remain in an experience even if they cease to qualify for the audience that put them in that experience. If this is undesirable, you can create another experience targeted to the inverse audience (for example, "Not United States" as opposed to "United States"). As another option, you can create an **[!UICONTROL A/B Test]** activity targeted to your desired audience with 100% traffic allocation, as shown in the following example:
 
 ![Priority one experience](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

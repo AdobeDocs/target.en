@@ -107,3 +107,5 @@ Allow numerical entries for priority ranging from 0-999.
 Depending on your settings, the UI and options for Priority  vary. You can use the legacy settings of Low, Medium, or High, or you can enable fine-grained priorities from 0 to 999.
 
 The priority is used if multiple activities are assigned to the same location with the same audience. If two or more activities are assigned to the location, the activity with the highest priority displays.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

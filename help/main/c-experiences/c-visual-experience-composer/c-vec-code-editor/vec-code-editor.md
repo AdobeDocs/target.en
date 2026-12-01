@@ -293,3 +293,5 @@ Currently, undo is not supported for edit and delete actions from the **[!UICONT
 [!DNL Target] no longer supports Internet Explorer 8. 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-vec-code-editor.md}}
