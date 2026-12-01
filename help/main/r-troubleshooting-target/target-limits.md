@@ -363,3 +363,5 @@ The session ID can be any printable string except a space, question mark ( ? ), 
 * **Recommended limit**: 2,500 characters per targeting rule value.
 * **Recommended limit**: 50,000 unique values per audience across targeting rules.
 * **Recommended limit**: 100,000 unique targeting rule values per activity.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}
