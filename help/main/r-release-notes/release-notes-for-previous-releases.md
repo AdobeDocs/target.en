@@ -90,12 +90,10 @@ Release notes are listed in descending order by month and year of release.
 
 ## [!DNL Target Standard/Premium] 26.9.8 (September 30, 2026)
 
-### Features
-
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Sample size calculator</strong><br/></th>
+<th><strong>Sample size calculator</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -112,7 +110,7 @@ Release notes are listed in descending order by month and year of release.
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>AI Insights</strong><br/></th>
+<th><strong>AI Insights</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -126,7 +124,6 @@ Release notes are listed in descending order by month and year of release.
 </tbody>
 </table>
 
-### Improvements
 
 |Area|Change|Issue|
 |---|---|---|
@@ -148,8 +145,6 @@ Release notes are listed in descending order by month and year of release.
 
 ## [!DNL Target Standard/Premium] 26.9.5 (September 21, 2026)
 
-### Feature
-
 <table>
 <thead>
 <tr>
@@ -166,8 +161,6 @@ Release notes are listed in descending order by month and year of release.
 </tr>
 </tbody>
 </table>
-
-### Improvements
 
 |Area|Change|Issue|
 |---|---|---|

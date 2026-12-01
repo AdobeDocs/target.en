@@ -34,14 +34,14 @@ topic_v2:
 
 Explore the latest features, enhancements, and fixes in [!DNL Adobe Target]. These release notes also cover updates to [!DNL Target] APIs, SDKs, the [!DNL Adobe Experience Platform Web SDK], at.js, and other platform components when applicable.
 
-[!BADGE New]{type=Positive} marks a new capability or an enhancement. The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
+The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 
 ## [!DNL Target Standard/Premium] 26.11.1 (November 12, 2026)
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Coworker entry points added to the Activities list</strong><br/></th>
+<th><strong>Coworker entry points added to the Activities list</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -61,7 +61,7 @@ Explore the latest features, enhancements, and fixes in [!DNL Adobe Target]. The
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Safari support added to Adobe Target</strong><br/></th>
+<th><strong>Safari support added to Adobe Target</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -76,7 +76,7 @@ Explore the latest features, enhancements, and fixes in [!DNL Adobe Target]. The
 </tbody>
 </table>
 
-|Area|Fix|Issue|
+|Area|Change|Issue|
 |---|---|---|
 |[!UICONTROL Activities]|**Incorrect goal settings displayed in the Activity Overview**<br>Fixed an issue where the goal settings shown in the **[!UICONTROL Overview]** page of an activity were incorrect. For example, `https://` was added to the page URL, and the **[!UICONTROL URL contains]** condition was not shown, even though the actual goal configuration was correct.|TGT-56326|
 |[!UICONTROL Recommendations]|**Backup recommendations displayed after a promotion is updated in a live activity**<br>Fixed an issue where editing a promotion in a live [!DNL Recommendations] activity caused [!DNL Target] to create new promotions and recommendation units even though nothing changed in their definition.|TGT-56369|
@@ -84,7 +84,7 @@ Explore the latest features, enhancements, and fixes in [!DNL Adobe Target]. The
 
 ## [!DNL Target Standard/Premium] 26.10.1 (October 13, 2026)
 
-|Area|Fix|Issue|
+|Area|Change|Issue|
 |---|---|---|
 |[!UICONTROL Analytics for Target]|**A4T reporting fails with a "Something went Wrong" error**<br>Fixed an issue where [!DNL A4T] activities using a newly added report suite displayed a "Something went Wrong" error in the [!DNL Target] report instead of results. Clicking **[!UICONTROL View in Analytics]** also displayed an "Incompatible report suite" message with missing [!DNL Analytics for Target] classification information.|TGT-56389|
 |[!UICONTROL Visual Experience Composer] (VEC)|**Raw HTML displayed instead of the offer name for [!DNL Experience Fragments] delivered through an mbox**<br>Fixed an issue where the **[!UICONTROL Modifications]** panel displayed raw HTML/code instead of the offer name when an [!DNL Experience Fragment] was delivered through an mbox.|TGT-56241|
