@@ -227,3 +227,5 @@ After the activity is live and you complete the connection and data view setup, 
    ![Experimentation](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
 If the [!UICONTROL Experimentation] panel shows 0 for the success metric, [!UICONTROL Conversion], [!UICONTROL Lift], and [!UICONTROL Confidence] columns, the success metric might not occur in the same event as the [!DNL Target] activity. Review whether [persistence](#set-up-data-views) is enabled for your [!DNL Target] dimensions and whether it is appropriate for your use case. For more information, see [Persistence](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

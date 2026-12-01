@@ -91,3 +91,5 @@ The Developer Tools should be viewed on a page where the activity is delivered t
    >[!NOTE]
    >
    >Select [!UICONTROL Analytics as the Reporting Source] for your activity for the [!UICONTROL Tracking Server] field to be available.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

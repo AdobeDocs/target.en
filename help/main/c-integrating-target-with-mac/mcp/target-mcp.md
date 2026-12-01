@@ -116,3 +116,5 @@ The MCP server scopes operations to the organization associated with your authen
 * [Model Context Protocol documentation](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target] Admin API reference](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 * [Cursor documentation](https://docs.cursor.com/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp.md}}

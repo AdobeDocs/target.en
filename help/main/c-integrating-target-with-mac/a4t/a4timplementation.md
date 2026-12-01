@@ -217,3 +217,4 @@ In [!DNL Target], click **[!UICONTROL Administration > Reporting]** and choose e
 * **[!UICONTROL Adobe Analytics]** sets [!DNL Analytics] as the reporting source for all activities that you create.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

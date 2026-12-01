@@ -924,3 +924,5 @@ Read-only tools for inspecting the Recommendations product/content catalog. Ther
 
 * [Work with MCP clients](target-mcp.md)
 * [[!DNL Adobe Target] Admin API reference](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}
