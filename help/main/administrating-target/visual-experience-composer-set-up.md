@@ -139,3 +139,5 @@ This video includes information about account preferences.
 * Describe the account settings available in [!DNL Target Standard]
 
 >[!VIDEO](https://video.tv.adobe.com/v/17379)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-visual-experience-composer-set-up.md}}

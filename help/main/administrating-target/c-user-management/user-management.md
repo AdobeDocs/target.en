@@ -51,3 +51,5 @@ You can tell whether your organization has a Standard or Premium license by clic
 The following illustration shows the [!UICONTROL Administration] page for a [!DNL Target Premium] account:
 
 ![Administration tab](/help/main/administrating-target/assets/premium.png)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-user-management.md}}

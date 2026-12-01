@@ -460,3 +460,5 @@ The following video explains how to use response tokens and at.js custom events 
 >The video mentions `option.name` and `option.id`, which have been replaced with `offer.name` and `offer.id`, respectively. 
 
 >[!VIDEO](https://video.tv.adobe.com/v/23253/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}
