@@ -105,3 +105,5 @@ The extension activates only when the website is loaded inside an iFrame in [!DN
 When a website is loaded inside an iFrame in [!DNL Adobe] products ([!DNL Target], [!DNL AJO]), the extension injects code that is bundled with the extension into the website and downloads helper files from the [!DNL Adobe] CDN to enable visual authoring. 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

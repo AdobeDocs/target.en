@@ -176,3 +176,5 @@ The remote offer selection matrix helps you decide which type of remote offer to
 |Offers can include JavaScript|Yes|Yes|
 |Offer URL|Absolute or Relative|Relative|
 |Requesting computer|Adobe servers|The visitor's computer, which carries the visitor's cookies|
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

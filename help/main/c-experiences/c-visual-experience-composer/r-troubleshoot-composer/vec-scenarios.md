@@ -334,3 +334,5 @@ The class of the selected list item is changed.
     </ul>
 </div> 
 ```
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-scenarios.md}}

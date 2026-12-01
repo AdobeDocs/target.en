@@ -274,3 +274,5 @@ The DOM path feature is also available when setting up [click tracking](/help/ma
 * [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md): A brief overview to get familiar with [!DNL Target], with links to more in-depth information and step-by-step instructions.
 * [[!UICONTROL Visual Experience Composer] changes](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): The differences between the legacy and updated versions of the VEC.
 * [[!DNL Target] UI update FAQs](/help/main/c-intro/updated-ui-faq.md): Answers to common questions about the new [!DNL Target] UI and the [!UICONTROL Visual Experience Composer] (VEC), including navigation changes, feature locations and the deprecation of the temporary UI version toggle.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-viztarget-options.md}}

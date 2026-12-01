@@ -59,3 +59,5 @@ Search for assets by keywords in the [!UICONTROL Offers] library in [!DNL Adobe 
    * **[!UICONTROL Usage Score]**: [!UICONTROL Minimum] to [!UICONTROL Maximum].
    * **[!UICONTROL Impression Score]**: [!UICONTROL Minimum] to [!UICONTROL Maximum].
    * **[!UICONTROL Click Score]**: [!UICONTROL Minimum] to [!UICONTROL Maximum].
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}
