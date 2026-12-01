@@ -106,3 +106,5 @@ The criteria details show how a criteria is configured and which activities use 
    >The **[!UICONTROL Algorithm Usage]** feature is currently supported for [!DNL Recommendations] activities only. This feature is not currently supported for **[!UICONTROL A/B Test]**, **[!UICONTROL Auto-Allocate]**, **[!UICONTROL Auto-Target]**, and **[!UICONTROL Experience Targeting]** (XT) activities that include [recommendations as an offer](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
     ![Criteria details with the Attributes and Details sections and the Usage section highlighted](../assets/criteria_3.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-algorithms.md}}

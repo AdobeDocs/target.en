@@ -48,3 +48,5 @@ Consider the following example [!DNL Target] call:
 On the page that a visitor is viewing, mobile device products are displayed.
 
 ![Mobile device products](/help/main/c-recommendations/c-algorithms/assets/phones.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-parameter-matching.md}}

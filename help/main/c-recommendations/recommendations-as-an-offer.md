@@ -105,3 +105,5 @@ The status of the recommendations offer (algorithm) displays at the bottom of th
 ## Training video: Recommendations as an offer ![Overview badge](/help/main/assets/overview.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/28878) 
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-recommendations-as-an-offer.md}}

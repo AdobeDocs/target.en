@@ -100,3 +100,5 @@ The *Introduction to Recommendations* webinar includes an in-depth exploration o
 
 [Introduction to Recommendations](https://adobecustomersuccess.adobeconnect.com/p8gt31drhs3e/?OWASP_CSRFTOKEN=4bd6cac5d0806167ee0a5449ba93d6300548d09c922bcb751c38973897a5703a)
 -->
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-recommendations.md}}

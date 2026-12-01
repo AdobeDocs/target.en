@@ -137,3 +137,5 @@ The following table shows rules that are compatible and rules that might not be 
 |value - is between - 90% and 110% of current item's - value|clearancePrice - is between - 90% and 110% of current item's - margin|
 |margin - is between - 90% and 110% of current item's - margin|storeInventory - equals - current item's - inventory|
 |inventory - equals - current item's - inventory||
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-dynamic-and-static-inclusion-rules.md}}

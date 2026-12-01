@@ -94,3 +94,5 @@ This video covers the following activity settings:
 * Enter notes for the activity.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17381) 
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

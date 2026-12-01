@@ -306,3 +306,4 @@ Additional information can also be sent in the response. The following code is a
 
 +++
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-create-design.md}}

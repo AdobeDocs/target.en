@@ -80,3 +80,5 @@ Sending a JavaScript non-breaking space appears to do this. The developers send 
 Yes. To use a profile script in a [!DNL Recommendations] design, wrap the name in `\${...}`. For example, if the profile script is named `user.basket`, refer to it as `\${user.basket}` in the design. The backslash implies that the profile script is not rendered by Velocity, so no operations can be performed on the profile script in a Velocity template. The value is printed directly on the page.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

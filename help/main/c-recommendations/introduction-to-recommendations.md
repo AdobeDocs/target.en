@@ -145,3 +145,5 @@ The next step is to choose a recommendation key and logic, which are the basis f
 The last step is applying online business rules, which enhance your algorithms with domain knowledge and current context, based on what the visitor is doing on your digital property.
 
 ![Illustration of online business rules. Content: exclude previously watched movies, show movies from the same director, and boost movies with the same genre. Products: exclude out of stock products, show items with a price from $5 to $500, and boost items from the same brand.](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

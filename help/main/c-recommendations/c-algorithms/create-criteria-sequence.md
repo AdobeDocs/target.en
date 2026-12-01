@@ -101,3 +101,5 @@ The following steps assume that the **[!UICONTROL Create Criteria Sequence]** sc
 The criteria sequence displays in the **[!UICONTROL Criteria]** list.
 
 For more information about recommendation logic options, see [Get started with Criteria](/help/main/c-recommendations/c-algorithms/algorithms.md).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-criteria-sequence.md}}

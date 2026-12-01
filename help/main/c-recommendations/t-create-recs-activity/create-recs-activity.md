@@ -175,3 +175,5 @@ Two additional pages are available from the activity:
 ## Training video: Create a Recommendations activity (7:15) ![Tutorial badge](/help/main/assets/tutorial.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/27688) 
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-create-recs-activity.md}}

@@ -87,3 +87,4 @@ Recommendations can be previewed after they are set up, and any necessary change
 
 In [!DNL Target], [!DNL Recommendations] provides improved reporting that takes advantage of the capabilities of [!DNL Target] and the [!DNL Experience Cloud]. Instead of showing only the lift that [!DNL Recommendations] provides compared to the results without them, the reports show complete information about the [!DNL Recommendations] activity. 
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}
