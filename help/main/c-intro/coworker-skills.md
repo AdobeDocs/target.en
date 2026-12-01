@@ -210,3 +210,5 @@ The following skills are available under the **Target** plugin:
   * "Are delivery or configuration issues affecting my recommendations?"
     
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

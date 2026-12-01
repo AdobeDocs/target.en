@@ -266,3 +266,5 @@ Integrating [!DNL Adobe Analytics] (AA) or [!DNL Customer Journey Analytics] (CJ
 * Validate data collection and attribution settings 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-updated-ui-faq.md}}

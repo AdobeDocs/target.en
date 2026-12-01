@@ -223,3 +223,5 @@ See [Administer Target overview](/help/main/administrating-target/administrating
 ## Visual Experience Composer (VEC)
 
 In addition to the [!DNL Target] UI, you should familiarize yourself with the VEC UI. For more information, see [[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). 
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}
