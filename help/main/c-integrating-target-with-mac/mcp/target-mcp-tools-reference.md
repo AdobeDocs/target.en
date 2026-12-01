@@ -5,7 +5,6 @@ title: Adobe Target MCP server tools reference
 description: Complete parameter reference for all tools exposed by the Adobe Target MCP server, including read and write operations.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: Developer, User
 level: Intermediate, Experienced
 product_v2:

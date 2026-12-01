@@ -5,7 +5,6 @@ title: Adobe Target MCP server — use cases and walkthroughs
 description: Explore common use cases and step-by-step prompt walkthroughs for the Adobe Target MCP server.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:

@@ -5,7 +5,6 @@ title: Get started with the Adobe Target MCP server
 description: Learn how to connect the Adobe Target MCP server to your AI assistant, including prerequisites, client configuration, and troubleshooting.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
