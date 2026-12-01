@@ -3,6 +3,8 @@ keywords: priority;experience create;priority;experience;audience;experience;swi
 description: Learn how visitors can switch between experiences in an [!DNL Adobe Target] [!UICONTROL Experience Targeting] (XT) activity as their profiles evolve.
 title: Can Visitors Switch Experiences in an [!UICONTROL Experience Targeting] Activity?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -90,3 +92,5 @@ If this is undesirable, you can create a new audience that is explicitly defined
 With a single-experience **[!UICONTROL Experience Targeting]** activity, visitors remain in an experience even if they cease to qualify for the audience that put them in that experience. If this is undesirable, you can create another experience targeted to the inverse audience (for example, "Not United States" as opposed to "United States"). As another option, you can create an **[!UICONTROL A/B Test]** activity targeted to your desired audience with 100% traffic allocation, as shown in the following example:
 
 ![Priority one experience](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

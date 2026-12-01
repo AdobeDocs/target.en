@@ -4,6 +4,8 @@ description: Discover how to target individual offers to specific audiences usin
 title: How Can I Target [!UICONTROL Automated Personalization] Offers?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: 633308dd-437b-4525-a7f8-69656c7d89be
 TQID: 'https://experienceleague.adobe.com/AVqyD-Von-gzuVXC09N9qHY5hEe1QLQwSavCE0mp7Ok'
@@ -74,8 +76,10 @@ Audience targeting rules control which visitors can see each offer, which allows
 
    >[!NOTE]
    >
-   >Instead of creating a new audience, you can combine multiple audiences with existing ones to create on-demand combined audiences. For more information, see [Combining Multiple Audiences](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5).
+   >Instead of creating a new audience, you can combine multiple audiences with existing ones to create on-demand combined audiences. For more information, see [Combining Multiple Audiences](/help/main/c-target/combining-multiple-audiences.md).
 
 1. Click **[!UICONTROL Done]**.
 
 The targeting rules now apply to the selected offers, so only visitors who belong to the assigned audiences can see them.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

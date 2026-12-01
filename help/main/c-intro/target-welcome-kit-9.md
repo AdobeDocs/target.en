@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: You have create your first activity in Adobe Target. What's next? Use this article to find links to additional resouces, training tutorials, and how-to videos.
 title: Where Can I Find Additional Resources to More Effectively Use Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -64,3 +66,5 @@ We've compiled an organized list of valuable information to help you gain even m
 * **Experience League**: Discover the guides, events, and training you need to kick-start your experience business, and get connected with the Target community and find the answers you are looking for. See the [Adobe Experience League homepage](https://experienceleague.adobe.com/#home).
 * **Adobe Target Certification**: Achieve Adobe certified expert status with new Adobe Target exams. Schedule an exam here or training courses. See [Training and certification](/help/main/c-intro/training-and-certification.md).
 * **Adobe Target release notes**: Information about features, enhancements, and fixes for each [!DNL Target Standard] and [!DNL Target Premium] release. In addition, release notes for Target APIs, SDKs, the JavaScript library (at.js), and other platform changes are also included, when applicable. See [Target release notes (current)](/help/main/r-release-notes/release-notes.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

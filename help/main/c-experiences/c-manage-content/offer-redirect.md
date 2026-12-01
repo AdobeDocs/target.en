@@ -3,6 +3,8 @@ keywords: redirect offer;create redirect offer;add html offer;Pass all URL param
 description: Learn how to create redirect offers to seamlessly guide browsers to new pages.
 title: How Do I Create Redirect Offers?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 TQID: 'https://experienceleague.adobe.com/-kFkgCCbzb34aNAxW-Q1CqmyK9rETL0qVMQeEP9JtrY'
 product_v2:
@@ -40,7 +42,7 @@ You might have two completely different pages to test instead of just changing p
 >
 >* For redirect offers in activities using [[!UICONTROL Analytics as the reporting source]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), your implementation must meet certain minimum requirements. In addition, there is important information that you need to know. See [Redirect Offers - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#concept_21BF213F10E1414A9DCD4A98AF207905).
 >
->* For information about setting up an experience that redirects, see [Redirect to a URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#task_9578678D42784F5EB9638F8AC8C911FA).
+>* For information about setting up an experience that redirects, see [Redirect to a URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url).
 
 The redirect offer executes JavaScript code to redirect the browser. It uses the `window.location.replace();` method, so the page the visitor is redirected from is not stored in the browser history. This process allows visitors to use the back button in their browsers.
 
@@ -125,4 +127,6 @@ The [!DNL Adobe Target] [!UICONTROL Form-Based Experience Composer] is a non-vis
 
 1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL List]** icon ( ![List](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
 1. Select the desired redirect offer from the [!UICONTROL Select Redirect Offer] dialog box, then click **[!UICONTROL Add]**.
-1. Finish configuring the activity.
+1. Finish configuring the activity. 
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

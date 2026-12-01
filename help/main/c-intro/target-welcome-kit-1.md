@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Kick start your optimization and personalization program with Adobe Target. The Adobe [!DNL Target] Welcome Kit is a good starting place.
 title: How Do I Get Started with Target?
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: c7943c6d-03c9-439c-9e1a-1ad805c18073
 TQID: 'https://experienceleague.adobe.com/trqV5-1-Fi8MRkvcnjDJPCgWnYXKP48JzzMpW8IpF44'
 product_v2:
@@ -39,3 +41,5 @@ If you are reviewing this welcome kit, you have already decided to build your op
 Now we want to make sure that you start using it the right way, right away.
 
 To assist with that, we’ve created this welcome kit, with key information, tools, and resources to help you prepare for and launch your first [!DNL Target] activity. Long term, these contents also provide the foundation for building a successful optimization and personalization program.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

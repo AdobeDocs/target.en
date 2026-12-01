@@ -3,6 +3,8 @@ keywords: reports;statistical methodology;statistical calculations;stats;mean;co
 description: Learn about the statistical calculations used in manual [!UICONTROL A/B Test] activities in [!DNL Adobe Target].
 title: How Can I Learn About the Statistical Calculations Used in [!UICONTROL A/B Test] Activities?
 feature: Reports
+role: User
+level: Experienced
 exl-id: 5f7377b9-0567-4b6f-8968-4696b2088d0a
 TQID: 'https://experienceleague.adobe.com/LEFFg6KjhxYM0jMRGOPcHwLzZ07SOBh-Faf3JK3Pfn4'
 product_v2:
@@ -178,3 +180,5 @@ Average lift and the credible interval together measure performance improvement 
 The [downloaded CSV report](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) includes only raw data and does not include calculated metrics, such as revenue per visitor, lift, or confidence used for A/B tests.
 
 To compute these statistical quantities, download the [!DNL Target] [Complete Confidence Calculator](/help/main/assets/complete_confidence_calculator.xlsx) Excel file to input the activity's value.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-statistical-methodology-statistical-calculations.md}}

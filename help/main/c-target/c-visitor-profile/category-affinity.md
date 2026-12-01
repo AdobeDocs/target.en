@@ -3,6 +3,8 @@ keywords: affinity;category affinity
 description: Learn about category affinity in [!DNL Adobe Target] that automatically captures categories a user visits and then calculates the user's affinity for the category so it can be targeted and segmented on.
 title: What Is Category Affinity?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -147,3 +149,5 @@ The following sections contain information to help you use a category affinity a
 ### Use the category affinity audience in an activity {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 You can use category affinity audiences in any activity. During the three-step guided workflow, on the [!UICONTROL Target] step, choose the desired audience.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

@@ -4,6 +4,8 @@ description: Learn how an [!UICONTROL Auto-Target] activity serves the most tail
 title: What Is an [!UICONTROL Auto-Target] Activity?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 59ca30dc-45a0-4129-b832-84e1132d3b69
 TQID: 'https://experienceleague.adobe.com/uKmfIlOcT-tZgOjuvERXuif-Y5-2Jw3prtPbuBjv1is'
 product_v2:
@@ -164,3 +166,5 @@ The following rules of thumb help to understand the traffic requirements:
 **[!UICONTROL Auto-Target]** also provides an extensive online testing framework. The multi-armed bandit is part of a larger online-testing framework that allows [!DNL Adobe] data scientists and researchers to understand the benefits of their continual improvements in real-world conditions. In the future, this test bed will allow [!DNL Adobe] to open its machine learning platform to data-savvy clients, so that they can bring in their own models to augment the [!DNL Target] models.
 
 For more information about reporting, see [Reporting and Auto-Target](/help/main/c-activities/auto-target/reporting-and-auto-target.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

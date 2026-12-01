@@ -3,6 +3,8 @@ keywords: Target;reports;report settings;multiple metrics;metrics;shown metrics;
 description: Learn how to select multiple metrics to view in a report using Adobe Target.
 title: How Do I View Multiple Metrics in a Report?
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:
@@ -51,3 +53,5 @@ Be aware of the following information as you work with multiple metrics in repor
    You can expand only one metric/column at a time. Click the arrow again to collapse the columns. 
 
 1. (Conditional) While viewing the report in the [!UICONTROL Graph View], you can select individual metrics to display from the drop-down list.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

@@ -3,6 +3,8 @@ keywords: Profile script;profile script attributes;profile script best practices
 description: Learn about visitor-specific attributes that are stored in the visitor's profile to provide information about that can be used in your Adobe [!DNL Target] activities.
 title: What Are Profile Attributes?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -298,3 +300,5 @@ This video includes information about using and creating profile scripts.
 * Enable and disable profile scripts
 
 >[!VIDEO](https://video.tv.adobe.com/v/17394)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

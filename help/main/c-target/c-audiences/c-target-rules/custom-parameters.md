@@ -3,6 +3,8 @@ keywords: custom parameters;target custom parameters;targetpageparams;targeting 
 description: Learn how to pass custom parameters to [!DNL Adobe Target] for use in audiences.
 title: Can I Target Visitors Based on Custom Parameters?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f0669888-6b9e-4738-9ed4-0418ea56fffa
 TQID: https://experienceleague.adobe.com/IiMsTLXIYWfd8vXInIfyQtFZ4RDNTe28bPfvqFgi77U
 product_v2:
@@ -83,3 +85,5 @@ This video includes information about using audience categories.
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

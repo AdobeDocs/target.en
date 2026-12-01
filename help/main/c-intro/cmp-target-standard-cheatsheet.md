@@ -3,6 +3,8 @@ keywords: Target Standard;faq;frequently asked questions;cheat sheet;cheatsheet
 description: Explore a list of frequently asked questions about using the features in [!DNL Target], along with information and links for more information.
 title: Where Can I Find Answers to My Optimization and Personalization Questions?
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -129,9 +131,9 @@ Check out the [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-o
 **How can I know which type of activity best fits my needs?**
 
 +++See details
-Read the [Target Activities Guide](/help/main/c-activities/target-activities-guide.md#concept_D974B0918EB74B3B8CB07ACD32BF37A1) to understand the scenarios where each of the options provided by [!DNL Target] makes sense.
+Read the [Target Activities Guide](/help/main/c-activities/target-activities-guide.md) to understand the scenarios where each of the options provided by [!DNL Target] makes sense.
 
-Be sure to also consider [Recommendations activities](/help/main/c-recommendations/recommendations.md#concept_7556C8A4543942F2A77B13A29339C0C0).
+Be sure to also consider [Recommendations activities](/help/main/c-recommendations/recommendations.md).
 
 +++
 
@@ -147,7 +149,7 @@ Note that the traffic requirement increases with MVT activities.
 **Can I run an activity spanning multiple pages where the page structure is different? Can I apply offers at different locations (for example, the checkout funnel)?**
 
 +++See details
-Try out the [Multi-page activity feature](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#concept_277E096063E14813AC5D8EDFA1D2ED48) that lets you use multiple pages within experiences.
+Try out the [Multi-page activity feature](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity) that lets you use multiple pages within experiences.
 
 +++
 
@@ -170,7 +172,7 @@ So, in this case, you might choose "Increment Count, Release User & Bar from Ree
 **How can I be clear as to how to set up an activity to achieve my objectives?**
 
 +++See details
-This is where [goals](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#reference_B25389FD6F3A4989801E740364B089CC) come in.
+This is where [goals](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md) come in.
 
 You should start by knowing what you want to optimize on. Is it [!UICONTROL Revenue], [!UICONTROL Conversion], or [!UICONTROL Engagement]? Each of these options is available in the goals section. And for each of these, you can further define which action a user would take on your site to qualify that the goal has been reached.
 
@@ -211,7 +213,7 @@ Use our [powerful QA Mode feature](/help/main/c-activities/c-activity-qa/activit
 **How can I use [!DNL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
 
 +++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
+Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
 
 +++
 
@@ -280,7 +282,7 @@ Check out following aspects of the product:
 **Can I run an activity on multiple pages where the page structure is common?**
 
 +++See details
-Check out [Template Rules](/help/main/c-experiences/c-visual-experience-composer/temtest.md#task_2539D51A18044F82B0D9895636546781) to include many similar structured pages to the activity while still creating the experience on the single URL provided.
+Check out [Template Rules](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages) to include many similar structured pages to the activity while still creating the experience on the single URL provided.
 
 +++
 
@@ -289,39 +291,39 @@ Check out [Template Rules](/help/main/c-experiences/c-visual-experience-composer
 +++See details
 This is because your site has mixed content—it is a site that fetches both HTTP and HTTPS resources. Request that your IT team move to HTTPS completely.
 
-Until this happens, follow the instructions in [Enabling Mixed Content in Your Browser](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#concept_46D022D50280468C9EF6D5DF6EFC911C) to allow your browser to load mixed content. This is a security feature of most modern browsers.
+Until this happens, follow the instructions in [Enabling Mixed Content in Your Browser](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content) to allow your browser to load mixed content. This is a security feature of most modern browsers.
 
 +++
 
 **Can I try the [!UICONTROL Visual Experience Composer] (VEC) on my site even though the [!DNL Target] at.js library has yet not been deployed?**
 
 +++See details
-Try loading the page with the [Enhanced Experience Composer](/help/main/c-experiences/experiences.md#section_34265986611B4AB8A0E4D6ACC25EF91D).
+Try loading the page with the [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec).
 
 +++
 
 **Why is my site not loading within the [!UICONTROL Visual Experience Composer] (VEC)?**
 
 +++See details
-Try out the [troubleshooting information](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#reference_77743144F10143A3A89D56E116D296E4) outlined in our help page. Reach out to [Adobe Support](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) if none of these approaches work.
+Try out the [troubleshooting information](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) outlined in our help page. Reach out to [Adobe Support](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) if none of these approaches work.
 
-We also have [form-based approach](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) which can unblock you.
+We also have [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) which can unblock you.
 
-Also read when and why the [Enhanced Experience Composer](/help/main/c-experiences/experiences.md#section_34265986611B4AB8A0E4D6ACC25EF91D) can be useful. You might have to reach out to your IT department to [allowlist Adobe's proxy servers](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#concept_E284B3F704C04406B174D9050A2528A6) as well.
+Also read when and why the [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) can be useful. You might have to reach out to your IT department to [allowlist Adobe's proxy servers](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices) as well.
 
 +++
 
 **I have a responsive site. While creating an activity, how can I be sure that I am considering key devices?**
 
 +++See details
-Try out the [Mobile Viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#concept_8E45527C4ABC41D59AA3553BEDC76FA5) feature. Note that it works only when the [!UICONTROL Enhanced Experience Composer] is enabled.
+Try out the [Mobile Viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports) feature. Note that it works only when the [!UICONTROL Enhanced Experience Composer] is enabled.
 
 +++
 
 **I have multiple domains. One of the domains needs the [!UICONTROL Enhanced Experience Composer] enabled, while others need it to be disabled. How can I do this?**
 
 +++See details
-You can always use [Enhanced Experience Composer option at the activity level](/help/main/c-experiences/experiences.md#section_34265986611B4AB8A0E4D6ACC25EF91D) to override the default setting ([!UICONTROL Administration] > [!UICONTROL Visual Experience Composer]).
+You can always use [Enhanced Experience Composer option at the activity level](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) to override the default setting ([!UICONTROL Administration] > [!UICONTROL Visual Experience Composer]).
 
 +++
 
@@ -342,7 +344,7 @@ You can easily achieve this with our [Multiple Experience Versions feature](/hel
 **How can I see what modifications I made in [!UICONTROL Visual Experience Composer] (VEC)?**
 
 +++See details
-We always show your changes in the [Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#concept_B3A6E9EE3A60406DB640E205EA1745B5). The [!UICONTROL Modifications] tab shows the CSS Selector or mbox you applied to your offer.
+We always show your changes in the [Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). The [!UICONTROL Modifications] tab shows the CSS Selector or mbox you applied to your offer.
 
 Note that the CSS Selector is a Sizzle Selector. You can use this section to make minor modifications or delete certain offers quickly.
 
@@ -351,7 +353,7 @@ Note that the CSS Selector is a Sizzle Selector. You can use this section to mak
 **I want to deliver JavaScript as part of the experiment/activity to either make modifications on the fly for some dynamic elements or simply to send a call to a 3rd-party solution. How can I do this?**
 
 +++See details
-One of the ways is to use the [Custom Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#concept_B3A6E9EE3A60406DB640E205EA1745B5). Go ahead and put your JavaScript in the section and it will get delivered. You have the option to deliver it in the head or at the top of the body, depending on your needs.
+One of the ways is to use the [Custom Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). Go ahead and put your JavaScript in the section and it will get delivered. You have the option to deliver it in the head or at the top of the body, depending on your needs.
 
 +++
 
@@ -367,14 +369,14 @@ Use the [!UICONTROL Compose] and [!UICONTROL Browse] features to navigate to the
 **I am a former [!DNL Target Classic] user. Can I leverage my mboxes for certain use cases?**
 
 +++See detail
-Use [form-based approach](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) to create activities.
+Use [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) to create activities.
 
 +++
 
 **Why am I not seeing the desired offer/experience and am instead seeing some other activity?**
 
 +++See details
-Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) and check for [activity collisions](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#concept_0BC6B929592744DFA7DA01FF4F91052E).
+Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) and check for [activity collisions](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
 
 +++
 
@@ -398,14 +400,14 @@ It is possible that your site might have dynamic IDs, duplicate IDs, or dynamic 
 **Why am I not seeing the desired offer/experience and am instead seeing some other activity?**
 
 +++See details
-Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) and check for [activity collisions](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#concept_0BC6B929592744DFA7DA01FF4F91052E).
+Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) and check for [activity collisions](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
 
 +++
 
 **Can I use [!UICONTROL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
 
 +++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
+Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) to meet your goal.
 
 +++
 
@@ -491,6 +493,8 @@ We are sorry to hear that you are having problems. Check out [Troubleshooting Ta
 **Where can I learn more about [!DNL Target] APIs?**
 
 +++See details
-We have exhaustive documentation around APIs. See [Delivery APIs, NodeJS SDK, and Recommendations APIs documentation](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}.
+We have exhaustive documentation around APIs. See [Delivery APIs, NodeJS SDK, and Recommendations APIs documentation](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}. 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-cmp-target-standard-cheatsheet.md}}

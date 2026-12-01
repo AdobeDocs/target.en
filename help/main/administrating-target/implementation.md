@@ -4,6 +4,7 @@ description: Learn how to  implement Adobe [!DNL Target] on your site. Set your 
 title: How Do Implement [!DNL Target] on My Site?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 7cbe95cf-82f7-490f-a3f1-cc882ca489a6
 TQID: 'https://experienceleague.adobe.com/2QbhX9ZAYmeC6szEtqe18-q6bKIkWGwJBsuj2xExn8A'
 product_v2:

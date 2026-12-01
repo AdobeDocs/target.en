@@ -3,6 +3,8 @@ keywords: a/b;a/a;aa;
 description: Learn what an A/A test is, why you might want to perform an A/A test, how long you should run the test, and how to interpret the results.
 title: What is A/A Testing?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 7489f4f5-3655-45f9-a743-651ba1c23c53
 TQID: 'https://experienceleague.adobe.com/-kLz0mG8LaFqEbB-9M89vJWTFjfypupbcOQ3MjQz-jQ'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-An A/A test splits traffic between two identical experiences. Because the experiences do not differ, the test is a way to check that your activity, your implementation, and your reporting work as expected. Even so, identical experiences can sometimes show a difference in lift. Understanding why helps you run the test and interpret its results correctly.
+An A/A test splits traffic between two identical experiences, so the test is a way to check that your activity, your implementation, and your reporting work as expected. Even so, identical experiences can sometimes show a difference in lift. Understanding why helps you run the test and interpret its results correctly.
 
 ## What is A/A testing? {#what-is-aa}
 
@@ -79,3 +81,5 @@ For information about how long you should run an activity, and other helpful tip
 
 * [How long should you run an A/B test?](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 * [Ten common A/B pitfalls and how to avoid them](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-aa-testing.md}}

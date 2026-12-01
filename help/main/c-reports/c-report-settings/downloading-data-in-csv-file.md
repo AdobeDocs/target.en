@@ -3,6 +3,8 @@ keywords: reports;download reports;csv;success metrics;order details
 description: Learn how to download data from Adobe [!DNL Target] activities in a CVS format for quick import into Excel, Access, or other data analysis programs.
 title: How Do I Download Report Data In A CSV File?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -95,3 +97,5 @@ The following information applies to the [!UICONTROL Download] option:
 * Experiences with no associated data are not recorded in the downloaded report.
 * Audiences applied in the [!DNL Target] reporting UI do not carry over to the download report.
 * Reports generated for download as .csv files are inconsistent if the activity uses more than one metric. The downloadable report is generated based on the report settings only and considers the same value for any other metrics used. The source of truth is always the displayed report in the [!DNL Target] UI.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

@@ -4,6 +4,7 @@ description: Learn how to organize your websites and pre-production environments
 title: What are Hosts and How Do I Use Them?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 31c661c0-686d-440e-ad58-864fb853b1c4
 TQID: 'https://experienceleague.adobe.com/xgqNVseu3l-0JjsJuUp74zkyYDAs3klz1YllL64vHWo'
 product_v2:
@@ -151,3 +152,5 @@ A domain appears in this list if a request to [!DNL Target] is made from the dom
 **My [!DNL Target] request returns /&#42; no display - unauthorized mbox host &#42;/.**
 
 If a [!DNL Target] request is made on an unauthorized host, the request responds with /&#42; no display - unauthorized mbox host &#42;/.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

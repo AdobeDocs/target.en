@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Take a high-level look at Adobe Target. Learn about available activities, channels, implementation, integrations, and more.
 title: Where Can I Find a High-level Introduction to Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -161,3 +163,5 @@ Consider the following ideas before we move on to the next chapter: "Develop you
 * Assuming we know why something is or is not working. Assuming we do not need to test something. For example, we always list hotel rooms in order of highest to lowest priced as the default.
 * Are you acting on assumptions? We do not need to test that, we've checked analytics. (Yes, but there may be more to the story than analytics reveals.)
 * Or do you have an optimization mindset? We test everything.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

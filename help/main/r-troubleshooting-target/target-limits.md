@@ -3,6 +3,8 @@ keywords: character limit;mbox parameters;batch delivery api;profile parameters;
 description: View a list of character limits and other limits that affect activities and other elements in [!DNL Adobe Target].
 title: What are the various character, size, and other limits in [!DNL Adobe Target]?
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -361,3 +363,5 @@ The session ID can be any printable string except a space, question mark ( ? ), 
 * **Recommended limit**: 2,500 characters per targeting rule value.
 * **Recommended limit**: 50,000 unique values per audience across targeting rules.
 * **Recommended limit**: 100,000 unique targeting rule values per activity.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

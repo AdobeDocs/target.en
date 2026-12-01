@@ -3,6 +3,8 @@ keywords: audience;audience rules;create audience;creating audience;targeting au
 description: Learn how to use audiences in [!DNL Adobe Target].
 title: How Do I Use the Audience List?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 7af7f101-f550-4fdc-bcd9-90e4107b0415
 TQID: https://experienceleague.adobe.com/nILXQc8jdwte7CL1S0v7NDmyeh72N8yeI-gwBP2wz8g
 product_v2:
@@ -136,3 +138,5 @@ This video includes information about using audiences.
 * Use audiences for passive reporting in an activity
 
 >[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

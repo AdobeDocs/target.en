@@ -3,6 +3,8 @@ keywords: dynamic data;assets;data;offers;personalized offers;personal offers;to
 description: Learn how to pass dynamic data into Offers in [!DNL Adobe Target].
 title: How Do I Pass Dynamic Data into Offers?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -93,3 +95,5 @@ You can also escape and unescape values to be displayed. If your value has an ap
 For offer parameters (offer.name, offer.id) used in an offer's content:
 
 If that offer is one of several offers set on an experience, the value of the last added offer populates the parameter's value. Meaning, these parameters are evaluated on the experience level.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

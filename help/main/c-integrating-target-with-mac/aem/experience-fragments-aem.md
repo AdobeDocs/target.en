@@ -3,6 +3,8 @@ keywords: experience;json;aem;adobe experience manager;export to adobe target;ex
 description: Learn how to use [!DNL Adobe Experience Manager] [!UICONTROL Experience Fragments] in [!DNL Adobe Target] activities.
 title: How Do I Use [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Experience Fragments]?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 400d0cde-e435-4cac-9bf0-64a6cad98995
 TQID: https://experienceleague.adobe.com/-W1ELJx0ajes6BPEVIiS8q6ebmRLTTgIrxvGMUEWEaM
 product_v2:
@@ -31,7 +33,7 @@ Use [!UICONTROL Experience Fragments] (XFs) created in [!DNL Adobe Experience Ma
 
 Consider the following as you work with AEM [!UICONTROL Experience Fragments] in [!DNL Target]:
 
-* This feature requires that you are an [!DNL Adobe Experience Manager] (AEM) customer. For more information, see [Requirements](#section_AE6F0971E1574B3AA324003599B96E5A) below.
+* This feature requires that you are an [!DNL Adobe Experience Manager] (AEM) customer. For more information, see [Requirements](#requirements) below.
 * [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are available for the following activity types: 
 
   * [[!UICONTROL A/B Test]](/help/main/c-activities/t-test-ab/test-ab.md)
@@ -128,7 +130,7 @@ You can consume [!UICONTROL Experience Fragments] in [!DNL Target] activities us
 
 **To consume [!UICONTROL Experience Fragments] using the VEC:**
 
-1. In [!DNL Target], while creating or editing an experience in the [Visual Experience Composer](/help/main/c-experiences/experiences.md#concept_A2E10F6AFB3D4AEAB6951EE14688848D), click the location on the page where you want to insert [!DNL AEM] content, then click **[!UICONTROL Replace Content]** > **[!UICONTROL Experience Fragment]** to display the [!UICONTROL Experience Fragment] dialog box.
+1. In [!DNL Target], while creating or editing an experience in the [Visual Experience Composer](/help/main/c-experiences/experiences.md#experiences-overview), click the location on the page where you want to insert [!DNL AEM] content, then click **[!UICONTROL Replace Content]** > **[!UICONTROL Experience Fragment]** to display the [!UICONTROL Experience Fragment] dialog box.
 
    The [!UICONTROL Experience Fragment] dialog box displays the content created in [!DNL AEM] that is now natively available from within [!DNL Target].
 
@@ -154,7 +156,7 @@ You can consume [!UICONTROL Experience Fragments] in [!DNL Target] activities us
 
 **To consume [!UICONTROL Experience Fragments] using the [!UICONTROL Form-based Experience Composer]:**
 
-1. In [!DNL Target], while creating or editing an experience in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), select the location on the page where you want to insert [!DNL AEM] content, click the **[!UICONTROL More Details]** icon ( ![More Details icon](/help/main/assets/icons/MoreSmall.svg) ), then select **[!UICONTROL Change Experience Fragment]** to display the [!UICONTROL Change Experience Fragment] dialog box.
+1. In [!DNL Target], while creating or editing an experience in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), select the location on the page where you want to insert [!DNL AEM] content, click the **[!UICONTROL More Details]** icon ( ![More Details icon](/help/main/assets/icons/MoreSmall.svg) ), then select **[!UICONTROL Change Experience Fragment]** to display the [!UICONTROL Change Experience Fragment] dialog box.
 
    ![experience_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 
@@ -188,4 +190,6 @@ The following video shows you how to set up and use [!UICONTROL Experience Fragm
 >
 >The [!DNL AEM] deeplink feature discussed at 4:54 has been removed.
 
-For more detailed information, see [Using [!UICONTROL Experience Fragments] with Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html) on the *AEM Sites Videos and Tutorials* page.
+For more detailed information, see [Using [!UICONTROL Experience Fragments] with Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html) on the *AEM Sites Videos and Tutorials* page. 
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-experience-fragments-aem.md}}

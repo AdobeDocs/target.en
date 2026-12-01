@@ -3,6 +3,8 @@ keywords: activities;activity;activity types;edit activity;edit;copy
 description: Learn about the different ways that you can edit an existing activity.
 title: How Do I Edit an Activity?
 feature: Activities
+role: User
+level: Beginner
 exl-id: 5f2a930a-9950-430e-a898-50af1f917ec1
 TQID: 'https://experienceleague.adobe.com/joqYeCK6Zy6Xz27eRKodA4M1kfPMi-AJu84wNXsGgQA'
 product_v2:
@@ -72,7 +74,7 @@ A workspace lets an organization assign a specific set of users to a specific se
 
 If you are part of a multi-national organization, you might have a workspace for your European web pages, properties, or sites and another workspace for your American web pages, properties, or sites. If you are part of a multi-brand organization, you might have a separate workspace for each of your brands.
 
-For more information about workspaces and the Enterprise User Permissions functionality, see [Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838).
+For more information about workspaces and the Enterprise User Permissions functionality, see [Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
 
 If you have **[!UICONTROL Enterprise User Permissions]** enabled in your environment, you can copy activities to the same workspace or to another workspace. You cannot currently move an activity from one workspace to another. To copy an activity to another workspace, from the **[!UICONTROL Activities]** page, click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmall.svg) ) next to the activity that you want to copy then click **[!UICONTROL Copy]**. 
 
@@ -121,3 +123,5 @@ The **[!UICONTROL Activities]** list displays activities created in various sour
 * **[!UICONTROL Delete]**
 
 A [!DNL Recommendations] activity cannot be edited directly. To edit it, create a copy of the activity by using [!DNL Target Premium] and save the new activity, which can then be edited as necessary.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-edit-activity.md}}

@@ -3,6 +3,8 @@ keywords: activity url;url;different url
 description: Discover how to set the [!UICONTROL Activity URL] in an A/B, Experience Targeting, or Multivariate Test activity to define test pages and to ensure accurate test design.
 title: What Is the Activity URL in an A/B, Experience Targeting, or Multivariate Test Activity?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -72,3 +74,5 @@ Additional rules can be based on any of the following:
 * Custom
 
 Additional rules can be joined to the activity URL with AND or OR. All rules you add are evaluated against each other with AND.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

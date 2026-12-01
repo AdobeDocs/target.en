@@ -3,6 +3,8 @@ keywords: targeting;mobile;target mobile;deviceatlas;iphone;iphone models;device
 description: Learn how to create audiences in [!DNL Adobe Target] to target mobile devices.
 title: Can I Target Visitors Based on Mobile Options?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 73d5c80c-bfa2-4806-8c04-652781b70bf2
 TQID: https://experienceleague.adobe.com/oCyCtd21XayR3G4ClrQwyqcrgyxS4nmUONE-iIwavOY
 product_v2:
@@ -106,3 +108,5 @@ This video includes information about using audience categories.
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

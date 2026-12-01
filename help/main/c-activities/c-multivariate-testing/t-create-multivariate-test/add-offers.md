@@ -3,6 +3,8 @@ keywords: mvt;multivariate test;offers;combinations
 description: Learn how to use the [!UICONTROL Visual Experience Composer] (VEC) in Adobe [!DNL Target] to create the offers you want to include in your [!UICONTROL Multivariate Test] (MVT).
 title: How Do I Create Combinations in a [!UICONTROL Multivariate Test] (MVT)?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8b5883de-de76-403d-ae20-c933a8665555
 TQID: 'https://experienceleague.adobe.com/3vxuP07ZViE1etmmvBdYVHIOrtZqRZfL3nE5RMHo9rU'
 product_v2:
@@ -70,3 +72,5 @@ Test multiple HTML offers within a location to determine which offer is most suc
 Each HTML offer becomes a separate experience in that location.
 
 For recommendations on how many combinations to include and how to review them before you launch the test, see [Multivariate Test best practices](/help/main/c-activities/c-multivariate-testing/best-practices.md#create).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-add-offers.md}}

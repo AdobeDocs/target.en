@@ -3,6 +3,8 @@ keywords: Automated Personalization;ap;upload data;offline data;personalization 
 description: Learn how to upload offline data when building personalization models in [!DNL Adobe Target] [!UICONTROL Automated Personalization] (AP) and [!UICONTROL Auto-Target] activities.
 title: How Can I Upload Data for Personalization Algorithms?
 feature: Automated Personalization, Auto-Target
+role: Developer, User
+level: Intermediate, Experienced
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
@@ -61,3 +63,5 @@ Follow these best practices when you upload data for the [!DNL Target] personali
 * Review what data [!DNL Target] automatically collects ([Data Collection for Target Personalization Algorithms](/help/main/c-activities/t-automated-personalization/ap-data.md)) so that you do not send duplicate information. For example, [!DNL Target] uses IP addresses to determine the ZIP codes of visitors. It is not necessary to pass this information as a separate variable.
 * Do not pass multiple values in the same attribute or variable. If multiple variables are concatenated, the [!DNL Target] personalization algorithms treat each string as a unique value, which reduces the value of the information for personalization.
 * Use a memorable and meaningful naming convention to make your [Personalization Insights Reports](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) more understandable.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

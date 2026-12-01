@@ -3,6 +3,8 @@ keywords: audience;audience rules;combine audiences;exclusion;add exclusion;excl
 description: Learn how to combine multiple audiences (including Adobe Experience Cloud audiences and [!DNL Target] audiences) on the fly to create ad hoc audiences.
 title: Can I Combine Multiple Audiences to Create a New Audience?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 1d9bff9c-f63b-4e15-9809-71b046158b71
 TQID: https://experienceleague.adobe.com/Y46Mlx-YgD1-N5U9tC4stYJeS0SfOpTJ87TAhTrSPQc
 product_v2:
@@ -39,7 +41,7 @@ You can create and use combined audiences in various places throughout the [!DNL
 
 You can create an ad hoc combined audience on the activity's [!UICONTROL Target] page during the three-step guided workflow.
 
-1. While creating an [activity](/help/main/c-activities/activities.md#concept_D317A95A1AB54674BA7AB65C7985BA03), on the **[!UICONTROL Targeting]** page, click the three vertical ellipses, then click **[!UICONTROL Replace Audience]**.
+1. While creating an [activity](/help/main/c-activities/activities.md), on the **[!UICONTROL Targeting]** page, click the three vertical ellipses, then click **[!UICONTROL Replace Audience]**.
 
    ![Step Result](assets/edit_audience.png)
 
@@ -89,7 +91,7 @@ You can create an ad hoc combined audience on the activity's [!UICONTROL Target]
 
 You can create an ad hoc combined audience on the activity's [!UICONTROL Goals & Settings] page to use in metric targeting. For example to create targeting based on conversion using a combined audience:
 
-1. While editing or creating an [activity](/help/main/c-activities/activities.md#concept_D317A95A1AB54674BA7AB65C7985BA03), on the **[!UICONTROL Goals & Settings]** page, select **[!UICONTROL Conversion]** for the success metric, then select **[!UICONTROL Viewed an Mbox]** as the action. 
+1. While editing or creating an [activity](/help/main/c-activities/activities.md), on the **[!UICONTROL Goals & Settings]** page, select **[!UICONTROL Conversion]** for the success metric, then select **[!UICONTROL Viewed an Mbox]** as the action. 
 1. Select the desired mbox in the **[!UICONTROL Search mbox]** field.
 
    ![combine_multiple_audiences4 image](assets/combine_multiple_audiences4.png)
@@ -105,7 +107,7 @@ You can create an ad hoc combined audience on the activity's [!UICONTROL Goals &
 
 You can create an ad hoc combined audience on the activity's [!UICONTROL Goals & Settings] page to use in reporting.
 
-1. While editing or creating an [activity](/help/main/c-activities/activities.md#concept_D317A95A1AB54674BA7AB65C7985BA03), on the **[!UICONTROL Goals & Settings]** page, click the **[!UICONTROL Add Audience]** icon under [!UICONTROL Audiences for Reporting] to display the [!UICONTROL Choose Audience] page.
+1. While editing or creating an [activity](/help/main/c-activities/activities.md), on the **[!UICONTROL Goals & Settings]** page, click the **[!UICONTROL Add Audience]** icon under [!UICONTROL Audiences for Reporting] to display the [!UICONTROL Choose Audience] page.
 
    ![combine_multiple_audiences6 image](assets/combine_multiple_audiences6.png)
 
@@ -130,3 +132,5 @@ You can create an ad hoc combined audience while editing an existing activity.
    ![Change Audience](assets/combine_multiple_audiences8.png)
 
 1. Proceed with [Step 2](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) under "Create a Combined Audience While Creating an Activity" to create the combined audience.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-combining-multiple-audiences.md}}

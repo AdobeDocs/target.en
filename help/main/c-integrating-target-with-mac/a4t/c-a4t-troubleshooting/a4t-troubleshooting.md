@@ -3,6 +3,8 @@ keywords: analytics tracking server;A4T;analytics segments;report suites;incorre
 description: Explore common issues customers have encountered when using Analytics for [!DNL Target] (A4T).
 title: How Do I Troubleshoot the Analytics and [!DNL Target] Integration (A4T)
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 7d155cbe-e799-43b5-afc2-1aea43f432ba
 TQID: 'https://experienceleague.adobe.com/R-gDENE45OcDN1OmptsqpH3iMF9f2pllHJbJl2Vmk2o'
 product_v2:
@@ -114,3 +116,5 @@ If you have not installed the debugger, see [Introduction to the Adobe Experienc
 If there is no supplemental data ID in the [!DNL Target] call, confirm that the [!DNL VisitorAPI.js] file is loaded before [!DNL at.js]. If there is no supplemental data ID in the [!DNL Analytics] call, confirm that the [!DNL Target] call fires before the [!DNL Analytics] call.
 
 For more information, see [Analytics for Target Implementation](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A) or contact [Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

@@ -4,6 +4,8 @@ description: Learn how [!DNL Adobe Target] uses the Random Forest algorithm in b
 title: How Does [!DNL Target] Use the Random Forest Algorithm?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Automated Personalization
+role: User
+level: Experienced
 exl-id: 07a89525-4071-4434-ac96-c59a4f4422ad
 TQID: 'https://experienceleague.adobe.com/Ui8E8CkiiJSdqim9fzIgPDdsKG1MMtuu3EUuAqgmm0M'
 product_v2:
@@ -56,7 +58,7 @@ The tree poses the question, "What is the most predictive variable?" again, and 
 
 ## How are decision trees used by Random Forest? {#section_536C105EF9F540C096D60450CAC6F627}
 
-Decision trees can be a powerful statistical tool. However, they have some disadvantages. Most critically, they can "over-fit" the data, so that an individual tree poorly predicts future data that was not used to build the initial tree. This challenge is known as the [bias-variance tradeoff](https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff) in statistical learning.
+Decision trees are a useful statistical tool. However, they have some disadvantages. Most critically, they can "over-fit" the data, so that an individual tree poorly predicts future data that was not used to build the initial tree. This challenge is known as the [bias-variance tradeoff](https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff) in statistical learning.
 
 Random forests help overcome this challenge. A random forest is a collection of hundreds of decision trees that are built slightly differently on the same data set and that "vote" together to yield a better model than an individual tree. The trees are built by randomly selecting a subset of visit records with replacement (known as bagging) and randomly selecting a subset of the attributes, so that the forest consists of slightly different decision trees. This method introduces small variations into the trees. Adding this controlled amount of variance helps improve the predictive accuracy of the algorithm.
 
@@ -94,3 +96,5 @@ Before the data goes through the personalization algorithm, it undergoes a featu
 After [!DNL Target] has built the personalization models, you face a tradeoff for future visitors to your activity. You can personalize all the traffic based on the current model, or you can continue to learn from new visitors by randomly serving them random offers. The personalization algorithm should always learn about new trends in your visitors while it personalizes most of the traffic. The multi-armed bandit is how [!DNL Target] meets this goal: it ensures that the model always "spends" a small fraction of traffic to continue to learn throughout the life of the activity and to prevent over-exploitation of previously learned trends.
 
 In the data-science world, the multi-armed bandit problem is a classic example of the exploration versus exploitation dilemma, in which a collection of one-armed bandits, each with unknown reward probability, is given. The key idea is to develop a strategy that results in the arm with the highest success probability being played, so that the total reward obtained is maximized. The multi-armed bandit is used in the system for online scoring after the online models are built. This process helps with online learning during exploration. The current multi-armed algorithm is an epsilon (ε) greedy algorithm. In this algorithm, with probability 1 - ε, the best arm is chosen. With probability ε, any other arm is randomly chosen.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

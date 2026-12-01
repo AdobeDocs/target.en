@@ -3,6 +3,8 @@ keywords: Targeting;traffic sources;target traffic sources;target search engine;
 description: Learn how to create audiences in Adobe [!DNL Target] to target visitors based on the search engine or landing page that refers them to your site.
 title: Can I Target Visitors Based on Search Engine or Referring Site?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -54,3 +56,5 @@ This video includes information about using audience categories.
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

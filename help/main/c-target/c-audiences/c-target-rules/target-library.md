@@ -3,6 +3,8 @@ keywords: Targeting;target library;library
 description: Learn about targeting visitors using pre-built legacy audiences.
 title: Can I Target Visitors Based on Pre-built Targeting Rules?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 7d7b7768-8da4-4c0d-9362-7c1bd6602b61
 TQID: https://experienceleague.adobe.com/CsHCC82HHrlZ44W8msuqAs3iJSk5xzv1FUg9Dsoa0ig
 product_v2:
@@ -48,3 +50,5 @@ This video includes information about using audience categories.
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-library.md}}

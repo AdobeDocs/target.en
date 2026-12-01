@@ -3,6 +3,8 @@ keywords: audience;select audience;choose audience;Selectors
 description: Define which site visitors join your Adobe [!DNL Target] activity based on audience criteria.
 title: How Do I Select an Audience in a [!DNL Target] A/B Activity?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 281ae227-c593-4b71-ad12-865430b332be
 TQID: 'https://experienceleague.adobe.com/7W8BrRxk4mKlYlgGb-GSOuc0kRMRWBvSochz9STYrTs'
 product_v2:
@@ -84,3 +86,5 @@ The audience controls who sees your activity. Only visitors who match the audien
 >[!NOTE]
 >
 >Audiences are automatically imported in the background when you open the **[!UICONTROL Audience]** list and the imported audiences are more than 10 minutes old.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-audience.md}}

@@ -3,6 +3,8 @@ keywords: form-based experience composer;form-based composer;refinements
 description: Learn how to use the Adobe [!DNL Target] Form-Based Experience Composer for non-visual experience creation. Use this composer when the VEC is not available or not practical to use.
 title: How Do I Use the Form-Based Experience Composer?
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 TQID: 'https://experienceleague.adobe.com/X67IwQIWaOUNZECFjyXCAFsxEr3-FunVIhlRugKsWm8'
 product_v2:
@@ -22,135 +24,129 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 ---
-# Form-Based Experience Composer
+# Form-Based Experience Composer {#form-experience-composer}
 
-The [!DNL Adobe Target] [!UICONTROL Form-Based Experience Composer] is a non-visual experience and offer creation interface that is useful in creating experiences for use in [!UICONTROL A/B Test], [!UICONTROL Experience Targeting], [!UICONTROL Automated Personalization], and [!UICONTROL Recommendations] activities when the [!UICONTROL Visual Experience Composer] (VEC) is not available or practical for use. For example, you might use the Form-Based Experience Composer to create experiences and offers for delivery in emails, kiosks, and voice assistants.
+>[!BEGINSHADEBOX]
 
-If you are creating a [!UICONTROL Recommendations] activity, there are no experiences. Choose your criteria and design. If you choose multiple criteria or designs, [!UICONTROL Target] automatically generates the experiences. 
+**On this page:** Learn how to create experiences and offers for an activity with the [!DNL Adobe Target] **[!UICONTROL Form-Based Experience Composer]**.
 
-1. Click **[!UICONTROL Create Activity]**, then select the type of activity you want to create.
+>[!ENDSHADEBOX]
 
-   The [!UICONTROL Form-Based Experience Composer] is available for [!UICONTROL A/B Test], [!UICONTROL Experience Targeting], [!UICONTROL Automated Personalization], and [!UICONTROL Recommendations] activities.
+The **[!UICONTROL Form-Based Experience Composer]** is a non-visual interface for creating the experiences and offers of an activity. Use it for **[!UICONTROL A/B Test]**, **[!UICONTROL Experience Targeting]**, **[!UICONTROL Automated Personalization]** and **[!UICONTROL Recommendations]** activities when the **[!UICONTROL Visual Experience Composer]** (VEC) is not available or not practical, for example to deliver experiences and offers in emails, kiosks and voice assistants.
 
-1. Select **[!UICONTROL Form]** from the [!UICONTROL Create Activity] dialog box.
+A **[!UICONTROL Recommendations]** activity does not contain experiences. Instead, select the criteria and the design. When several criteria or designs are selected, [!DNL Target] generates the experiences automatically.
 
-1. (Conditional) If you are a [Target Premium customer](/help/main/c-intro/intro.md#premium), from the **[!UICONTROL Choose Workspace]** drop-down list, choose a [workspace](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
+## Open the composer
 
-   The [[!UICONTROL Choose Workplace]](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) option is a [Target Premium](/help/main/c-intro/intro.md) feature and might not display if your organization has a [!UICONTROL Target Standard] license.
+Start from the activity creation dialog box to open the **[!UICONTROL Form-Based Experience Composer]**.
 
-1. Choose a property.
+1. Click **[!UICONTROL Create Activity]**, then select the activity type: **[!UICONTROL A/B Test]**, **[!UICONTROL Experience Targeting]**, **[!UICONTROL Automated Personalization]** or **[!UICONTROL Recommendations]**.
+
+1. In the **[!UICONTROL Create Activity]** dialog box, select **[!UICONTROL Form]**.
+
+    ![](assets/form_1.png)
+
+1. (Conditional) For [!DNL Target Premium] customers, select a [workspace](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) from the **[!UICONTROL Choose Workspace]** drop-down list.
+
+   The **[!UICONTROL Choose Workspace]** option is a [[!DNL Target Premium]](/help/main/c-intro/intro.md#premium) feature and might not display with a [!DNL Target Standard] license.
+
+1. Select a property.
 
 1. Click **[!UICONTROL Create]**.
 
-   The [!UICONTROL Form-Based Experience Composer] opens.
+   The composer opens. The screen differs for a **[!UICONTROL Recommendations]** activity, because that activity type has no experiences.
 
-   This screen is different if you are creating a [!UICONTROL Recommendations] activity. [!UICONTROL Recommendations] activities do not include experiences.
+## Configure the activity
 
-1. 1. Click the **[!UICONTROL Rename]** icon ( ![Rename icon](/help/main/assets/icons/MoreSmallListVert.svg) ), click **[!UICONTROL Rename]**, specify a name for the activity, then click **[!UICONTROL Save]**.
+Each activity needs a name, at least one location and the audiences that qualify for it.
 
-   The activity name cannot begin with any of the following characters:
+1. Click the **[!UICONTROL Rename]** icon ( ![Rename icon](/help/main/assets/icons/MoreSmallListVert.svg) ), click **[!UICONTROL Rename]**, enter a name for the activity, then click **[!UICONTROL Save]**.
 
-   | Character | Description |
-   |--- |--- |
-   |`=`|Equals to|
-   |`+`|Plus|
-   |`-`|Minus|
-   |`@`|At sign|
+   {{activity-name-rules}}
 
-   The activity name cannot contain any of the following character sequences:
+1. From the **[!UICONTROL Select Location]** dropdown, select a location from the list of available locations.
 
-   | Character Sequence | Description |
-   |--- |--- |
-   |;=|Semicolon, Equals to|
-   |;+|Semicolon, Plus|
-   |;-|Semicolon, Minus|
-   |;@|Semicolon, At sign|
-   |,=|Comma, Equals to|
-   |,+|Comma, Plus|
-   |,-|Comma, Minus|
-   |,@|Comma, At sign|
-   |`[`"|Open square bracket, Double quotation marks|
-   |"`]`|Double quotation marks, Close square bracket|
-
-1. Select a location.
-
-   When you click in the [!UICONTROL Select Location] box, a list of available locations appears. Select one of those locations.
-
-   You can also enter a location that is not listed here. This can be useful if the mbox has not yet been created or viewed on a page. Type the name of the location. Be careful when entering a location that does not yet exist. If the spelling or capitalization does not match the spelling and capitalization when the mbox call is made, the activity will not deliver. Manually entered locations are saved to the list of available locations. The next time you try to select a manually entered location, it will be available from the [!UICONTROL Select Location] drop-down list for that activity.
+   A location that is not listed can also be entered, for example when the mbox has not yet been created or viewed on a page. Enter the location name carefully: if the spelling or capitalization differs from the mbox call, the activity does not deliver. A manually entered location is saved to the list of locations of that activity, so it can be selected again from the **[!UICONTROL Select Location]** drop-down list.
 
    >[!NOTE]
    >
-   >Creating a manually entered location during activity creation does not automatically create a new location. The location name is saved only in the context of the activity. The location is created when there is a content delivery call. Subsequent to the location being created, it will be available for use in other activities, for creating audiences, etc. from the drop-down list of available locations.
-   
-1. Click **[!UICONTROL Add Audience Refinements]**, choose one or more [audience](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522) for this activity, then click **[!UICONTROL Done]**.
+   >A manually entered location is saved only in the context of the activity. It is created when a content delivery call is made. After that, it becomes available in other activities, in audiences and in other drop-down lists of locations.
 
-   In the [!UICONTROL Form-based Experience Composer], refinements have been replaced with full audience functionality. Refinements for existing activities have been migrated to [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+    ![](assets/form_2.png)
 
-1. Select the type of content you want to appear in that location.
+1. Click **[!UICONTROL Add Audience Refinements]**, select one or more [audiences](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522), then click **[!UICONTROL Done]**.
 
-1. For the content type you selected, specify the content.
+   In the **[!UICONTROL Form-Based Experience Composer]**, full audience functionality has replaced refinements. Refinements of existing activities were migrated to [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
 
-   **Change HTML Offer:** Choose an HTML offer.
+## Add content to a location {#add-content}
 
-   **Change Image Offer:** Choose an image saved in the content library in Target.
+From the advanced menu ( ![Advanced menu icon](/help/main/assets/icons/MoreSmallList.svg) ) of the **[!UICONTROL Content]** section, select the type of content to deliver in the location, then specify that content. The available options depend on the activity type.
 
-   You can also add a link to an image (click-through, destination, landing, and so forth.)
+![](assets/form_3.png)
 
-      1. Click [!UICONTROL Change Image Offer].
-      1. Select the desired image, then click [!UICONTROL Edit Links].
-      1. Specify the desired URL or page on your site, then click [!UICONTROL Update].
+### Select existing content
 
-   **Change JSON offer:** Choose a json offer.
+Use these options to deliver content that already exists in [!DNL Target].
 
-   **Change Experience Fragment:** Choose an Experience Fragment. For more information, see [Experience Fragment](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Change HTML Offer]**: select an existing HTML offer.
+* **[!UICONTROL Change JSON Offer]**: select an existing JSON offer.
+* **[!UICONTROL Change Image Offer]**: select an image that is saved in the [!DNL Target] content library. To add a link to the image (click-through, destination, landing page and so on):
 
-   **Change Redirect Offer:** Choose a redirect offer. For more information, see [Create redirect offers](/help/main/c-experiences/c-manage-content/offer-redirect.md).
+  1. Click **[!UICONTROL Change Image Offer]**.
+  1. Select the image, then click **[!UICONTROL Edit Links]**.
+  1. Enter the URL or select the page of the site, then click **[!UICONTROL Update]**.
 
-   **Change Remote Offer:** Choose a remote offer. For more information, see [Create remote offers](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
+* **[!UICONTROL Change Experience Fragment]**: select an Experience Fragment. See [Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Change Content Fragment]**: select a Content Fragment. See [Content Fragments](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md).
+* **[!UICONTROL Change Redirect Offer]**: select an existing redirect offer. See [Create redirect offers](/help/main/c-experiences/c-manage-content/offer-redirect.md).
+* **[!UICONTROL Change Remote Offer]**: select an existing remote offer. See [Create remote offers](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
 
-   **Create HTML Offer:**
+### Create new content
 
-      1. Click [!UICONTROL Offers], then select the [!UICONTROL Code Offers] tab.
-      1. Click [!UICONTROL Create] > [!UICONTROL HTML Offer].
-      1. Type an offer name.
-      1. Type or paste your HTML code in the Code box.
-      1. Click [!UICONTROL Save].
+Use these options to create a new code offer for the location.
 
-   **Create JSON Offer:**
+**Create an HTML offer:**
 
-      1. Click [!UICONTROL Offers], then select the [!UICONTROL Code Offers] tab.
-      1. Click [!UICONTROL Create] > [!UICONTROL JSON Offer].
-      1. Type an offer name.
-      1. Type or paste your JSON code in the Code box.
-      1. Click [!UICONTROL Save].
+1. From the advanced menu ( ![Advanced menu icon](/help/main/assets/icons/MoreSmallList.svg) ) of the **[!UICONTROL Content]** section, click **[!UICONTROL Create HTML Offer]**.
+1. Enter an offer name.
+1. Enter or paste the HTML code in the **[!UICONTROL Code]** box.
+1. Click **[!UICONTROL Save]**.
 
-   **Add Recommendation:**
-   
-   For a Recommendations activity, the Content drop-down gives you the [!UICONTROL Add Recommendation] option. Click **[!UICONTROL Add Recommendation]**, then select the page type. Then follow the usual steps as defined in the interface to [create a Recommendations activity](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md).
+**Create a JSON offer:**
 
-   While selecting Recommendations criteria in the Form-Based Experience Composer, there is now a direct link to the selected Criteria card so you can quickly and easily edit the criteria.
+1. From the advanced menu ( ![Advanced menu icon](/help/main/assets/icons/MoreSmallList.svg) ) of the **[!UICONTROL Content]** section, click **[!UICONTROL Create JSON Offer]**.
 
-   From the [!UICONTROL Targeting] page of the [!DNL Target] three-step guided workflow:
+1. Enter an offer name.
 
-   **Add Offer Decision:**
+1. Enter or paste the JSON code in the **[!UICONTROL Code]** box.
 
-   Add an offer created in [!DNL Adobe Journey Optimizer] (AJO) to an [!DNL Adobe Target] activity to present the best dynamic offer and experience to your visitors on your website or mobile site using offer decisioning. This option is available for manual [!UICONTROL A/B Test] and [!UICONTROL Experience Targeting] (XT) activities only. 
-   
-   For more information, see [Use offer decisions](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
+1. Click **[!UICONTROL Save]**.
 
-1. (Optional, for [!UICONTROL A/B Test], [!UICONTROL Automated Personalization], and [!UICONTROL Experience Targeting] activiites) To repeat this process for additional locations, click **[!UICONTROL Add Location]** and configure the location and content.
-1. Click **[!UICONTROL Next]**, then complete the activity creation steps as usual for your activity type.
+### Add a recommendation or an offer decision
 
-* [Create an A/B Test](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) 
-* [Create an Experience Targeting Activity](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity) 
-* [Create a Recommendations Activity](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#task_6874328773C64C44A73F0A130AD3F96F)
+* **[!UICONTROL Add Recommendation]**: available for **[!UICONTROL Recommendations]** activities. Select the page type, then follow the steps of the interface. The selected criteria card also includes a direct link to edit those criteria. See [Create a Recommendations activity](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity).
+* **[!UICONTROL Add Offer Decision]**: available on the **[!UICONTROL Targeting]** page of the three-step guided workflow, for manual **[!UICONTROL A/B Test]** and **[!UICONTROL Experience Targeting]** (XT) activities only. Adds an offer created in [!DNL Adobe Journey Optimizer] to the activity, to deliver the best dynamic offer and experience with offer decisioning. See [Use offer decisions](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
+
+## Complete the activity
+
+After the content is defined, add more locations if needed and continue with the activity workflow.
+
+1. (Optional, for **[!UICONTROL A/B Test]**, **[!UICONTROL Automated Personalization]** and **[!UICONTROL Experience Targeting]** activities) To deliver content in additional locations, click **[!UICONTROL Add Location]**, then configure the location and the content.
+
+1. Click **[!UICONTROL Next]**, then complete the remaining steps for the activity type:
+
+   * [Create an A/B Test](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
+   * [Create an Experience Targeting activity](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
+   * [Create a Recommendations activity](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
 
 ## Training video: Form-based Composer ![Tutorial badge](/help/main/assets/tutorial.png)
 
-This video provides a demo of the form-based composer.
+This video demonstrates the following topics:
 
-* Create an activity using the Form-Based Experience Composer 
-* Understand when to use Form-Based Experience Composer vs. the Visual Experience Composer 
-* Use refinements to target a location
+* Create an activity with the **[!UICONTROL Form-Based Experience Composer]**.
+* Understand when to use the **[!UICONTROL Form-Based Experience Composer]** instead of the **[!UICONTROL Visual Experience Composer]**.
+* Use refinements to target a location.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17390)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

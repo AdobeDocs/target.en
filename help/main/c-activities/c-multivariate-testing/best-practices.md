@@ -3,6 +3,8 @@ keywords: mvt;multivariate test;multivariate test best practices;mvt best practi
 description: Learn how to improve performance, avoid issues, and correct known issues that might occur when creating and running [!UICONTROL Multivariate Test] activities in [!DNL Adobe Target].
 title: What Are the Best Practices for a [!UICONTROL Multivariate Test] Activity?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:
@@ -100,3 +102,5 @@ The following tips help you improve performance, avoid issues, and correct known
 * **If the report suite does not load when you edit an activity that uses [!DNL Analytics]-based metrics (a spinner displays),** switch the metrics to [!DNL Target] metrics, then switch again to the [!DNL Analytics]-based metrics. The report suite should now load.
 
 * **Follow an MVT test with one or more A/B tests** to determine the best possible content for the results that you want. Once you have determined which locations and content are most useful for helping you meet your goals, you can run an A/B test to further refine the results. For example, when you know which locations are most important, test two specific images against each other, or compare the wording or colors of a call to action.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

@@ -4,6 +4,8 @@ description: Learn how to use offer reporting groups in [!DNL Adobe Target] [!UI
 title: Can I Use Offer Reporting Groups in [!UICONTROL Automated Personalization] Activities?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 9058a6c5-c651-480f-9b23-d0782a13b042
 TQID: 'https://experienceleague.adobe.com/VW3zVGXb3IuQMDaRyidbkjsbUrojvwFsvwP3yRVeHp4'
 product_v2:
@@ -97,3 +99,5 @@ The **[!UICONTROL Offer Level]** report shows how the offers of an activity perf
    ![Offer groups: Control and Targeted](/help/main/c-reports/assets/offer-groups.png)
 
 For information about using **[!UICONTROL Automated Personalization]** reports (including the **[!UICONTROL Offer Level]** report), see [Automated Personalization Summary reports](/help/main/c-reports/personalization-reports/reports-ap.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

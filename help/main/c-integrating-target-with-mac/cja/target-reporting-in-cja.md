@@ -3,6 +3,8 @@ keywords: customer journey analytics;customer journey analytics for target;custo
 description: Use [!DNL Target] reporting in [!DNL Adobe Customer Journey Analytics] to create activities based on [!DNL Customer Journey Analytics] conversion metrics and audience segments and use [!DNL Customer Journey Analytics] reports to examine results.
 title: What is [!DNL Target] reporting in [!DNL Adobe Customer Journey Analytics]?
 feature: Integrations
+role: User, Admin
+level: Intermediate, Experienced
 exl-id: 67b20bf6-ffbe-4220-9455-cb3886bb9227
 TQID: https://experienceleague.adobe.com/bEwtqdwOsXyDbBUdxZKMl3I3LLTgxdxURvXjrfco-WI
 product_v2:
@@ -225,3 +227,5 @@ After the activity is live and you complete the connection and data view setup, 
    ![Experimentation](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
 If the [!UICONTROL Experimentation] panel shows 0 for the success metric, [!UICONTROL Conversion], [!UICONTROL Lift], and [!UICONTROL Confidence] columns, the success metric might not occur in the same event as the [!DNL Target] activity. Review whether [persistence](#set-up-data-views) is enabled for your [!DNL Target] dimensions and whether it is appropriate for your use case. For more information, see [Persistence](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

@@ -3,6 +3,8 @@ keywords: troubleshooting;metric discrepancies;FAQ;reports;new visitor;new visit
 description: Explore a list of frequently asked questions and answers about Adobe [!DNL Target] reporting.
 title: Where Can I Find Answers to Questions About [!DNL Target] Reporting?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:
@@ -147,3 +149,5 @@ For example, I set the traffic split to be 50/50 or 25/25/25/25 but I'm seeing a
   * Are you using the latest at.js library? For more information about the current version and associated release notes, see [at.js version details](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.
 
   * Is it a redirect test? Incorrect timing of tags firing on the page can lead to uneven traffic splits, especially when using [!DNL Analytics] as the data source for a [!DNL Target] activity. For details to remedy uneven traffic distribution on a redirect activity with Analytics for Target (A4T), see [Redirect offers - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md).
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reporting-frequently-asked-questions.md}}

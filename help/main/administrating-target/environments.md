@@ -4,6 +4,7 @@ description: Learn how to use environments in Adobe [!DNL Target] to organize yo
 title: What are Environments and How Do I Use Them?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -112,3 +113,5 @@ The [!UICONTROL Environment] filter is available from the following places in th
 * Update Collection dialog box ([!UICONTROL Recommendations > Collections > Edit])
 * Create Exclusion dialog box ([!UICONTROL Recommendations > Exclusions > Create New])
 * Update Exclusion dialog box ([!UICONTROL Recommendations > Exclusions > Edit])
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

@@ -3,6 +3,8 @@ keywords: Create A/B;A/B test;A/B activity;new a/b activity;create a/b
 description: Use the [!UICONTROL Visual Experience Composer] (VEC) to create A/B Test activities directly on a [!DNL Target]-enabled page.
 title: How Do I Create an A/B Test?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 76002873-0b7c-44a8-8e89-8ad28b63eccb
 TQID: 'https://experienceleague.adobe.com/3oJeJ1q8KeFLZhUJseG6hOe6xJqH4CKILIUglcL7E3M'
 product_v2:
@@ -130,7 +132,7 @@ The flow diagram leads you through assigning an audience and its traffic percent
 
    +++
 
-1. Click the **[!UICONTROL Traffic Allocation]** control, then choose a traffic allocation method in the right pane. See [Traffic allocation methods](#traffic-allocation-methods).
+1. Click the **[!UICONTROL Traffic Allocation]** control, then choose a traffic allocation method in the right pane. The available methods are listed in the following table.
 
    ![Traffic Allocation Method settings](/help/main/c-activities/t-test-ab/t-test-create-ab/assets/traffic-allocation-method-new.png)
 
@@ -152,7 +154,7 @@ The flow diagram leads you through assigning an audience and its traffic percent
 
 On the **[!UICONTROL Goals & Settings]** page, you tell [!DNL Target] how to measure the activity. The available settings depend on whether you use [!DNL Target] or [Analytics as the reporting source](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
-1. Review the sections of the page and set what you need. See [What you set on the Goals & Settings page](#goals-settings-overview).
+1. Review the sections of the page and set what you need. See [What you set on the Goals & Settings page](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md).
 
     |Section|What you set|
     |---|---|
@@ -164,3 +166,5 @@ On the **[!UICONTROL Goals & Settings]** page, you tell [!DNL Target] how to mea
 1. Click **[!UICONTROL Save & Close]** or **[!UICONTROL Save]**.
 
 After you create the activity, the **[!UICONTROL Overview]** tab shows information about the activity, including a diagram of your activity.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-test-create-ab.md}}

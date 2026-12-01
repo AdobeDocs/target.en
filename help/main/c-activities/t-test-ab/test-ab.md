@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;compare experiences;Targeting;compare content;auto-targe
 description: Explore the A/B Test activities in [!DNL Target] - [!UICONTROL Manual], [!UICONTROL Auto-Allocate], and [!UICONTROL Auto-Target].
 title: Discover the A/B Test Activities Available in [!DNL Target].
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:
@@ -37,7 +39,7 @@ A manual **[!UICONTROL A/B Test]** activity (sometimes referred to as an A/B...N
 Use a manual A/B test when:
 
 * You have a clear hypothesis of ways to improve your page performance, based on success metrics or alternative content delivery.
-* You want to test large changes, such as new layouts or drastically different treatments of the elements. If your test design does not easily break down into individual page elements, you should run an A/B test before running a [multivariate test](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md).
+* You want to test large changes, such as new layouts or drastically different treatments of the elements. If your test design cannot be broken down into individual page elements, you should run an A/B test before running a [multivariate test](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md).
 * You want to decide the percentage of visitors that see each experience. For example, you might split traffic evenly between the control and a second experience, or you might test a new, more risky experience by showing it to only 5% of your audience.
 
 For detailed information about determining the optimum sample size for an A/B test, see [Plan Your A/B Test](/help/main/c-activities/t-test-ab/sample-size-determination.md).
@@ -67,3 +69,5 @@ For more information about which of these **[!UICONTROL A/B Test]** activities i
 >[!NOTE]
 >
 >You can include recommendations inside **[!UICONTROL A/B Test]**, **[!UICONTROL Auto-Allocate]**, and **[!UICONTROL Auto-Target]** activities (and **[!UICONTROL Experience Targeting]** (XT) activities). For more information, see [Recommendations as an offer](/help/main/c-recommendations/recommendations-as-an-offer.md). This functionality requires that you have a [Target Premium license](/help/main/c-intro/intro.md#premium).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-test-ab.md}}

@@ -3,6 +3,8 @@ keywords: settings;priority
 description: Learn how [!DNL Adobe Target] determines which activity (or activities) to deliver to a page differently depending on which [!DNL Target] interface and which activity creation function you are using.
 title: How Does [!DNL Target] Assign Priority to Different Activities?
 feature: Activities
+role: User
+level: Intermediate, Experienced
 exl-id: c32f1699-e564-40dd-8ff1-7c75a672c6ef
 TQID: 'https://experienceleague.adobe.com/KSkJ1CDkd4hgwnLQ1RKn8l8r2MDIO-6flcHcdN0c0oQ'
 product_v2:
@@ -46,7 +48,7 @@ If your company uses the VEC exclusively, content from multiple activities can b
    {{visitor-matching}}
 
 1. Content for all the activities and experiences that the visitor matches is returned to the page, so content from several activities can be delivered for the same call.
-1. [!DNL Target] compares the [CSS selectors](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md#concept_4EB7663E255F439B8D24079D23479337) that the content of each activity references. If the activities reference different selectors, all content is displayed.
+1. [!DNL Target] compares the [CSS selectors](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md) that the content of each activity references. If the activities reference different selectors, all content is displayed.
 1. If a selector overlaps or is duplicated, the content of the highest-priority activity is displayed.
 
    >[!IMPORTANT]
@@ -123,3 +125,5 @@ This video includes information about activity settings.
 * Enter notes for your activities
 
 >[!VIDEO](https://video.tv.adobe.com/v/17381)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

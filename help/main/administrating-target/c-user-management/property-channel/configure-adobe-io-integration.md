@@ -5,6 +5,7 @@ title: How Do I Grant Adobe I/O Access to Workspaces and Assign Roles?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 62f6399f-c590-470c-ac3b-e0c84db63112
 TQID: 'https://experienceleague.adobe.com/8WUCeb4ztjDdWUEtawLYeC-4FDgn1SiGarmS1hqGNgI'
 product_v2:
@@ -84,3 +85,5 @@ This update supports the following use cases:
    |Editor|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
    |Observer|Can view activities, but cannot create or edit them.|
    |Publisher|Similar to the Observer role (can view activities, but cannot create or edit them). However, the Publisher role has the additional permission to activate activities.|
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-configure-adobe-io-integration.md}}

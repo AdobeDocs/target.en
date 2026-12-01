@@ -3,6 +3,8 @@ keywords: traffic estimate;traffic estimator;estimate;traffic;confidence;statist
 description: Learn how to use the Traffic Estimator that lets you know if you have sufficient traffic for your [!DNL Adobe Target] [!UICONTROL Multivariate Test] activity to succeed.
 title: How Much Traffic Is Needed for a [!UICONTROL Multivariate Test] (MVT) Activity?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 2b32f4a7-b9b4-40bf-a17b-88225bc88787
 TQID: 'https://experienceleague.adobe.com/XHBXV7Jtvp87ve4NTd-016E2dFkHTbPu-8-nY8GE-VM'
 product_v2:
@@ -68,3 +70,5 @@ While you design a **[!UICONTROL Multivariate Test]**, the **[!UICONTROL Traffic
    * Increase the duration of the test.
 
 1. Adjust the numbers until the **[!UICONTROL Traffic Estimator]** indicates that you have sufficient traffic, then design your test accordingly.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-traffic-estimator.md}}

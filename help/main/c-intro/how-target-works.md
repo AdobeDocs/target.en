@@ -3,6 +3,8 @@ keywords: Adobe Experience Platform Web SDK;aep web sdk;aep sdk;search engine op
 description: Learn how [!DNL Adobe Target] works, including information about JavaScript libraries (AEP Web SDK at.js), server-call usage strategies, usage, Adobe data centers, SEO testing, and bots.
 title: How Does [!DNL Target] Work?
 feature: Overview
+role: User, Developer
+level: Intermediate
 exl-id: 8a93e061-0be7-4ecc-b511-2210094547f2
 TQID: 'https://experienceleague.adobe.com/KZR3HivCPj0FVhB7fmt-WEjsniUsupTK1-52UqwtbKE'
 product_v2:
@@ -132,7 +134,7 @@ See [Multivariate Test](/help/main/c-activities/c-multivariate-testing/multivari
 
 [!UICONTROL Recommendations] activities automatically display products or content that might interest customers based on their previous activity or other algorithms. Recommendations help direct customers to relevant items that they might not otherwise discover.
 
-See [Recommendations](/help/main/c-recommendations/recommendations.md#concept_7556C8A4543942F2A77B13A29339C0C0) for more information.
+See [Recommendations](/help/main/c-recommendations/recommendations.md) for more information.
 
 <!--
 ## How [!DNL Target] counts server-call usage {#usage}
@@ -286,3 +288,5 @@ For known bot traffic, when using [!UICONTROL Analytics for Target] (A4T), [!DNL
 For known bot traffic when using `client_side` logging, [!DNL Target] does not return:
 
 * `tnta payload`
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-how-target-works.md}}

@@ -3,6 +3,8 @@ keywords: automated traffic allocation;targeting;Increment Count and Keep User i
 description: Learn how to use an [!UICONTROL Auto-Allocate] activity in [!DNL Adobe Target] that identifies a winner among two or more experiences and automatically reallocates more traffic to the winner.
 title: What is an [!UICONTROL Auto-Allocate] Activity?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -303,3 +305,5 @@ This video demonstrates how to create an A/B test using the Target three-step gu
 * Allocate traffic using a manual split or automatic traffic allocation
 
 >[!VIDEO](https://video.tv.adobe.com/v/17391)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

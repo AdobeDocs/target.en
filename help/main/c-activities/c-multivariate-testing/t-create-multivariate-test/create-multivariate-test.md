@@ -3,6 +3,8 @@ keywords: mvt;multivariate test;multivariate test create;multivariate test creat
 description: Learn how to use the [!UICONTROL Visual Experience Composer] (VEC) in [!DNL Adobe Target] to create a [!UICONTROL Multivariate Test] (MVT).
 title: How Do I Create a [!UICONTROL Multivariate Test]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 7712b747-543a-4e19-b689-bea36c44805c
 TQID: 'https://experienceleague.adobe.com/gxrnY43A7OWsiW48Rlq1Orp7ZxBswdAPZEAbRQrCDZA'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-The **[!UICONTROL Visual Experience Composer]** (VEC) in [!DNL Adobe Target] makes it easy to create a **[!UICONTROL Multivariate Test]** and to modify portions of the page within [!DNL Target].
+The **[!UICONTROL Visual Experience Composer]** (VEC) in [!DNL Adobe Target] lets you create a **[!UICONTROL Multivariate Test]** and modify portions of the page within [!DNL Target].
 
 The [!DNL Target] point-and-click editor enables you to pick any location and add multiple offers.
 
@@ -46,7 +48,7 @@ Choose the activity type and delivery type, specify the page to test, and name t
 
 1. Click **[!UICONTROL Create Activity]** > **[!UICONTROL Multivariate Test]**.
 
-   For more information about the various activity types available in [!DNL Target] and their differences, see [Activities](/help/main/c-activities/activities.md#concept_D317A95A1AB54674BA7AB65C7985BA03). See [Target Activity types](/help/main/c-activities/target-activities-guide.md) to help you decide which activity type best suites your needs.
+   For more information about the various activity types available in [!DNL Target] and their differences, see [Activities](/help/main/c-activities/activities.md#types). See [Target Activity types](/help/main/c-activities/target-activities-guide.md) to help you decide which activity type best suites your needs.
 
    ![](../../assets/create-mvt-1.png)
 
@@ -128,7 +130,7 @@ Choose which visitors enter the test, and review the test summary.
 
 On the **[!UICONTROL Goals & Settings]** page, you tell [!DNL Target] how to measure the test. The available settings depend on whether you use [!DNL Target] or [!DNL Analytics] as the reporting source.
 
-1. Review the sections of the page and set what you need. See [What you set on the Goals & Settings page](#goals-settings-overview).
+1. Review the sections of the page and set what you need. See [What you set on the Goals & Settings page](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md).
 
 
    |Section|What you set|
@@ -149,3 +151,5 @@ This video demonstrates how to plan and create a multivariate test using the [!D
 * Create a multivariate test
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-create-multivariate-test.md}}

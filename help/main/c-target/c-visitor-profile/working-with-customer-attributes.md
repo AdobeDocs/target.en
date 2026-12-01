@@ -3,6 +3,8 @@ keywords: customer relationship management;customer record service;crs;crm;mbox3
 description: Learn how to use enterprise customer data from a customer relationship management (CRM) database for content targeting in [!DNL Adobe Target].
 title: What Are Customer Attributes and How Do I Use Them?
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -203,3 +205,5 @@ If you cannot find Customer Attributes data in Target, ensure that the import oc
 This video shows you how to import offline CRM, help desk, point-of-sale, and other marketing data into the [!DNL Experience Cloud People] service and associate it with visitors using their known IDs.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

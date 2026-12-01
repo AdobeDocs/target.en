@@ -3,6 +3,8 @@ keywords: faq;frequently asked questions;analytics for target;a4T;activity setup
 description: Find answers to questions about activity setup when using Analytics for [!DNL Target] (A4T). A4T lets you use Analytics reporting for [!DNL Target] activities.
 title: Where Can I Find FAQs About Activity Settings with A4T?
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Intermediate
 exl-id: 8a8cdbb9-89f6-4e4a-a53e-8f33adab4d61
 TQID: 'https://experienceleague.adobe.com/y4pSMxqYoXPMyrkG7ZW9XuJP-R2iVaH2OqhcXn02Vs8'
 product_v2:
@@ -93,3 +95,5 @@ If the percentages are not adjusted mid-activity, a visitor who initially sees t
 You cannot use an [!DNL Analytics] metric with a segment applied as the optimizing goal in an [!UICONTROL Auto-Allocate] activity. As a workaround you can define a Custom Event that achieves the same objective and use that as the optimizing goal metric.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-activity-setup.md}}

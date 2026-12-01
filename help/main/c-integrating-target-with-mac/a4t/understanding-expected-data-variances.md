@@ -3,6 +3,8 @@ keywords: data variances;analytics;differences;variance;a4t;analytics for target
 description: Learn about the expected data variances between Adobe [!DNL Target] and Analytics when not using Analytics for [!DNL Target] (A4T), which eliminates data variance altogether.
 title: What Is the Expected Data Variance between Analytics and A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -69,3 +71,5 @@ The following can cause data variances based on business differences:
 * Activity priorities can include some visitors and exclude others on a page 
 * Visitors who have converted once can be counted again when they reenter the activity 
 * [!DNL Analytics] counts all conversions for all visits and visitors, but [!DNL Target] counts conversions only for those visits and visitors that are included in the activity
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

@@ -3,6 +3,8 @@ keywords: Targeting;network;target network;isp;domain name;connection speed;targ
 description: Learn how to create audiences in [!DNL Adobe Target] based on network details.
 title: Can I Target Visitors Based on Network Options?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -70,3 +72,5 @@ This video includes information about using audience categories.
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

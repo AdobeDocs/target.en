@@ -3,6 +3,8 @@ keywords: automated traffic allocation;targeting;winner;statistical guarantee;co
 description: Discover how to interpret [!UICONTROL Auto-Allocate] A/B activity results, focusing on key indicators like lift and confidence.
 title: How Do I Interpret [!UICONTROL Auto-Allocate] Reports?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -46,7 +48,7 @@ The winner badge also appears in the information pop-up of an activity in the **
 
 >[!NOTE]
 >
->**[!UICONTROL Auto-Allocate]** activities are designed to find the best experience among all options, not just to make pairwise comparisons with the control.
+>**[!UICONTROL Auto-Allocate]** activities are designed to find the best experience among all options, not only to make pairwise comparisons with the control.
 
 ## Statistical guarantees of [!UICONTROL Auto-Allocate] {#statistical-guarantees}
 
@@ -103,3 +105,5 @@ The "No Winner Yet" and "Winner" badges appear in the activity information pop-u
 For more information about this and other limitations and notes, see [Auto-Allocate](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) in *A4T support for [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities*.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

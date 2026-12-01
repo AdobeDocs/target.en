@@ -3,6 +3,8 @@ keywords: analytics tracking server;A4T;Adobe Experience Cloud debugger;Adobe Ex
 description: Learn how to specify an Analytics tracking server for activities that use Analytics for [!DNL Target] (A4T) if you are using an older version of at.js.
 title: How do I Use an Analytics Tracking Server?
 feature: Analytics for Target (A4T)
+role: User, Developer
+level: Intermediate
 exl-id: 8066d6a6-661e-428b-9d5c-18537a80fb43
 TQID: 'https://experienceleague.adobe.com/mJM5kZPQfnWodzwQ3qDKxu1e1Oq2Y53fA2LpSB4SVSc'
 product_v2:
@@ -89,3 +91,5 @@ The Developer Tools should be viewed on a page where the activity is delivered t
    >[!NOTE]
    >
    >Select [!UICONTROL Analytics as the Reporting Source] for your activity for the [!UICONTROL Tracking Server] field to be available.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

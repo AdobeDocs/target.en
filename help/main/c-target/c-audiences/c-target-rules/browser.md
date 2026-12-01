@@ -3,6 +3,8 @@ keywords: browser options;type;browser type;browser language;language;version;br
 description: Learn how to create audiences in [!DNL Adobe Target] to target users who use a specific browser or specific browser options when they visit your page.
 title: Can I Target Visitors Based on Browser Type?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -224,3 +226,5 @@ If you use `user.browserType` in legacy [!DNL Target Classic] audiences or in pr
   With:
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

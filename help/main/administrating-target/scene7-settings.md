@@ -6,6 +6,7 @@ short-description: Configure Scene7 Configuration in Administration to enable im
 title: How Do I Configure the Dynamic Media Classic (Scene7) Integration?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 315670ca-a4d1-4808-b3ec-f2ac195c281a
 TQID: 'https://experienceleague.adobe.com/LKbjwlGIxrgaU-2i6Ddn1wi-VjsSmpQPAxYkFHRNOYQ'
 product_v2:
@@ -46,7 +47,7 @@ For how this tab fits with other administration tasks, see [How Do I Administer 
 
 ## What the integration enables {#what-it-enables}
 
-When **[!UICONTROL Scene7 Configuration]** is set up, authors can use images uploaded to the [!DNL Adobe Experience Cloud] assets folder in [!DNL Target] activities. The **[!UICONTROL Swap Image offer]** option appears in the activity workflow, including in the [Visual Experience Composer and Form-Based Experience Composer](/help/main/c-experiences/experiences.md#concept_A2E10F6AFB3D4AEAB6951EE14688848D). For swap behavior in the VEC, see [Visual Experience Composer options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+When **[!UICONTROL Scene7 Configuration]** is set up, authors can use images uploaded to the [!DNL Adobe Experience Cloud] assets folder in [!DNL Target] activities. The **[!UICONTROL Swap Image offer]** option appears in the activity workflow, including in the [Visual Experience Composer and Form-Based Experience Composer](/help/main/c-experiences/experiences.md#experiences-overview). For swap behavior in the VEC, see [Visual Experience Composer options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
 
 If this setting is not configured, **[!UICONTROL Swap Image offer]** is not available during activity creation.
 
@@ -84,4 +85,6 @@ Use the following steps to connect [!DNL Dynamic Media Classic] ([!DNL Scene7]):
 
    ![Scene7 Configuration fields](/help/main/administrating-target/assets/scene7-1.png)
 
-1. Click **[!UICONTROL Submit]**.
+1. Click **[!UICONTROL Submit]**. 
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-scene7-settings.md}}

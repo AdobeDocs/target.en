@@ -3,6 +3,8 @@ keywords: json offer;create json offer
 description: Learn how to create JSON offers for use in the [!UICONTROL Form-Based Experience Composer].
 title: How Do I Create JSON Offers?
 feature: Experiences and Offers
+role: User, Developer
+level: Experienced
 exl-id: 793665a4-4cd6-458f-8225-ba23e503a115
 TQID: 'https://experienceleague.adobe.com/BI7N44iK4Ce2xOiz1vgh4O9efGZFAvK83RsL1368ItU'
 product_v2:
@@ -143,3 +145,5 @@ For more information, see [Share Real-time CDP Profile Attributes with [!DNL Tar
 ## Filtering offers by the JSON offer type {#section_52533555BCE6420C8A95EB4EB8907BDE}
 
 You can filter the [!UICONTROL Offers] library by the JSON offer type by clicking the **[!UICONTROL Show filters]** icon ( ![Show Filters icon](/help/main/assets/icons/Filter.svg) ), then by selecting the **[!UICONTROL JSON Offers]** checkbox.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-json-offer.md}}

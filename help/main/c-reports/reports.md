@@ -3,6 +3,8 @@ keywords: reports;block ip address;block visitor from ip address;download report
 description: Optimize your activities by mastering [!DNL Adobe Target]'s reporting features to enhance decision-making and boost ROI.
 title: How Do I View Reports?
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -93,3 +95,5 @@ In addition to the general reporting information in this topic and its subtopics
 You can block visitors from specified IP addresses from being counted in reports. This option is helpful, for example, to block reporting data from your internal visitors.
 
 [Contact Client Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) to set up IP filters. This filtering does not apply when using [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) as your reporting source.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

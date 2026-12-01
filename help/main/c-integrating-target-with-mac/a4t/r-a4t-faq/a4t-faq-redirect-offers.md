@@ -3,6 +3,8 @@ keywords: faq;frequently asked questions;analytics for target;a4T;redirect;redir
 description: Find answers to questions about using redirect offers when using Analytics for [!DNL Target] (A4T). A4T lets you use Analytics reporting for [!DNL Target] activities.
 title: Where Can I Find FAQs About Redirect Offers with A4T?
 feature: Analytics for Target (A4T)
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 4706057f-bd8b-4562-94e0-be22b2e19297
 TQID: 'https://experienceleague.adobe.com/hB-Umhf7zuD0T13ArxfxId2JA1SAi7siLBdPQklWLmA'
 product_v2:
@@ -189,3 +191,5 @@ No, you must use a built-in redirect offer for activities that use [!DNL Analyti
 No, you must use a built-in redirect offer for activities that use A4T. From the [!DNL Target] perspective, HTML offers are opaque. [!DNL Target] cannot know that a particular piece of HTML contains JavaScript that instantiates a redirect.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

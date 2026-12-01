@@ -4,6 +4,8 @@ description: Learn how to preview each experience in an [!UICONTROL Automated Pe
 title: How Can I Preview [!UICONTROL Automated Personalization] Experiences in the VEC?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: b346e9cb-f4db-4777-8671-cf714bed465a
 TQID: 'https://experienceleague.adobe.com/wkD1Z3b72D9Wm31yKFvSKJDNUeyHjKL0tzkeah7teQQ'
 product_v2:
@@ -50,3 +52,5 @@ topic_v2:
    * To exclude one experience, click the **[!UICONTROL More Actions]** icon (![More Actions icon](/help/main/assets/icons/MoreSmallList.svg)) next to the experience, then click **[!UICONTROL Exclude]**.
    * To exclude multiple experiences, select the check boxes for the experiences, then click **[!UICONTROL Exclude]**.
    * To include multiple experiences that were excluded, select the check boxes for the experiences, then click **[!UICONTROL Include]**.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

@@ -3,6 +3,8 @@ keywords: content library;assets;search;filter
 description: Discover how to search for code and image offers in the [!UICONTROL Offers] Library.
 title: How Do I Search for Content in the Offers Library?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 68ff0da5-4556-493e-b6b3-7bcbba320d57
 TQID: 'https://experienceleague.adobe.com/xtTQAyp8W-kfGyICiennKS-122Ltte2bZr-i0o7nkYw'
 product_v2:
@@ -57,3 +59,5 @@ Search for assets by keywords in the [!UICONTROL Offers] library in [!DNL Adobe 
    * **[!UICONTROL Usage Score]**: [!UICONTROL Minimum] to [!UICONTROL Maximum].
    * **[!UICONTROL Impression Score]**: [!UICONTROL Minimum] to [!UICONTROL Maximum].
    * **[!UICONTROL Click Score]**: [!UICONTROL Minimum] to [!UICONTROL Maximum].
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}

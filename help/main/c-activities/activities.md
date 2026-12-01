@@ -3,6 +3,8 @@ keywords: activities list;activities;activity;activity types;edit activity;activ
 description: Personalize content and test page designs for specific audiences with [!DNL Adobe Target] activities.
 title: How Can I Personalize Content and Test Page Designs with [!DNL Target]?
 feature: Activities
+role: User
+level: Beginner
 exl-id: 7e61525d-b2db-44f6-a7c2-df5a8d28eca2
 TQID: 'https://experienceleague.adobe.com/q3-Z8r2eEWTISBkZBBJTJ8XarLi-lTa2qsqj961hhEQ'
 product_v2:
@@ -182,3 +184,5 @@ The activity cannot be saved if you exceed any of these limits.
 Increasing the numbers of these items in your activity also increases the length of time that it takes to synchronize the activity across [!DNL Target].
 
 For additional limits of the **[!UICONTROL Visual Experience Composer]** (VEC), see [Visual Experience Composer Limitations](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#section_F33C2EA27F2E417AA036BC199DD6C721).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-activities.md}}

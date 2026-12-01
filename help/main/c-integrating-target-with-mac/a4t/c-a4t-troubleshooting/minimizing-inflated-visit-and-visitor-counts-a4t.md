@@ -3,6 +3,8 @@ keywords: partial data;partial-data;A4T;discrepancies;analytics for target;orpha
 description: Learn how to minimize the effects of inflated Visit and Visitor counts when using Analytics for [!DNL Target] (A4t). Learn what "partial data" is and how to reduce it.
 title: How Do I Minimize Inflated Visit and Visitor Counts in A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -97,3 +99,5 @@ To minimize these "orphaned" hits, you can create a [virtual report suite](https
 ## What does this mean for my [!DNL Target] reporting? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Once this change occurs, you might see a decrease in new visitors and visits to live tests because [!DNL Adobe] does not process incoming partial data. Conversions and hits to other [!DNL Analytics] metrics will not change.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

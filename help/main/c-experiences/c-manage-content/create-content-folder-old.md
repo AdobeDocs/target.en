@@ -3,6 +3,8 @@ keywords: content;create folder;assets;move folder;copy folder;delete folder;dow
 description: How do I create folders in the Offers library?
 title: Learn how to create folders in the Adobe [!DNL Target] Offers library to hold code and image offers, as well as other folders.
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

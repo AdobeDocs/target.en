@@ -4,6 +4,7 @@ description: Perform the first tasks Adobe Target administrators should take aft
 title: Where Do I Get Started Administering [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -89,3 +90,5 @@ You can then set up users for [!DNL Target Standard] or [!DNL Target Premium]. S
 **Effective April 22, 2025**: Only [!UICONTROL Product] and [!UICONTROL Solutions] admins can update settings in the [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md) sections, regardless of their roles in [!DNL Target] workspaces. Users without this permission have read-only access to the [!UICONTROL Administration] sections.
 
 This change improves organizational control over [!DNL Target] instance configuration and helps prevent accidental updates that could affect activity delivery across testing and personalization teams.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

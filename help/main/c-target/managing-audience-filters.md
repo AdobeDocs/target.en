@@ -3,6 +3,8 @@ keywords: Targeting;audience filter;audiences;filter
 description: Learn how to use audience filters in [!DNL Adobe Target] to view data from visitors who share characteristics.
 title: Can I Use Audience Filters for Reporting?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: af8dae97-4b10-4edb-a0e6-0d8daf2f0d22
 TQID: https://experienceleague.adobe.com/7h16ay64Y1IVu2CbkEJny-rnGms80q8X7G6gOM1P900
 product_v2:
@@ -56,3 +58,5 @@ The following sections provide more information about setting up and reporting o
 |Combine multiple audiences, if necessary.|[Combine Multiple Audiences](/help/main/c-target/combining-multiple-audiences.md)|
 |Apply audiences on the activity's  Goals & Settings page.|A/B Test: [Goals and Settings](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Automated Personalization:  [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>Experience Targeting: [Goals and Settings](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Multivariate Test:  [Goals and Settings](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Recommendations: [Recommendations activity settings](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br>Activity Settings: [Activity Settings](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)|
 |View reports with information about your audience filters.|[Report settings](/help/main/c-reports/c-report-settings/report-settings.md)|
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-managing-audience-filters.md}}

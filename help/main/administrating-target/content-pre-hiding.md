@@ -4,6 +4,7 @@ description: Learn how content pre-hiding reduces flicker by hiding only the reg
 title: Content pre-hiding for personalized experiences
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -81,3 +82,5 @@ When you create or edit an activity:
 After you save and as activities go live or are deactivated, the rule set is updated so pre-hiding stays aligned with what is actually delivering, without edits to your page code for each launch.
 
 On the visitor side, the library retrieves that rule set from the Adobe CDN on each page load and pre-hides matching elements only when needed until personalized content is ready.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}

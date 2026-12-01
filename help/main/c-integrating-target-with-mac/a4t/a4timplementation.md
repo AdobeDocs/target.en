@@ -3,6 +3,8 @@ keywords: A4T;Adobe Analytics;Analytics-based activity;Analytics report suite;re
 description: Follow the steps required to implement Analytics for [!DNL Target] (A4T) in your Adobe [!DNL Target] and Adobe Analytics solutions.
 title: How do I Implement Analytics for [!DNL Target] (A4T)?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: b5269b9e-01ef-449a-bb03-3dcc2cd68af7
 TQID: 'https://experienceleague.adobe.com/1e51ngQ1R8qogTPpEQ-mNo601s7zq2DGgKi62VhnfYA'
 product_v2:
@@ -215,3 +217,4 @@ In [!DNL Target], click **[!UICONTROL Administration > Reporting]** and choose e
 * **[!UICONTROL Adobe Analytics]** sets [!DNL Analytics] as the reporting source for all activities that you create.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

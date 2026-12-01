@@ -3,6 +3,8 @@ keywords: automated traffic allocation;targeting;auto-allocate;auto allocate
 description: Learn how an [!UICONTROL Auto Allocate] activity in [!DNL Adobe Target] identifies a winner among two or more experiences and automatically reallocates more traffic to the winner.
 title: Can [!UICONTROL Auto-Allocate] Activities Get Faster Results and Higher Revenue?
 feature: Auto-Allocate
+role: User
+level: Beginner
 exl-id: 104ad88f-044b-4c2f-bdaf-f023fd1787a5
 TQID: 'https://experienceleague.adobe.com/aSxZ0Zp3cm0x-fVBXHWW4OiXd3Riz-tuhBiw0f8m4lk'
 product_v2:
@@ -59,3 +61,5 @@ A manual A/B test is the most applicable option when you must rank-order how eve
 ## Get started {#get-started}
 
 Ready to launch your first **[!UICONTROL Auto-Allocate]** activity? See [Create an Auto-Allocate activity](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md) and the [Auto-Allocate overview](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-faster-results-higher-revenue.md}}

@@ -3,6 +3,8 @@ keywords: Targeting;target operating system;operating system;target os;os;target
 description: Learn how to target visitors who use a certain operating system (Linux, Macintosh, or Windows).
 title: Can I Target Visitors Based on Operating System?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 0d6b6b1c-5c00-49f5-ae2b-c70eb3f713fc
 TQID: https://experienceleague.adobe.com/gK1ZHjMBuGVhQdx5QMlvCGpRcl-8BYbibGLcw2UWBmw
 product_v2:

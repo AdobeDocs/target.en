@@ -4,6 +4,8 @@ description: Learn how to select an experience to be used as a control while cre
 title: How Can I Use a Specific Experience as Control in an [!UICONTROL Automated Personalization] Activity?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Automated Personalization, Auto-Target
+role: User
+level: Intermediate, Experienced
 solution: Target,Analytics
 exl-id: a0a36ace-3cba-4d8d-9bbd-e35204ff6453
 TQID: 'https://experienceleague.adobe.com/a-lIVDWxeAi-VCp7-lLD-zaClCDCKJGfa25XMKF0vZA'
@@ -92,3 +94,5 @@ Specifying a specific experience as the control gives the personalized traffic a
 1. Continue with the **[!UICONTROL Goals & Settings]** page.
 
 Once the activity is live, its reports compare the personalized traffic with the control experience that you selected. Review the [considerations](#considerations) before you change a live activity, as some changes automatically reset the control to randomly served experiences.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

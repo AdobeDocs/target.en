@@ -3,6 +3,8 @@ keywords: audience;audience rules;create audience;creating audience;activity onl
 description: Learn how to create activity-only audiences in Adobe [!DNL Target] that are for one-time use.
 title: Can I Create an Audience to Use Only Once?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 5fe0507a-75d1-47bc-a941-8c8eeeaf3b75
 TQID: https://experienceleague.adobe.com/IWQT8Lw7uXxY8znUlzOIB-92M2sdjvMj91Ut-gAvZVU
 product_v2:
@@ -26,7 +28,7 @@ Activity-only audiences provide the following benefits:
 * You can use activity-only audiences to create an audience that you want to use only once and you do not want to store it in the [!UICONTROL Audiences Library]. Activity-only audiences help prevent the [!UICONTROL Audiences Library] from being cluttered with audiences that you never want to use again. 
 * Activity-only audiences are not visible in the [!UICONTROL Audiences Library]. Because these audiences are not visible in the library, they are shielded from unwanted changes by others in your organization.
 
-1. While creating an [activity](/help/main/c-activities/activities.md#concept_D317A95A1AB54674BA7AB65C7985BA03), on the **[!UICONTROL Targeting]** page, click the three vertical ellipses, then click **[!UICONTROL Replace Audience]**.
+1. While creating an [activity](/help/main/c-activities/activities.md), on the **[!UICONTROL Targeting]** page, click the three vertical ellipses, then click **[!UICONTROL Replace Audience]**.
 
    ![Step Result](assets/edit_audience.png)
 
@@ -59,3 +61,5 @@ Keep the following information in mind as you work with activity-only audiences:
 
   * [Create and use a library audience](/help/main/c-target/c-audiences/create-audience.md) instead of an activity-only audience.
   * [Combine multiple](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) (up to 20) library audiences into an activity-only audience. When combining audiences, include and exclude rules in individual library audiences can be used even when the combined audience is saved as an activity-only audience.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

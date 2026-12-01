@@ -3,6 +3,8 @@ keywords: multivariate test;mvt;full factorial;mvt or a/b;multivariate a/b;traff
 description: Learn how to use a [!UICONTROL Multivariate Test] (MVT) in [!DNL Adobe Target] to compare combinations of offers in elements on a page to determine which combination performs the best.
 title: What is a [!UICONTROL Multivariate Test]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -40,7 +42,7 @@ In [!DNL Target], each combination is one experience. The **[!UICONTROL Multivar
 
 ![Multivariate test combinations](assets/multivariate.png)
 
-Because of the number of combinations that can be generated, a **[!UICONTROL Multivariate Test]** requires more time and traffic than an A/B test. The page must receive enough traffic to produce statistically significant results for each experience. To obtain useful results, understand the amount of traffic that your page receives, and test the optimal number of combinations for the right amount of time.
+A **[!UICONTROL Multivariate Test]** requires more time and traffic than an A/B test because of the number of combinations that can be generated. The page must receive enough traffic to produce statistically significant results for each experience. To obtain useful results, understand the amount of traffic that your page receives, and test the optimal number of combinations for the right amount of time.
 
 The [Traffic Estimator](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/traffic-estimator.md#traffic-estimator) can help you design a test that works with your traffic. Before you use it, you should have good statistics showing the number of impressions and conversions that your site normally receives, and consider your traffic levels per day. The more experiences an activity has, the more traffic the activity must include or the longer it must run. If your amount of traffic is not high, test a few combinations. Otherwise, the amount of time required to produce meaningful test results might be too long to be useful.
 
@@ -103,3 +105,5 @@ This video explains how to understand, plan, and create a multivariate test usin
 * Create a multivariate test.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

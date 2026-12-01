@@ -3,6 +3,8 @@ keywords: capture score;score
 description: Learn about the Capture Score engagement metric in Adobe [!DNL Target] that calculates an aggregated score based on the value assigned to pages visited on the site.
 title: What Is the Capture Score metric?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -71,3 +73,5 @@ The best practice is to assign values in the [!DNL Target] request. This method 
 You can combine the two methods, but this might result in a higher score than expected. For example, you assign a value of 10 to each of three [!DNL Target] requests and no score to a fourth request, then pass the URL parameter `?mboxPageValue=5`. The page score is 50: 30 for the three requests with assigned values, plus 20 for the URL parameter (5 for each of the four requests on the page).
 
 You can also pass in negative values on certain pages that cost you money or are not good for a visitor to see. Negative values affect the overall score as well. This technique can be used on a page that visitors reach from an advertisement, so that you know how much the CPC was. It can also be used on a support or contact page, where visitors might call or request assistance.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

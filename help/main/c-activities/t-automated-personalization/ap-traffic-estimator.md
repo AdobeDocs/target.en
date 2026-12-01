@@ -4,6 +4,8 @@ description: Use the [!UICONTROL Traffic Estimator] to assess if you have enough
 title: How Much Traffic Is Needed for a Successful [!UICONTROL Automated Personalization] Activity?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 11f9e239-700b-45cd-bf77-39f7f8967a2e
 TQID: 'https://experienceleague.adobe.com/rLjNgDlAWK-r9Zv7083vo-PdWTPy3aHGS4fXEGeTdnY'
 product_v2:
@@ -83,3 +85,5 @@ While you build an **[!UICONTROL Automated Personalization]** activity, the **[!
    If the traffic is sufficient, the **[!UICONTROL Traffic]** icon shows a green check. If it is insufficient, the icon shows a red warning label.
 
    ![Traffic Estimator showing sufficient traffic message](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

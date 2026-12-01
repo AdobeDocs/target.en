@@ -3,6 +3,8 @@ keywords: troubleshoot target;troubleshooting target;default content;test not li
 description: Find troubleshooting suggestions should your Adobe [!DNL Target] activity not appear on your site.
 title: How Can I Troubleshoot Activities?
 feature: Activities
+role: User, Developer
+level: Beginner, Intermediate
 exl-id: 6aa0486a-9ca3-4545-ae06-9b02e586d777
 TQID: 'https://experienceleague.adobe.com/L-011t7q6c3aICs0ZrM01m9pZByH86FKGiLG1A7Rl2s'
 product_v2:
@@ -205,3 +207,5 @@ In rare cases, if the conversion metric of the activity that qualifies a visitor
 If you want to send both metrics in the same request, you can use **[!UICONTROL Advanced Settings]** to specify that the visitor stays in the same experience after conversion.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-troubleshooting-activities.md}}

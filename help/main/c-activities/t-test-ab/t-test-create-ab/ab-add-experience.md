@@ -3,6 +3,8 @@ keywords: Targeting;experience;add experience;experience add
 description: Use the [!UICONTROL Visual Experience Composer] (VEC) to add experiences to activities.
 title: How Do I Add Experiences in an A/B Activity?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: c0f1b5a7-07b0-46c2-97f3-95dcc0fcbe3d
 TQID: 'https://experienceleague.adobe.com/7qEiUXkfMbPmtB2eMio0LztOYM3naHxG-WRQZOyMmlU'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-The [!DNL Adobe Target] **[!UICONTROL Visual Experience Composer]** (VEC) provides a visual interface for adding and editing the experiences on your page. For additional detail about experiences, see [Experiences](/help/main/c-experiences/experiences.md#concept_A2E10F6AFB3D4AEAB6951EE14688848D).
+The [!DNL Adobe Target] **[!UICONTROL Visual Experience Composer]** (VEC) provides a visual interface for adding and editing the experiences on your page. For additional detail about experiences, see [Experiences](/help/main/c-experiences/experiences.md).
 
 ## Add and design an experience {#add-experience}
 
@@ -88,3 +90,5 @@ You can copy an experience in an A/B test so you can make minor changes to it wi
 ## Delete an experience {#delete-experience}
 
 In the **[!UICONTROL Experiences]** pane, click the **[!UICONTROL More]** icon ( ![More icon](/help/main/assets/icons/MoreSmall.svg) ) next to the experience, click **[!UICONTROL Delete]**, then click **[!UICONTROL Delete]** to confirm the action.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-add-experience.md}}

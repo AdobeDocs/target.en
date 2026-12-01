@@ -3,9 +3,17 @@ keywords: AI insights;Experimentation Accelerator;opportunities;activity overvie
 description: Learn how to use AI-generated insights and optimization opportunities from Experimentation Accelerator in the Adobe Target Activity Overview.
 title: AI insights in the Activity Overview
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
 ---
-# AI insights
+# AI insights {#ai-insights}
+
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the **[!UICONTROL AI insights]** menu of the [!DNL Adobe Target] **[!UICONTROL Activity Overview]** to review experiment learnings, compare treatments, and identify optimization opportunities.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -132,3 +140,4 @@ The **[!UICONTROL Opportunities]** panel shows AI-generated recommendations desi
 
     ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

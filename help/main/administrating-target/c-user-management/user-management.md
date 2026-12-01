@@ -4,6 +4,7 @@ description: Learn how to manage users in Adobe [!DNL Target] Standard and manag
 title: How Do I Configure User Management?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: 3bf0c23c-7382-43d2-af54-734221063872
 TQID: 'https://experienceleague.adobe.com/07Lay5EQLeUlmi4I5N097q936tXWXCFt7I9VZ7dfNvQ'
 product_v2:
@@ -50,3 +51,5 @@ You can tell whether your organization has a Standard or Premium license by clic
 The following illustration shows the [!UICONTROL Administration] page for a [!DNL Target Premium] account:
 
 ![Administration tab](/help/main/administrating-target/assets/premium.png)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-user-management.md}}

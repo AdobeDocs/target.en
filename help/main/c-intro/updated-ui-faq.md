@@ -3,6 +3,8 @@ keywords: target user interface;user interface;ui;frequently asked questions;faq
 description: Questions and answers about the updated [!DNL Target]t user interface.
 title: Where Can I find FAQs about the updated [!DNL Target] UI?
 feature: Overview
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
 TQID: 'https://experienceleague.adobe.com/yMMNq7GL-lvpzJL9nw9mPm8QHmp0A0hgDK3spB1Z2r0'
 product_v2:
@@ -238,7 +240,7 @@ For more information, see [Visual Editing Helper extension](/help/main/c-experie
 +++Details
 For more information about IP addresses that you can allowlist, see the following articles:
 
-* **Enhanced Experience Composer (EEC)**: See [The EEC will not load an internal QA URL that is not accessible on public IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#section_D29E96911D5C401889B5EACE267F13CF) in *Troubleshooting issues related to the Enhanced Experience Composer*
+* **Enhanced Experience Composer (EEC)**: See [The EEC will not load an internal QA URL that is not accessible on public IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) in *Troubleshooting issues related to the Enhanced Experience Composer*
 * **[!UICONTROL Recommendations]**: See [IP addresses used by Recommendations feed-processing servers](/help/main/c-recommendations/c-recommendations-faq/ip-addresses-marketing-cloud.md).
 
 +++
@@ -261,6 +263,8 @@ Integrating [!DNL Adobe Analytics] (AA) or [!DNL Customer Journey Analytics] (CJ
 * Integrate [[!DNL Target] reporting in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md).
 * Map report suites and data views
 * Ensure consistent identity resolution (ECID)
-* Validate data collection and attribution settings
+* Validate data collection and attribution settings 
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-updated-ui-faq.md}}

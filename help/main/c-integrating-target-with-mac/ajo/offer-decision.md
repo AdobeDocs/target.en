@@ -3,6 +3,8 @@ keywords: visual experience composer options;experience composer options;experie
 description: Learn how to add an offer decision created in [!DNL Adobe Journey Optimizer] to an activity.
 title: How Do I Use Offer Decisions?
 feature: Integrations
+role: User
+level: Intermediate
 exl-id: cec46d5c-bb5e-4cc9-8785-370f158d3f8e
 badge: label="Legacy" type="Informative"
 TQID: https://experienceleague.adobe.com/xEae4As4rNbPv-an3Iu8PCMzxftSAmN4iu0PEq6VDFQ
@@ -123,3 +125,5 @@ Consider the following information as you work with offer decisions:
 * [!DNL Target] reporting does not provide offer-decision level reporting.
 
 * Visualizing [QA links](/help/main/c-activities/c-activity-qa/activity-qa.md) for [!DNL Target] experiences that contain offer decisions affects frequency capping set in [!DNL Adobe Journey Optimizer] for those offer decisions.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

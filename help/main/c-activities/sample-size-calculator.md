@@ -3,9 +3,17 @@ keywords: sample size calculator;A/B;Auto Allocate;statistical significance;traf
 description: Use the Adobe Target Sample Size Calculator to estimate experiment duration, traffic volume, or minimum detectable effect.
 title: Sample Size Calculator
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
 ---
-# Sample Size Calculator
+# Sample Size Calculator {#sample-size-calculator}
+
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the [!DNL Adobe Target] Sample Size Calculator to estimate the traffic, duration, number of experiences, or minimum detectable effect for an A/B test.
+
+>[!ENDSHADEBOX]
 
 >[!CONTEXTUALHELP]
 >id="target_sample_size_ab_daily_traffic"
@@ -170,3 +178,5 @@ The **[!UICONTROL Result]** panel displays the estimate after you complete the r
 ![](assets/calculator-cja-analytics-4.png)
 
 The calculator provides an estimate for planning an experiment. Use the result together with your experiment design, expected traffic, baseline performance, and statistical requirements when deciding how long to run the activity.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

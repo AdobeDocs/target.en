@@ -3,6 +3,8 @@ keywords: A/B;activity metrics;metrics;set metrics;goal metric;activity settings
 description: Discover how to set metrics in an A/B, Experience Targeting, or Multivariate Test activity to determine visit success, including [!UICONTROL Conversion], [!UICONTROL Revenue], and [!UICONTROL Engagement].
 title: How Do I Set Goal Metrics in an A/B Activity?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 9e9e8787-c0cd-4aab-bd2d-0e9591e0a07d
 TQID: 'https://experienceleague.adobe.com/WE27AidwrwYLn-ZlnpxKNfOG2jT07iPYztdrovRl0Qk'
 product_v2:
@@ -85,3 +87,5 @@ When you name or rename a metric, the following characters are not allowed:
 |`+`|Plus|
 |`-`|Minus|
 |`@`|At sign|
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-set-metrics.md}}

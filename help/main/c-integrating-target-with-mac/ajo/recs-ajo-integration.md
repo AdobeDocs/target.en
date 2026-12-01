@@ -3,6 +3,8 @@ keywords: ajo;adobe journey optimizer;adobe journey optimizer target integration
 description: Integrate [!DNL Adobe Target Recommendations] with [!DNL Adobe Journey Optimizer].
 title: How do I use [!DNL Target Recommendations] in customer journeys using [!DNL Adobe Journey Optimizer]?
 feature: Integrations
+role: User
+level: Intermediate
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#beta newtab=true" tooltip="What are Beta features in [!DNL Adobe Target]."
 hide: true
@@ -58,3 +60,5 @@ These use cases are just a few possible use cases for integrating [!DNL Target R
 * **[!DNL Adobe Journey Optimizer] sends a bulk email to qualified visitors after site visit to suggest popular items**: This use case is based on a visitor visiting a website, but not viewing any particular items. The email is sent in bulk to all those visitors that qualify for a particular audience, for example:
   
   Suppose that the visitor does not view any particular watches. Perhaps the visitor simply clicked around the site and viewed category pages or blog entries. As a result, the [!DNL Target] profile does not have specific information about recently viewed items. In this situation, [!DNL Target Recommendations] uses a [backup recommendation](/help/main/c-recommendations/c-algorithms/backup-recs.md) so that [!DNL Journey Optimizer] can send an email with images and links to popular items on the website to get the visitor to return and possibly make a purchase.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

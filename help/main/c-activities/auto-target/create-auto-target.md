@@ -4,6 +4,8 @@ description: Learn how to use the [!UICONTROL Visual Experience Composer] (VEC) 
 title: How Do I Create an [!UICONTROL Auto-Target] Activity?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 5521740c-eee2-4ba2-8931-cf56d56a4561
 TQID: 'https://experienceleague.adobe.com/qbt-h-4C4uVz6r6xmwKmSeU-RuBdWikmtDQq40dBq9k'
 product_v2:
@@ -169,3 +171,5 @@ On the **[!UICONTROL Goals & Settings]** page, you tell [!DNL Target] how to mea
 1. Click **[!UICONTROL Save & Close]** or **[!UICONTROL Save]**.
 
 After you create the activity, the **[!UICONTROL Overview]** tab shows information about the activity, including a diagram of your activity.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-create-auto-target.md}}

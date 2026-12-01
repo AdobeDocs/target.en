@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Where can I find ideas and inspiration for my testing and personalization activities using Adobe Target.
 title: Where Can I Find Inspiration for My Testing and Personalization Efforts?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ac4eb710-3f8b-417f-ad8a-ebe48771170d
 TQID: 'https://experienceleague.adobe.com/8pCTZy1NR9Pt-TEWZFDinlS66fxhlYybFe69QrpMyT4'
 product_v2:
@@ -92,3 +94,5 @@ Consider the following ideas before we move on to the next chapter: "Easily avoi
 * Minimum Results Confidence Level: Run a test activity until results reach a minimum of 90% confidence.
 * Minimum Conversion Per Experience: Run a test activity until there are at least 500 conversions per experience.
 * Consistency in Results: Confirm results are consistent and stable by viewing them in the graph view in [!DNL Target].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

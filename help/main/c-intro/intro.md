@@ -5,6 +5,8 @@ landing-page-description: Personalize your customers' experience to maximize rev
 short-description: Personalize your customers' experience to maximize revenue on your web and mobile sites, apps, social media, and other digital channels.
 title: What is Target?
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: 0e729c71-618b-4ab8-93a3-d37e73ec2740
 TQID: 'https://experienceleague.adobe.com/Mr8fwY1FNfJShSezC50YX1QeBagmuovUySsQUO8jPqo'
 product_v2:
@@ -133,7 +135,7 @@ AP is fully automated, continuously learning with minimal human analysis. It bui
 
 ### Recommendations 
 
-[Recommendations](/help/main/c-recommendations/recommendations.md#concept_7556C8A4543942F2A77B13A29339C0C0) activities automatically display products or content that might interest your customers based on previous user activity. [!UICONTROL Recommendations] help direct customers to relevant items they might otherwise not know about.
+[Recommendations](/help/main/c-recommendations/recommendations.md) activities automatically display products or content that might interest your customers based on previous user activity. [!UICONTROL Recommendations] help direct customers to relevant items they might otherwise not know about.
 
 A recommendation determines how a product is suggested to a customer, depending on that customer's activities on the site. For example:
 
@@ -199,3 +201,4 @@ The following video explains the activity types available in [!DNL Target Standa
 >[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

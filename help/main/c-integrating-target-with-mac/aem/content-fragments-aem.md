@@ -3,6 +3,8 @@ keywords: experience;json;aem;adobe experience manager;export to adobe target;co
 description: Learn how to use [!DNL Adobe Experience Manager] [!UICONTROL Content Fragments] in [!DNL Adobe Target] activities.
 title: How Do I Use [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Content Fragments]?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -31,7 +33,7 @@ Use [!UICONTROL Content Fragments] (CFs) created in [!DNL Adobe Experience Manag
 
 Consider the following as you work with AEM [!UICONTROL Content Fragments] in [!DNL Target]:
 
-* This feature requires that you are an [!DNL Adobe Experience Manager as a Cloud Service] customer. For more information, see [Requirements](#section_AE6F0971E1574B3AA324003599B96E5A) below.
+* This feature requires that you are an [!DNL Adobe Experience Manager as a Cloud Service] customer. For more information, see [Requirements](#requirements) below.
 * [!UICONTROL Experience Fragments] and [!UICONTROL Content Fragments] are available for the following activity types: 
 
   * [[!UICONTROL A/B Test]](/help/main/c-activities/t-test-ab/test-ab.md)
@@ -87,7 +89,7 @@ You can consume [!UICONTROL Content Fragments] in [!DNL Target] activities using
 
 **To consume [!UICONTROL Content Fragments] using the [!UICONTROL Form-based Experience Composer]:**
 
-1. In [!DNL Target], while creating or editing an experience in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), select the location on the page where you want to insert [!DNL AEM] content, then select **[!UICONTROL Change Content Fragment]** to display the [!UICONTROL Choose a Content Fragment] list.
+1. In [!DNL Target], while creating or editing an experience in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), select the location on the page where you want to insert [!DNL AEM] content, then select **[!UICONTROL Change Content Fragment]** to display the [!UICONTROL Choose a Content Fragment] list.
 
    ![content_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 
@@ -102,3 +104,5 @@ You can consume [!UICONTROL Content Fragments] in [!DNL Target] activities using
 * The [!UICONTROL Content Fragment] is imported into [!DNL Target] as a JSON offer. The [!UICONTROL Content Fragment] "primary" version remains in [!DNL AEM]. You cannot edit the [!UICONTROL Content Fragment] in [!DNL Target].
 * You cannot create [!UICONTROL Content Fragments] using [!DNL Adobe I/O]. Create [!UICONTROL Content Fragments] using AEM, as explained above.
 * If you update your [!UICONTROL Content Fragment] in AEM, the [!UICONTROL Content Fragment] must be published and exported to [!DNL Target] again so [!DNL Target] can use the latest changes.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

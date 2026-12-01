@@ -3,6 +3,8 @@ keywords: faq;frequently asked questions;analytics for target;a4T;classification
 description: Find answers to questions about classifications and using [!UICONTROL Analytics for Target] (A4T).
 title: Where Can I Find Information About Classifications with A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 875f6c1c-1bda-40a9-96f2-d58c00d91d20
 TQID: 'https://experienceleague.adobe.com/-BIklVbPaO9QGmnjN0eQdbLFXGA7c2sR-3s6OUli8BM'
 product_v2:
@@ -53,3 +55,5 @@ activityId:experienceId:targettype:algorithmId|event
 You can import the classification file on a frequent basis from the UI using a [browser import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) or an [FTP import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). You can also engage with Engineering Services to obtain the file as a lookup table along with a clickstream data feed.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

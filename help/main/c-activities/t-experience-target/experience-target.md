@@ -3,6 +3,8 @@ keywords: Targeting;experience targeting;xt;landing page;landing page campaign
 description: Learn how to use [!UICONTROL Experience Targeting] (XT) activities in [!DNL Adobe Target] to deliver content to a specific audience based on a set of marketer-defined rules and criteria.
 title: What Is an [!UICONTROL Experience Targeting] (XT) Activity?
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:
@@ -38,7 +40,7 @@ topic_v2:
 
 When visitors view your site, [!UICONTROL Experience Targeting] evaluates those visitors to determine whether they meet the criteria that you set. If they meet the criteria, they enter the activity, and the experience designed for the qualifying audience displays.
 
-[!UICONTROL Experience Targeting] is a first step into the world of personalization and often begins with A/B testing. A marketer runs an A/B test and, by using reporting audiences, discovers that different experiences resonate with different audiences. [!UICONTROL Experience Targeting] lets the marketer easily use that discovery and switch to long-term targeting of content to those different audience segments.
+[!UICONTROL Experience Targeting] is a first step into the world of personalization and often begins with A/B testing. A marketer runs an A/B test and, by using reporting audiences, discovers that different experiences resonate with different audiences. [!UICONTROL Experience Targeting] lets the marketer use that discovery and switch to long-term targeting of content to those different audience segments.
 
 ## Scenario: from A/B testing to Experience Targeting {#xt-scenario}
 
@@ -53,3 +55,5 @@ An [!UICONTROL Experience Targeting] activity lets you target these three audien
 >[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
 After you watch the video, continue with [Create an Experience Targeting activity](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

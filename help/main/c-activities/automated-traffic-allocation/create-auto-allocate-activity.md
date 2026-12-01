@@ -3,6 +3,8 @@ keywords: create auto-allocate;A/B test;auto-allocate activity;new a/b activity;
 description: Learn how to use the [!UICONTROL Visual Experience Composer] (VEC) to create [!UICONTROL Auto-Allocate] A/B Test activities.
 title: How Do I Create an [!UICONTROL Auto-Allocate] Activity?
 feature: Auto-Allocate
+role: User
+level: Intermediate
 exl-id: 30bc95e0-4f5e-4d1f-bad2-7b20b8f3c7d2
 TQID: 'https://experienceleague.adobe.com/dInypDH72qyoj5UygbEt-BWpq1gZkbxJiSXSheNPO54'
 product_v2:
@@ -168,3 +170,5 @@ On the **[!UICONTROL Goals & Settings]** page, you tell [!DNL Target] how to mea
 1. Click **[!UICONTROL Save & Close]** or **[!UICONTROL Save]**.
 
 After you create the activity, the **[!UICONTROL Overview]** tab shows information about the activity, including a diagram of your activity.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-create-auto-allocate-activity.md}}

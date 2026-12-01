@@ -3,6 +3,8 @@ keywords: faq;frequently asked questions;analytics for target;a4T;lift;ad hoc;re
 description: Find answers to questions about lift and confidence when using Analytics for [!DNL Target] (A4T). A4T lets you use Analytics reporting for [!DNL Target] activities.
 title: Where Can I Find Information about Lift And Confidence with A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 42fd179b-944a-4a0a-b299-85ea4a7ea244
 TQID: 'https://experienceleague.adobe.com/QirHdzsM8SfNeGdQPEPM51KUqD5TDFUQmaB4th4-htY'
 product_v2:
@@ -70,3 +72,5 @@ Examples of unsupported metrics or use cases include:
 +++Answer
 Lift and confidence do not work in Ad Hoc or Report Builder, and cannot be calculated yourself for continuous variables. It is possible to calculate it manually for binary metrics.
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-lift-and-confidence.md}}

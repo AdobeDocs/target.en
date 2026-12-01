@@ -4,6 +4,7 @@ description: Estimate the lift you might achieve if every visitor sees the winni
 title: What Do I Estimate Lift in Revenue?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: a3c5e20e-f5d5-4b6f-b169-59d5916584ab
 TQID: 'https://experienceleague.adobe.com/eWWLgz5vRvlFKz5k52nASWHGRx4uzbxbPqcWD8sSzBE'
 product_v2:
@@ -58,3 +59,5 @@ The estimated lift in revenue field is shown as "---" under the following circum
 When setting up an activity's goals, the Estimated Value field provides a value for your goal. This value enables Target to calculate the estimated lift in revenue. This field is optional; however, incremental revenue for any non-revenue metric cannot be calculated without it. The data type is currency. This field is progressively shown after the user indicates the action taken to satisfy the goal.
 
 The estimated revenue if 100% of visitors view the winning experience appears at the top of your Target reports.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

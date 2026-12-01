@@ -3,6 +3,8 @@ keywords: Overview and Reference
 description: Learn how to use Adobe [!DNL Target] with Adobe Campaign to optimize email content.
 title: How Do I Integrate [!DNL Target] with Adobe Campaign?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 605b8fe4-e32f-43bc-9131-245008b655e1
 TQID: https://experienceleague.adobe.com/RMW9ijj8UqzrDr1-PKwwfw5aWfH4YmtSi1HR7rLDSZ4
 product_v2:
@@ -79,3 +81,5 @@ For more information, refer to the [!DNL Adobe Campaign] documentation.
 ## Video: Integrate [!DNL Target] with [!DNL Campaign]
 
 >[!VIDEO](https://video.tv.adobe.com/v/35149)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

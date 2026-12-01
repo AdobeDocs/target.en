@@ -3,6 +3,8 @@ keywords: content;update content;assets;upload content;upload asset
 description: Learn how to upload images to use as image offers in Adobe Target.
 title: How Do I Upload Content to the Offers Library?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

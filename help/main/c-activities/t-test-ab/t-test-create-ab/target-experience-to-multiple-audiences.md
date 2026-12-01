@@ -3,6 +3,8 @@ keywords: multiple audiences;experience versions;target experience versions
 description: Discover how to target different audience segments with versions of the same experience in A/B activities.
 title: Can I Use Multiple Experience Versions in an A/B Activity?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:
@@ -65,3 +67,5 @@ To set up the geo-specific versions:
 * Choose mutually exclusive audiences. If a visitor qualifies for more than one audience, the content for all of these audiences is returned, and the content of the audience listed last is displayed on the page. This applies to activities created in the VEC.
 * Activity-entry audiences that are defined in the diagram are combined with the experience audiences by using an AND condition. To enter the activity, a visitor must qualify for the activity audience and for one of the experience audiences.
 * Add the same audiences as segments for reports. This helps you look at the test results at the high level of experience A versus B, and at the lower level of experience A versus B for only "browser lang ja_JP". This works only for [!DNL Target]-based reports, not for [!DNL Analytics]-based reports.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-target-experience-to-multiple-audiences.md}}

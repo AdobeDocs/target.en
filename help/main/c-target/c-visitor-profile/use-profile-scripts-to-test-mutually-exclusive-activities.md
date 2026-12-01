@@ -3,6 +3,8 @@ keywords: Profile script;profile script attributes;mutually exclusive activities
 description: Learn how to use profile attributes to set up tests in Adobe [!DNL Target] that compare multiple activities but do not let the same visitors participate in each activity.
 title: Can I Use Profile Scripts to Test Mutually Exclusive Activities?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: b0b23887-3339-411e-9f5c-64f9d1ba778c
 TQID: https://experienceleague.adobe.com/9BA1U7UXUyrBWjUohZpXj-v-O-DepEISMFgkaDnVuPU
 product_v2:
@@ -102,3 +104,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

@@ -3,6 +3,8 @@ keywords: troubleshooting;frequently asked questions;FAQ;FAQs;targets;audiences
 description: View frequently asked questions (FAQs) about experience targeting and audiences used in Adobe [!DNL Target] activities.
 title: Where Can I Find Questions and Answers about Targets and Audiences?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f829bd4a-852a-4eb1-85d1-89e74c14b37e
 TQID: https://experienceleague.adobe.com/WI8A9wqYpjiCCUABg5cBxJ92WwFLYN7qM-0DeYkrxOk
 product_v2:
@@ -133,3 +135,5 @@ Numbers written in scientific notation will always be compared as strings.
 For example,
 
 "4e-2" will only equal "4e-2". It will *not* equal "0.04".
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

@@ -3,6 +3,8 @@ keywords: audience;audience rules;create audience;creating audience
 description: Learn how to create customized audiences and save them to the [!DNL Adobe Target] [!UICONTROL Audiences] library for use in activities.
 title: How Do I Build Audiences?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -87,3 +89,5 @@ This video includes information about creating audiences.
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

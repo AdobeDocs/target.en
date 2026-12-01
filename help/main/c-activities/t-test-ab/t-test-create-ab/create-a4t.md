@@ -3,6 +3,8 @@ keywords: Targeting;analytics;tracking server;analytics for target;a4t
 description: Learn how to configure an activity in [!DNL Adobe Target] to use [!DNL Adobe Analytics] as the reporting source (A4T).
 title: How Can I Use [!DNL Analytics] Data in [!DNL Target]?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -56,3 +58,5 @@ Each activity requires a success metric as its goal. The goal is the conversion 
 Setting a goal does not prevent you from using other metrics to evaluate the test results. The goal, however, identifies the one thing that you want to improve with the test.
 
 After a visitor completes your goal, that visitor is no longer included in the activity. If the visitor reenters the activity after completing it, that visitor is counted as a new visitor.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

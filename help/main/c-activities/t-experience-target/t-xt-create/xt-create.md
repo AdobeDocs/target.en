@@ -3,6 +3,8 @@ keywords: Experience Targeting;xt;create
 description: Learn how to use the [!UICONTROL Visual Experience Composer] (VEC) in [!DNL Adobe Target] to create an [!UICONTROL Experience Targeting] (XT) activity.
 title: How Do I Create an [!UICONTROL Experience Targeting] Activity?
 feature: Experience Targeting
+role: User
+level: Beginner, Intermediate
 exl-id: fc7fc37f-40bf-4947-a4d0-e51fa09b6c56
 TQID: 'https://experienceleague.adobe.com/RKSF7zTO3lb4hs1VaJuTUR9v8AnOlCjHkp-whqBIcKo'
 product_v2:
@@ -44,7 +46,7 @@ For more information about **[!UICONTROL Experience Targeting]**, a use-case sce
    >
    >The available activity types depend on your [!DNL Target] account. Some activity types might not appear in your list. For example, **[!UICONTROL Automated Personalization]** is a [Target Premium feature](/help/main/c-intro/intro.md#premium).
    >
-   >For more information about the various activity types available in [!DNL Target] and their differences, see [Activities](/help/main/c-activities/activities.md#concept_D317A95A1AB54674BA7AB65C7985BA03). See [Target Activity types](/help/main/c-activities/target-activities-guide.md) to help you decide which activity type best suites your needs.
+   >For more information about the various activity types available in [!DNL Target] and their differences, see [Activities](/help/main/c-activities/activities.md#types). See [Target Activity types](/help/main/c-activities/target-activities-guide.md) to help you decide which activity type best suites your needs.
 
     ![](../../assets/create-xt-1.png)
 
@@ -74,3 +76,5 @@ For more information about **[!UICONTROL Experience Targeting]**, a use-case sce
 1. Create new experiences targeted to different audiences. For step-by-step instructions, see [Add experience](/help/main/c-activities/t-experience-target/t-xt-create/xt-add-experience.md#xt-add-experience).
 
 1. Specify the [goals and settings](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings) for the activity.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-create.md}}

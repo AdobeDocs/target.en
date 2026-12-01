@@ -4,6 +4,8 @@ description: Explore a list of frequently asked questions (FAQs) and answers abo
 title: How Can I Find FAQs about [!UICONTROL Automated Personalization] Activities?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -200,3 +202,5 @@ This recommendation applies to **[!UICONTROL Auto-Allocate]**, **[!UICONTROL Aut
 **[!UICONTROL Automated Personalization]** activities are evaluated once per session. If there are active sessions that have qualified for a particular experience and new offers have since been added to it, visitors see the new content along with the previously shown offers. These visitors previously qualified for those experiences, so they still see those experiences during the session. To evaluate the activity at every page visit, change to the **[!UICONTROL Experience Targeting]** (XT) activity type.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

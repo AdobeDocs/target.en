@@ -3,6 +3,8 @@ keywords: multivariate test;mvt;experience performance report
 description: Learn how to use the Experience Performance report for Adobe [!DNL Target] Experience Targeting activities that show how each experience in the activity performs.
 title: How Do I Use the Experience Performance Report for Multivariate Tests?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 83ca691c-4392-42f5-9251-f374bf28cc4b
 TQID: 'https://experienceleague.adobe.com/H9FsCRlv9l2tdooTn2KWjTRP84XR6lthSJZd59KtBbg'
 product_v2:
@@ -46,3 +48,5 @@ Below the graph, a table shows how many entrants saw each experience, as well as
 This video demonstrates how to create a multivariate test using the Target three-step guided workflow. The Experience Performance report is described beginning at 8:20.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

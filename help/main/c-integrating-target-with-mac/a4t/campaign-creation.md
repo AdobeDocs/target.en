@@ -3,6 +3,8 @@ keywords: a4t;A4T;Analytics as the reporting source for Target
 description: Learn how to configure an activity in Adobe [!DNL Target] that uses Adobe Analytics as the reporting source (A4T).
 title: How Do I Create an Activity that uses A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 6a09764a-8bf1-4f69-b871-fb23136f933e
 TQID: 'https://experienceleague.adobe.com/7fdf22c0HzpPYQbKgGjHEy23oJQsjQTJpfqy93mG1kI'
 product_v2:
@@ -84,3 +86,5 @@ Creating a [!DNL Target] activity that uses [!DNL Analytics] as the reporting so
 ## A4T and Auto-Allocate and Auto-Target activities
 
 For more information, see [A4T support for Auto-Allocate and Auto-Target activities](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

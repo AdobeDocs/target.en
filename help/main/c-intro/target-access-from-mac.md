@@ -3,6 +3,8 @@ keywords: Experience Cloud;sign in;language;default ui language;default language
 description: Learn how to access [!DNL Target] from the Adobe Experience Cloud, set your default organization, and change the language of the [!DNL Target] UI and documentation.
 title: How Do I Access [!DNL Target] From the Adobe Experience Cloud?
 feature: Overview
+role: User
+level: Beginner
 exl-id: a5ac8d33-69c3-4e21-9f0f-baab430a6b76
 TQID: 'https://experienceleague.adobe.com/VieoyNb4CtBWO7peyZlJOxfFzTUbbHJvvrcg4yyfWis'
 product_v2:
@@ -87,3 +89,5 @@ The [!DNL Target] documentation is available in the following languages:
 * Chinese Simplified
 * Chinese Traditional
 * Korean
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

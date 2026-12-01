@@ -3,6 +3,8 @@ keywords: Recommendations
 description: Learn the implementation requirements for Analytics for [!DNL Target] (A4T) and what to consider before you implement this integration.
 title: What Should I Know Before Implementing A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 1c98b20b-4dd1-4011-b0cd-5096471af095
 TQID: 'https://experienceleague.adobe.com/KtHxPpwI1XiyK-Wz8BegBgsBfdPpcW8f9v08jCgVv0k'
 product_v2:
@@ -133,3 +135,5 @@ When you request [!UICONTROL Shared Audiences], you enable [!UICONTROL Target] a
 >[!IMPORTANT]
 >
 >This integration between [!UICONTROL Target] and AAM comes with extra costs. You are billed for each [!UICONTROL Target] call in AAM.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

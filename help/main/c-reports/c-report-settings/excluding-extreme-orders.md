@@ -3,6 +3,8 @@ keywords: Target;reports;report settings;extreme orders;extreme values
 description: Learn how to exclude extreme values from affecting reports in Adobe [!DNL Target] so a few unusual orders do not affect your activity results.
 title: How Do I Exclude Extreme Values in Reports?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: fd2d0c18-62c0-41e0-800c-b2ae123f0e74
 TQID: 'https://experienceleague.adobe.com/yQtG4u-sLVJ66PezWW9ZgmY8ZuK177m-hLdQq-zlmfI'
 product_v2:
@@ -38,3 +40,5 @@ When a value is marked extreme, its order value is replaced with the average ord
 
 1. Slide the **[!UICONTROL Exclude Extreme Values]** toggle to the "on" or "off" position, as desired.
 1. Click **[!UICONTROL Save]**.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

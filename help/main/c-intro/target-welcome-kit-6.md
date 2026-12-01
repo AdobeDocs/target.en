@@ -3,6 +3,8 @@ keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Learn from others' mistakes so that you do not make the same ones when using Adobe [!DNL Target] as part of your testing and personalization strategy.
 title: What are Common Mistakes When Using [!DNL Target] and How Can I Avoid Them?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -46,3 +48,5 @@ The good thing about starting your optimization and personalization program now 
 |Receiving negative or flat results from a [!DNL Target] activity.|Confirm that the activity is worth testing.|
 |Not hard coding the winning experience.|Use activity data to show value to get buy-in for hard-coding.|
 |Not sharing results beyond the testing team.|Expand communications to include lunch and learns, develop a program dashboard, and schedule stakeholder meetings.|
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

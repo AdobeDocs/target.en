@@ -4,6 +4,8 @@ description: Learn how to select the criteria (rules that determine which produc
 title: How Do I Select Criteria for A Recommendations Activity?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 119227ec-88c3-4de9-b2cf-f7d5fa2e98f6
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -27,11 +29,11 @@ If you select multiple criteria, traffic is split evenly between the selected cr
 
   Some criteria are supplied with [!DNL Recommendations]. You and your team can also create your own custom criteria. 
 
-* To create a new criteria, click **[!UICONTROL Create Criteria]** > **[!UICONTROL Create Criteria]**, then fill in the information for the new criteria. For information about creating new criteria, see [Create a New Criteria](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#task_8A9CB465F28D44899F69F38AD27352FE).
+* To create a new criteria, click **[!UICONTROL Create Criteria]** > **[!UICONTROL Create Criteria]**, then fill in the information for the new criteria. For information about creating new criteria, see [Create a New Criteria](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#create-criteria).
 
 **To select criteria:**
 
-1. While [creating a new recommendation](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#task_6874328773C64C44A73F0A130AD3F96F), in the **[!UICONTROL Select Criteria]** dialog box, locate and select one or more criteria.
+1. While [creating a new recommendation](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity), in the **[!UICONTROL Select Criteria]** dialog box, locate and select one or more criteria.
 
    You can use the [!UICONTROL Industry Type] filter, [!UICONTROL Page Type] filter, and [!UICONTROL Compatible] checkbox to filter the list of criteria. These options help you locate the desired criteria.
 
@@ -39,4 +41,6 @@ If you select multiple criteria, traffic is split evenly between the selected cr
    * **Page Type:** The page type helps you categorize your recommendations. There are also built-in criteria that can be chosen for each page type. 
    * **Compatible:** Show only those criteria where the selected page passes the required data. Not every criteria will run correctly on every page. The page or mbox needs to pass in `entity.id` or `entity.categoryId` for the current item/current category recommendations to be compatible. In general, it is best to show only compatible criteria. However, if you want incompatible criteria to be available for the activity, clear the **[!UICONTROL Compatible]** check box. This option can be disabled or enabled in your settings: **[!UICONTROL Recommendations]** > **[!UICONTROL Settings]**.
 
-1. Click **[!UICONTROL Next]** to display the [Select Design](/help/main/c-recommendations/c-design-overview/design-overview.md) dialog box.
+1. Click **[!UICONTROL Next]** to display the [Select Design](/help/main/c-recommendations/c-design-overview/design-overview.md) dialog box. 
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-algo-select-rec.md}}

@@ -4,6 +4,8 @@ description: Learn how to interpret [!UICONTROL Auto-Target] activity reports in
 title: How Do I Interpret an [!UICONTROL Auto-Target] Report?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: df3f2d91-13f8-4acb-ba31-68f91500610b
 TQID: 'https://experienceleague.adobe.com/kULapGCJA-c5IUDhu-2opyah6rRuU4l91KetAJ-oHYs'
 product_v2:
@@ -44,3 +46,5 @@ topic_v2:
 |[Important Attributes report](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)|The **[!UICONTROL Important Attributes]** report shows how, in different activities, different attributes are more (or less) important to how the model decides to personalize. It shows the top attributes that influenced the model and their relative importance.|
 
 For general reporting information, see [Reports](/help/main/c-reports/reports.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}
