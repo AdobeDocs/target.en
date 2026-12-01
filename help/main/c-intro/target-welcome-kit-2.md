@@ -136,7 +136,7 @@ integrations can be valuable for giving you access to visitor and customer data 
 
 |Integration|Details|
 | --- | --- |
-|Adobe Experience Cloud|[!DNL Target] has embedded capabilities with other [!DNL Adobe Experience Cloud] solutions to personalize experiences at scale. Leverage the power of [!DNL Target] together with [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM), and [Adobe Experience Manager](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) (AEM).|
+|Adobe Experience Cloud|[!DNL Target] has embedded capabilities with other [!DNL Adobe Experience Cloud] solutions to personalize experiences at scale. Leverage the power of [!DNL Target] together with [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM), and [Adobe Experience Manager](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) (AEM).|
 |Target APIs (Premium)|[!UICONTROL Target] offers more than 40 APIs that you can use to integrate Adobe Target with first-, second-, and third-party systems. [Learn more](/help/main/api/api-overview.md).|
 
 ## Keep in mind

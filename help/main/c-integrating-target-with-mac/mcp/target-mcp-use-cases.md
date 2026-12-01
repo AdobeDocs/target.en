@@ -1,7 +1,7 @@
 ---
 solution: Target
 product: target
-title: Adobe Target MCP server — use cases and walkthroughs
+title: Use cases and walkthroughs for the Adobe Target MCP server
 description: Explore common use cases and step-by-step prompt walkthroughs for the Adobe Target MCP server.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
@@ -24,13 +24,19 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 ---
-# [!DNL Adobe Target] MCP server — use cases and walkthroughs {#target-mcp-use-cases}
+# Use cases and walkthroughs for the [!DNL Adobe Target] MCP server {#target-mcp-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn which tasks the [!DNL Adobe Target] MCP server performs from natural-language prompts, with example prompts and the tools that the AI assistant uses.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >The [!DNL Adobe Target] MCP server is available to all customers in **Public Beta**. It is currently supported in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor**, and **ChatGPT**.
 
-This page shows you what you can accomplish with the [!DNL Adobe Target] MCP server using natural-language prompts, from quick lookups to multi-step analysis and reporting tasks.
+The [!DNL Adobe Target] MCP server handles tasks expressed as natural-language prompts, from quick lookups to multi-step analysis and reporting.
 
 >[!IMPORTANT]
 >
@@ -42,7 +48,7 @@ This page shows you what you can accomplish with the [!DNL Adobe Target] MCP ser
 
 ## Use cases {#mcp-use-cases}
 
-The following examples show how to interact with the [!DNL Adobe Target] MCP server using natural language:
+The following example prompts cover the main tasks of the [!DNL Adobe Target] MCP server:
 
 | Goal | Example prompt |
 |---|---|
@@ -53,7 +59,6 @@ The following examples show how to interact with the [!DNL Adobe Target] MCP ser
 | **Activity insights** | "Get insights for my 'Summer Sale Banner' test — what does performance look like and are there any anomalies?" |
 | **Audience management** | "List all audiences targeting mobile users and show me which activities they are associated with." |
 | **QA and preview** | "Generate QA preview URLs for activity 12345 so I can review all variants before activating." |
-<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **Implementation audit** | "What version of at.js is configured, and what response tokens are currently active?" |
 | **Change audit** | "Show me all changes made to activity 98765 in the last 30 days and who made them." |
 | **Create an A/B test** | "Create an A/B test called 'Homepage Hero Image Test' with two experiences: 'Control' and 'Variant' targeting the homepage-hero mbox." |
@@ -65,65 +70,67 @@ The following examples show how to interact with the [!DNL Adobe Target] MCP ser
 | **Update traffic split** | "Change the traffic split for activity 12345 to 70% Control and 30% Variant A." |
 | **Add a variant** | "Add a new variant called 'Holiday Theme' to A/B activity 12345 using offer 67890." |
 
+<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
+
 ## Use case walkthroughs {#mcp-use-case-walkthroughs}
 
-The following walkthroughs show how to complete common tasks using natural-language prompts with the [!DNL Adobe Target] MCP server.
+Each walkthrough gives a prompt for a common task and the tool that the AI assistant uses to complete it.
 
-+++Creating an A/B test
++++Create an A/B test
 
 **Prompt:**
 "Create an A/B test called 'Homepage Hero Image Test' with two experiences: 'Control' showing the current hero and 'Variant' showing a new summer-themed hero image. Target the homepage mbox."
 
-The AI assistant uses the `create_ab_activity` tool to create the activity with the configuration you described. The tool returns the new activity ID and a confirmation of the created experiences.
+The AI assistant uses the `create_ab_activity` tool to create the activity with the described configuration. The tool returns the ID of the new activity and a confirmation of the created experiences.
 
 +++
 
-+++Checking activity performance
++++Check the performance of an activity
 
 **Prompt:**
 "Show me the performance metrics for my 'Checkout Flow Optimization' activity over the last 30 days."
 
-The AI assistant uses `get_ab_performance_report` or `get_xt_performance_report` (depending on activity type) to retrieve conversion rates, visitor counts, and other metrics for the specified time window.
+The AI assistant uses `get_ab_performance_report` or `get_xt_performance_report`, depending on the activity type, to retrieve the conversion rates, visitor counts, and other metrics for the specified time window.
 
 +++
 
-+++Managing offers
++++Manage offers
 
 **Prompt:**
 "Create an HTML offer called 'Summer Sale Banner' with a promotional banner that says '20% off all summer items'."
 
-The AI assistant uses the `create_target_offer` tool to create the offer with your specified HTML content and returns a confirmation with the new offer ID.
+The AI assistant uses the `create_target_offer` tool to create the offer with the specified HTML content, and returns a confirmation with the ID of the new offer.
 
 +++
 
-+++Building an audience
++++Build an audience
 
 **Prompt:**
 "Create an audience called 'Mobile Visitors from California' that targets users on mobile devices located in California."
 
-The AI assistant uses the `create_target_audience` tool with the appropriate targeting rules derived from your description.
+The AI assistant uses the `create_target_audience` tool with targeting rules derived from the description.
 
 +++
 
-+++Generating QA preview links
++++Generate QA preview links
 
 **Prompt:**
 "Generate preview URLs for activity 12345 so I can test each experience."
 
-The AI assistant uses the `preview_activity` tool to generate clickable URLs that bypass audience targeting, letting you view each experience directly in your browser.
+The AI assistant uses the `preview_activity` tool to generate clickable URLs that bypass audience targeting, so each experience can be viewed directly in the browser.
 
 +++
 
-+++Creating an Experience Targeting activity
++++Create an Experience Targeting activity
 
 **Prompt:**
 "Create an Experience Targeting activity called 'Geo Personalization' that shows different hero banners to visitors from different regions."
 
-The AI assistant uses `create_xt_activity` to build the activity with audience-based experience mapping according to the regions you describe.
+The AI assistant uses `create_xt_activity` to build the activity, with an audience-based experience mapping that follows the described regions.
 
 +++
 
-+++Scheduling an activity
++++Schedule an activity
 
 **Prompt:**
 "Update the schedule for activity 12345 to start on May 1st and end on May 31st."

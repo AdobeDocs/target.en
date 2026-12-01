@@ -1,7 +1,7 @@
 ---
 keywords: analytics tracking server;A4T;Adobe Experience Cloud debugger;Adobe Experience Platform debugger;reporting source;developer tools
-description: Learn how to specify an Analytics tracking server for activities that use Analytics for [!DNL Target] (A4T) if you are using an older version of at.js.
-title: How do I Use an Analytics Tracking Server?
+description: Learn how to specify an Analytics tracking server for activities that use Analytics for [!DNL Target] (A4T) with an older version of at.js.
+title: Use an Analytics tracking server
 feature: Analytics for Target (A4T)
 role: User, Developer
 level: Intermediate
@@ -26,70 +26,68 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Use an [!DNL Analytics] tracking server
+# Use an [!DNL Analytics] tracking server {#analytics-tracking-server}
 
-If you are using an older version of at.js, you must specify an [!DNL Analytics] tracking server for activities that use [!DNL Adobe Analytics] for [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn when an [!DNL Analytics] tracking server must be specified for A4T activities, how to identify it and where to enter it.
+
+>[!ENDSHADEBOX]
+
+Activities that use [!DNL Adobe Analytics] for [!DNL Adobe Target] (A4T) with an older version of at.js require an [!DNL Analytics] tracking server. To ensure that data from [!DNL Target] goes to the correct location in [!DNL Analytics], A4T requires an [!DNL Analytics] tracking server to be sent in all calls to Modstats from [!DNL Target]. For implementations that use multiple tracking servers, use the [!DNL Adobe Experience Platform Debugger] or the Developer Tools of the browser to determine the correct tracking server for the activity.
 
 >[!NOTE]
 >
->You do not need to specify a tracking server during activity creation if you are using at.js version 0.9.1 (or later). The at.js library automatically sends tracking server values to [!DNL Target]. During activity creation, you can leave the [!UICONTROL Tracking Server] field empty on the [!UICONTROL Goals & Settings] page.
->
->The [!DNL Target] team supports both at.js 1.*x* and at.js 2.*x*. Upgrade to the most recent update of either major version of at.js to ensure that you are running a supported version. For more information, see [at.js version details](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.
+>A tracking server does not need to be specified during activity creation with at.js version 0.9.1 (or later). The at.js library automatically sends tracking server values to [!DNL Target], so the **[!UICONTROL Tracking Server]** field on the **[!UICONTROL Goals & Settings]** page can be left empty during activity creation.
 
-To ensure that data from [!DNL Target] goes to the correct location in [!DNL Analytics], A4T requires an [!DNL Analytics] tracking server to be sent in all calls to Modstats from [!DNL Target]. For implementations using multiple tracking servers, use the [!DNL Adobe Experience Platform Debugger] or your browser's Developer Tools to determine the correct tracking server for your activity.
+The [!DNL Target] team supports both at.js 1.*x* and at.js 2.*x*. Upgrade to the most recent update of either major version of at.js to ensure that a supported version is running. For more information, see [at.js version details](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.
 
-## Get the [!DNL Analytics] tracking server using the [!DNL Adobe Experience Platform Debugger]
+## Tracking server types {#tracking-server-types}
 
-The debugger should be viewed on a page where the activity is delivered to ensure you select the correct tracking server. You can also specify a default tracking server for each account. Contact Customer Care to specify or modify the default.
+The hostname of a request identifies the tracking server. The following table describes the types of tracking servers.
 
-1. From the page on which you are creating your activity, open the [!DNL Adobe Experience Platform Debugger].
+| Type | How to recognize it | Example |
+|---|---|---|
+| First-party tracking server | The hostname of the request matches the domain of the page. | On `adobe.com`, `adobe.com` is the first-party tracking server. |
+| Third-party tracking server | The hostname is typically `[company].sc.omtrdc.net`, where company is the name of the company, and always ends in `sc.omtrdc.net`. | `[company].sc.omtrdc.net` |
+| CNAME implementation | A CNAME first-party tracking server. | `sstats.adobe.com` for an https (secure) request. `stats.adobe.com` for an http (non-secure) page. |
 
-   If you have not installed the debugger, see [Adobe Experience Platform Debugger overview](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
+## Find the tracking server {#find-tracking-server}
 
-1. Click **[!UICONTROL Analytics]** in the left navigation menu.
+View the tracking server on a page where the activity is delivered, to ensure that the correct tracking server is selected. A default tracking server can also be specified for each account. Contact Customer Care to specify or modify the default.
+
+### Use the Debugger {#use-debugger}
+
+1. From the page on which the activity is created, open the [!DNL Adobe Experience Platform Debugger].
+
+   If the debugger is not installed, see [Adobe Experience Platform Debugger overview](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
+
+1. Click **[!UICONTROL Analytics]** in the left navigation menu. The [!DNL Analytics] tracking server is found in the **[!UICONTROL Hostname]** section of the debugger.
 
    ![Screen_DebuggerTrackServ image](assets/Screen_DebuggerTrackServ.png)
 
-   The [!DNL Analytics] tracking server is found in the [!UICONTROL Hostname] section of the debugger.
+### Use the browser Developer Tools {#use-developer-tools}
 
-   * **First-party tracking server**: If the hostname of the request matches the domain you are on, then it is a first-party tracking server. For example, if you are on `adobe.com`, `adobe.com` is the first-party tracking server.
-   * **Third-party tracking server**: A third-party tracking server is typically `[company].sc.omtrdc.net` where the company is the name of your company, but always ends in `sc.omtrdc.net`.
-   * **CNAME implementations**: `sstats.adobe.com` is an example of a CNAME first-party tracking server for an https (secure) request. `stats.adobe.com` is an example of a CNAME first-party request for an http (non-secure) page.
-
-1. Copy the entire contents of the field.
-
-1. In the **[!UICONTROL Reporting Settings]** section of the **[!UICONTROL Goal & Settings]** screen of your activity, paste the tracking server information in the **[!UICONTROL Tracking Server]** field.
-
-   >[!NOTE]
-   >
-   >Select [!UICONTROL Analytics as the Reporting Source] for your activity for the [!UICONTROL Tracking Server] field to be available.
-
-## Get the [!DNL Analytics] tracking server using your browser's Developer Tools
-
-The Developer Tools should be viewed on a page where the activity is delivered to ensure you select the correct tracking server. You can also specify a default tracking server for each account. Contact Customer Care to specify or modify the default.
-
-1. From the page on which you are creating your activity, open the browser's Developer Tools (in Google Chrome, click the three vertical ellipses in the top-right corner > More Tools > Developer Tools).
+1. From the page on which the activity is created, open the Developer Tools of the browser. In Google Chrome, click the three vertical ellipses in the top-right corner > **More Tools** > **Developer Tools**.
 
    ![Chrome developer tools](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-dev-tools.png)
 
 1. Click the **[!UICONTROL Network]** tab.
 
-1. Filter for `/ss,` to display the [!DNL Analytics] requests.
+1. Filter for `/ss,` to display the [!DNL Analytics] requests. The tracking server is the hostname of the request.
 
    ![Chrome developer tools with /ss search](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-search.png)
 
-   The tracking server is the hostname of the request.
+## Enter the tracking server {#enter-tracking-server}
 
-   * **First-party tracking server**: If the hostname of the request matches the domain you are on, then it is a first-party tracking server. For example, if you are on `adobe.com`, `adobe.com` is the first-party tracking server.
-   * **Third-party tracking server**: A third-party tracking server is typically `[company].sc.omtrdc.net` where the company is the name of your company, but always ends in `sc.omtrdc.net`.
-   * **CNAME implementations**: `sstats.adobe.com` is an example of a CNAME first-party tracking server for an https (secure) request. `stats.adobe.com` is an example of a CNAME first-party request for an http (non-secure) page.
+After the tracking server is identified, enter it in the settings of the activity.
 
 1. Copy the entire contents of the field.
 
-1. In the **[!UICONTROL Reporting Settings]** section of the **[!UICONTROL Goal & Settings]** screen of your activity, paste the tracking server information in the **[!UICONTROL Tracking Server]** field.
+1. In the **[!UICONTROL Reporting Settings]** section of the **[!UICONTROL Goals & Settings]** page of the activity, paste the tracking server information in the **[!UICONTROL Tracking Server]** field.
 
    >[!NOTE]
    >
-   >Select [!UICONTROL Analytics as the Reporting Source] for your activity for the [!UICONTROL Tracking Server] field to be available.
+   >Select **[!UICONTROL Analytics]** as the **[!UICONTROL Reporting Source]** for the activity so that the **[!UICONTROL Tracking Server]** field is available.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

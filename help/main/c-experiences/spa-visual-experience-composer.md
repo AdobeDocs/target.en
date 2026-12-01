@@ -392,7 +392,7 @@ If you want to use Auto-Target A/B activities, you can move all of your actions 
 |[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)|Yes|
 |[Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)|Yes|
 |[Customer Attributes](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}|Yes|
-|[AEM Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)|Yes|
+|[AEM Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)|Yes|
 
 ## Supported features {#supported-features}
 

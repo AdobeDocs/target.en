@@ -96,7 +96,7 @@ Use these options to deliver content that already exists in [!DNL Target].
   1. Select the image, then click **[!UICONTROL Edit Links]**.
   1. Enter the URL or select the page of the site, then click **[!UICONTROL Update]**.
 
-* **[!UICONTROL Change Experience Fragment]**: select an Experience Fragment. See [Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Change Experience Fragment]**: select an Experience Fragment. See [Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 * **[!UICONTROL Change Content Fragment]**: select a Content Fragment. See [Content Fragments](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md).
 * **[!UICONTROL Change Redirect Offer]**: select an existing redirect offer. See [Create redirect offers](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 * **[!UICONTROL Change Remote Offer]**: select an existing remote offer. See [Create remote offers](/help/main/c-experiences/c-manage-content/about-remote-offers.md).

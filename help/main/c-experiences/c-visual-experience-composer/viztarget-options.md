@@ -222,7 +222,7 @@ The menu at the top of the text element does the following:
 * Configure the attributes of the text (bold, italic, underline or strike through) ( ![Choose text Attributes icon](/help/main/assets/icons/Text.svg) ).
 * Configure the alignment of the text (left, center, right or justify) ( ![Text Alignment icon](/help/main/assets/icons/TextAlignCenter.svg) ).
 * Insert a link ( ![Insert Link icon](/help/main/assets/icons/Link.svg) ).
-* Replace the content with an HTML offer, [Experience Fragment](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) or [Recommendation](/help/main/c-recommendations/recommendations-as-an-offer.md).
+* Replace the content with an HTML offer, [Experience Fragment](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) or [Recommendation](/help/main/c-recommendations/recommendations-as-an-offer.md).
 * Edit the HTML ( ![Insert HTML icon](/help/main/assets/icons/Code.svg) ).
 * Add personalization ( ![Add Personalization icon](/help/main/assets/icons/PersonalizationField.svg) ).
 * Delete the text ( ![Delete icon](/help/main/assets/icons/Delete.svg) ).

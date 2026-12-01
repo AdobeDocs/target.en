@@ -1,7 +1,7 @@
 ---
 keywords: analytics tracking server;A4T;analytics segments;report suites;incorrect data;orphaned;sdid;VisitorAPI.js;mboxMCSDID;phantom;unspecified
 description: Explore common issues customers have encountered when using Analytics for [!DNL Target] (A4T).
-title: How Do I Troubleshoot the Analytics and [!DNL Target] Integration (A4T)
+title: Troubleshoot the Analytics and [!DNL Target] integration (A4T)
 feature: Analytics for Target (A4T)
 role: Admin, Developer
 level: Intermediate, Experienced
@@ -28,93 +28,124 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 ---
-# Troubleshoot the Analytics and [!DNL Target] integration (A4T)
+# Troubleshoot the Analytics and [!DNL Target] integration (A4T) {#troubleshoot-a4t}
 
-This topic covers some common issues that have been encountered when using [!DNL Adobe Analytics] as the reporting source for [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## Activities do not show data in Analytics, but are instead listed as "unspecified." {#unspecified}
+**On this page:** Learn how to resolve common issues that occur when [!DNL Adobe Analytics] is used as the reporting source for [!DNL Adobe Target] (A4T).
 
-There are several reasons why data shows as "unspecified" could happen:
+>[!ENDSHADEBOX]
 
-* Classification in [!DNL Target] has not fully processed.
+This page describes common issues encountered with A4T, with the cause or the checks to perform for each one. Each issue below starts with a short answer. Expand an issue for the details.
 
-  Classification generally takes from 24 through 72 hours to classify reports after the first save.
 
-* The report suite does not contain any data, but [!DNL Target] has tried to classify hits. [!DNL Target] cannot classify data until the first hit occurs.
++++ Activities are listed as "unspecified" in Analytics
 
-  Ensure that the report suite has had at least one hit. 
+**Classification is not complete, the report suite has no hits yet, or the classification call failed.**
 
-* The classification call from [!DNL Target] to [!DNL Analytics] failed.
+Several reasons can cause data to show as "unspecified":
 
-  [Contact Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) for assistance.
+* Classification in [!DNL Target] has not fully processed. Classification generally takes from 24 through 72 hours after the first save.
+* The report suite does not contain any data, but [!DNL Target] has tried to classify hits. [!DNL Target] cannot classify data until the first hit occurs. Ensure that the report suite has had at least one hit.
+* The classification call from [!DNL Target] to [!DNL Analytics] failed. [Contact Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) for assistance.
 
-If you break down the "unspecified" row by the "Analytics for Target" dimension and it consists no activity ids, it means that everything is classified properly. If activity ids are listed there, then it serves as an indication for a classification issue.
-
->[!NOTE]
->
->Sometimes data displays correctly in reports, but then reverts to "unspecified" because a new activity was added that has not completed classification. Remember that it generally takes from 24 through 72 hours to classify reports after the first save.
->
->No data is lost when listed as "unspecified." The data is properly assigned to the appropriate activity or experience after the classification runs.
-
-## A4T Activity reports include a row with many "unspecified" events. {#added_unspecified_events}
-
-There might be an "[!UICONTROL Unspecified]" events row shown in your report, depending on the metric you use to display your data with.
-
-Typically, this row displays if you choose a common metric in the report that is not [!DNL Target]-specific (for example, [!UICONTROL Page Views], [!UICONTROL Visits], [!UICONTROL Unique Visitors], and so forth). In this case, the [!UICONTROL "Unspecified"] row includes all the [!UICONTROL Page Views], [!UICONTROL Visits], and [!UICONTROL Unique Visitors] that are not associated to [!DNL Target] activities.
-
-That row will not have any [!DNL Target]-associated information (for example, no visitors, visits, or impressions). For more information, see ["Unspecified," "None," "Other," and "Unknown" in reporting](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=en) in the *Analytics tech notes*.
-
-If you choose a [!DNL Target]-specific metric in the report, that [!UICONTROL "Unspecified"] row does not display. The only way to avoid having it in the report altogether is to set a [!DNL Target] call on every request sent from that page, which is not common or necessary.
-
-## Estimated lift in revenue metric does not show correct data. {#section_35D766E5E4D347C39E15D08AA883FBB0}
-
-Lift and confidence details are not available in Analytics. They are, however, available in the Target reports.
-
-## Activities do not appear in Analytics reports. {#section_F7001EB4670F4B3497CC7DA60BBDA6D5}
-
-A4T activities require an analytics tracking server to be specified. See [Using an Analytics Tracking Server](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823) to make sure that your Analytics Tracking Server is set up correctly.
+If the "unspecified" row is broken down by the **[!UICONTROL Analytics for Target]** dimension and it lists no activity IDs, everything is classified properly. If activity IDs are listed, a classification issue is indicated.
 
 >[!NOTE]
 >
->You do not need to specify a tracking server during activity creation if you are using at.js version 0.9.1 (or later). The at.js library automatically sends tracking server values to [!DNL Target]. During activity creation, you can leave the [!UICONTROL Tracking Server] field empty on the [!UICONTROL Goals & Settings] page.
+>Data sometimes displays correctly in reports, but then reverts to "unspecified" because a new activity was added that has not completed classification. Classification generally takes from 24 through 72 hours after the first save.
+>
+>No data is lost when listed as "unspecified". The data is properly assigned to the appropriate activity or experience after the classification runs.
 
-## My Analytics segments do not appear in Target. {#section_DEE87F1557834F448E99381D3D02EEEF}
++++
 
-Make sure you have the right permissions before you start creating A4T activities:
++++ An "Unspecified" row with many events in A4T activity reports
 
-* Belong to the Web Services Access group in Adobe Analytics to be able to use Analytics as the reporting source for Target 
-* Be a member of one or more Experience Cloud groups that have access to Analytics and Target. 
-* Verify that Analytics and Target appear in the Marketing Apps section of the left navigation.
+**This is expected with metrics that are not [!DNL Target]-specific.**
 
-## Bounce rates, bounces, and exits metrics appear as positives in reports. {#section_B5C3D56EF0344407AE67ABEB93037F5A}
+An "[!UICONTROL Unspecified]" events row can be shown in a report, depending on the metric used to display the data.
+
+Typically, this row displays when a common metric that is not [!DNL Target]-specific is chosen in the report (for example, **[!UICONTROL Page Views]**, **[!UICONTROL Visits]** or **[!UICONTROL Unique Visitors]**). In this case, the "[!UICONTROL Unspecified]" row includes all the page views, visits and unique visitors that are not associated with [!DNL Target] activities.
+
+That row has no [!DNL Target]-associated information (for example, no visitors, visits or impressions). For more information, see ["Unspecified," "None," "Other," and "Unknown" in reporting](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=en) in the *Analytics tech notes*.
+
+When a [!DNL Target]-specific metric is chosen in the report, the "[!UICONTROL Unspecified]" row does not display. The only way to avoid the row in the report altogether is to set a [!DNL Target] call on every request sent from that page, which is not common or necessary.
+
++++
+
++++ Estimated lift in revenue metric does not show correct data
+
+**Lift and confidence are available only in [!DNL Target] reports.**
+
+Lift and confidence details are not available in [!DNL Analytics]. They are, however, available in the [!DNL Target] reports.
+
++++
+
++++ Activities do not appear in Analytics reports
+
+**An [!DNL Analytics] tracking server must be specified.**
+
+A4T activities require an [!DNL Analytics] tracking server to be specified. See [Use an Analytics tracking server](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#analytics-tracking-server) to make sure that the tracking server is set up correctly.
+
+>[!NOTE]
+>
+>A tracking server does not need to be specified during activity creation with at.js version 0.9.1 (or later). The at.js library automatically sends tracking server values to [!DNL Target], so the **[!UICONTROL Tracking Server]** field on the **[!UICONTROL Goals & Settings]** page can be left empty during activity creation.
+
++++
+
++++ Analytics segments do not appear in Target
+
+**Check the permissions and the access to [!DNL Analytics] and [!DNL Target].**
+
+Make sure that the following permissions are in place before A4T activities are created:
+
+* Membership in the Web Services Access group in [!DNL Adobe Analytics], to be able to use [!DNL Analytics] as the reporting source for [!DNL Target].
+* Membership in one or more [!DNL Experience Cloud] groups that have access to [!DNL Analytics] and [!DNL Target].
+* [!DNL Analytics] and [!DNL Target] appear in the Marketing Apps section of the left navigation.
+
+For more information, see [Permissions for A4T](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md).
+
++++
+
++++ Bounce rates, bounces and exits metrics appear as positives in reports
+
+**This is a known issue. The lift is shown as if the metrics were positive.**
 
 These metrics appearing as positives in reports is a known issue.
 
-Although these metrics are negative, the lift is shown as if they were positive in the Target reports. For example, even though you want a lower bounce rate, the higher bounce rate is shown as the winner with highest lift. Be aware of these and similar metrics, and whether you'd prefer to decrease or increase the numbers, when making decisions based on your reports.
+Although these metrics are negative, the lift is shown as if they were positive in the [!DNL Target] reports. For example, even though a lower bounce rate is the aim, a higher bounce rate is shown as the winner with the highest lift. Be aware of these and similar metrics, and of whether an increase or a decrease is preferable, when making decisions based on the reports.
 
-## The report suite I need does not display. {#section_BD8F956E41D6475B98B7BF0C74CC387C}
++++
 
-The list of report suites that appears in [!DNL Target Standard/Premium] is the list of report suites that have been configured for [!DNL Analytics] as the reporting source for [!DNL Target] (A4T). You might not see every report suite that you have.
++++ The required report suite does not display
 
-If you are using multiple reporting sources, the report suites must be present in the default reporting source set in [!DNL Target] as well. If the report suites are not in the default reporting source, the reports suites do not display.
+**Only report suites configured for A4T are listed.**
 
-If you still do not see the report suite that you are looking for, contact [Client Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) to get it enabled.
+The list of report suites that appears in [!DNL Target Standard/Premium] is the list of report suites that have been configured for [!DNL Analytics] as the reporting source for [!DNL Target] (A4T). Not every available report suite is necessarily listed.
 
-## I'm not seeing as much data in reports as expected. {#section_75002584FA63456D8D9086172925DD8D}
+When multiple reporting sources are used, the report suites must also be present in the default reporting source set in [!DNL Target]. If the report suites are not in the default reporting source, the report suites do not display.
 
-Review your implementation, especially on pages where your visitors qualify for experiences and ensure that the supplemental data IDs match in the [!DNL Target] and [!DNL Analytics] calls. 
+If the report suite is still not listed, contact [Client Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) to get it enabled.
+
++++
+
++++ Less data in reports than expected
+
+**The supplemental data IDs must match in the [!DNL Target] and [!DNL Analytics] calls.**
+
+Review the implementation, especially on pages where visitors qualify for experiences, and ensure that the supplemental data IDs match in the [!DNL Target] and [!DNL Analytics] calls.
 
 * **at.js 1.x**: In the [!DNL Target] call, the supplemental ID is contained in the `mboxMCSDID` parameter. In the [!DNL Analytics] call, the supplemental ID is contained in the `sdid` parameter.
 * **at.js 2.x**: In the [!DNL Target] call, the supplemental ID is returned in the HTTP header as the value for `experienceCloud.analytics.supplementalDataId`. In the [!DNL Analytics] call, the supplemental ID is contained in the `sdid` parameter.
 
-The easiest way to examine the supplemental ID is by using the Adobe Experience Platform Debugger.
-
-If you have not installed the debugger, see [Introduction to the Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html).
+The supplemental ID is examined most easily with the [!DNL Adobe Experience Platform Debugger]. If the debugger is not installed, see [Introduction to the Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html).
 
 ![Debugger](/help/main/c-integrating-target-with-mac/a4t/assets/debugger.png)
 
 If there is no supplemental data ID in the [!DNL Target] call, confirm that the [!DNL VisitorAPI.js] file is loaded before [!DNL at.js]. If there is no supplemental data ID in the [!DNL Analytics] call, confirm that the [!DNL Target] call fires before the [!DNL Analytics] call.
 
-For more information, see [Analytics for Target Implementation](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A) or contact [Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+For more information, see [Analytics for Target Implementation](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#a4t-implementation) or contact [Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
++++
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

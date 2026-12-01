@@ -1,7 +1,7 @@
 ---
 keywords: faq;frequently asked questions;analytics for target;a4T;sitecatalyst;campaign>recipe;test&target;integration
 description: Find answers to questions that are frequently asked about the legacy SiteCatalyst to Test&Target integration and using Analytics for [!DNL Target] (A4T).
-title: Where Can I Find FAQs About the SiteCatalyst to Test&Target Integration?
+title: Legacy SiteCatalyst to Test&Target integration - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -21,17 +21,21 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Legacy SiteCatalyst to Test&Target integration - A4T FAQ
+# Legacy SiteCatalyst to Test&Target integration - A4T FAQ {#a4t-faq-old-integration}
 
-This topic contains answers to questions that are frequently asked about the legacy SiteCatalyst to Test&Target integration and using [!DNL Adobe Analytics] as the reporting source for [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## Why do I see an Activities report and a Campaign>Recipe report in Analytics? {#section_ECF18A7E759A4E7F93553DB187A677E9}
+**On this page:** Learn why both an Activities report and a Campaign>Recipes report can appear in [!DNL Analytics], and how to turn off the legacy report.
 
-+++Answer
-The SiteCatalyst to Test&Target integration (the old integration) and Analytics for Target (A4T) are different.
+>[!ENDSHADEBOX]
 
-The Activities report is for the newer A4T integration.
+The SiteCatalyst to Test&Target integration (the old integration) and [!DNL Analytics for Target] (A4T) are different integrations. Each one has its own report in [!DNL Adobe Analytics].
 
-The Campaign>Recipes report is for the legacy SiteCatelyst to Test&Target integration. Contact Client Care if you want to turn off this report. They can immediately turn off the report. The report is hidden, but the underlying data is still available if it must be re-enabled.
+| Report | Integration |
+|---|---|
+| Activities | The newer A4T integration. |
+| Campaign>Recipes | The legacy SiteCatalyst to Test&Target integration. |
 
-+++
+## Turn off the Campaign>Recipes report
+
+Contact Client Care to turn off the Campaign > Recipes report. Client Care can turn off the report immediately. The report is hidden, but the underlying data is still available if the report must be re-enabled.

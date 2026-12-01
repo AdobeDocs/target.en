@@ -21,4 +21,4 @@ topic_v2:
 
 Using Analytics as your reporting source for Target (A4T) gives you access to Analytics reports for your Target activities.
 
-For more information about A4T reports, see [A4T Reporting](/help/main/c-integrating-target-with-mac/a4t/reporting.md#concept_716AF8D545AD404EAAEE99A6DB7B9483) in the [Adobe Analytics as the Reporting Source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) section.
+For more information about A4T reports, see [A4T Reporting](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting) in the [Adobe Analytics as the Reporting Source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) section.

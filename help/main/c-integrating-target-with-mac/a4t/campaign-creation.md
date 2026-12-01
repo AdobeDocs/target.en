@@ -1,7 +1,7 @@
 ---
 keywords: a4t;A4T;Analytics as the reporting source for Target
 description: Learn how to configure an activity in Adobe [!DNL Target] that uses Adobe Analytics as the reporting source (A4T).
-title: How Do I Create an Activity that uses A4T?
+title: Create an activity that uses Analytics as the reporting source
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -21,70 +21,74 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Create an activity that uses Analytics as the reporting source
+# Create an activity that uses Analytics as the reporting source {#create-a4t-activity}
 
-You can configure an activity in [!DNL Adobe Target] to use [!DNL Adobe Analytics] as the reporting source (A4T).
+>[!BEGINSHADEBOX]
 
-Before you set up an activity that uses [!DNL Analytics] as the reporting source, establish the goal for the activity, such as improving revenue per visitor (RPV) or increasing clicks on your shopping cart. Choose a final success metric for the activity. Although you can select more metrics at any time in [!DNL Analytics], you must still specify a particular metric you expect this test to affect.
+**On this page:** Learn how to create an activity in [!DNL Adobe Target] that uses [!DNL Adobe Analytics] as the reporting source (A4T).
 
-## Create the activity
+>[!ENDSHADEBOX]
 
-Creating a [!DNL Target] activity that uses [!DNL Analytics] as the reporting source is similar to setting up a regular [!DNL Target] activity, with a few important differences. For example, you cannot select a segment for reporting while creating the activity because all segments available in [!DNL Analytics] can be applied when viewing a report. 
+An activity in [!DNL Adobe Target] can use [!DNL Adobe Analytics] as the reporting source (A4T). Creating such an activity is similar to setting up a regular [!DNL Target] activity, with a few important differences. For example, a segment for reporting cannot be selected while the activity is created, because all the segments available in [!DNL Analytics] can be applied when a report is viewed.
+
+## Before you begin {#before-you-begin}
+
+Before setting up an activity that uses [!DNL Analytics] as the reporting source, establish the goal of the activity, such as improving revenue per visitor (RPV) or increasing clicks on the shopping cart. Choose a final success metric for the activity. More metrics can be selected at any time in [!DNL Analytics], but a particular metric that the test is expected to affect must still be specified.
+
+## Considerations {#a4t-activity-considerations}
+
+The following points describe how an A4T activity differs from a regular activity.
+
+### Activity names
+
+* An activity name cannot include the "%" character if [!DNL Analytics] is used as the reporting source.
+* The same activity name must not be used for two activities from separate [workspaces](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) that are using A4T reporting.
+
+### Activity goal {#activity-goal}
+
+Each activity requires a success metric as its goal. The goal is the conversion activity that signals a successful activity. As a best practice, never run a test without a goal to improve in some specific way. Setting a goal does not prevent the use of another metric when the test results are evaluated. The goal is, however, a reminder of the one thing to improve with the activity.
+
+A custom [!DNL Target]-based metric can be sent to [!DNL Analytics] instead of relying only on [!DNL Analytics] data. For example, clicking a page, which [!DNL Analytics] does not usually track, can be monitored. This custom metric is sent to [!DNL Analytics] automatically from the [!DNL Target] server, and it appears as the "[!DNL Target] Conversion" metric in the metrics selector in [!DNL Analytics]. The [!DNL Target] Conversion metric is empty when [!DNL Analytics] metrics are used.
+
+### Visitors after the goal
+
+The visitor remains in the activity after reaching the goal. The visitor continues to see the activity content but is not counted as a new activity entry.
+
+### Audiences for reporting
+
+When an activity is set up after [!DNL Analytics] is set as the reporting source, there is no option to set up audiences for reporting. [!DNL Analytics] segments are available in the [!DNL Target] Activities report.
+
+## Create the activity {#create-activity}
+
+The following steps create an activity whose reporting is based on [!DNL Analytics] data. For the A4T naming rules, see [Considerations](#a4t-activity-considerations).
 
 1. Click **[!UICONTROL Create Activity]**.
 
-   >[!NOTE]
-   >
-   >An activity name cannot include the "%" character if [!DNL Analytics] is used as the reporting source.
-   >
-   >Do not use the same activity name for two activities from separate [workspaces](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) that are using A4T reporting.
-
 1. Select the activity type and begin setting up the activity.
 
-   If you want to create an [!UICONTROL Auto-Allocate] or [!UICONTROL Auto-Target] activity, see [A4T support for Auto-Allocate and Auto-Target activities](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md) for more information.
+   To create an **[!UICONTROL Auto-Allocate]** or **[!UICONTROL Auto-Target]** activity, see [A4T support for Auto-Allocate and Auto-Target activities](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
 
-1. When you get to the **[!UICONTROL Settings]** portion of the activity creation flow, choose **[!UICONTROL Adobe Analytics]** and specify your company.
+1. In the **[!UICONTROL Settings]** step of the activity creation flow, choose **[!UICONTROL Adobe Analytics]** and specify the company.
+    ![](assets/campaign_creation_1.png)
+
 1. Select a report suite.
 
-   You can choose any report suite that is available to you in [!DNL Analytics]. The report suite defines where the collected data is available. Virtual report suites are not included in the report suite list.
+   Any report suite that is available in [!DNL Analytics] can be chosen. The report suite defines where the collected data is available. Virtual report suites are not included in the report suite list.
 
-   You might encounter two possible errors while selecting the report suite:
+   +++ Troubleshoot report suite selection
 
-   * You get an error that no report suites are available, but your account is properly set up.
+   **No report suites are available, although the account is properly set up.** Check the [!DNL Analytics] company. If the [!DNL Adobe Experience Cloud] account is tied to more than one [!DNL Analytics] company, log out of [!DNL Target], and log in to [!DNL Analytics] under the right company. Then return to [!DNL Target], and the report suites load.
 
-     Check your [!DNL Analytics] company. If your [!DNL Adobe Experience Cloud] account is tied to more than one [!DNL Analytics] company, log out of [!DNL Target], and log in to [!DNL Analytics] under the right company. Then return to [!DNL Target], and the report suites load. 
+   **The expected report suite is not listed.** Only report suites that are provisioned to connect to [!DNL Target] are available for selection. First log out and log back in to the [!DNL Adobe Experience Cloud], then try again. If one or more report suites are still missing from the list, [contact Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
-   * You do not see the report suite that you expect.
+   +++
 
-     Only report suites that are provisioned to connect to [!DNL Target] are available for selection. If you do not see the report suites that you expect, first try logging out and logging back in to the [!DNL Adobe Experience Cloud] to try again.
-
-   If one or more report suites are still missing from the list, please [contact Customer Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
-
-1. Specify your tracking server.
-
-   See [Using an Analytics Tracking Server](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823).
+1. Specify the tracking server. See [Use an Analytics tracking server](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#analytics-tracking-server).
 
 1. Define the experience.
-1. Specify the activity goal.
 
-   You are required to select a success metric to use as a goal for each activity. Your activity goal is the conversion activity that signals a successful activity. It is best practice never to run a test without having a goal to improve in some specific way. You can choose any [!DNL Analytics] metric available in the [!DNL Analytics] metric selector.
-
-   >[!NOTE]
-   >
-   >You can send a custom Target-based metric to [!DNL Analytics] rather than relying only on [!DNL Analytics] data. For example, you can monitor clicking a page, which is not usually tracked by [!DNL Analytics]. This custom metric is sent to [!DNL Analytics] automatically from the [!DNL Target] server, and appears as the "[!DNL Target] Conversion" metric in the metrics selector in [!DNL Analytics]. The [!DNL Target] Conversion metric is empty if you choose to use [!DNL Analytics] metrics.
-
-   Setting a goal does not mean you cannot use another metric when evaluating test results. The goal is, however, a reminder of the one thing you want to improve with the activity.
-
-   The visitor remains in the activity after they reach the goal. The visitor continues to see activity content but is not counted as a new activity entry.
-
-   >[!NOTE]
-   >
-   >When setting up an activity after setting up [!DNL Analytics] as your reporting source, there is no option to set up audiences for reporting. [!DNL Analytics] segments are available in the [!DNL Target] Activities report.
+1. Specify the activity goal. Any [!DNL Analytics] metric that is available in the [!DNL Analytics] metric selector can be chosen. For more information, see [Activity goal](#activity-goal).
 
 1. Click **[!UICONTROL Save]**.
-
-## A4T and Auto-Allocate and Auto-Target activities
-
-For more information, see [A4T support for Auto-Allocate and Auto-Target activities](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

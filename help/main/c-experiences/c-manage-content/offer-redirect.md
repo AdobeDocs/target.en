@@ -1,7 +1,7 @@
 ---
 keywords: redirect offer;create redirect offer;add html offer;Pass all URL parameters in redirect
-description: Learn how to create redirect offers to seamlessly guide browsers to new pages.
-title: How Do I Create Redirect Offers?
+description: Learn how to create redirect offers that send visitors to a different page, and how to apply them in activities.
+title: Create redirect offers
 feature: Experiences and Offers
 role: User
 level: Intermediate
@@ -28,105 +28,121 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 ---
-# Create redirect offers
+# Create redirect offers {#create-redirect-offers}
 
-Learn how to create redirect offers to seamlessly guide browsers to new pages. 
+>[!BEGINSHADEBOX]
 
-You might have two completely different pages to test instead of just changing pieces of content within a page. In this case, your A/B test compares page A vs. page B. Set up an [!UICONTROL A/B Test] activity with two experiences: one pointing to the default page A, and the other redirecting to page B. The offer is configured to redirect the visitor to a different page.
+**On this page:** Learn how to create redirect offers that send visitors to a different page, and how to apply them in activities.
+
+>[!ENDSHADEBOX]
+
+>[!IMPORTANT]
+>
+>Consult the implementation consultant before launching tests that use redirect offers.
+
+A redirect offer sends visitors to a different page instead of changing pieces of content within a page. It suits the comparison of two completely different pages, where an A/B test compares page A with page B. The [!UICONTROL A/B Test] activity has two experiences: one points to the default page A, and the other uses a redirect offer to send the visitor to page B.
+
+The redirect offer runs JavaScript code that redirects the browser. The code uses the `window.location.replace();` method, so the page that the visitor is redirected from is not stored in the browser history. Visitors can therefore still use the back button of the browser. To pass the referrer value of the landing page, use an HTML offer instead of a redirect offer.
 
 >[!NOTE]
 >
-> * Redirect offers can be created on the [!UICONTROL Offers] > [!UICONTROL Code Offers] page or in the [Forms-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). You cannot create or apply redirect offers in the [!UICONTROL Visual Experience Composer] (VEC). Content is injected in the [!DNL Target] request locations, so these locations are most likely not appropriate for a global [!DNL Target] request.
+>* Redirect offers can be created on the **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]** page or in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). They cannot be created or applied in the [!UICONTROL Visual Experience Composer] (VEC), because content is injected in the [!DNL Target] request locations, which are most likely not appropriate for a global [!DNL Target] request.
 >
->* You cannot use redirect offers in AJAX mboxes (`mboxUpdate`).
+>* Redirect offers cannot be used in AJAX mboxes (`mboxUpdate`).
 >
->* For redirect offers in activities using [[!UICONTROL Analytics as the reporting source]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), your implementation must meet certain minimum requirements. In addition, there is important information that you need to know. See [Redirect Offers - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#concept_21BF213F10E1414A9DCD4A98AF207905).
+>* Redirect offers in activities that use [**[!UICONTROL Analytics as the reporting source]**](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) require an implementation that meets minimum requirements, and further important information applies. See [Redirect Offers - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md).
 >
->* For information about setting up an experience that redirects, see [Redirect to a URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url).
+>* To set up an experience that redirects, see [Redirect to a URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url).
 
-The redirect offer executes JavaScript code to redirect the browser. It uses the `window.location.replace();` method, so the page the visitor is redirected from is not stored in the browser history. This process allows visitors to use the back button in their browsers.
+
+## Redirect URL and options {#redirect-url-and-options}
+
+The URL and the options of a redirect offer define where visitors are sent and which information is passed to the destination page. Both creation procedures on this page use them.
+
+The redirect URL must be an absolute URL.
 
 >[!NOTE]
 >
->If you want to pass the referrer value of the landing page, use an HTML offer rather than a redirect offer.
+>A redirect offer causes an infinite loop if the redirect URL also qualifies the visitor for the same activity. To prevent the loop, add a query parameter to the redirect URL (for example, `?redirect=true`), then check in the activity audience or in the template rule that this parameter is not present. The visitor then does not re-qualify for the activity after the redirect.
 
-## Create a redirect offer from the [!UICONTROL Code Offers] page
+The following options customize a redirect offer:
+
+* **[!UICONTROL Include all URL parameters]:** Propagates all the URL parameters present on the previous page to the redirected page.
+
+  For example, a redirect from a men's page to a men's shirts category page can keep the dynamic parameters of the URL, which track whether visitors reached the site via email, banner ad, search ad, or organically. With this option enabled, the redirect offer on the page `https://www.mycompany.com/mens.html?emailId=123` automatically becomes `https://www.mycompany.com/mensShirts.html?emailId=123` when only `https://www.mycompany.com/mensShirts.html` was entered in the URL box.
+
+* **[!UICONTROL Pass mbox session ID]:** Includes the `sessionId` automatically in the redirect. This option is required to redirect to a different domain, but only when testing clicks from an email or clicks from one domain to another. The `sessionId` matches the cookie of the visitor, so the visitor continues to be tracked and the proper content is shown.
+
+  With the first-party and third-party cookie setup, the mbox session ID does not need to be passed when crossing domains. The ID persists on the third-party cookie, so it is not necessary in the URL.
+
+## Create a redirect offer from the [!UICONTROL Code Offers] page {#create-from-code-offers}
+
+A redirect offer created on the [!UICONTROL Code Offers] page sends visitors to a different page, for example to compare two completely different pages in an A/B test.
 
 1. Click **[!UICONTROL Offers]**, then select the **[!UICONTROL Code Offers]** tab.
+
 1. Click **[!UICONTROL Create Offer]** > **[!UICONTROL Redirect Offer]**.
-1. Provide a descriptive name for the offer.
 
-   A descriptive name helps you and others quickly find the offer in the [!UICONTROL Assets] library.
+    ![Code Offers tab of the Offers page with the Create Offer menu open and Redirect Offer highlighted](assets/offer_redirect_1.png)
 
-1. (Conditional) If you have a [Target Premium account](/help/main/c-intro/intro.md#premium), select the desired [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. Enter a descriptive name for the offer.
 
-1. Specify the URL for the unique content or destination that you want to redirect to. This URL must be an absolute URL.
+   A descriptive name helps users locate the offer quickly in the [!UICONTROL Assets] library.
 
-   >[!NOTE]
-   >
-   >Redirect offers result in an infinite loop if the redirect URL also qualifies the user for the same activity. To prevent this, add a query parameter to the redirect URL (for example, `?redirect=true`). Then, in the activity audience or in the template rule, check that this query parameter is not present. This ensures that the user does not re-qualify for the activity after being redirected.
+1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
 
-1. Select the desired options to customize your redirect offer:
+1. Enter the absolute URL of the content or destination to redirect to.
 
-   * **[!UICONTROL Include all URL parameters]:** Enable this option if you want all the URL parameters present on the previous page to be propagated to the redirected page.
+1. Select the options to customize the redirect offer. See [Redirect URL and options](#redirect-url-and-options).
 
-      For example, you want to redirect people directly from a men's page to a men's shirts category page. You also want the dynamic parameters in the URL to be passed because this method is how you track if people reached your site via email, banner ad, search ad, or organically. By enabling this option, your redirect offer on page `https://www.mycompany.com/mens.html?emailId=123` automatically becomes `https://www.mycompany.com/mensShirts.html?emailId=123` when all you entered in the URL box was `https://www.mycompany.com/mensShirts.html`. 
-
-   * **[!UICONTROL Pass mbox session ID]:** Required to redirect to a different domain. Slide the toggle to enable this option if you want the `sessionId` to be automatically included in the redirect. This option is required only when you are testing clicks from an email or clicks from one domain to another. The `sessionId` matches the visitor's cookie so the visitor can continue to be tracked and the proper content is shown.
-
-      If you use the 1st- & 3rd-party cookie setup, you do not need to pass the mbox session ID when crossing domains. It is persistent on the 3rd-party cookie, so it is not necessary in the URL.
+    ![Create Redirect Offer dialog with the Name, Workspace and Redirect URL fields, and the Include all URL parameters and Pass mbox session ID toggles highlighted](assets/offer_redirect_2.png)
 
 1. Click **[!UICONTROL Create]**.
 
->[!IMPORTANT]
->
->Ask your implementation consultant before launching these tests.
+## Create a redirect offer in the [!UICONTROL Form-Based Experience Composer] {#create-from-form-composer}
 
-## Create a redirect offer using the [!UICONTROL Form-Based Experience Composer]
+A redirect offer can also be created while an activity is built in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md), to send the visitors of a location in that activity to a different page.
 
-1. While creating an activity using the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md), select the location to display the **[!UICONTROL Content]** section.
-1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL List]** icon ( ![List](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
+1. While creating the activity, select the location to display the **[!UICONTROL Content]** section.
+
+1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
+
+    ![Content menu of a location in the Form-Based Experience Composer with Change Redirect Offer highlighted](assets/offer_redirect_3.png)
+
 1. Click **[!UICONTROL Create Offer]** > **[!UICONTROL Redirect Offer]**.
-1. Provide a descriptive name for the offer.
 
-   A descriptive name helps you and others quickly find the offer in the [!UICONTROL Assets] library.
+    ![Change Redirect Offer dialog with the Create Offer menu open and Redirect Offer highlighted](assets/offer_redirect_4.png)
 
-1. Specify the URL for the unique content or destination that you want to redirect to. This URL must be an absolute URL.
+1. Enter a descriptive name for the offer.
 
-   >[!NOTE]
-   >
-   >Redirect offers result in an infinite loop if the redirect URL also qualifies the user for the same activity. To prevent this, add a query parameter to the redirect URL (for example, `?redirect=true`). Then, in the activity audience or in the template rule, check that this query parameter is not present. This ensures that the user does not re-qualify for the activity after being redirected.
+   A descriptive name helps users locate the offer quickly in the [!UICONTROL Assets] library.
 
-1. Select the desired options to customize your redirect offer:
+1. Enter the absolute URL of the content or destination to redirect to.
 
-   * **[!UICONTROL Include all URL parameters]:** Slide the toggle to enable this option if you want all the URL parameters present on the previous page to be propagated to the redirected page.
+1. Select the options to customize the redirect offer. See [Redirect URL and options](#redirect-url-and-options).
 
-      For example, you want to redirect people directly from a men's page to a men's shirts category page. You also want the dynamic parameters in the URL to be passed because this method is how you track if people reached your site via email, banner ad, search ad, or organically. By enabling this option, your redirect offer on page `https://www.mycompany.com/mens.html?emailId=123` automatically becomes `https://www.mycompany.com/mensShirts.html?emailId=123` when all you entered in the URL box was `https://www.mycompany.com/mensShirts.html`. 
-
-   * **[!UICONTROL Pass mbox session ID]:** Required to redirect to a different domain. Slide the toggle to enable this option if you want the `sessionId` to be automatically included in the redirect. This option is required only when you are testing clicks from an email or clicks from one domain to another. The `sessionId` matches the visitor's cookie so the visitor can continue to be tracked and the proper content is shown.
-
-      If you use the 1st- & 3rd-party cookie setup, you do not need to pass the mbox session ID when crossing domains. It is persistent on the 3rd-party cookie, so it is not necessary in the URL.
+    ![Create Redirect Offer dialog with the Name, Workspace and Redirect URL fields, and the Include all URL parameters and Pass mbox session ID toggles highlighted](assets/offer_redirect_2.png)
 
 1. Click **[!UICONTROL Create]**.
 
->[!IMPORTANT]
->
->Ask your implementation consultant before launching these tests.
+## Use redirect offers in activities {#use-redirect-offers}
 
-## Use redirect offers in activities
-
-Apply redirect offers using the [[!UICONTROL Form-Based Experience Composer]](/help/main/c-experiences/form-experience-composer.md). You cannot currently apply redirect offers using the [!UICONTROL Visual Experience Composer] (VEC).
-
-The [!DNL Adobe Target] [!UICONTROL Form-Based Experience Composer] is a non-visual experience and offer creation interface that is useful in creating experiences for use in [!UICONTROL A/B Tests], [!UICONTROL Experience Targeting] (XT), [!UICONTROL Automated Personalization] (AP), and [!UICONTROL Recommendations] activities when the [!UICONTROL Visual Experience Composer] is not available or practical for use. For example, you might use the [!UICONTROL Form-Based Experience Composer] to create experiences that use redirect offers.
+Redirect offers are applied with the [[!UICONTROL Form-Based Experience Composer]](/help/main/c-experiences/form-experience-composer.md), a non-visual interface for creating experiences and offers. The composer is useful in [!UICONTROL A/B Tests], [!UICONTROL Experience Targeting] (XT), [!UICONTROL Automated Personalization] (AP), and [!UICONTROL Recommendations] activities when the [!UICONTROL Visual Experience Composer] is not available or practical, for example to create experiences that use redirect offers. Redirect offers cannot currently be applied in the [!UICONTROL Visual Experience Composer] (VEC).
 
 1. Create or edit an activity in the [!UICONTROL Form-Based Experience Composer].
 
    See [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) for detailed step-by-step instructions.
 
-1. Specify the desired location and add any audience refinements as necessary.
+1. Specify the location and add any audience refinements that are necessary.
 
-1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL List]** icon ( ![List](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
-1. Select the desired redirect offer from the [!UICONTROL Select Redirect Offer] dialog box, then click **[!UICONTROL Add]**.
-1. Finish configuring the activity. 
+1. Click the **[!UICONTROL Content]** drop-down list, click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ), then click **[!UICONTROL Change Redirect Offer]**.
+
+    ![Content menu of a location in the Form-Based Experience Composer with Change Redirect Offer highlighted](assets/offer_redirect_3.png)
+
+1. Select the redirect offer in the **[!UICONTROL Change Redirect Offer]** dialog box, then click **[!UICONTROL Add]**.
+
+    ![Change Redirect Offer dialog with one redirect offer selected and the Add button](assets/offer_redirect_5.png)
+
+1. Finish configuring the activity.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}
