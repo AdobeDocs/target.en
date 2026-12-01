@@ -171,3 +171,5 @@ Knowing how the model works that serves traffic can be helpful. Each individual 
 The following issue is currently being investigated by the [!DNL Target] engineering team. 
 
 * [!DNL Adobe Experience Platform] segment names do not display in the [!UICONTROL Important Attributes] report for [!UICONTROL Automated Personalization] (AP) and [!UICONTROL Auto-Target] (AT) activities. (TOP-3813)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-important-attributes-report.md}}

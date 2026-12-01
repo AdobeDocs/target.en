@@ -40,3 +40,5 @@ When a value is marked extreme, its order value is replaced with the average ord
 
 1. Slide the **[!UICONTROL Exclude Extreme Values]** toggle to the "on" or "off" position, as desired.
 1. Click **[!UICONTROL Save]**.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

@@ -119,3 +119,5 @@ In certain cases, [!DNL Target] does not display lift bounds:
 
 * For any activity, when the total number of visits or visitors is fewer than 30. 
 * For [!UICONTROL Auto-Allocate] activities, no lift bounds are displayed until one experience has attained 60% confidence.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

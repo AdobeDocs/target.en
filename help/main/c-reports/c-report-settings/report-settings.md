@@ -269,3 +269,5 @@ If you scroll down in the Experiences pane, you will notice that the names for t
 If you hover over one of the greyed experiences, a new grey plot line corresponding to that experience temporarily displays in the graph.
 
 Suppose you want to display the plot line for Experience R and you do not want to see the line for Experience P. You can click Experience P's name to deselect it and then click Experience R's name to select it, as shown below:
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

@@ -95,3 +95,5 @@ In addition to the general reporting information in this topic and its subtopics
 You can block visitors from specified IP addresses from being counted in reports. This option is helpful, for example, to block reporting data from your internal visitors.
 
 [Contact Client Care](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) to set up IP filters. This filtering does not apply when using [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) as your reporting source.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}
