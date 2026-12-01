@@ -249,3 +249,5 @@ Check how your experiences look on your site before you launch the activity.
    >You must share the links from the message to share the preview. Clicking a link and then copying the URL directly from the browser does not work. Copying the link causes the URL to contain a parameter that displays the page correctly only when you access the page from the link in the message.
 
 For information about reporting, see [Automated Personalization Reports](/help/main/c-reports/personalization-reports/reports-ap.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-create-ap-activity.md}}

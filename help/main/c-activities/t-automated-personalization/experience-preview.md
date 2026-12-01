@@ -88,3 +88,5 @@ Use experience preview URLs to share experiences with team members and to QA exp
 **Troubleshooting Experience Preview URLs**
 
 * If you are not able to see the preview in the new tab (due to browser cache), try refreshing two or three times or copy the link and open it in new browser, new session, or in a private-browser mode.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-preview.md}}

@@ -85,3 +85,5 @@ While you build an **[!UICONTROL Automated Personalization]** activity, the **[!
    If the traffic is sufficient, the **[!UICONTROL Traffic]** icon shows a green check. If it is insufficient, the icon shows a red warning label.
 
    ![Traffic Estimator showing sufficient traffic message](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

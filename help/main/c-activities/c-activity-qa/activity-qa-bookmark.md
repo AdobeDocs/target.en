@@ -85,3 +85,5 @@ After you add the bookmarklet that matches your at.js version to your browser, u
 1. Open any page of your site while you are in QA mode.
 1. Click the bookmarklet in the Bookmarks Toolbar of your browser.
 1. Load a page of your site. [!DNL Target] releases the session from QA mode, and the site displays as it does for a typical visitor.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

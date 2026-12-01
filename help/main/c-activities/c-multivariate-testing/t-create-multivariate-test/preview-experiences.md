@@ -46,3 +46,5 @@ A **[!UICONTROL Multivariate Test]** (MVT) in [!DNL Adobe Target] compares multi
 >[!NOTE]
 >
 >When creating multivariate tests, you can exclude more than 10 percent of experiences from the test, provided you acknowledge the warning that you must then use offline reporting for analysis.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-preview-experiences.md}}

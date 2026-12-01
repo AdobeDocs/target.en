@@ -170,3 +170,5 @@ On the **[!UICONTROL Goals & Settings]** page, you tell [!DNL Target] how to mea
 1. Click **[!UICONTROL Save & Close]** or **[!UICONTROL Save]**.
 
 After you create the activity, the **[!UICONTROL Overview]** tab shows information about the activity, including a diagram of your activity.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-create-auto-allocate-activity.md}}

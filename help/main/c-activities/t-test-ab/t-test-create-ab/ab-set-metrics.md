@@ -87,3 +87,5 @@ When you name or rename a metric, the following characters are not allowed:
 |`+`|Plus|
 |`-`|Minus|
 |`@`|At sign|
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-set-metrics.md}}

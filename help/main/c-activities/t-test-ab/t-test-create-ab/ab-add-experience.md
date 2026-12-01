@@ -90,3 +90,5 @@ You can copy an experience in an A/B test so you can make minor changes to it wi
 ## Delete an experience {#delete-experience}
 
 In the **[!UICONTROL Experiences]** pane, click the **[!UICONTROL More]** icon ( ![More icon](/help/main/assets/icons/MoreSmall.svg) ) next to the experience, click **[!UICONTROL Delete]**, then click **[!UICONTROL Delete]** to confirm the action.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-add-experience.md}}

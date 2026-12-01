@@ -265,3 +265,5 @@ The following videos contain more information about the concepts discussed in th
 ### Mbox Trace ![Tutorial badge](/help/main/assets/tutorial.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

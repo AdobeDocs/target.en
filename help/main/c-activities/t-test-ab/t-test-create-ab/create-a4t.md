@@ -58,3 +58,5 @@ Each activity requires a success metric as its goal. The goal is the conversion 
 Setting a goal does not prevent you from using other metrics to evaluate the test results. The goal, however, identifies the one thing that you want to improve with the test.
 
 After a visitor completes your goal, that visitor is no longer included in the activity. If the visitor reenters the activity after completing it, that visitor is counted as a new visitor.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

@@ -70,3 +70,5 @@ While you design a **[!UICONTROL Multivariate Test]**, the **[!UICONTROL Traffic
    * Increase the duration of the test.
 
 1. Adjust the numbers until the **[!UICONTROL Traffic Estimator]** indicates that you have sufficient traffic, then design your test accordingly.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-traffic-estimator.md}}

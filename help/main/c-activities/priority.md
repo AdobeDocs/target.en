@@ -125,3 +125,5 @@ This video includes information about activity settings.
 * Enter notes for your activities
 
 >[!VIDEO](https://video.tv.adobe.com/v/17381)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

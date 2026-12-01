@@ -81,3 +81,5 @@ For information about how long you should run an activity, and other helpful tip
 
 * [How long should you run an A/B test?](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 * [Ten common A/B pitfalls and how to avoid them](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-aa-testing.md}}

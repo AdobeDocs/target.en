@@ -149,3 +149,5 @@ This video includes information about creating click-tracking success metrics.
 * Build a click-tracking metric
 
 >[!VIDEO](https://video.tv.adobe.com/v/17380)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

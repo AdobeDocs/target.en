@@ -105,3 +105,5 @@ This video explains how to understand, plan, and create a multivariate test usin
 * Create a multivariate test.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

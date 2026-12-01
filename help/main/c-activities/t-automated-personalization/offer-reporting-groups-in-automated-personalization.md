@@ -99,3 +99,5 @@ The **[!UICONTROL Offer Level]** report shows how the offers of an activity perf
    ![Offer groups: Control and Targeted](/help/main/c-reports/assets/offer-groups.png)
 
 For information about using **[!UICONTROL Automated Personalization]** reports (including the **[!UICONTROL Offer Level]** report), see [Automated Personalization Summary reports](/help/main/c-reports/personalization-reports/reports-ap.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

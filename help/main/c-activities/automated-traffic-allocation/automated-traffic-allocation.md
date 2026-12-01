@@ -305,3 +305,5 @@ This video demonstrates how to create an A/B test using the Target three-step gu
 * Allocate traffic using a manual split or automatic traffic allocation
 
 >[!VIDEO](https://video.tv.adobe.com/v/17391)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

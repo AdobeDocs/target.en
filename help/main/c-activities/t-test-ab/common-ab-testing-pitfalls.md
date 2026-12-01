@@ -220,3 +220,5 @@ The steps below help you avoid these pitfalls and focus on achieving better resu
 * Calculate the sample size (number of visitors) before the test is started. 
 * Wait for the calculated sample size to be reached before stopping the test. 
 * Adjust the confidence level when doing post-test segmentation or evaluating more than one alternative, for example, by using the Bonferroni correction.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

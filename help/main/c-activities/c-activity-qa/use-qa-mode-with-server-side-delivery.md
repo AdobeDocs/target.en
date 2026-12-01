@@ -83,3 +83,5 @@ The following table describes the parameters of a server-side request:
 |evaluateAsFalseAudienceIds|List of IDs|Empty list|List of audience IDs that are always evaluated as false in the scope of the [!DNL Target] request.|
 |activityIndex|Integer|Null. It cannot be empty.|Activity index in the encrypted token. If `activityIndex` is null or out of the boundaries of the activities in the token, it is ignored. The index starts with 1.<br>Validation rules: At least one activity index is required, and it must reference an activity specified in the token.|
 |experienceIndex|Integer|Null|When specified, selects an experience by index in the activity definition. If not specified or out of boundaries, it falls back to the experience selector strategy of the activity. The index starts with 1.<br>Validation rules: The value can be null, or it must reference an experience in the activity.|
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-use-qa-mode-with-server-side-delivery.md}}

@@ -151,3 +151,5 @@ This video demonstrates how to plan and create a multivariate test using the [!D
 * Create a multivariate test
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-create-multivariate-test.md}}

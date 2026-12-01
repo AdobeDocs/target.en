@@ -86,3 +86,5 @@ The audience controls who sees your activity. Only visitors who match the audien
 >[!NOTE]
 >
 >Audiences are automatically imported in the background when you open the **[!UICONTROL Audience]** list and the imported audiences are more than 10 minutes old.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-audience.md}}

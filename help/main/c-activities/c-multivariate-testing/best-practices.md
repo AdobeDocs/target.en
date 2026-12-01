@@ -102,3 +102,5 @@ The following tips help you improve performance, avoid issues, and correct known
 * **If the report suite does not load when you edit an activity that uses [!DNL Analytics]-based metrics (a spinner displays),** switch the metrics to [!DNL Target] metrics, then switch again to the [!DNL Analytics]-based metrics. The report suite should now load.
 
 * **Follow an MVT test with one or more A/B tests** to determine the best possible content for the results that you want. Once you have determined which locations and content are most useful for helping you meet your goals, you can run an A/B test to further refine the results. For example, when you know which locations are most important, test two specific images against each other, or compare the wording or colors of a call to action.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}
