@@ -45,3 +45,5 @@ This video includes information about setting up targeting and audiences.
 * Allocate traffic between different experiences
 
 >[!VIDEO](https://video.tv.adobe.com/v/17385)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

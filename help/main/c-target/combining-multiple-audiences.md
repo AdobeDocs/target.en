@@ -132,3 +132,5 @@ You can create an ad hoc combined audience while editing an existing activity.
    ![Change Audience](assets/combine_multiple_audiences8.png)
 
 1. Proceed with [Step 2](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) under "Create a Combined Audience While Creating an Activity" to create the combined audience.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-combining-multiple-audiences.md}}

@@ -135,3 +135,5 @@ Numbers written in scientific notation will always be compared as strings.
 For example,
 
 "4e-2" will only equal "4e-2". It will *not* equal "0.04".
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

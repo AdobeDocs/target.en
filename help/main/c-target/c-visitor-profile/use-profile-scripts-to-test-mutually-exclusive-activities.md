@@ -104,3 +104,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

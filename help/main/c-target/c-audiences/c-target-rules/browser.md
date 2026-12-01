@@ -226,3 +226,5 @@ If you use `user.browserType` in legacy [!DNL Target Classic] audiences or in pr
   With:
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

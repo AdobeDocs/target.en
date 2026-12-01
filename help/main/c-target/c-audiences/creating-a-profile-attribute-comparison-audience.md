@@ -76,3 +76,5 @@ For more information, see [Methods to get Data into Target](https://experiencele
 Watch the following video for more information and a scenario in which you could use this feature:
 
 >[!VIDEO](https://video.tv.adobe.com/v/23218/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

@@ -78,3 +78,4 @@ When the visitor logs out, the merged profile is maintained.
    >
    >If you must use both approaches interchangeably, ensure that the first ID in the list used by `setCustomerID`/`customerIds` is what is used by `thirdPartyId`/`mbox3rdPartyId` and vice versa. 
 
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-3rd-party-id.md}}
