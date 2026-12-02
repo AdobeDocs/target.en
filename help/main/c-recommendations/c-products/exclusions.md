@@ -54,7 +54,7 @@ Exclusion rules are defined once and then apply to every [!DNL Recommendations] 
 
    >[!NOTE]
    >
-   >The "Number of Items" reported for each exclusion on the **[!UICONTROL Exclusions]** list view is the number of products matching the rules for that exclusion within the configured default Recommendations [host group](/help/main/administrating-target/hosts.md) (environment). See [Plan and implement [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank} in the *Adobe Target Developer Guide* for information about how to change the default host group.
+   >The "Number of Items" reported for each exclusion on the **[!UICONTROL Exclusions]** list view is the number of products matching the rules for that exclusion within the configured default Recommendations [host group](/help/main/administrating-target/hosts.md) (environment). See [Plan and implement [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank} for information about how to change the default host group.
 
 
 1. Click the **[!UICONTROL Show Filters]** icon ( ![Show Filters icon](/help/main/assets/icons/Filter.svg) ), then choose the desired [environment](/help/main/administrating-target/environments.md) from the **[!UICONTROL Environment]** drop-down list to preview the contents of the exclusion in that environment. By default, results from the default host group are displayed.

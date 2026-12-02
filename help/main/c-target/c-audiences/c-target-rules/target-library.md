@@ -35,7 +35,7 @@ The pre-built audiences in the [!UICONTROL Target Library] category are legacy a
 
    Pre-built targeting rules include, [!UICONTROL Windows Operating System], [!UICONTROL Tablet Device], [!UICONTROL Safari Browser], [!UICONTROL Returning Visitors], [!UICONTROL Referred from Google], and more.
 
-   The predefined audience "[!UICONTROL Tablet Device]" already qualifies when the user agent contains one of the following strings (some of which are model numbers of devices). You do not have to create custom targeting rules for these devices.
+   The predefined audience **[!UICONTROL Tablet Device]** already qualifies when the user agent contains one of the following strings (some of which are model numbers of devices). You do not have to create custom targeting rules for these devices.
 
    Kindle, Silk, iPad, Sony Tablet, TF101, GT-P1000, GT-P1000R, GT-P1000M, SGH-T849, SHW-M180S, GT-I9000T, BNTV250, and Tablet PC. 
 

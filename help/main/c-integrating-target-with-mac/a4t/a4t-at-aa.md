@@ -53,7 +53,7 @@ The [!DNL Adobe Target]-to-[!DNL Adobe Analytics] integration, known as [Analyti
 
 ## Before you begin {#before-you-begin}
 
-A4T must be [implemented for use with A/B Test and Experience Targeting activities](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). When `analyticsLogging = client_side` is used, the `sessionId` value must also be passed to [!DNL Analytics]. For more information, see [Analytics for Target (A4T) reporting](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} in the *Adobe Target Developer Guide*.
+A4T must be [implemented for use with A/B Test and Experience Targeting activities](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). When `analyticsLogging = client_side` is used, the `sessionId` value must also be passed to [!DNL Analytics]. For more information, see [Analytics for Target (A4T) reporting](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}.
 
 ## Set up the activity {#set-up-activity}
 
@@ -185,7 +185,7 @@ Consider using [!UICONTROL Auto-Allocate] instead of [!UICONTROL Auto-Target] fo
 
 When [!DNL Analytics] is the data source for an [!UICONTROL Auto-Target] activity, sessions end after six hours have elapsed. Conversions that occur after six hours are not counted.
 
-For more information, see [Attribution models and lookback windows](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) in the *Analytics Tools Guide*.
+For more information, see [Attribution models and lookback windows](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html).
 
 +++
 
@@ -195,7 +195,7 @@ For more information, see [Attribution models and lookback windows](https://expe
 
 | Activity type | Tutorial |
 |---|---|
-| [!UICONTROL Auto-Allocate] | [How to set up A4T reports in Analysis Workspace for Auto-Allocate activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html){target=_blank} in *Adobe Target Tutorials* |
-| [!UICONTROL Auto-Target] | [How to set up A4T reports in Analysis Workspace for Auto-Target activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html){target=_blank} in *Adobe Target Tutorials* |
+| [!UICONTROL Auto-Allocate] | [How to set up A4T reports in Analysis Workspace for Auto-Allocate activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html){target=_blank} |
+| [!UICONTROL Auto-Target] | [How to set up A4T reports in Analysis Workspace for Auto-Target activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html){target=_blank} |
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

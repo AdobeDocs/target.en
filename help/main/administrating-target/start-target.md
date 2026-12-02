@@ -78,8 +78,8 @@ After you accept the invitation and sign in, confirm that [!DNL Target] appears 
 
 Choose the guidance that matches your license:
 
-* If your organization has a [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905) license, see [Learn how to specify roles and permissions](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) in *Users*.
-* If your organization has a [Target Premium](/help/main/c-intro/intro.md#premium) license, see [Step 6: Specify roles and permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_8C425E43E5DD4111BBFC734A2B7ABC80) in *Configure enterprise permissions*.
+* If your organization has a [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905) license, see [Learn how to specify roles and permissions](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions).
+* If your organization has a [Target Premium](/help/main/c-intro/intro.md#premium) license, see [Step 6: Specify roles and permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_8C425E43E5DD4111BBFC734A2B7ABC80).
 
 You can then set up users for [!DNL Target Standard] or [!DNL Target Premium]. See [User management](/help/main/administrating-target/c-user-management/user-management.md) for an overview and links to the correct workflow for your license.
 

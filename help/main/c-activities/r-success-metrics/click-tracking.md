@@ -94,7 +94,7 @@ If you already know the DOM path to the selector, you can add it manually by cli
 
   ![DOM path selector](../assets/click-tracking-5.png)
 
-  For more information, see [Navigate elements using the DOM path](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path) in *Visual Experience Composer Options*.
+  For more information, see [Navigate elements using the DOM path](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path).
 
 * You can browse to a different page to track clicks on a page where you might not be changing content. This different page must be included in the activity using the [multipage feature](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) and [!DNL at.js] must be implemented on it.
 * Make sure you select the level of element you want to track. For example, when specifying a button, make sure you select the link and not the button text.

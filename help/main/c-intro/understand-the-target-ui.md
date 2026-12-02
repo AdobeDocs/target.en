@@ -149,7 +149,7 @@ To edit your notifications preferences:
 
    >[!NOTE]
    >
-   >"[!UICONTROL New releases]" and "[!UICONTROL Updates on content]" are the only notification categories that apply to [!DNL Target]. The other categories apply to other [!DNL Adobe] solutions.
+   >**[!UICONTROL New releases]** and **[!UICONTROL Updates on content]** are the only notification categories that apply to [!DNL Target]. The other categories apply to other [!DNL Adobe] solutions.
 
 1. Select the notifications for which you would like to see alerts display in your browser. 
 
@@ -206,7 +206,7 @@ Click the **[!UICONTROL Recommendations]** tab to access [!DNL Target Recommenda
 
 >[!NOTE]
 >
->[!UICONTROL Recommendations] activities are available as part of the [!DNL Target Premium] solution. [!UICONTROL Recommendations] activities are not available in [!DNL Target Standard] without a [!DNL Target Premium] license. For more information, see [Target Premium](/help/main/c-intro/intro.md#premium) in *Introduction to Target*.
+>[!UICONTROL Recommendations] activities are available as part of the [!DNL Target Premium] solution. [!UICONTROL Recommendations] activities are not available in [!DNL Target Standard] without a [!DNL Target Premium] license. For more information, see [Target Premium](/help/main/c-intro/intro.md#premium).
 
 [!UICONTROL Recommendations] activities automatically display products or content that might interest your customers based on previous user activity or other algorithms. Recommendations help direct customers to relevant items that they might otherwise not know about.
 

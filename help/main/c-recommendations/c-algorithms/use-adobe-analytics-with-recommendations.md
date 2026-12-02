@@ -62,7 +62,7 @@ Implement product variables in [!DNL Analytics] with the attributes that are req
 >
 >If it is a content site, the respective content pieces must be treated as "products", and the associated attributes of that content must be passed as attributes. Such attributes can include author name, publish date, content title, month of release, and so forth. The business should decide the granularity of the category level, or the category types, based on the requirements of the use case.
 
-For more details on how to set up product variables, see [products](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html) in the *Implement Adobe Analytics* guide. Some of the notes in that documentation, for example about Category, require the judgment of the team that deploys it. Consulting [!DNL Adobe] before this activity is recommended.
+For more details on how to set up product variables, see [products](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html). Some of the notes in that documentation, for example about Category, require the judgment of the team that deploys it. Consulting [!DNL Adobe] before this activity is recommended.
 
 ### Considerations {#considerations}
 

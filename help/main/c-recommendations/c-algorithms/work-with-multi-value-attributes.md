@@ -40,7 +40,7 @@ To handle recommendations in these scenarios, multi-value data can be passed to 
 
 To allow [!DNL Recommendations] to identify multi-value data, it should be sent as a JSON array.
 
-For a multi-value parameter in JavaScript (`targetPageParams`), see [Implementing multi-value attributes](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14) in *Custom entity attributes*.
+For a multi-value parameter in JavaScript (`targetPageParams`), see [Implementing multi-value attributes](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14).
 
 In a CSV file, a multi-value entity attribute is sent as a JSON array in the cell of the attribute, as in the following sample.
 

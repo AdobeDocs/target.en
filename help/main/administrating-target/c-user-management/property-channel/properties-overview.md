@@ -77,7 +77,7 @@ For those tasks performed in the [!DNL Adobe Admin Console for Enterprise], acce
 When you start using the new [!UICONTROL Properties] functionality, all user management must be performed in the [!DNL Adobe Admin Console for Enterprise]. However, all of your existing users in [!DNL Target] will be migrated from [!DNL Target] to the [!DNL Admin Console for Enterprise].
 
 1. [In the Admin Console](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_79796E0227D048F59BAE0AB02E544EBE), click the **[!UICONTROL Users]** tab at the top of the page > **[!UICONTROL Add Users]** to create new users or to edit existing users. 
-1. Follow the instructions in [Manage Users and Groups in the Experience Cloud](https://helpx.adobe.com/enterprise/help/users.html) in the *Enterprise User Guide*.
+1. Follow the instructions in [Manage Users and Groups in the Experience Cloud](https://helpx.adobe.com/enterprise/help/users.html).
 
 ## Step 2. Create a workspace (product profile) {#section_B82EB409B67C4D9D9D20CE30E48DB1DC}
 
@@ -106,7 +106,7 @@ Users can be part of multiple workspaces and can even have different roles withi
 
    You can use these workspaces to divide access to different teams by region, business unit, site section, or via any other method you choose. Users can be part of multiple workspaces and can have different roles within each workspace.
 
-1. Follow the instructions in [Create and Manage Product Configurations](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html) in the *Enterprise User Guide*.
+1. Follow the instructions in [Create and Manage Product Configurations](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
 
 >[!NOTE]
 >See the training video below for more information about configuring workspaces.
@@ -125,7 +125,7 @@ You will need to pass the workspace ID to leverage Enterprise Permissions in [Ta
 You can create user groups, such as Developers, Analysts, Marketers, Executives, etc., and then assign privileges across multiple Adobe products and workspaces. Assigning a new team member all the appropriate privileges across different Adobe products can be as easy as adding them to a specific user group.
 
 1. In the Admin Console, click the **[!UICONTROL Users]** tab at the top of the page > **[!UICONTROL User Groups]** to create new user groups or to edit existing groups. 
-1. Follow the instructions in [Manage Users and Groups of a Product Configuration](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html) in the *Enterprise User Guide*.
+1. Follow the instructions in [Manage Users and Groups of a Product Configuration](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
 
 ## Step 4. Create properties {#section_E8F2C92BE0F4466AB87604059C9CF3FD}
 
@@ -174,7 +174,7 @@ To use the [!DNL Target] user-permissions functionality, you must add the `at_pr
 
     * **Via a "Custom Parameter" in tags within [!DNL Adobe Experience Platform]:**
 
-      For more information, see [Add Mbox Params](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params) in the *Tags overview* documentation.
+      For more information, see [Add Mbox Params](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params).
     
     * **Via the targetPageParamsAll() function:** Place the following code in the `<head>` tags, above the at.js reference.
 
@@ -217,7 +217,7 @@ To use the [!DNL Target] user-permissions functionality, you must add the `at_pr
    |Observer|Can view activities, but cannot create or edit them.|
    |Publisher|Similar to the Observer role (can view activities, but cannot create or edit them). However, the Publisher role has the additional permission to activate activities.|
 
-   For more information, see [Manage Product Permissions and Roles in the Admin Console](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html) in the *Enterprise User Guide*.
+   For more information, see [Manage Product Permissions and Roles in the Admin Console](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html).
 
 ## Training videos
 

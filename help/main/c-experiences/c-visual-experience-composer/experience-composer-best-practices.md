@@ -61,7 +61,7 @@ If the **[!UICONTROL Visitor API Service]** is also used, place the Visitor API 
 
 +++ Allowlist IP addresses if the [!UICONTROL Enhanced Experience Composer] does not load on secure pages of the site.
 
-Allowlisting the IP addresses of the [!DNL Adobe] servers used for the **[!UICONTROL Enhanced Experience Composer]** proxy resolves loading problems. These IP addresses are required only for activity editing. Visitors to the site do not need them allowlisted. The IP addresses are listed in [The EEC will not load an internal QA URL that is not accessible on public IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) in *Troubleshooting issues related to the Enhanced Experience Composer*.
+Allowlisting the IP addresses of the [!DNL Adobe] servers used for the **[!UICONTROL Enhanced Experience Composer]** proxy resolves loading problems. These IP addresses are required only for activity editing. Visitors to the site do not need them allowlisted. The IP addresses are listed in [The EEC will not load an internal QA URL that is not accessible on public IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses).
 
 +++
 

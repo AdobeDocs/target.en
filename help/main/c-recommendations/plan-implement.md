@@ -31,4 +31,4 @@ topic_v2:
 
 Several steps on your site must be completed before you start using [!DNL Adobe Target Recommendations]. The [Adobe Target Developer Guide](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank} describes how to implement [!DNL Recommendations] on your site, as well as how to implement [!DNL Target].
 
-For more information and step-by-step instructions, see [Plan and implement Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} in the *Adobe Target Developer Guide* portal.
+For more information and step-by-step instructions, see [Plan and implement Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.

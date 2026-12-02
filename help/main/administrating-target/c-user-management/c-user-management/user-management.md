@@ -49,7 +49,7 @@ Add users and manage their permissions in the [!DNL Adobe Admin Console] for a [
 >
 >* **[!DNL Target] Premium Customers**: If you see the [!UICONTROL Users] tab and the [!UICONTROL Properties] tab ([!UICONTROL Administration > Properties]), your organization has a [!DNL Target] Premium license. [!DNL Target] Premium customers should follow the instructions in [Enterprise user permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) and [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md) to add users and assign permissions in the [!DNL Adobe Admin Console].
 >
->For detailed information about how to manage users and permissions, see [Manage products and profiles](https://helpx.adobe.com/enterprise/using/manage-products-and-profiles.html) in the *Enterprise & Teams User Guide*.
+>For detailed information about how to manage users and permissions, see [Manage products and profiles](https://helpx.adobe.com/enterprise/using/manage-products-and-profiles.html).
 
 When you get started with [!DNL Adobe Target], you will find IDs (ending in Adobe.com) pre-populated in your [!DNL Adobe Experience Cloud] account. These IDs are for members of [!DNL Adobe] teams so that they can assist you with your new account and with your use of [!DNL Adobe Target], should you need help. To get assistance, reach out to your Adobe teams in the usual way.
 
@@ -86,14 +86,14 @@ For tasks performed in the [!DNL Adobe Admin Console], access the console by fol
 All user management must be performed in the [!DNL Adobe Admin Console for Enterprise]. However, all of your existing users in [!DNL Target] will be migrated from [!DNL Target] to the [!DNL Admin Console for Enterprise].
 
 1. [In the Admin Console](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#section_79796E0227D048F59BAE0AB02E544EBE), click **[!UICONTROL Users]** > **[!UICONTROL Users]** to create new users or to edit existing users. 
-1. Follow the instructions in [Manage Users and Groups in the Experience Cloud](https://helpx.adobe.com/enterprise/help/users.html) in the *Enterprise User Guide*.
+1. Follow the instructions in [Manage Users and Groups in the Experience Cloud](https://helpx.adobe.com/enterprise/help/users.html).
 
 ## Create user groups {#user-groups}
 
 You can create user groups, such as Developers, Analysts, Marketers, Executives, and so forth, and then assign privileges across multiple [!DNL Adobe] products and workspaces. Assigning a new team member all the appropriate privileges across different [!DNL Adobe] products can be as easy as adding them to a specific user group.
 
 1. [In the Admin Console](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#section_79796E0227D048F59BAE0AB02E544EBE), click **[!UICONTROL Users]** > **[!UICONTROL User Groups]** to create new user groups or to edit existing groups. 
-1. Follow the instructions in [Manage Users and Groups in the Experience Cloud](https://helpx.adobe.com/enterprise/help/users.html) in the *Enterprise User Guide*.
+1. Follow the instructions in [Manage Users and Groups in the Experience Cloud](https://helpx.adobe.com/enterprise/help/users.html).
 
 ## Specify roles and permissions {#roles-permissions}
 
@@ -120,7 +120,7 @@ System admin users must add users to the system. Users are not automatically add
    |[!UICONTROL Observer]|Can view activities, but cannot create or edit them.|
    |[!UICONTROL Publisher]|Similar to the [!UICONTROL Observer] role (can view activities, but cannot create or edit them). However, the [!UICONTROL Publisher] role has the additional permission to activate activities.|
 
-For more information, see [Manage Product Permissions and Roles in the Admin Console](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html) in the *Enterprise User Guide*.
+For more information, see [Manage Product Permissions and Roles in the Admin Console](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html).
 
 ## Training video: How to Configure Adobe Target Workspaces ![Tutorial badge](/help/main/assets/tutorial.png)
 

@@ -80,7 +80,7 @@ The [!UICONTROL Order Details] report shows you information about your orders, i
 >[!NOTE]
 >
 >* Order report data includes four weeks of data for the default environment (host group) and two weeks for all non-default environments.
->* Revenue metrics that are set to "[!UICONTROL Increment count and keep the user in the activity]" log order details only for the first order made by the same visitor. All subsequent orders increase conversion count, but do not add revenue to RPV/AOV/Sales, and are not included in the [!UICONTROL Order Details] report.
+>* Revenue metrics that are set to **[!UICONTROL Increment count and keep the user in the activity]** log order details only for the first order made by the same visitor. All subsequent orders increase conversion count, but do not add revenue to RPV/AOV/Sales, and are not included in the [!UICONTROL Order Details] report.
 
 ## Best Practices
 

@@ -30,7 +30,7 @@ Information about managing users in [!DNL Target] Standard and managing enterpri
 
 >[!NOTE]
 >
->[!UICONTROL Properties] and [!UICONTROL Permissions] functionality is available as part of the [!DNL Target Premium] solution. They are not available in [!DNL Target Standard] without a [!DNL Target Premium] license. For more information about the advanced [!DNL Target] Premium features, see [Target Premium](/help/main/c-intro/intro.md#premium) in *Introduction to Target*.
+>[!UICONTROL Properties] and [!UICONTROL Permissions] functionality is available as part of the [!DNL Target Premium] solution. They are not available in [!DNL Target Standard] without a [!DNL Target Premium] license. For more information about the advanced [!DNL Target] Premium features, see [Target Premium](/help/main/c-intro/intro.md#premium).
 
 You can tell whether your organization has a Standard or Premium license by clicking the [!UICONTROL Administration] link at the top of the [!DNL Target] UI.
 

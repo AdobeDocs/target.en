@@ -33,7 +33,7 @@ Audiences are used anywhere targeting is available. When targeting an activity, 
 * [Create an activity-specific audience](/help/main/c-target/creating-activity-only-audience.md) and target it
 * [Combine multiple audiences](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) to create an ad hoc audience
 
-You can also use audience data collected by [!DNL Adobe Analytics] for real-time targeting and personalization in [!DNL Target] and other [!DNL Adobe Experience Cloud] applications. See [Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html) in the *Experience Cloud Central Interface Components* guide.
+You can also use audience data collected by [!DNL Adobe Analytics] for real-time targeting and personalization in [!DNL Target] and other [!DNL Adobe Experience Cloud] applications. See [Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html).
 
 There are two types of audiences in [!DNL Target]:
 
@@ -65,7 +65,7 @@ The [!UICONTROL Audiences] list contains the audiences that you can use in your 
   >
   >For more information see [Use audiences from Adobe Experience Platform](#aep).
 
-Predefined audiences, such as "[!UICONTROL New Visitors]" and "[!UICONTROL Returning Visitors]," cannot be renamed.
+Predefined audiences, such as **[!UICONTROL New Visitors]** and **[!UICONTROL Returning Visitors]**, cannot be renamed.
 
 When working with audiences that were originally created in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform], [!DNL Target] alerts you if you reference an audience in [!DNL Target] activities that have later been deleted in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform].
 

@@ -201,7 +201,7 @@ To collapse the [!UICONTROL Properties] rail and enlarge the [!UICONTROL Design]
 ## Are the [!UICONTROL Save as Draft] and [!UICONTROL Syncing] states still available?
 
 +++Details
-With the latest updates to the user interface, the [!UICONTROL Save as Draft] and [!UICONTROL Syncing] states are no longer available. For more information, see Statuses under [Apply filters to the Activities list](/help/main/c-activities/activities.md#filters) in *[!UICONTROL Activities overview]*.
+With the latest updates to the user interface, the [!UICONTROL Save as Draft] and [!UICONTROL Syncing] states are no longer available. For more information, see Statuses under [Apply filters to the Activities list](/help/main/c-activities/activities.md#filters).
 
 +++
 
@@ -240,7 +240,7 @@ For more information, see [Visual Editing Helper extension](/help/main/c-experie
 +++Details
 For more information about IP addresses that you can allowlist, see the following articles:
 
-* **Enhanced Experience Composer (EEC)**: See [The EEC will not load an internal QA URL that is not accessible on public IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) in *Troubleshooting issues related to the Enhanced Experience Composer*
+* **Enhanced Experience Composer (EEC)**: See [The EEC will not load an internal QA URL that is not accessible on public IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)
 * **[!UICONTROL Recommendations]**: See [IP addresses used by Recommendations feed-processing servers](/help/main/c-recommendations/c-recommendations-faq/ip-addresses-marketing-cloud.md).
 
 +++

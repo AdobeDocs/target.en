@@ -102,7 +102,7 @@ Any of the following reasons describe why 0% displays in the **[!UICONTROL Confi
 
 The "No Winner Yet" and "Winner" badges appear in the activity information pop-up in the **[!UICONTROL Activities]** list. They do not appear in the **[!UICONTROL A4T]** panel in [!DNL Analysis Workspace] or when you view the same report in [!DNL Target]. If a [!DNL Target] report for an A4T **[!UICONTROL Auto-Allocate]** activity shows a winner "star" badge, ignore it.
 
-For more information about this and other limitations and notes, see [Auto-Allocate](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) in *A4T support for [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities*.
+For more information about this and other limitations and notes, see [Auto-Allocate](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa).
 
 +++
 

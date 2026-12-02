@@ -40,7 +40,7 @@ Use the **[!UICONTROL Visual Experience Composer]** (VEC) in [!DNL Adobe Target]
 
 >[!NOTE]
 >
->In addition to the **[!UICONTROL Auto-Allocate]** **[!UICONTROL A/B Test]** activity (discussed in this article), [!DNL Target] provides two additional types of **[!UICONTROL A/B Test]** activities: **[!UICONTROL Manual (Default)]** and **[!UICONTROL Auto-Target]**. See [Types of A/B Testing activities](/help/main/c-activities/t-test-ab/test-ab.md#types) in *A/B Test overview*.
+>In addition to the **[!UICONTROL Auto-Allocate]** **[!UICONTROL A/B Test]** activity (discussed in this article), [!DNL Target] provides two additional types of **[!UICONTROL A/B Test]** activities: **[!UICONTROL Manual (Default)]** and **[!UICONTROL Auto-Target]**. See [Types of A/B Testing activities](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 The activity follows the three-step guided workflow in the VEC:
 
