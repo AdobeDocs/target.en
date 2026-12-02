@@ -484,7 +484,7 @@ Use the [Adobe System Status page](/help/main/r-release-notes/system-status-upda
 **Do you have a troubleshooting guide?**
 
 +++See details
-We are sorry to hear that you are having problems. Check out [Troubleshooting Target](/help/main/r-troubleshooting-target/troubleshooting-target.md#reference_A9DB82675D044BD8861F6752A4EE6839) for links to many troubleshooting topics.
+We are sorry to hear that you are having problems. Check out [Troubleshooting Target](/help/main/r-troubleshooting-target/troubleshooting-target.md#troubleshoot-target) for links to many troubleshooting topics.
 
 +++
 
