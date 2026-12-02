@@ -29,25 +29,21 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Get started with the [!DNL Adobe Target] SDKs and APIs
 
-Before you start using [!DNL Adobe Target], you must implement it on your site.
+# Get started with the [!DNL Adobe Target] SDKs and APIs {#get-started-api}
 
-The [Adobe Target Developer Guide](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank} contains information you need to know before you implement [!DNL Target]. 
+>[!BEGINSHADEBOX]
 
-The Developer portal includes information about the following implementation types:
+**On this page:** Learn where to find the [!DNL Adobe Target] SDK and API documentation and which types of APIs are available.
 
-* Client-side, including information about implementing using the [!DNL Adobe Experience Platform Web SDK] or the [!DNL Target Web SDK] (at.js).
-* Server-side, including information about implementing about using the Node.JS, JAVA, .NET, and Python SDKs.
-* Hybrid, information to help you implement if you use a combination of client-side and server-side implementations.
-* Recommendations, information to help you implement [!DNL Recommendations], a [Target Premium](/help/main/c-intro/intro.md#premium) offering.
-* Mobile apps.
-* Email.
- 
+>[!ENDSHADEBOX]
+
+The [Adobe Target Developer Guide](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank} contains the information you need to implement [!DNL Target] and to use the SDKs and APIs. For the implementation types (client-side, server-side, hybrid, Recommendations, mobile apps, and email), see [Get started with implementing Target](/help/main/c-implementing-target/implementing-target.md#get-started-implementing).
+
 [!DNL Adobe Target] APIs can be grouped according to type:
 
-* Admin and Profile APIs.
-* Reporting APIs.
-* Recommendation APIs.
- 
-For more information, see [Target API Overview](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank} in the [Adobe Target Developer Guide](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=en){target=_blank}.
+* Admin and Profile APIs
+* Reporting APIs
+* Recommendation APIs
+
+For more information, see [Target API Overview](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}.
