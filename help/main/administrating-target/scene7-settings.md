@@ -32,7 +32,7 @@ topic_v2:
 ---
 # Configure Dynamic Media Classic (Scene7)
 
-Use the **[!UICONTROL Scene7 Configuration]** tab under **[!UICONTROL Administration]** to connect [!DNL Adobe Target] to [!DNL Adobe Dynamic Media Classic] (formerly [!DNL Scene7]). The integration brings Digital Asset Management (DAM) into the [!UICONTROL Content Library] and enables image-swap workflows in activities.
+Use the **[!UICONTROL Scene7 Configuration]** tab under **[!UICONTROL Administration]** to connect [!DNL Adobe Target] to [!DNL Adobe Dynamic Media Classic] (formerly [!DNL Scene7]). The integration brings Digital Asset Management (DAM) into the **[!UICONTROL Content Library]** and enables image-swap workflows in activities.
 
 For how this tab fits with other administration tasks, see [How Do I Administer Target?](/help/main/administrating-target/administrating-target.md). To locate **[!UICONTROL Administration]** in the interface, see [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md).
 
@@ -53,7 +53,7 @@ If this setting is not configured, **[!UICONTROL Swap Image offer]** is not avai
 
 The integration delivers assets that are part of activities from the Experience Cloud assets folder. It does **not** expose every asset in [!DNL Dynamic Media Classic] for use in [!DNL Target] activities.
 
-After configuration, manage image offers in the [!UICONTROL Offers] library. See [Manage content](/help/main/c-experiences/c-manage-content/manage-content.md).
+After configuration, manage image offers in the **[!UICONTROL Offers]** library. See [Manage content](/help/main/c-experiences/c-manage-content/manage-content.md).
 
 ## Account and credentials {#account-and-credentials}
 

@@ -108,7 +108,7 @@ If your activity requires the assistant of a designer, a web developer, or a dat
 
 You need a certain number of visitors to be put into the test population to draw a statistically significant conclusion from the test. Think about it, if only two people participate in your test, are you going to be confident in the results?
 
-[!DNL Target] relies on statistical principles to determine the results of a test are statistically valid. The [!DNL Adobe Target] [Sample Size Calculator](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) helps you determine the length of time to run a test based on the confidence you need in your results. Click the [!UICONTROL Learn More] link in this box to open and use the calculator.
+[!DNL Target] relies on statistical principles to determine the results of a test are statistically valid. The [!DNL Adobe Target] [Sample Size Calculator](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) helps you determine the length of time to run a test based on the confidence you need in your results. Click the **[!UICONTROL Learn More]** link in this box to open and use the calculator.
 
 ### How important is this activity?
 
@@ -124,6 +124,6 @@ Your activity results often provide insights into actions that you should take n
 
 ## Open [!DNL Target] and create and launch your activity
 
-You have filled out your Activity Planner. Now it is time to get into the solution and build your activity. [!DNL Target] makes it super easy to modify your web page in the [!UICONTROL Visual Experience Composer].
+You have filled out your Activity Planner. Now it is time to get into the solution and build your activity. [!DNL Target] makes it super easy to modify your web page in the **[!UICONTROL Visual Experience Composer]**.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

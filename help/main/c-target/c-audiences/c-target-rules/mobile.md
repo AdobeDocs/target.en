@@ -28,7 +28,7 @@ topic_v2:
 
 Create audiences in [!DNL Adobe Target] to target mobile devices based on parameters such as mobile device, type of device, device vendor, screen dimensions, and more.
 
-For example, you might want to show different content to users who visit your page using a phone than you would show if they visit using a computer. In that case, you could select the [!UICONTROL Mobile] audience, then select the **[!UICONTROL Is Mobile Phone]** option. You could then add any specific details that are important to you, such as the type of phone, size of the screen (in pixels), and so on.
+For example, you might want to show different content to users who visit your page using a phone than you would show if they visit using a computer. In that case, you could select the **[!UICONTROL Mobile]** audience, then select the **[!UICONTROL Is Mobile Phone]** option. You could then add any specific details that are important to you, such as the type of phone, size of the screen (in pixels), and so on.
 
 Mobile targeting is delivered by [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), a service of DotMobi. DeviceAtlas is a comprehensive database of mobile devices built on data compiled from numerous sources, including manufacturers and network operators. This data is then verified, cross-referenced, and validated to build a large and accurate mobile device database available.
 
@@ -84,7 +84,7 @@ Consider the following information when targeting mobile devices:
 
 ### Targeting devices running iOS 12.2 or later
 
-Due to the new changes introduced in iOS 12.2, creating an audience with rules defined by [!UICONTROL Device Marketing Name] and [!UICONTROL Device Model] that specify iPhone Models is impacted. [!DNL Target] can no longer target users who have iPhones with iOS 12.2 (or later) installed on them. However, if those users do not have iOS 12.2 (or later), then the iPhone Model targeting continues to work correctly.
+Due to the new changes introduced in iOS 12.2, creating an audience with rules defined by **[!UICONTROL Device Marketing Name]** and **[!UICONTROL Device Model]** that specify iPhone Models is impacted. [!DNL Target] can no longer target users who have iPhones with iOS 12.2 (or later) installed on them. However, if those users do not have iOS 12.2 (or later), then the iPhone Model targeting continues to work correctly.
 
 The iOS 12.2 (or later) update does not affect the identification of the following models because these models do not support upgrading to iOS 12.2: iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad / Retina display, iPad Retina (4th Generation), iPod Touch 4, and iPod Touch 5.
 

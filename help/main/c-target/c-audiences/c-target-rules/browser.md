@@ -23,12 +23,12 @@ You can target users who use a specific browser or specific browser options when
 
 The following browsers can be targeted:
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL Opera]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL Opera]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -81,8 +81,8 @@ Target or exclude a certain browser.
 
 Select **[!UICONTROL Type]**, then choose either equals or does not equal.
 
-* [!UICONTROL Equals]: Target the selected browsers. 
-* [!UICONTROL Does not equal]: Exclude the selected browsers.
+* **[!UICONTROL Equals]**: Target the selected browsers. 
+* **[!UICONTROL Does not equal]**: Exclude the selected browsers.
 
 Select one or more browsers. Multiple options are connected with an OR.
 
@@ -96,8 +96,8 @@ Including or excluding browser language can provide more accurate visitor target
 
 Select **[!UICONTROL Language]**, then choose either equals or does not equal.
 
-* [!UICONTROL Equals]: Target the selected browser languages. 
-* [!UICONTROL Does not equal]: Exclude the selected browser languages.
+* **[!UICONTROL Equals]**: Target the selected browser languages. 
+* **[!UICONTROL Does not equal]**: Exclude the selected browser languages.
 
 Select one or more languages. Multiple options are connected with an OR.
 
@@ -121,12 +121,12 @@ For example, if your page does not appear correctly in [!DNL Internet Explorer] 
 
 Select **[!UICONTROL Version]**, then choose an operator:
 
-* [!UICONTROL Equals] 
-* [!UICONTROL Does not equal] 
-* [!UICONTROL Is greater than] 
+* **[!UICONTROL Equals]** 
+* **[!UICONTROL Does not equal]** 
+* **[!UICONTROL Is greater than]** 
 * Is greater than or equal to 
-* [!UICONTROL Is less than] 
-* [!UICONTROL Is less than or equal to]
+* **[!UICONTROL Is less than]** 
+* **[!UICONTROL Is less than or equal to]**
 
 Type the version number. Only major versions can be entered in the text field. The specified version includes any minor version of that release. For example, if you specify version 10, visitors on version 10.1 are also included.
 
@@ -157,29 +157,29 @@ JavaScript audiences are legacy audiences using [!DNL Target] expressions that w
 
 The following settings could be used going forward:
 
-* **For browser matches [!DNL Apple]**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL matches] [!DNL Apple]
+* **For browser matches [!DNL Apple]**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL matches]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **For browser matches tablet**: [!UICONTROL Mobile] > [!UICONTROL is Tablet] > [!UICONTROL true]
+* **For browser matches tablet**: **[!UICONTROL Mobile]** > **[!UICONTROL is Tablet]** > **[!UICONTROL true]**
 
   ![mobile is tablet](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **For browser matches iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL matches] [!DNL iPad] with an And container with [!UICONTROL Mobile] > [!UICONTROL Is Tablet] is [!DNL true]
+* **For browser matches iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Marketing Name]** **[!UICONTROL matches]** [!DNL iPad] with an And container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]** is [!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **For browser matches iPhone**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL matches] [!DNL iPhone] with an And container with [!UICONTROL Mobile] > [!UICONTROL Is Mobile Phone] is [!DNL true]
+* **For browser matches iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Marketing Name]** **[!UICONTROL matches]** [!DNL iPhone] with an And container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Mobile Phone]** is [!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 There are many other possible settings that could be used, for example when conditions are negated. Examples of negated conditions could look like the following:
 
-* **For browser does not match iPhone**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL does not match] [!UICONTROL Apple] with an Or container with [!UICONTROL Mobile] > [!UICONTROL Is Mobile Phone] is [!UICONTROL false]
+* **For browser does not match iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL does not match]** **[!UICONTROL Apple]** with an Or container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Mobile Phone]** is **[!UICONTROL false]**
 
   ![Not mobile phone](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **For browser does not match iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL does not match] [!UICONTROL Apple] with an Or container with [!UICONTROL Mobile] > [!UICONTROL Is Tablet] is [!UICONTROL false].
+* **For browser does not match iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL does not match]** **[!UICONTROL Apple]** with an Or container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]** is **[!UICONTROL false]**.
 
   ![Not tablet](/help/main/r-release-notes/assets/tablet-false.png)
 

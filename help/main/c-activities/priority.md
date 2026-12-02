@@ -60,7 +60,7 @@ If your company uses the VEC exclusively, content from multiple activities can b
 
 ## [!UICONTROL Form-Based Experience Composer] and VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-If your company uses the [!UICONTROL Form-Based Experience Composer] *and* the VEC, content from multiple [!UICONTROL Form-Based Experience Composer] and VEC activities can be delivered. Previously, only one activity from the form-based workflow could deliver. There is no longer a limit to the number of form-based activities that can deliver.
+If your company uses the **[!UICONTROL Form-Based Experience Composer]** *and* the VEC, content from multiple **[!UICONTROL Form-Based Experience Composer]** and VEC activities can be delivered. Previously, only one activity from the form-based workflow could deliver. There is no longer a limit to the number of form-based activities that can deliver.
 
 Activity delivery is determined using the following decision flow:
 
@@ -70,7 +70,7 @@ Activity delivery is determined using the following decision flow:
 
    {{visitor-matching}}
 
-1. [!DNL Target] checks which of the matching activities has the highest priority, and whether that activity was created in the [!UICONTROL Form-Based Experience Composer] or in the VEC.
+1. [!DNL Target] checks which of the matching activities has the highest priority, and whether that activity was created in the **[!UICONTROL Form-Based Experience Composer]** or in the VEC.
 1. If a form-based activity has the highest priority, its content is returned along with the content of all matching VEC activities.
 1. If a VEC activity has the highest priority, the content of all matching VEC activities is returned, but no form-based activity content is returned.
 1. The results from all activities that run on the page are counted and reflected in the reports.

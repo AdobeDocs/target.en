@@ -39,6 +39,6 @@ For more information, see the various topics under [Implement Target](/help/main
 >
 >Tags in [!DNL Adobe Experience Platform] is the preferred method to implement [!DNL Target]. Tags in [!DNL Adobe Experience Platform] are the next generation of tag management capabilities from [!DNL Adobe]. Tags give customers a simple way to deploy and manage the analytics, marketing, and advertising tags necessary to power relevant customer experiences. For more information, see [Implement [!DNL Target] using [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}.  
 
-1. To access the [!UICONTROL Implementation] page, click **[!UICONTROL Administration]** > **[!UICONTROL Implementation]**.
+1. To access the **[!UICONTROL Implementation]** page, click **[!UICONTROL Administration]** > **[!UICONTROL Implementation]**.
 
 1. For information applicable to the settings on this page, see [Implement Target without a tag manager](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.

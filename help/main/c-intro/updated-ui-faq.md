@@ -38,7 +38,7 @@ topic_v2:
 ---
 # [!DNL Target] UI update FAQs
 
-New in 2025, the [!DNL Adobe Target] redesigned user interface offers a cleaner, more intuitive experience for all users. This FAQ covers key updates to the [!DNL Target] UI and [!UICONTROL Visual Experience Composer] (VEC), including navigation changes, feature placements, and the removal of the temporary UI toggle. Whether you are a marketer, developer, or admin, it is your guide to a smooth transition and smarter workflows.
+New in 2025, the [!DNL Adobe Target] redesigned user interface offers a cleaner, more intuitive experience for all users. This FAQ covers key updates to the [!DNL Target] UI and **[!UICONTROL Visual Experience Composer]** (VEC), including navigation changes, feature placements, and the removal of the temporary UI toggle. Whether you are a marketer, developer, or admin, it is your guide to a smooth transition and smarter workflows.
 
 ## Has the timeline for the deprecation of the Target UI version toggle been updated?
 
@@ -81,11 +81,11 @@ The following information describes the limitations that you should be aware of 
 
 ### More resources to learn about the updated UI
 
-* [[!DNL Target] UI update FAQs](/help/main/c-intro/updated-ui-faq.md): This FAQ addresses common questions about the new [!DNL Target] UI and [!UICONTROL Visual Experience Composer] (VEC), including navigation changes, feature locations, and the deprecation of the temporary UI version toggle. Whether you are a marketer, developer, or admin, this FAQ helps you transition smoothly and make the most of the updated UI.
-* [[!DNL Target Standard/Premium] 25.2.1 (February 17, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Provides a summary of the key UI changes in [!DNL Target] for [!UICONTROL Activities], [!UICONTROL Recommendations], and the [!UICONTROL Visual Experience Composer] (VEC).
-* [[!DNL Target Standard/Premium] 25.1.1 (January 9, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Provides a summary of the key UI changes in [!DNL Target] for the [!UICONTROL Offers Library].
+* [[!DNL Target] UI update FAQs](/help/main/c-intro/updated-ui-faq.md): This FAQ addresses common questions about the new [!DNL Target] UI and **[!UICONTROL Visual Experience Composer]** (VEC), including navigation changes, feature locations, and the deprecation of the temporary UI version toggle. Whether you are a marketer, developer, or admin, this FAQ helps you transition smoothly and make the most of the updated UI.
+* [[!DNL Target Standard/Premium] 25.2.1 (February 17, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Provides a summary of the key UI changes in [!DNL Target] for **[!UICONTROL Activities]**, **[!UICONTROL Recommendations]**, and the **[!UICONTROL Visual Experience Composer]** (VEC).
+* [[!DNL Target Standard/Premium] 25.1.1 (January 9, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Provides a summary of the key UI changes in [!DNL Target] for the **[!UICONTROL Offers Library]**.
 * [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md): Provides a brief overview to help you get familiarized with [!DNL Target] and provides links for more in-depth information and step-by-step instructions.
-* [[!UICONTROL Visual Experience Composer] changes](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): The [!DNL Adobe Target Standard/Premium] 25.2.1 release (February 17, 2015) introduces an updated [!UICONTROL Visual Experience Composer] (VEC). This article explains the differences between the legacy and updated versions of the VEC.
+* [[!UICONTROL Visual Experience Composer] changes](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): The [!DNL Adobe Target Standard/Premium] 25.2.1 release (February 17, 2015) introduces an updated **[!UICONTROL Visual Experience Composer]** (VEC). This article explains the differences between the legacy and updated versions of the VEC.
 * [[!UICONTROL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): This article explains the updated VEC UI and its options.
 
 +++
@@ -95,11 +95,11 @@ The following information describes the limitations that you should be aware of 
 +++Details
 The following resources provide information to learn more about the updated [!DNL Target] UI:
 
-* [[!DNL Target Standard/Premium] 25.1.1 (January 9, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Provides a summary of the key UI changes in [!DNL Target] for the [!UICONTROL Offers Library].
+* [[!DNL Target Standard/Premium] 25.1.1 (January 9, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Provides a summary of the key UI changes in [!DNL Target] for the **[!UICONTROL Offers Library]**.
 
 * [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md): Provides a brief overview to help you get familiarized with [!DNL Target] and provides links for more in-depth information and step-by-step instructions.
 
-* [[!UICONTROL Visual Experience Composer] changes](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): The [!DNL Adobe Target Standard/Premium] 25.2.1 release (February 17, 2015) introduces an updated [!UICONTROL Visual Experience Composer] (VEC). This article explains the differences between the legacy and updated versions of the VEC.
+* [[!UICONTROL Visual Experience Composer] changes](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): The [!DNL Adobe Target Standard/Premium] 25.2.1 release (February 17, 2015) introduces an updated **[!UICONTROL Visual Experience Composer]** (VEC). This article explains the differences between the legacy and updated versions of the VEC.
 
 * [[!UICONTROL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): This article explains the updated VEC UI and its options.
 
@@ -108,7 +108,7 @@ The following resources provide information to learn more about the updated [!DN
 ## Is the updated UI available to all current [!DNL Target] customers, [!UICONTROL Standard] and [!UICONTROL Premium]? 
 
 +++Details
-The updated UI is available to all [!DNL Target] customers, [!UICONTROL Standard] and [!UICONTROL Premium]. No upgraded license or SKU is required.
+The updated UI is available to all [!DNL Target] customers, **[!UICONTROL Standard]** and **[!UICONTROL Premium]**. No upgraded license or SKU is required.
 
 For more information about the rollout and deprecation of the temporary UI version toggle, see [Time-sensitive updates you need to know](/help/main/r-release-notes/release-notes.md#time-sensitive).
 
@@ -148,11 +148,11 @@ For more information, see [Time-sensitive updates you need to know](/help/main/r
 ## How does the updated VEC handle the rearrange, resize, move, hide, and remove options and how do these options differ from the legacy VEC? {#options}
 
 +++Details
-**[!UICONTROL Rearrange*]*: In the legacy VEC, the rearrange option used an overlay to let users reposition an element within its sibling group. Movement was limited to changing the order among sibling elements.
+**[!UICONTROL Rearrange]**: In the legacy VEC, the rearrange option used an overlay to let users reposition an element within its sibling group. Movement was limited to changing the order among sibling elements.
 
   In the updated VEC, this functionality is streamlined through move forward and move backward actions. These controls adjust an element's position in the layout—both horizontally and vertically—by shifting it forward or backward in the stacking order.
 
-**Resize**: The [!UICONTROL Resize] feature is located in the [!UICONTROL Properties] panel under the [!UICONTROL Size] section. Users can adjust an element's width and height directly. Advanced settings include:
+**Resize**: The **[!UICONTROL Resize]** feature is located in the **[!UICONTROL Properties]** panel under the **[!UICONTROL Size]** section. Users can adjust an element's width and height directly. Advanced settings include:
 
   * Min/Max Width & Height controls
   * Overflow behavior settings.
@@ -160,17 +160,17 @@ For more information, see [Time-sensitive updates you need to know](/help/main/r
 
   These tools provide precise control over element dimensions and layout behavior.
 
-**Move**: The [!UICONTROL Move] option is found in the [!UICONTROL Properties] panel under the [!UICONTROL Position] section. This option enables users to:
+**Move**: The **[!UICONTROL Move]** option is found in the **[!UICONTROL Properties]** panel under the **[!UICONTROL Position]** section. This option enables users to:
 
   * Set the element's position (for example, absolute, relative, fixed)
   * Define the z-index for layering
   * Choose a positioning type
 
-  The updated [!UICONTROL Properties] rail also supports custom inline styles, offering flexibility when preset options do not meet layout needs.
+  The updated **[!UICONTROL Properties]** rail also supports custom inline styles, offering flexibility when preset options do not meet layout needs.
 
-**[!UICONTROL Hide]**: The [!UICONTROL Hide] feature is located in the [!UICONTROL Properties] panel. After selecting an element, click [!UICONTROL Hide Element] to remove it from view without deleting it. This is useful for managing visibility during design or preview.
+**[!UICONTROL Hide]**: The **[!UICONTROL Hide]** feature is located in the **[!UICONTROL Properties]** panel. After selecting an element, click **[!UICONTROL Hide Element]** to remove it from view without deleting it. This is useful for managing visibility during design or preview.
 
-**[!UICONTROL Remove]**: The [!UICONTROL Remove] feature is accessible via the [!UICONTROL Properties] panel. After selecting an element, click Remove Element to delete it from the page. This action permanently removes the element from the layout.
+**[!UICONTROL Remove]**: The **[!UICONTROL Remove]** feature is accessible via the **[!UICONTROL Properties]** panel. After selecting an element, click Remove Element to delete it from the page. This action permanently removes the element from the layout.
 
 +++
 
@@ -178,30 +178,30 @@ For more information, see [Time-sensitive updates you need to know](/help/main/r
 
 +++Details
 
-Yes, you can collapse these rails to let you expand the [!UICONTROL Design] canvas to make editing easier. Here's how:
+Yes, you can collapse these rails to let you expand the **[!UICONTROL Design]** canvas to make editing easier. Here's how:
 
 >[!NOTE]
 >
->The [!UICONTROL Show Components] icon ( ![Show Components icon](/help/main/assets/icons/Add.svg) ) and the [!UICONTROL Show Modifications] icon ( ![Show Modifications rail](/help/main/assets/icons/History.svg) ) act as toggles to show the appropriate options.
+>The **[!UICONTROL Show Components]** icon ( ![Show Components icon](/help/main/assets/icons/Add.svg) ) and the **[!UICONTROL Show Modifications]** icon ( ![Show Modifications rail](/help/main/assets/icons/History.svg) ) act as toggles to show the appropriate options.
 
 **Collapse the [!UICONTROL Components] rail**
 
-To collapse the [!UICONTROL Components] rail and enlarge the [!UICONTROL Design] canvas, while the [!UICONTROL Components] rail is open, click the ( ![Show Components icon](/help/main/assets/icons/Add.svg) ) icon.
+To collapse the **[!UICONTROL Components]** rail and enlarge the **[!UICONTROL Design]** canvas, while the **[!UICONTROL Components]** rail is open, click the ( ![Show Components icon](/help/main/assets/icons/Add.svg) ) icon.
 
 **Collapse the [!UICONTROL Modifications] rail**
 
-To collapse the [!UICONTROL Modifications] rail and enlarge the [!UICONTROL Design] canvas, while the [!UICONTROL Modifications] rail is open, click the [!UICONTROL Show Modifications] icon ( ![Show Modifications rail](/help/main/assets/icons/History.svg) ) icon.
+To collapse the **[!UICONTROL Modifications]** rail and enlarge the **[!UICONTROL Design]** canvas, while the **[!UICONTROL Modifications]** rail is open, click the **[!UICONTROL Show Modifications]** icon ( ![Show Modifications rail](/help/main/assets/icons/History.svg) ) icon.
 
 **Collapse the [!UICONTROL Properties] rail**
 
-To collapse the [!UICONTROL Properties] rail and enlarge the [!UICONTROL Design] canvas, click the [!UICONTROL Show/Hide Properties] icon ( ![Properties icon](/help/main/assets/icons/Propertie.svg) ) to the right of the rail to collapse or display the [!UICONTROL Properties] rail.
+To collapse the **[!UICONTROL Properties]** rail and enlarge the **[!UICONTROL Design]** canvas, click the **[!UICONTROL Show/Hide Properties]** icon ( ![Properties icon](/help/main/assets/icons/Propertie.svg) ) to the right of the rail to collapse or display the **[!UICONTROL Properties]** rail.
 
 +++
 
 ## Are the [!UICONTROL Save as Draft] and [!UICONTROL Syncing] states still available?
 
 +++Details
-With the latest updates to the user interface, the [!UICONTROL Save as Draft] and [!UICONTROL Syncing] states are no longer available. For more information, see Statuses under [Apply filters to the Activities list](/help/main/c-activities/activities.md#filters).
+With the latest updates to the user interface, the **[!UICONTROL Save as Draft]** and **[!UICONTROL Syncing]** states are no longer available. For more information, see Statuses under [Apply filters to the Activities list](/help/main/c-activities/activities.md#filters).
 
 +++
 
@@ -215,21 +215,21 @@ Activities created or edited in the updated UI follow the same guided, three-ste
 ## What are the differences between creating offers in the legacy versus the updated UI? Are additional attributes required?
 
 +++Details
-The [!UICONTROL Offer Library] UI requires consistent attribute definitions for all offers. When creating an activity-only (ad-hoc) offer, users must also specify an offer name. This information appears in the [!UICONTROL Form-based Experience Composer], making it easier to identify offers without reviewing the code or content.
+The **[!UICONTROL Offer Library]** UI requires consistent attribute definitions for all offers. When creating an activity-only (ad-hoc) offer, users must also specify an offer name. This information appears in the **[!UICONTROL Form-based Experience Composer]**, making it easier to identify offers without reviewing the code or content.
 
 +++
 
 ## What happened to the offer preview links in the updated UI?
 
 +++Details
-[!UICONTROL Experience Fragment] preview links are available in the [!UICONTROL Quick Info] popover, displayed when clicking the information icon ( ![Info icon](/help/main/assets/icons/InfoOutline.svg) ) corresponding to the selected fragment.
+**[!UICONTROL Experience Fragment]** preview links are available in the **[!UICONTROL Quick Info]** popover, displayed when clicking the information icon ( ![Info icon](/help/main/assets/icons/InfoOutline.svg) ) corresponding to the selected fragment.
 
 +++
 
 ## I have to disable the [!UICONTROL Enhanced Experience Composer] when editing existing activities with the updated UI. Has [!DNL Adobe] observed similar behavior with other customers?
 
 +++Details
-Yes. When using the [!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension], you might need to disable the [!UICONTROL Enhanced Experience Composer] (EEC) . 
+Yes. When using the [!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension], you might need to disable the **[!UICONTROL Enhanced Experience Composer]** (EEC) . 
 
 For more information, see [Visual Editing Helper extension](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md).
 
@@ -248,7 +248,7 @@ For more information about IP addresses that you can allowlist, see the followin
 ## Does the environment reset to staging by default on the new Recommendations UI?
 
 +++Details
-Environments now default to the last one used by the customer. To switch environments, use the [!UICONTROL Environment] selector in the upper-right corner of the [!UICONTROL Catalog Search] UI.
+Environments now default to the last one used by the customer. To switch environments, use the **[!UICONTROL Environment]** selector in the upper-right corner of the **[!UICONTROL Catalog Search]** UI.
 
 ![Environment switch](/help/main/c-intro/assets/environmnent.png)
 

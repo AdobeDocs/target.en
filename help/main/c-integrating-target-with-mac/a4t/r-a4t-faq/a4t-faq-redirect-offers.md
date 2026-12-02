@@ -142,7 +142,7 @@ Some data discrepancies are expected. For more information, see [Expected data v
 
 +++ Minimizing discrepancies in traffic distribution with redirect offers in A4T activities
 
-A limited number of customers have reported higher degrees of variance in traffic distribution when using redirect offers in activities configured with [!UICONTROL Analytics for Target] (A4T).
+A limited number of customers have reported higher degrees of variance in traffic distribution when using redirect offers in activities configured with **[!UICONTROL Analytics for Target]** (A4T).
 
 Consider the following:
 

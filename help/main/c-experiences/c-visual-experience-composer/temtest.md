@@ -28,7 +28,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use page delivery rules in the [!UICONTROL Visual Experience Composer] (VEC) to include the same experience on pages that have a similar structure.
+**On this page:** Learn how to use page delivery rules in the **[!UICONTROL Visual Experience Composer]** (VEC) to include the same experience on pages that have a similar structure.
 
 >[!ENDSHADEBOX]
 
@@ -53,7 +53,7 @@ The pages where an experience appears are specified with page delivery rules. Th
 
 1. Create or edit an activity as described in [Activities](/help/main/c-activities/activities.md).
 
-1. In the [!UICONTROL Visual Experience Composer] (VEC), click the **[!UICONTROL Configure]** icon ( ![Configure icon](/help/main/assets/icons/Setting.svg) ), then select **[!UICONTROL Page Delivery]**.
+1. In the **[!UICONTROL Visual Experience Composer]** (VEC), click the **[!UICONTROL Configure]** icon ( ![Configure icon](/help/main/assets/icons/Setting.svg) ), then select **[!UICONTROL Page Delivery]**.
 
     ![Activities](assets/vec_edit_1.png)
 
@@ -95,7 +95,7 @@ Template rules can render the same activity across the entire domain, for exampl
 
 1. Create or edit an activity as described in [Activities](/help/main/c-activities/activities.md).
 
-1. To specify the domain where the experience appears, in the [!UICONTROL Visual Experience Composer] click the **[!UICONTROL Configure]** icon ( ![Configure icon](/help/main/assets/icons/Setting.svg) ), then select **[!UICONTROL Page Delivery]**.
+1. To specify the domain where the experience appears, in the **[!UICONTROL Visual Experience Composer]** click the **[!UICONTROL Configure]** icon ( ![Configure icon](/help/main/assets/icons/Setting.svg) ), then select **[!UICONTROL Page Delivery]**.
 
 1. Click **[!UICONTROL Add Rule]** > **[!UICONTROL Domain]**.
 

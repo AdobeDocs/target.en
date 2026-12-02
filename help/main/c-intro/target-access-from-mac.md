@@ -46,7 +46,7 @@ Information about accessing [!DNL Adobe Target] from the [!DNL Adobe Experience 
 
    ![Adobe Account](/help/main/c-intro/assets/adobe-account.png)
 
-1. In the **[!UICONTROL Preferred languages]** section on the [!UICONTROL Account] page, **[!UICONTROL Add]**.
+1. In the **[!UICONTROL Preferred languages]** section on the **[!UICONTROL Account]** page, **[!UICONTROL Add]**.
 
    The text indicates that this is the language you want [!DNL Adobe] to use when Adobe reaches out to you. This is also the language that is used in the UI for [!DNL Target] and other [!DNL Adobe Experience Cloud] solutions. You can choose more than one language.
 

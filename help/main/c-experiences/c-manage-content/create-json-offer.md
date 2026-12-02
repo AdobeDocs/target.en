@@ -38,13 +38,13 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-JSON offers are created in the [!UICONTROL Offer Library] of [!DNL Adobe Target] for use in the [!UICONTROL Form-Based Experience Composer]. In form-based activities, they support use cases where [!DNL Target] decisioning must send an offer in JSON format, for consumption in an SPA framework or in server-side integrations.
+JSON offers are created in the **[!UICONTROL Offer Library]** of [!DNL Adobe Target] for use in the **[!UICONTROL Form-Based Experience Composer]**. In form-based activities, they support use cases where [!DNL Target] decisioning must send an offer in JSON format, for consumption in an SPA framework or in server-side integrations.
 
 ## JSON considerations
 
 The following information applies to JSON offers:
 
-* JSON offers are currently available only for [!UICONTROL A/B Test], [!UICONTROL Automated Personalization] (AP), and [!UICONTROL Experience Targeting] (XT) activities.
+* JSON offers are currently available only for **[!UICONTROL A/B Test]**, **[!UICONTROL Automated Personalization]** (AP), and **[!UICONTROL Experience Targeting]** (XT) activities.
 * JSON offers can be used only in [form-based activities](/help/main/c-experiences/form-experience-composer.md).
 * JSON offers can be retrieved directly with the [Server Side APIs and the Mobile Node.js, Java, .NET, and Python SDKs](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}.
 * In the browser, JSON offers can be retrieved only with at.js 1.2.3 or later, through [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}, by filtering the actions on the `setJson` action.
@@ -74,7 +74,7 @@ A JSON offer holds the JSON content that [!DNL Target] decisioning sends to an S
 
 1. Click **[!UICONTROL Create]**.
 
-To display only JSON offers in the [!UICONTROL Offers] library, click the **[!UICONTROL Show filters]** icon ( ![Show Filters icon](/help/main/assets/icons/Filter.svg) ), then select the **[!UICONTROL JSON Offers]** check box.
+To display only JSON offers in the **[!UICONTROL Offers]** library, click the **[!UICONTROL Show filters]** icon ( ![Show Filters icon](/help/main/assets/icons/Filter.svg) ), then select the **[!UICONTROL JSON Offers]** check box.
 
 ## Structure of the actions array {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 

@@ -39,7 +39,7 @@ topic_v2:
 ---
 # Configure the Visual Experience Composer (VEC)
 
-Use the **[!UICONTROL Visual Experience Composer]** tab under **[!UICONTROL Administration]** to set account-wide defaults for the [!DNL Adobe Target] [!UICONTROL Visual Experience Composer] (VEC). These settings apply whenever authors build or preview experiences in the VEC.
+Use the **[!UICONTROL Visual Experience Composer]** tab under **[!UICONTROL Administration]** to set account-wide defaults for the [!DNL Adobe Target] **[!UICONTROL Visual Experience Composer]** (VEC). These settings apply whenever authors build or preview experiences in the VEC.
 
 **Configuration overview**
 
@@ -63,21 +63,21 @@ The following settings are available:
 
 * **Default URL**
 
-  Set the default URL used by the [!UICONTROL Visual Experience Composer]. This is the default page, such as your home page, used whenever you set up an experience for each new activity. If you do not set a default URL, you must enter a URL for each activity when you create it.
+  Set the default URL used by the **[!UICONTROL Visual Experience Composer]**. This is the default page, such as your home page, used whenever you set up an experience for each new activity. If you do not set a default URL, you must enter a URL for each activity when you create it.
 
 * **Enable Enhanced Experience Composer**
 
-  Allows editing on iFrame-busting sites and sites with mixed content. Some sites might not be compatible with the enhanced version. Deselect this option to revert to the original [!UICONTROL Visual Experience Composer]. Activity delivery on sites is not affected by this choice.
+  Allows editing on iFrame-busting sites and sites with mixed content. Some sites might not be compatible with the enhanced version. Deselect this option to revert to the original **[!UICONTROL Visual Experience Composer]**. Activity delivery on sites is not affected by this choice.
 
-  Note that the [!UICONTROL Enhanced Experience Composer] is not supported in [!DNL Safari]. 
+  Note that the **[!UICONTROL Enhanced Experience Composer]** is not supported in [!DNL Safari]. 
 
   For more information, see [Troubleshooting the Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md).
 
-  You can also enable the [!UICONTROL Enhanced Experience Composer] at the activity level. See [Learn how to enable the Enhanced Experience Composer at the activity level](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md).
+  You can also enable the **[!UICONTROL Enhanced Experience Composer]** at the activity level. See [Learn how to enable the Enhanced Experience Composer at the activity level](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md).
 
 * **Load Mixed Content**
 
-  Enable mixed content while opening a website using the [!UICONTROL Enhanced Experience Composer] (EEC). Enabling this option avoids the extra overhead of loading static resources via [!DNL Target] proxy servers.
+  Enable mixed content while opening a website using the **[!UICONTROL Enhanced Experience Composer]** (EEC). Enabling this option avoids the extra overhead of loading static resources via [!DNL Target] proxy servers.
 
   This option is helpful if, for example:
 

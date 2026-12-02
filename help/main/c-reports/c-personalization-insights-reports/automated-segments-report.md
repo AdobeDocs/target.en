@@ -36,21 +36,21 @@ topic_v2:
 ---
 # [!UICONTROL Automated Segments] report
 
-Information about the [!UICONTROL Automated Segments] report, one of the two specialized reports available to users of [!UICONTROL Automated Personalization] (AP) and [!UICONTROL Auto-Target] (AT) activities.
+Information about the **[!UICONTROL Automated Segments]** report, one of the two specialized reports available to users of **[!UICONTROL Automated Personalization]** (AP) and **[!UICONTROL Auto-Target]** (AT) activities.
 
 >[!NOTE]
 >
->Consider the following when using [!UICONTROL Personalization Insights] reports:
+>Consider the following when using **[!UICONTROL Personalization Insights]** reports:
 >
 >* AP and AT activities are available as part of the [!DNL Target Premium] solution. They are not included with [!DNL Target Standard] without a [!DNL Target Premium] license.
 >
->* [!UICONTROL Personalization Insights] reports are available only for AP and AT activities that use a conversion optimization goal. Activities where the optimization goal was changed to conversion from revenue after the activity was already live are also not supported.
+>* **[!UICONTROL Personalization Insights]** reports are available only for AP and AT activities that use a conversion optimization goal. Activities where the optimization goal was changed to conversion from revenue after the activity was already live are also not supported.
 >
->* [!UICONTROL Personalization Insights] reports are available only if the [!UICONTROL Primary Goal] is selected from the [!UICONTROL Report Metric] drop-down list.
+>* **[!UICONTROL Personalization Insights]** reports are available only if the **[!UICONTROL Primary Goal]** is selected from the **[!UICONTROL Report Metric]** drop-down list.
 >
->* [!UICONTROL Personalization Insights] reports are supported in the [default environment](/help/main/administrating-target/hosts.md) only.
+>* **[!UICONTROL Personalization Insights]** reports are supported in the [default environment](/help/main/administrating-target/hosts.md) only.
 >
->* [!UICONTROL Personalization Insights] reports are generated only for activities that are in the [!UICONTROL Live] status and have been activated and receiving traffic for at least 15 days.
+>* **[!UICONTROL Personalization Insights]** reports are generated only for activities that are in the **[!UICONTROL Live]** status and have been activated and receiving traffic for at least 15 days.
 
 Different visitors respond differently to the offers/experiences in your AP/AT activity. This report shows how different automated segments defined by Target's personalization models responded to the offers/experiences in the activity.
 
@@ -58,25 +58,25 @@ Different visitors respond differently to the offers/experiences in your AP/AT a
 
 1. Click **[!UICONTROL Activities]**, then click the desired [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) or [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) activity from the list.
 
-   If you have many activities, click the Filter ( ![Filter icon](/help/main/assets/icons/Filter.svg) ) icon to filter the list by selecting options from the [!UICONTROL Type], [!UICONTROL Status], [!UICONTROL Reporting Source], [!UICONTROL Experience Composer], [!UICONTROL Metrics Type], and [!UICONTROL Activity Source] drop-down lists. 
+   If you have many activities, click the Filter ( ![Filter icon](/help/main/assets/icons/Filter.svg) ) icon to filter the list by selecting options from the **[!UICONTROL Type]**, **[!UICONTROL Status]**, **[!UICONTROL Reporting Source]**, **[!UICONTROL Experience Composer]**, **[!UICONTROL Metrics Type]**, and **[!UICONTROL Activity Source]** drop-down lists. 
 
 1. Click **[!UICONTROL Reports]**.
 
-   The [Automated Personalization Summary](/help/main/c-reports/personalization-reports/reports-ap.md) or [Auto-Target Summary](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) report displays, which provides information about the performance of your activities, represented by the first screen icon. The two additional icons represent the two [!UICONTROL Personalization Insights] reports: **[!UICONTROL Automated Segments]** ( ![Automated Segments report](/help/main/assets/icons/AutomatedSegment.svg) ) and **[!UICONTROL Important Attributes]** ( ![Important Attributes icon](/help/main/assets/icons/ViewList.svg) ). Auto-Target has an extra graph icon for the graphical view of the [!UICONTROL Summary] report.
+   The [Automated Personalization Summary](/help/main/c-reports/personalization-reports/reports-ap.md) or [Auto-Target Summary](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) report displays, which provides information about the performance of your activities, represented by the first screen icon. The two additional icons represent the two **[!UICONTROL Personalization Insights]** reports: **[!UICONTROL Automated Segments]** ( ![Automated Segments report](/help/main/assets/icons/AutomatedSegment.svg) ) and **[!UICONTROL Important Attributes]** ( ![Important Attributes icon](/help/main/assets/icons/ViewList.svg) ). Auto-Target has an extra graph icon for the graphical view of the **[!UICONTROL Summary]** report.
 
    >[!IMPORTANT]
    >
-   >The [!UICONTROL Automated Segments] report will not be available until at least 15 days after you have activated your activity. During this initial period, you will not be able to access this report or click the [!UICONTROL Automated Segments] icon. After 15 days have passed, assuming there is sufficient personalized traffic in your activity, the [!UICONTROL Automated Segments] report will be available.
+   >The **[!UICONTROL Automated Segments]** report will not be available until at least 15 days after you have activated your activity. During this initial period, you will not be able to access this report or click the **[!UICONTROL Automated Segments]** icon. After 15 days have passed, assuming there is sufficient personalized traffic in your activity, the **[!UICONTROL Automated Segments]** report will be available.
 
 1. After 15 days from activating the activity, you can click the **[!UICONTROL Automated Segments]** icon.
 
 1. Select the desired date range.
 
-   Unlike the [!UICONTROL Summary] report (performance reporting), [!UICONTROL Personalization Insights], including [!UICONTROL Automated Segments], is available only for fixed date ranges: 15 days, 30 days, and 60 days. These fixed date ranges allow [!UICONTROL Personalization Insights] to use a large enough range of data to reduce the likelihood that you derive insights from a short-lived pattern in your activity. The two decisions you can make for your date range is the "End Date" and the "Duration." You will notice that the "Start" is grayed out. The start date automatically changes based on your selections for the end date and duration.
+   Unlike the **[!UICONTROL Summary]** report (performance reporting), **[!UICONTROL Personalization Insights]**, including **[!UICONTROL Automated Segments]**, is available only for fixed date ranges: 15 days, 30 days, and 60 days. These fixed date ranges allow **[!UICONTROL Personalization Insights]** to use a large enough range of data to reduce the likelihood that you derive insights from a short-lived pattern in your activity. The two decisions you can make for your date range is the "End Date" and the "Duration." You will notice that the "Start" is grayed out. The start date automatically changes based on your selections for the end date and duration.
 
-   You can access the available fixed date ranges from the [!UICONTROL Preset Date Range] drop-down list.
+   You can access the available fixed date ranges from the **[!UICONTROL Preset Date Range]** drop-down list.
 
-1. Review the [!UICONTROL Automated Segments] report data.
+1. Review the **[!UICONTROL Automated Segments]** report data.
 
 1. (Optional) Click the **[!UICONTROL Download]** ( ![Download icon](/help/main/assets/icons/Download.svg) ) icon to [download the report in CSV format](/help/main/c-reports/c-report-settings/report-settings.md#section_77E65C50BAAF4AB79242DB3A8778ADEF) for analysis in Excel and other tools.
 
@@ -114,11 +114,11 @@ This automated segment is defined based on two attributes. Visitors included in 
 
 **Personalization Insights reports are not available yet for my activity. Why is that?**
 
-There are several reasons why the [!UICONTROL Personalization Insights] reports are not yet available for your activity:
+There are several reasons why the **[!UICONTROL Personalization Insights]** reports are not yet available for your activity:
 
 * 15 days have not passed since you activated the activity. Automated Segments and Important Attributes reports will not be available until at least 15 days after you have started your activity. During this initial period, you will not be able to access these reports or click the Automated Segments and Important Attributes icons. 
 * Your activity has not had sufficient traffic during the specified time frame. After 15 days have passed, assuming there is sufficient personalized traffic in your activity to build the personalization models, Automated Segments and Important Attributes reports will be available. 
-* Your activity has a revenue optimization goal. Currently, [!UICONTROL Personalization Insights] is available only for conversion optimization goal activities. Adobe will be adding support for revenue optimization goal activities in a future release.
+* Your activity has a revenue optimization goal. Currently, **[!UICONTROL Personalization Insights]** is available only for conversion optimization goal activities. Adobe will be adding support for revenue optimization goal activities in a future release.
 
 **What is an attribute?**
 
@@ -140,12 +140,12 @@ A score is computed for each segment, based on its size and how differently it p
 
 **Why do all cards in a multi-card AP experience show the same conversion rate when using "Any Card Clicked"?**
 
-In [!UICONTROL Automated Personalization], optimization and reporting are evaluated at the experience level, not at the individual card or component level. The [!UICONTROL Any Card Clicked] success metric records one conversion when a visitor clicks at least one card in the experience.
-Since the click is attributed to the experience as a whole, all cards in that experience can display the same conversion counts and conversion rates in reports, including [!UICONTROL Automated Segments]. This behavior is expected and reflects how [!UICONTROL Automated Personalization] optimizes combinations of content rather than individual cards.
+In **[!UICONTROL Automated Personalization]**, optimization and reporting are evaluated at the experience level, not at the individual card or component level. The **[!UICONTROL Any Card Clicked]** success metric records one conversion when a visitor clicks at least one card in the experience.
+Since the click is attributed to the experience as a whole, all cards in that experience can display the same conversion counts and conversion rates in reports, including **[!UICONTROL Automated Segments]**. This behavior is expected and reflects how **[!UICONTROL Automated Personalization]** optimizes combinations of content rather than individual cards.
 
 **Why are only some of my offers / experiences showing up in the Automated Segments report?**
 
-AP and AT activities build one model per offer (in the case of AP) and one model per experience (in the case of AT). These activities start serving personalized traffic and create your [!UICONTROL Personalization Insights] with as little as two models built. If you do not see all of your offers / experiences in [!UICONTROL Personalization Insights], it is likely you do not have models built for those specific offers/ experiences. You can check your activity's [!UICONTROL Summary] report and see if there is a clock icon beside that offer / experience. This icon indicates that models are not built yet for that offer / experience.
+AP and AT activities build one model per offer (in the case of AP) and one model per experience (in the case of AT). These activities start serving personalized traffic and create your **[!UICONTROL Personalization Insights]** with as little as two models built. If you do not see all of your offers / experiences in **[!UICONTROL Personalization Insights]**, it is likely you do not have models built for those specific offers/ experiences. You can check your activity's **[!UICONTROL Summary]** report and see if there is a clock icon beside that offer / experience. This icon indicates that models are not built yet for that offer / experience.
 
 **Why are some offers / experiences with a lower conversion rate receiving a larger amount of traffic compared to other offers / experiences for a certain automated segment?**
 
@@ -161,15 +161,15 @@ No, the UI report contains select information. The CSV download contains additio
 
 **Can I see [!UICONTROL Personalization Insights] for a custom date range?**
 
-Personalization Insights reporting (both [!UICONTROL Automated Segments] and [!UICONTROL Important Attributes]) is available only for fixed date ranges: 15 days, 30 days, and 60 days. These fixed date ranges allow [!UICONTROL Personalization Insights] to use a large enough range of data to reduce the likelihood that you derive insights from a short-lived pattern in your activity. You can select these durations for any end-date (where these is enough data in the activity to satisfy the duration).
+Personalization Insights reporting (both **[!UICONTROL Automated Segments]** and **[!UICONTROL Important Attributes]**) is available only for fixed date ranges: 15 days, 30 days, and 60 days. These fixed date ranges allow **[!UICONTROL Personalization Insights]** to use a large enough range of data to reduce the likelihood that you derive insights from a short-lived pattern in your activity. You can select these durations for any end-date (where these is enough data in the activity to satisfy the duration).
 
 **How is [!UICONTROL Personalization Insights] created?**
 
-[!UICONTROL Personalization Insights] is created using an Adobe patent-pending technique called MAGIX (Model Agnostic Globally Interpretable Explanations). You can learn more about MAGIX in the Adobe research team's published paper on the [arXiv.org website](https://arxiv.org/abs/1706.07160).
+**[!UICONTROL Personalization Insights]** is created using an Adobe patent-pending technique called MAGIX (Model Agnostic Globally Interpretable Explanations). You can learn more about MAGIX in the Adobe research team's published paper on the [arXiv.org website](https://arxiv.org/abs/1706.07160).
 
 **Why does the total visitor traffic data in the [!UICONTROL Automated Segments] report not match my AP or AT Summary/Performance report?**
 
-The [!UICONTROL Personalization Insights] reports include only visitors who saw a piece of content selected by Target's personalization models (i.e. it does not consider control traffic or traffic that is served by the overall winner model). This traffic type is called "personalized" traffic. The summary performance report in AP/AT includes control versus "targeted" traffic. Targeted traffic includes personalized traffic, as well as traffic that was served using the overall winner model and some randomly served traffic used to continue to learn.
+The **[!UICONTROL Personalization Insights]** reports include only visitors who saw a piece of content selected by Target's personalization models (i.e. it does not consider control traffic or traffic that is served by the overall winner model). This traffic type is called "personalized" traffic. The summary performance report in AP/AT includes control versus "targeted" traffic. Targeted traffic includes personalized traffic, as well as traffic that was served using the overall winner model and some randomly served traffic used to continue to learn.
 
 **Are the automated segments mutually exclusive?**
 
@@ -177,7 +177,7 @@ No, there is overlap between the automated segments.
 
 **Is [!UICONTROL Personalization Insights] available for revenue-based modeling goals/primary goal?**
 
-At this time, [!UICONTROL Personalization Insights] is available only for conversion optimization goal activities. Adobe will be adding support for revenue optimization goal activities in a future release.
+At this time, **[!UICONTROL Personalization Insights]** is available only for conversion optimization goal activities. Adobe will be adding support for revenue optimization goal activities in a future release.
 
 **What are different ways I can leverage the information in Personalization Insights?**
 

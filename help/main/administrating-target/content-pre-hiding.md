@@ -27,9 +27,9 @@ Here is how content pre-hiding works, from the account default through your page
 
 1. Add the Content pre-hiding library to the `<head>` of all the pages where you run personalization activities.
 
-1. [!DNL Target] builds a rule set from live [!UICONTROL Visual Experience Composer] and [!UICONTROL Enhanced Experience Composer] activities. The rule set lists selectors and regions that delivery may change. 
+1. [!DNL Target] builds a rule set from live **[!UICONTROL Visual Experience Composer]** and **[!UICONTROL Enhanced Experience Composer]** activities. The rule set lists selectors and regions that delivery may change. 
 
-    [!UICONTROL Form-Based Composer] activities, custom code and redirect experiences are not supported.
+    **[!UICONTROL Form-Based Composer]** activities, custom code and redirect experiences are not supported.
 
 1. The library fetches that rule set from the Adobe CDN and pre-hides matching elements only while personalized content is still loading.
 
@@ -63,7 +63,7 @@ Your instance now uses the saved content pre-hiding and timeout settings as the 
 
 With pre-hiding enabled for your instance, choose whether each activity uses it in **[!UICONTROL Goals & Settings]**. Activities for which you enable pre-hiding are included in the targeted behavior when they are live.
 
-[!DNL Target] then builds a lightweight rule set from live activities authored in the [!UICONTROL Visual Experience Composer] (VEC), describing the selectors and areas that delivery can change.
+[!DNL Target] then builds a lightweight rule set from live activities authored in the **[!UICONTROL Visual Experience Composer]** (VEC), describing the selectors and areas that delivery can change.
 
 When you create or edit an activity:
 

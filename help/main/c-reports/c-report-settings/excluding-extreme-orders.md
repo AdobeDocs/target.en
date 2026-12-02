@@ -23,7 +23,7 @@ You can exclude extreme values from affecting reports in [!DNL Adobe Target] so 
 
 >[!NOTE]
 >
->The [!UICONTROL Exclude Extreme Values] flag applies to activities with [!UICONTROL Revenue] and [!UICONTROL Engagement] metric types only.
+>The **[!UICONTROL Exclude Extreme Values]** flag applies to activities with **[!UICONTROL Revenue]** and **[!UICONTROL Engagement]** metric types only.
 
 Extreme values are automatically flagged based on the rules described below. You can toggle between seeing and excluding the extreme values from your reports. An activity will have its extreme values excluded after the activity has run for an hour or after 15 orders, whichever comes first.
 
@@ -31,11 +31,11 @@ A value is considered extreme if it is more than +/- 3 standard deviations from 
 
 For example, the extreme value filter is often useful when using RPV. RPV combines conversion rate and average order value, and often exposes the volatility of those metrics. If you use RPV and determine that orders do not appear to be distributed normally, you might see more normal results if you apply the extreme order filter.
 
-When a value is marked extreme, its order value is replaced with the average order value of the experience for the last month, excluding the extremes. The order is also marked as extreme in the [!UICONTROL Order Details] report and in the CSV download for daily results.
+When a value is marked extreme, its order value is replaced with the average order value of the experience for the last month, excluding the extremes. The order is also marked as extreme in the **[!UICONTROL Order Details]** report and in the CSV download for daily results.
 
 **To exclude extreme values from your reports:** 
 
-1. Open an activity that includes [!UICONTROL Revenue] or [!UICONTROL Engagement] metric types, then click the **[!UICONTROL Reports]** tab.
+1. Open an activity that includes **[!UICONTROL Revenue]** or **[!UICONTROL Engagement]** metric types, then click the **[!UICONTROL Reports]** tab.
 1. Click the Report Settings ( ![Report Settings icon](/help/main/assets/icons/Setting.svg) ) icon to display the **[!UICONTROL Settings]** dialog box.
 
 1. Slide the **[!UICONTROL Exclude Extreme Values]** toggle to the "on" or "off" position, as desired.

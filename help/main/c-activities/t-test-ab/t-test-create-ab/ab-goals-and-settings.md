@@ -40,7 +40,7 @@ The **[!UICONTROL Goals & Settings]** page in [!DNL Adobe Target] is where you s
 
 The available settings depend on whether you use Target or [Analytics as the reporting source](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
-The same settings apply to [!UICONTROL Experience Targeting] (XT) and [!UICONTROL Multivariate Test] (MVT) activities, except for [Statistical Methodology](#section_statistical-methodology), which is available only for A/B activities.
+The same settings apply to **[!UICONTROL Experience Targeting]** (XT) and **[!UICONTROL Multivariate Test]** (MVT) activities, except for [Statistical Methodology](#section_statistical-methodology), which is available only for A/B activities.
 
 * [Activity Settings](#section_DCBDC354261F420EBD4B43EA34947BAC): objective, priority, and duration
 * [Reporting Settings](#section_13119392051044FBA6387D9B3B1C43CF): reporting source, goal metric, additional metrics, and audiences

@@ -84,7 +84,7 @@ Some visitors hit the conversion metric, which was configured as "Increment Coun
 
 ## Why do my [!UICONTROL Experience Targeting] (XT) reports contain metrics for control experiences?
 
-XT activities should always have a control experience. If you are using an XT activity in a similar manner to an [!UICONTROL A/B Test] activity, which is a fairly common scenario, the control experience data is useful. You can ignore the control experience data if you find it not useful in your reports.
+XT activities should always have a control experience. If you are using an XT activity in a similar manner to an **[!UICONTROL A/B Test]** activity, which is a fairly common scenario, the control experience data is useful. You can ignore the control experience data if you find it not useful in your reports.
 
 ## Why are the number of visits lower in [!DNL Target] than in other [!DNL Adobe Experience Cloud] solutions? {#section_7E626FDB417E41B8B58BBF30FB207409}
 
@@ -134,7 +134,7 @@ If an activity's content was successfully delivered to users but its report cont
 
 >[!NOTE]
 >
->For more information about how to update an [!UICONTROL Automated Personalization] (AP) activity and change the control experience to an experience that receives traffic, see [Select the control experience](/help/main/c-activities/t-automated-personalization/experience-as-control.md).
+>For more information about how to update an **[!UICONTROL Automated Personalization]** (AP) activity and change the control experience to an experience that receives traffic, see [Select the control experience](/help/main/c-activities/t-automated-personalization/experience-as-control.md).
 
 
 ## Why is the traffic split between my experiences uneven in my A/B or MVT activity? {#uneven}

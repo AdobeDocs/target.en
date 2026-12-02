@@ -29,7 +29,7 @@ Audiences in [!DNL Adobe Target] determine who sees content and experiences in a
 
 Audiences are used anywhere targeting is available. When targeting an activity, you have the following options:
 
-* Select a reusable audience from the [!UICONTROL Audiences] list
+* Select a reusable audience from the **[!UICONTROL Audiences]** list
 * [Create an activity-specific audience](/help/main/c-target/creating-activity-only-audience.md) and target it
 * [Combine multiple audiences](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) to create an ad hoc audience
 
@@ -44,11 +44,11 @@ There are two types of audiences in [!DNL Target]:
 
 ## Use the [!UICONTROL Audiences] list {#use-list}
 
-To access the [!UICONTROL Audiences] list, click **[!UICONTROL Audiences]** in the top menu bar:
+To access the **[!UICONTROL Audiences]** list, click **[!UICONTROL Audiences]** in the top menu bar:
 
 ![[!UICONTROL Audiences] list](assets/audiences_list.png)
 
-The [!UICONTROL Audiences] list contains the audiences that you can use in your activities. Use the [!UICONTROL Audiences] list to create, edit, duplicate, copy, or combine audiences. Any audience can be edited, including audiences created via the [!DNL Adobe Target] API or the [[!DNL Adobe Target] MCP server](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). The list also shows the source where the audience was created:
+The **[!UICONTROL Audiences]** list contains the audiences that you can use in your activities. Use the **[!UICONTROL Audiences]** list to create, edit, duplicate, copy, or combine audiences. Any audience can be edited, including audiences created via the [!DNL Adobe Target] API or the [[!DNL Adobe Target] MCP server](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). The list also shows the source where the audience was created:
 
 * [!DNL Adobe Target]
 * [!DNL Adobe Target] API
@@ -61,7 +61,7 @@ The [!UICONTROL Audiences] list contains the audiences that you can use in your 
   >
   >The [!DNL Adobe Experience Platform] source is available to all [!DNL Target] customers using the [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}. Audiences available from the [!DNL Adobe Experience Platform] can be used as is or [combined with existing audiences](/help/main/c-target/combining-multiple-audiences.md).
   >
-  >Users must have [!UICONTROL Approver] or above status in [!DNL Target] to configure [!DNL Target] [!UICONTROL Destinations] cards in AEP/RTCDP ([!DNL Real-time Customer Data Platform]).
+  >Users must have **[!UICONTROL Approver]** or above status in [!DNL Target] to configure [!DNL Target] **[!UICONTROL Destinations]** cards in AEP/RTCDP ([!DNL Real-time Customer Data Platform]).
   >
   >For more information see [Use audiences from Adobe Experience Platform](#aep).
 
@@ -69,34 +69,34 @@ Predefined audiences, such as **[!UICONTROL New Visitors]** and **[!UICONTROL Re
 
 When working with audiences that were originally created in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform], [!DNL Target] alerts you if you reference an audience in [!DNL Target] activities that have later been deleted in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform].
 
-* If an audience was deleted in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform], a warning icon in both the [!UICONTROL Audience] list and the audience picker displays. A tool-tip in the [!DNL Target] UI also indicates that the audience was deleted in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform]. 
+* If an audience was deleted in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform], a warning icon in both the **[!UICONTROL Audience]** list and the audience picker displays. A tool-tip in the [!DNL Target] UI also indicates that the audience was deleted in [!DNL Experience Cloud] or [!DNL Adobe Experience Platform]. 
 * If you attempt to combine multiple audiences with a deleted audience, or if you attempt to save an activity that references a deleted audience, a warning message displays.
 
-You can also target custom profile parameters and `user.` parameters. When creating an audience, drag the attributes you want to use to target your activity into the audience builder window. If the desired attribute does not display, the attribute has not been fired by an mbox. Other custom mbox parameters are available in the [!UICONTROL Custom Parameters] drop-down list.
+You can also target custom profile parameters and `user.` parameters. When creating an audience, drag the attributes you want to use to target your activity into the audience builder window. If the desired attribute does not display, the attribute has not been fired by an mbox. Other custom mbox parameters are available in the **[!UICONTROL Custom Parameters]** drop-down list.
 
-Use the [!UICONTROL Filters] button to filter the [!UICONTROL Audiences] list by source: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud], and [!DNL Adobe Experience Platform].
+Use the **[!UICONTROL Filters]** button to filter the **[!UICONTROL Audiences]** list by source: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud], and [!DNL Adobe Experience Platform].
 
 ![Filters option in the [!UICONTROL Audiences] list](assets/filters.png)
 
-Use the [!UICONTROL Search audiences] box to search your [!UICONTROL Audiences] list. You can search for any part of an audience name, or you can enclose a specific string in quotes.
+Use the **[!UICONTROL Search audiences]** box to search your **[!UICONTROL Audiences]** list. You can search for any part of an audience name, or you can enclose a specific string in quotes.
 
-You can sort the [!UICONTROL Audiences] list by audience name or by the date when it was last modified. To sort by name or date, click the column header, then select to display audiences in ascending or descending order.
+You can sort the **[!UICONTROL Audiences]** list by audience name or by the date when it was last modified. To sort by name or date, click the column header, then select to display audiences in ascending or descending order.
 
 ## View audience definitions {#section_11B9C4A777E14D36BA1E925021945780}
 
 You can view audience definition details on a pop-up card in various places in the [!DNL Target] UI without opening the audience. This functionality applies to audiences created in [!DNL Target Standard/Premium] and audiences imported from [!DNL Target Classic] or created via API.
 
-For example, the following audience definition card is accessed by clicking the [!UICONTROL View Details] icon for the desired audience:
+For example, the following audience definition card is accessed by clicking the **[!UICONTROL View Details]** icon for the desired audience:
 
 ![Activities > Audience definition](assets/audience_definition_list.png)
 
-The following audience definition card is accessed by clicking the [!UICONTROL View Details] icon on an activity's [!UICONTROL Overview] page:
+The following audience definition card is accessed by clicking the **[!UICONTROL View Details]** icon on an activity's **[!UICONTROL Overview]** page:
 
 ![Activities > Audience definition](assets/view-details-activity-overview.png)
 
-The audience definition card shows they audience's type, source, and attributes. Click **[!UICONTROL View full details]** to see other activities that reference that audience, if applicable. If you are viewing an audience definition card from an activity's [!UICONTROL Overview] page, click **[!UICONTROL Audience Usage]**.
+The audience definition card shows they audience's type, source, and attributes. Click **[!UICONTROL View full details]** to see other activities that reference that audience, if applicable. If you are viewing an audience definition card from an activity's **[!UICONTROL Overview]** page, click **[!UICONTROL Audience Usage]**.
 
-The audience usage information can help you avoid accidental impact to other activities while editing audiences. Information includes [!UICONTROL Live Activities], [!UICONTROL Inactive Activities], [!UICONTROL Archived Activities], and [!UICONTROL Syncing Activities]. This feature is available for all audiences (Library audiences and [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
+The audience usage information can help you avoid accidental impact to other activities while editing audiences. Information includes **[!UICONTROL Live Activities]**, **[!UICONTROL Inactive Activities]**, **[!UICONTROL Archived Activities]**, and **[!UICONTROL Syncing Activities]**. This feature is available for all audiences (Library audiences and [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
 
 If an audience is [combined with another audience](/help/main/c-target/combining-multiple-audiences.md) and the combined audience is used to create an activity, the usage information for both audiences lists that newly created activity.
 

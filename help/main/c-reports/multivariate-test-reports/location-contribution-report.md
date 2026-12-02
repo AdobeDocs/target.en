@@ -21,21 +21,21 @@ topic_v2:
 ---
 # [!UICONTROL Location Contribution] report (MVT)
 
-The [!UICONTROL Location Contribution] report shows the performance of each element and each offer.
+The **[!UICONTROL Location Contribution]** report shows the performance of each element and each offer.
 
 The top of the report shows the metric, start and end dates, and audience used in the report. You can change any of these factors.
 
 >[!NOTE]
 >
->Keep in mind the following information as you work with the [!UICONTROL Location Contribution] report:
+>Keep in mind the following information as you work with the **[!UICONTROL Location Contribution]** report:
 >
 >* The audience and metric pickers are available only if [!DNL Analytics] is used as the reporting source (A4T).
 >
->* Data for the [!UICONTROL Location Contribution] report is fetched from the [!DNL Target] backend even if the activity is configured to use [!UICONTROL Analytics as the reporting source] (A4T).
+>* Data for the **[!UICONTROL Location Contribution]** report is fetched from the [!DNL Target] backend even if the activity is configured to use **[!UICONTROL Analytics as the reporting source]** (A4T).
 >
->* Data for the [!UICONTROL Location Contribution] report is fetched for the "Production" environment even if a different default environment is defined at the [!DNL Target] account level.
+>* Data for the **[!UICONTROL Location Contribution]** report is fetched for the "Production" environment even if a different default environment is defined at the [!DNL Target] account level.
 
-The [!UICONTROL Location Contribution] report includes two tables.
+The **[!UICONTROL Location Contribution]** report includes two tables.
 
 The first table shows the relative influence of each element. This table shows you which of the elements where you have added offers is resulting in the most conversions.
 

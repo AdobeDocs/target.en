@@ -50,7 +50,7 @@ You can also configure an individual activity's report as desired and then save 
 
 1. Next to **[!UICONTROL Target Preset]**, click the **[!UICONTROL More Options]** ( ![More Options icon](/help/main/assets/icons/MoreSmallListVert.svg) ) icon > **[!UICONTROL Save as New]**.
 
-   The [!UICONTROL Create Preset] dialog box displays.
+   The **[!UICONTROL Create Preset]** dialog box displays.
 
    ![New Preset dialog box](/help/main/c-reports/c-report-settings/assets/report_preset_dialog-new.png)
 
@@ -67,7 +67,7 @@ Select the desired preset from the **[!UICONTROL Target Preset]** drop-down list
 1. Select the preset that you want to edit. 
 1. Edit the report's configuration as desired (metrics, date ranges, audiences, advanced settings, and so forth).
 
-   After you click [!UICONTROL Save] after editing the report's configuration, an asterisk ( &#42; ) displays after the preset name to indicate that the preset has changed.
+   After you click **[!UICONTROL Save]** after editing the report's configuration, an asterisk ( &#42; ) displays after the preset name to indicate that the preset has changed.
 
 1. Click the **[!UICONTROL More Options]** ( ![More Options icon](/help/main/assets/icons/MoreSmallListVert.svg) ) icon > **[!UICONTROL Save as New]** to create a new preset.
 
@@ -120,7 +120,7 @@ Reports have the following date restrictions:
 
 ## Date Range {#section_A410A768403C4E01891F95CB357E63ED}
 
-The [!UICONTROL Date Range] box displays the report's current date range. Click the **[!UICONTROL Calendar]** ( ![Calendar icon](/help/main/assets/icons/Calendar.svg) ) icon to display a calendar that lets you change the report's date range.
+The **[!UICONTROL Date Range]** box displays the report's current date range. Click the **[!UICONTROL Calendar]** ( ![Calendar icon](/help/main/assets/icons/Calendar.svg) ) icon to display a calendar that lets you change the report's date range.
 
 ## Settings {#section_D99CE462107D45CABE0960F820E1E972}
 
@@ -153,7 +153,7 @@ Select the environment (host group) to use for the report. For more information,
 
 ### Reset Report Data
 
-Click [!UICONTROL Reset Report Data]. Reset reporting data to remove old data. Current visitors remain in the activity.  This option is available only for those with [!UICONTROL Approver] permissions.
+Click **[!UICONTROL Reset Report Data]**. Reset reporting data to remove old data. Current visitors remain in the activity.  This option is available only for those with **[!UICONTROL Approver]** permissions.
 
 >[!IMPORTANT]
 >
@@ -161,7 +161,7 @@ Click [!UICONTROL Reset Report Data]. Reset reporting data to remove old data. C
 
 Exclude Extreme Values
 
-The [!UICONTROL Exclude Extreme Values] toggle applies to activities with Revenue and Engagement metric types only. For more information, see [Excluding Extreme Orders](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#task_2AE7743FFCDD466DAEEB720BE5F33DAA).
+The **[!UICONTROL Exclude Extreme Values]** toggle applies to activities with Revenue and Engagement metric types only. For more information, see [Excluding Extreme Orders](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#task_2AE7743FFCDD466DAEEB720BE5F33DAA).
 
 ## Download {#section_77E65C50BAAF4AB79242DB3A8778ADEF}
 
@@ -175,7 +175,7 @@ Click the **[!UICONTROL Refresh]** ( ![Refresh icon](/help/main/assets/icons/Ref
 
 ## More options {#section_AB1B5C695D7045A0A0AC0E2698D2E7DE}
 
-Click the **[!UICONTROL More Options]** icon ( ![More Options icon](/help/main/assets/icons/MoreSmallListVert.svg) ) to access the [!UICONTROL Save as New] and [!UICONTROL Delete] options.
+Click the **[!UICONTROL More Options]** icon ( ![More Options icon](/help/main/assets/icons/MoreSmallListVert.svg) ) to access the **[!UICONTROL Save as New]** and **[!UICONTROL Delete]** options.
 
 ## View options
 
@@ -183,8 +183,8 @@ You can view the report in various formats, depending on the activity type. Sele
 
 * **Table View**: Click the **[!UICONTROL Table View]** ( ![Table View icon](/help/main/assets/icons/Table.svg) ) icon to view the report as a table.
 * **Graph View**: Click the **[!UICONTROL Graph View]** ( ![Graph View icon](/help/main/assets/icons/GraphTrend.svg) ) icon to view the report as a graph.
-* **Automated Segments**:(Available only for [!UICONTROL Automated Personalization] (AP) and [!UICONTROL Auto-Target] (AT) activities.) Click the **[!UICONTROL Automated Segments] ( ![Automated Segments icon](/help/main/assets/icons/AutomatedSegment.svg) ) icon to view the [Automated segments report](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md).
-* **Important Attributes**: (Available only for [!DNL Automated Personalization] (AP) and [!UICONTROL Auto-Target] (AT) activities.) Click the **[!UICONTROL Important Attributes]** ( ![Important Attributes icon](/help/main/assets/icons/ViewList.svg) ) icon to view the [Important Attributes report](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
+* **Automated Segments**:(Available only for **[!UICONTROL Automated Personalization]** (AP) and **[!UICONTROL Auto-Target]** (AT) activities.) Click the **[!UICONTROL Automated Segments]** ( ![Automated Segments icon](/help/main/assets/icons/AutomatedSegment.svg) ) icon to view the [Automated segments report](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md).
+* **Important Attributes**: (Available only for [!DNL Automated Personalization] (AP) and **[!UICONTROL Auto-Target]** (AT) activities.) Click the **[!UICONTROL Important Attributes]** ( ![Important Attributes icon](/help/main/assets/icons/ViewList.svg) ) icon to view the [Important Attributes report](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
 
 ## Average Lift, Lift Bounds, and Confidence Interval {#section_0D87615B1D3344B3858BA494EEBC16FB}
 
@@ -194,7 +194,7 @@ For more information, see [Statistical calculations in A/Bn tests](/help/main/c-
 
 Consider the following:
 
-* Available only when viewing reports in [!UICONTROL Table View]. 
+* Available only when viewing reports in **[!UICONTROL Table View]**. 
 * This feature is not available for activities that use [Analytics as the reporting source (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
 ## Location Contribution {#section_5832F126AC114AE1ABFFF4D9B904393B}
@@ -203,13 +203,13 @@ Click the the [[!UICONTROL Location Contribution]](/help/main/c-reports/multivar
 
 ## Experiences {#section_3A450DE1FA7E43F0AAB73165EC3D1C34}
 
-Available only when viewing the report in [!UICONTROL Graph View].
+Available only when viewing the report in **[!UICONTROL Graph View]**.
 
 Select or deselect experiences on the left side of the chart to display or hide the corresponding experiences from the chart.
 
 ## Running Average {#section_59066693158C4433B87D07402C2BC6CD}
 
-Available only when viewing the report in [!UICONTROL Graph View].
+Available only when viewing the report in **[!UICONTROL Graph View]**.
 
 "Running Average" reflects the cumulative conversions (from the start of the reporting window to the date represented on the graph) divided by the cumulative visitors.
 
@@ -224,23 +224,23 @@ The name of this drop-down list varies depending on the selected view, but it'll
 
 ## Counting Methodology {#section_01B0ED5665C74AE1AE97259800190C3E}
 
-Available only when viewing the report in [!UICONTROL Graph View].
+Available only when viewing the report in **[!UICONTROL Graph View]**.
 
-You can choose the counting methodology for graphs in reports. Note that this is not supported for [!UICONTROL Automated Personalization] (AP) activities.
+You can choose the counting methodology for graphs in reports. Note that this is not supported for **[!UICONTROL Automated Personalization]** (AP) activities.
 
-To access the [!UICONTROL Counting Methodology] option, while viewing a report in graph mode, click the **[!UICONTROL My Primary Goal]** drop-down, then select the counting methodology.
+To access the **[!UICONTROL Counting Methodology]** option, while viewing a report in graph mode, click the **[!UICONTROL My Primary Goal]** drop-down, then select the counting methodology.
 
-The counting methodology will be the same as the one selected in the [!UICONTROL Settings] dialog, described above.
+The counting methodology will be the same as the one selected in the **[!UICONTROL Settings]** dialog, described above.
 
-By default, the graph is plotted in [!UICONTROL Daily] mode.
+By default, the graph is plotted in **[!UICONTROL Daily]** mode.
 
-You can change the mode by clicking the [!UICONTROL Daily] drop-down list, then selecting a cumulative option.
+You can change the mode by clicking the **[!UICONTROL Daily]** drop-down list, then selecting a cumulative option.
 
 >[!NOTE]
 >
 >The name of this drop-down list varies depending on the selected mode.
 
-There are four modes for [!UICONTROL Auto-Target] activities: [!UICONTROL Daily Control], [!UICONTROL Daily Targeted], [!UICONTROL Cumulative Control], and [!UICONTROL Cumulative Targeted].
+There are four modes for **[!UICONTROL Auto-Target]** activities: **[!UICONTROL Daily Control]**, **[!UICONTROL Daily Targeted]**, **[!UICONTROL Cumulative Control]**, and **[!UICONTROL Cumulative Targeted]**.
 
 The default order in which the graph is plotted is as follows:
 
@@ -249,9 +249,9 @@ The default order in which the graph is plotted is as follows:
 * **[!UICONTROL Multivariate Test] (MVT)**: Alphabetical by experience name. 
 * **[!UICONTROL Recommendations]**: Order of experience creation, in descending order.
 
-As you work with the [!UICONTROL Counting Methodology] options, consider the following caveats:
+As you work with the **[!UICONTROL Counting Methodology]** options, consider the following caveats:
 
-* For [[!UICONTROL Auto-Target] activities](/help/main/c-activities/auto-target/auto-target-to-optimize.md), there is no option for selecting "Visitors" as the counting methodology. [!UICONTROL Auto-Target] is the only activity type that you cannot plot by visitors. 
+* For [[!UICONTROL Auto-Target] activities](/help/main/c-activities/auto-target/auto-target-to-optimize.md), there is no option for selecting "Visitors" as the counting methodology. **[!UICONTROL Auto-Target]** is the only activity type that you cannot plot by visitors. 
 * For activities that use [Analytics as the reporting source (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), you cannot plot Visitor, Visit, or Impression cumulatively.
 
 ## Working with graphs that have more than 16 experiences in the activity

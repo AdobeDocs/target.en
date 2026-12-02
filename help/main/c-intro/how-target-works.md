@@ -72,9 +72,9 @@ Target integrates with websites using the [!DNL Experience Platform Web SDK] or 
 
 >[!NOTE]
 >
->The mbox.js library is a legacy implementation for [!DNL Target] and is no longer supported after March 31, 2021. Upgrade to the [!UICONTROL Experience Platform Web SDK] (preferred) or the latest version of at.js.
+>The mbox.js library is a legacy implementation for [!DNL Target] and is no longer supported after March 31, 2021. Upgrade to the **[!UICONTROL Experience Platform Web SDK]** (preferred) or the latest version of at.js.
 
-Reference the [!UICONTROL Experience Platform Web SDK] or at.js on every page of your site. For example, add one of these libraries to your global header. Alternatively, use [tags in Adobe Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home){target=_blank} to implement [!DNL Target].
+Reference the **[!UICONTROL Experience Platform Web SDK]** or at.js on every page of your site. For example, add one of these libraries to your global header. Alternatively, use [tags in Adobe Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home){target=_blank} to implement [!DNL Target].
 
 The following resources contain detailed information to help you implement the [!DNL Experience Platform Web SDK] or at.js:
 
@@ -102,37 +102,37 @@ See [Create an A/B Test](/help/main/c-activities/t-test-ab/t-test-create-ab/test
 
 ### [!UICONTROL Auto-Allocate]
 
-[!UICONTROL Auto-Allocate] identifies the winning experience among two or more options. It then automatically reallocates more traffic to the winner, increasing conversions as the test continues to run and learn.
+**[!UICONTROL Auto-Allocate]** identifies the winning experience among two or more options. It then automatically reallocates more traffic to the winner, increasing conversions as the test continues to run and learn.
 
 See [[!UICONTROL Auto-Allocate]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview) for more information.
 
 ### [!UICONTROL Auto-Target] (AT)
 
-[!UICONTROL Auto-Target] leverages advanced machine learning to choose from multiple high-performing, marketer-defined experiences. [!UICONTROL Auto-Target] delivers the most tailored experience to each visitor based on individual customer profiles and the behavior of previous visitors with similar profiles. Use [!UICONTROL Auto-Target] to personalize content and drive conversions.
+**[!UICONTROL Auto-Target]** leverages advanced machine learning to choose from multiple high-performing, marketer-defined experiences. **[!UICONTROL Auto-Target]** delivers the most tailored experience to each visitor based on individual customer profiles and the behavior of previous visitors with similar profiles. Use **[!UICONTROL Auto-Target]** to personalize content and drive conversions.
 
 See [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) for more information.
 
 ### [!UICONTROL Automated Personalization] (AP)
 
-[!UICONTROL Automated Personalization] (AP) combines offers or messages and uses advanced machine learning to match different variations to each visitor. AP personalizes content based on individual customer profiles to drive lift.
+**[!UICONTROL Automated Personalization]** (AP) combines offers or messages and uses advanced machine learning to match different variations to each visitor. AP personalizes content based on individual customer profiles to drive lift.
 
 See [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) for more information.
 
 ### [!UICONTROL Experience Targeting] (XT)
 
-[!UICONTROL Experience Targeting] (XT) delivers content to specific audiences based on marketer-defined rules and criteria. Including geotargeting, XT is valuable for defining rules that target specific experiences or content to particular audiences. Multiple rules can be set in an activity to deliver different content variations to different audiences. When visitors view your site, XT evaluates them to determine if they meet the criteria. If they qualify, they enter the activity and see the experience designed for them. You can create experiences for multiple audiences within a single activity.
+**[!UICONTROL Experience Targeting]** (XT) delivers content to specific audiences based on marketer-defined rules and criteria. Including geotargeting, XT is valuable for defining rules that target specific experiences or content to particular audiences. Multiple rules can be set in an activity to deliver different content variations to different audiences. When visitors view your site, XT evaluates them to determine if they meet the criteria. If they qualify, they enter the activity and see the experience designed for them. You can create experiences for multiple audiences within a single activity.
 
 See [Experience Targeting](/help/main/c-activities/t-experience-target/experience-target.md#get-started-xt) for more information.
 
 ### [!UICONTROL Multivariate Test] (MVT)
 
-[!UICONTROL Multivariate Testing] (MVT) compares combinations of offers in page elements to determine which combination performs best for a specific audience. MVT helps identify which element most impacts the activity's success.
+**[!UICONTROL Multivariate Testing]** (MVT) compares combinations of offers in page elements to determine which combination performs best for a specific audience. MVT helps identify which element most impacts the activity's success.
 
 See [Multivariate Test](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt) for more information.
 
 ### [!UICONTROL Recommendations]
 
-[!UICONTROL Recommendations] activities automatically display products or content that might interest customers based on their previous activity or other algorithms. Recommendations help direct customers to relevant items that they might not otherwise discover.
+**[!UICONTROL Recommendations]** activities automatically display products or content that might interest customers based on their previous activity or other algorithms. Recommendations help direct customers to relevant items that they might not otherwise discover.
 
 See [Recommendations](/help/main/c-recommendations/recommendations.md) for more information.
 
@@ -223,14 +223,14 @@ No changes are made to the page if the visitor's browser cannot connect within a
 
 [!DNL Adobe] protects the user experience by optimizing and safeguarding performance.
 
-* [!DNL Adobe] ensures performance benchmarks based on industry standards, guaranteed by the [!UICONTROL Adobe Service Level Agreement]. 
+* [!DNL Adobe] ensures performance benchmarks based on industry standards, guaranteed by the **[!UICONTROL Adobe Service Level Agreement]**. 
 * The Edge Network ensures timely data delivery. 
-* [!UICONTROL Adobe] employs a multi-tiered approach to secure its applications, providing the highest level of availability and reliability for customers.
+* **[!UICONTROL Adobe]** employs a multi-tiered approach to secure its applications, providing the highest level of availability and reliability for customers.
 * [!DNL Target] Consulting offers implementation assistance and ongoing product support.
 
 ## Search Engine Optimization (SEO) friendly testing {#concept_C0C865663CAB4251B66A1F250FD25E6A}
 
-[!DNL Adobe Target] aligns with search engine guidelines for testing. [!DNL Google] encourages user testing and states that A/B and [!UICONTROL Multivariate Testing] do not harm organic search engine rankings if certain guidelines are followed.
+[!DNL Adobe Target] aligns with search engine guidelines for testing. [!DNL Google] encourages user testing and states that A/B and **[!UICONTROL Multivariate Testing]** do not harm organic search engine rankings if certain guidelines are followed.
 
 [!DNL Adobe Target] aligns with search engine guidelines for testing.
 
@@ -260,7 +260,7 @@ For more information, refer to [Google documentation](https://developers.google.
 
 Google states that variations in a test often have little or no impact on the search result snippet or ranking of a page.
 
-[!UICONTROL Adobe] feels that it would be difficult to unintentionally change the meaning of the original content within test variations. However, [!UICONTROL Adobe] recommends being aware of the keyword themes on a page and maintaining those themes. Changes to page content, especially adding or deleting relevant keywords, can result in ranking changes for the URL in organic search. [!DNL Adobe] recommends that you engage with your SEO partner as part of your testing protocol.
+**[!UICONTROL Adobe]** feels that it would be difficult to unintentionally change the meaning of the original content within test variations. However, **[!UICONTROL Adobe]** recommends being aware of the keyword themes on a page and maintaining those themes. Changes to page content, especially adding or deleting relevant keywords, can result in ranking changes for the URL in organic search. [!DNL Adobe] recommends that you engage with your SEO partner as part of your testing protocol.
 
 ## Bots {#bots}
 
@@ -277,11 +277,11 @@ For known bot traffic, [!DNL Target] does not:
 * Create or retrieve a visitor profile
 * Log profile attributes or execute profile scripts
 * Look up [!DNL Adobe Audience Manager] (AAM) segments (if applicable)
-* Use bot traffic in modeling or serving personalized content for [!UICONTROL Recommendations], [!UICONTROL Auto-Target], [!UICONTROL Automated Personalization], or [!UICONTROL Auto-Allocate] activities
+* Use bot traffic in modeling or serving personalized content for **[!UICONTROL Recommendations]**, **[!UICONTROL Auto-Target]**, **[!UICONTROL Automated Personalization]**, or **[!UICONTROL Auto-Allocate]** activities
 * Log an activity visit for reporting
 * Log data to be sent to the [!DNL Adobe Experience Cloud] platform
 
-For known bot traffic, when using [!UICONTROL Analytics for Target] (A4T), [!DNL Target] does not:
+For known bot traffic, when using **[!UICONTROL Analytics for Target]** (A4T), [!DNL Target] does not:
 
 * Send events to [!DNL Analytics]
 

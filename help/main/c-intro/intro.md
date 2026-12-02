@@ -117,7 +117,7 @@ Industry best practices are integrated into [!DNL Target Standard], making it su
 
 [!BADGE Premium]{type=Positive}
 
-[!DNL Target Premium] is an advanced offering that requires a license to add premium features to [!DNL Target Standard]. All [!DNL Target Premium] articles in [!DNL Target] guides include the [!UICONTROL Premium] badge at the top of each page or inline near the affected text. The [!UICONTROL Premium] badge is clickable and links to this section.
+[!DNL Target Premium] is an advanced offering that requires a license to add premium features to [!DNL Target Standard]. All [!DNL Target Premium] articles in [!DNL Target] guides include the **[!UICONTROL Premium]** badge at the top of each page or inline near the affected text. The **[!UICONTROL Premium]** badge is clickable and links to this section.
 
 **[!DNL Target Premium] includes the following features:**
 
@@ -131,11 +131,11 @@ AP is fully automated, continuously learning with minimal human analysis. It bui
 
 ### [!UICONTROL Auto-Target]
 
-[Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) uses advanced machine learning to identify high-performing marketer-defined experiences. It then delivers the most tailored experience to each visitor based on individual customer profiles and the behavior of previous visitors with similar profiles. [!UICONTROL Auto-Target] helps personalize content and drive conversions.
+[Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) uses advanced machine learning to identify high-performing marketer-defined experiences. It then delivers the most tailored experience to each visitor based on individual customer profiles and the behavior of previous visitors with similar profiles. **[!UICONTROL Auto-Target]** helps personalize content and drive conversions.
 
 ### Recommendations 
 
-[Recommendations](/help/main/c-recommendations/recommendations.md) activities automatically display products or content that might interest your customers based on previous user activity. [!UICONTROL Recommendations] help direct customers to relevant items they might otherwise not know about.
+[Recommendations](/help/main/c-recommendations/recommendations.md) activities automatically display products or content that might interest your customers based on previous user activity. **[!UICONTROL Recommendations]** help direct customers to relevant items they might otherwise not know about.
 
 A recommendation determines how a product is suggested to a customer, depending on that customer's activities on the site. For example:
 
@@ -153,18 +153,18 @@ A recommendation determines how a product is suggested to a customer, depending 
 
 ### Recommendations as an offer
 
-[Recommendations as an offer](/help/main/c-recommendations/recommendations-as-an-offer.md) lets you include recommendations inside [!UICONTROL A/B Test], [!UICONTROL Auto-Allocate], [!UICONTROL Auto-Target], and [!UICONTROL Experience Targeting] (XT) activities. 
+[Recommendations as an offer](/help/main/c-recommendations/recommendations-as-an-offer.md) lets you include recommendations inside **[!UICONTROL A/B Test]**, **[!UICONTROL Auto-Allocate]**, **[!UICONTROL Auto-Target]**, and **[!UICONTROL Experience Targeting]** (XT) activities. 
 
 This functionality opens up entirely new capabilities, such as:
 
 * Test and target recommendations and non-recommendations content within the same activity.
 * Easily experiment with placement of recommendations on the page, including the order of multiple recommendations.
-* Automatically push traffic to the best-performing recommendations experience using [!UICONTROL Auto-Allocate].
-* Dynamically assign visitors to tailored recommendations experiences based on individual profiles using [!UICONTROL Auto-Target].
+* Automatically push traffic to the best-performing recommendations experience using **[!UICONTROL Auto-Allocate]**.
+* Dynamically assign visitors to tailored recommendations experiences based on individual profiles using **[!UICONTROL Auto-Target]**.
 
 ### Enterprise User Permissions
 
-[Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838) functionality lets you create different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). [!UICONTROL Enterprise User Permissions] let you assign different permissions for a single user that dictate that user's access rights for each project. These distinct projects can be compared to the way that report suites work in [!DNL Adobe Analytics]. Each project can have specific users with specific roles that apply to a set of properties. The result is that customers are able to restrict the view, edit, approval, and publish access to their users. You can restrict users based on region, environment (dev/stage/prod), channel, or other custom criteria.
+[Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838) functionality lets you create different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). **[!UICONTROL Enterprise User Permissions]** let you assign different permissions for a single user that dictate that user's access rights for each project. These distinct projects can be compared to the way that report suites work in [!DNL Adobe Analytics]. Each project can have specific users with specific roles that apply to a set of properties. The result is that customers are able to restrict the view, edit, approval, and publish access to their users. You can restrict users based on region, environment (dev/stage/prod), channel, or other custom criteria.
 
 ## Beta features {#beta}
 

@@ -60,7 +60,7 @@ You can create audiences in [!DNL Adobe Target] based on network details, such a
 1. (Optional) Set up additional rules for the audience. 
 1. Click **[!UICONTROL Done]**.
 
-The following illustration shows an audience that targets visitors using AT&T with a connection speed of [!UICONTROL Mobile].
+The following illustration shows an audience that targets visitors using AT&T with a connection speed of **[!UICONTROL Mobile]**.
 
 ![Network target](assets/target_network.png)
 

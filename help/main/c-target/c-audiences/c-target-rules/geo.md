@@ -36,18 +36,18 @@ Geo location parameters let you target activities and experiences based on your 
 
 1. Click **[!UICONTROL Select]**, then select one of the following options:
 
-   * [!UICONTROL Country/Region] 
-   * [!UICONTROL State] 
-   * [!UICONTROL City] 
-   * [!UICONTROL Zip Code] 
-   * [!UICONTROL Longitude]
-   * [!UICONTROL Latitude] 
-   * [!UICONTROL DMA] 
-   * [!UICONTROL Mobile Carrier]
+   * **[!UICONTROL Country/Region]** 
+   * **[!UICONTROL State]** 
+   * **[!UICONTROL City]** 
+   * **[!UICONTROL Zip Code]** 
+   * **[!UICONTROL Longitude]**
+   * **[!UICONTROL Latitude]** 
+   * **[!UICONTROL DMA]** 
+   * **[!UICONTROL Mobile Carrier]**
 
    A visitor's geo information is determined from the originating IP address of a [!DNL Target] location request (mbox request). The IP-to-geo resolution is done for the first call of a new session. This means, if the IP address of a visitor changes mid session of a visit, the geo information is still based on the IP address of the first call.
 
-   For [!UICONTROL Mobile Carrier], [!DNL Target] uses the IP address registration data (who owns the block of IP addresses) to determine the appropriate mobile carrier using [Mobile Country Codes (MCC) and Mobile Network Codes MNC)](https://www.mcc-mnc.com).
+   For **[!UICONTROL Mobile Carrier]**, [!DNL Target] uses the IP address registration data (who owns the block of IP addresses) to determine the appropriate mobile carrier using [Mobile Country Codes (MCC) and Mobile Network Codes MNC)](https://www.mcc-mnc.com).
 
 1. Specify an operator and the appropriate value.
 1. (Optional) Set up additional rules for the audience. 

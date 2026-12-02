@@ -43,7 +43,7 @@ Click the More Actions icon ( ![More Actions icon](/help/main/assets/icons/MoreS
 
 The following characters are not allowed in an activity name: `/`, `?`, `#`, `:`, `=`, `+`, `-`, and `@`.
 
-If the name of a [!DNL Recommendations] activity already exists for another activity in [!UICONTROL Recommendations Classic], the new activity is resynced with a new name. The new name is the original name with a timestamp appended, to make it unique. It displays in both [!DNL Target Standard/Premium] and [!UICONTROL Recommendations Classic].
+If the name of a [!DNL Recommendations] activity already exists for another activity in **[!UICONTROL Recommendations Classic]**, the new activity is resynced with a new name. The new name is the original name with a timestamp appended, to make it unique. It displays in both [!DNL Target Standard/Premium] and **[!UICONTROL Recommendations Classic]**.
 
 ## Objective
 

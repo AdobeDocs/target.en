@@ -43,7 +43,7 @@ For a full list, see "Supported Activity Types" in [Adobe Analytics as the Repor
 
 Do not use the same activity name for two activities from separate [workspaces](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) that are using A4T reporting.
 
-Although this is supported when [!DNL Target] is the reporting source, using the same activity name for two activities is not supported when [!UICONTROL Analytics for Target] is the reporting source.
+Although this is supported when [!DNL Target] is the reporting source, using the same activity name for two activities is not supported when **[!UICONTROL Analytics for Target]** is the reporting source.
 
 +++
 
@@ -98,7 +98,7 @@ If the percentages are not adjusted mid-activity, a visitor who initially sees t
 
 +++ Binomial Analytics metric with a segment as the optimizing goal in an Auto-Allocate activity
 
-An [!DNL Analytics] metric with a segment applied cannot be used as the optimizing goal in an [!UICONTROL Auto-Allocate] activity. As a workaround, define a Custom Event that achieves the same objective and use it as the optimizing goal metric.
+An [!DNL Analytics] metric with a segment applied cannot be used as the optimizing goal in an **[!UICONTROL Auto-Allocate]** activity. As a workaround, define a Custom Event that achieves the same objective and use it as the optimizing goal metric.
 
 +++
 

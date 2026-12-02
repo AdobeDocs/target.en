@@ -191,7 +191,7 @@ The measurement of a visitor's interest in a site, measured by time on site, cli
 
 **enhanced experience composer**
 
-The [!UICONTROL Enhanced Experience Composer] is an extension of the [!UICONTROL Visual Experience Composer] that helps you edit an experience for an iframe-busting site or pages that do not yet include the [!DNL Target] implementation. If you have trouble opening your page in the [!UICONTROL Visual Experience Composer], try the [!UICONTROL Enhanced Experience Composer].
+The **[!UICONTROL Enhanced Experience Composer]** is an extension of the **[!UICONTROL Visual Experience Composer]** that helps you edit an experience for an iframe-busting site or pages that do not yet include the [!DNL Target] implementation. If you have trouble opening your page in the **[!UICONTROL Visual Experience Composer]**, try the **[!UICONTROL Enhanced Experience Composer]**.
 
 **Enterprise user permissions**
 

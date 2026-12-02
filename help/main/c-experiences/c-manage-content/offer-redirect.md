@@ -40,13 +40,13 @@ topic_v2:
 >
 >Consult the implementation consultant before launching tests that use redirect offers.
 
-A redirect offer sends visitors to a different page instead of changing pieces of content within a page. It suits the comparison of two completely different pages, where an A/B test compares page A with page B. The [!UICONTROL A/B Test] activity has two experiences: one points to the default page A, and the other uses a redirect offer to send the visitor to page B.
+A redirect offer sends visitors to a different page instead of changing pieces of content within a page. It suits the comparison of two completely different pages, where an A/B test compares page A with page B. The **[!UICONTROL A/B Test]** activity has two experiences: one points to the default page A, and the other uses a redirect offer to send the visitor to page B.
 
 The redirect offer runs JavaScript code that redirects the browser. The code uses the `window.location.replace();` method, so the page that the visitor is redirected from is not stored in the browser history. Visitors can therefore still use the back button of the browser. To pass the referrer value of the landing page, use an HTML offer instead of a redirect offer.
 
 >[!NOTE]
 >
->* Redirect offers can be created on the **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]** page or in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). They cannot be created or applied in the [!UICONTROL Visual Experience Composer] (VEC), because content is injected in the [!DNL Target] request locations, which are most likely not appropriate for a global [!DNL Target] request.
+>* Redirect offers can be created on the **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]** page or in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). They cannot be created or applied in the **[!UICONTROL Visual Experience Composer]** (VEC), because content is injected in the [!DNL Target] request locations, which are most likely not appropriate for a global [!DNL Target] request.
 >
 >* Redirect offers cannot be used in AJAX mboxes (`mboxUpdate`).
 >
@@ -77,7 +77,7 @@ The following options customize a redirect offer:
 
 ## Create a redirect offer from the [!UICONTROL Code Offers] page {#create-from-code-offers}
 
-A redirect offer created on the [!UICONTROL Code Offers] page sends visitors to a different page, for example to compare two completely different pages in an A/B test.
+A redirect offer created on the **[!UICONTROL Code Offers]** page sends visitors to a different page, for example to compare two completely different pages in an A/B test.
 
 1. Click **[!UICONTROL Offers]**, then select the **[!UICONTROL Code Offers]** tab.
 
@@ -87,7 +87,7 @@ A redirect offer created on the [!UICONTROL Code Offers] page sends visitors to 
 
 1. Enter a descriptive name for the offer.
 
-   A descriptive name helps users locate the offer quickly in the [!UICONTROL Assets] library.
+   A descriptive name helps users locate the offer quickly in the **[!UICONTROL Assets]** library.
 
 1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
 
@@ -115,7 +115,7 @@ A redirect offer can also be created while an activity is built in the [Form-Bas
 
 1. Enter a descriptive name for the offer.
 
-   A descriptive name helps users locate the offer quickly in the [!UICONTROL Assets] library.
+   A descriptive name helps users locate the offer quickly in the **[!UICONTROL Assets]** library.
 
 1. Enter the absolute URL of the content or destination to redirect to.
 
@@ -127,9 +127,9 @@ A redirect offer can also be created while an activity is built in the [Form-Bas
 
 ## Use redirect offers in activities {#use-redirect-offers}
 
-Redirect offers are applied with the [[!UICONTROL Form-Based Experience Composer]](/help/main/c-experiences/form-experience-composer.md), a non-visual interface for creating experiences and offers. The composer is useful in [!UICONTROL A/B Tests], [!UICONTROL Experience Targeting] (XT), [!UICONTROL Automated Personalization] (AP), and [!UICONTROL Recommendations] activities when the [!UICONTROL Visual Experience Composer] is not available or practical, for example to create experiences that use redirect offers. Redirect offers cannot currently be applied in the [!UICONTROL Visual Experience Composer] (VEC).
+Redirect offers are applied with the [[!UICONTROL Form-Based Experience Composer]](/help/main/c-experiences/form-experience-composer.md), a non-visual interface for creating experiences and offers. The composer is useful in **[!UICONTROL A/B Tests]**, **[!UICONTROL Experience Targeting]** (XT), **[!UICONTROL Automated Personalization]** (AP), and **[!UICONTROL Recommendations]** activities when the **[!UICONTROL Visual Experience Composer]** is not available or practical, for example to create experiences that use redirect offers. Redirect offers cannot currently be applied in the **[!UICONTROL Visual Experience Composer]** (VEC).
 
-1. Create or edit an activity in the [!UICONTROL Form-Based Experience Composer].
+1. Create or edit an activity in the **[!UICONTROL Form-Based Experience Composer]**.
 
    See [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) for detailed step-by-step instructions.
 

@@ -25,7 +25,7 @@ subfeature_v2:
 
 >[!ENDSHADEBOX]
 
-Experience preview URLs can be generated for [!DNL Target] [!UICONTROL Automated Personalization] activities to see experience content directly on your site before the activity is live for preview and QA purposes. Experience preview URLs bypass targeting to force viewing of a particular experience.
+Experience preview URLs can be generated for [!DNL Target] **[!UICONTROL Automated Personalization]** activities to see experience content directly on your site before the activity is live for preview and QA purposes. Experience preview URLs bypass targeting to force viewing of a particular experience.
 
 >[!NOTE]
 >
@@ -41,8 +41,8 @@ Use experience preview URLs to share experiences with team members and to QA exp
 
 1. Review and/or specify your URLs.
 
-   * If you are using the [!UICONTROL Visual Experience Composer] (VEC), the default URL you specified for the activity is entered automatically and a link is generated for each experience in your activity. You can change this URL and add others, if desired. 
-   * If you are using the [!UICONTROL Form-Based Experience Composer], no default URL is entered automatically. If you have not previously created experience preview URLs, click **Add New URL**. You must specify all URLs you want to preview as well as a name for each URL.
+   * If you are using the **[!UICONTROL Visual Experience Composer]** (VEC), the default URL you specified for the activity is entered automatically and a link is generated for each experience in your activity. You can change this URL and add others, if desired. 
+   * If you are using the **[!UICONTROL Form-Based Experience Composer]**, no default URL is entered automatically. If you have not previously created experience preview URLs, click **Add New URL**. You must specify all URLs you want to preview as well as a name for each URL.
 
    You can add multiple URLs, which is useful when running a multi-page test or a template test and you want to preview the activity on more than one page.
 
@@ -82,7 +82,7 @@ Use experience preview URLs to share experiences with team members and to QA exp
 
 * The preview functions for any saved activity, as long as the page has not changed. 
 * The experience preview URL is available whether the activity is active or inactive. 
-* You cannot preview an experience that is in [!UICONTROL Draft] status.
+* You cannot preview an experience that is in **[!UICONTROL Draft]** status.
 * Reporting is not impacted by viewing experience preview URLs.
 
 **Troubleshooting Experience Preview URLs**

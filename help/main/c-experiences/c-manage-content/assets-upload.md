@@ -24,11 +24,11 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to upload images to the [!UICONTROL Image Offers] library of [!DNL Adobe Target] to use them as image offers in activities, and how to delete image offers or folders that are no longer needed.
+**On this page:** Learn how to upload images to the **[!UICONTROL Image Offers]** library of [!DNL Adobe Target] to use them as image offers in activities, and how to delete image offers or folders that are no longer needed.
 
 >[!ENDSHADEBOX]
 
-Images uploaded to the [!UICONTROL Image Offers] library become image offers, which activities can use. Image offers that activities no longer need can be deleted.
+Images uploaded to the **[!UICONTROL Image Offers]** library become image offers, which activities can use. Image offers that activities no longer need can be deleted.
 
 ## Add image offers to the list
 
@@ -43,11 +43,11 @@ Uploading an image adds it to the library as an image offer. To upload an image:
 
 Deleting removes an image offer or a folder from the library. To delete an image offer or a folder:
 
-1. (Conditional) To toggle between the [!UICONTROL Card View] and the [!UICONTROL List View], click the [!UICONTROL Card View] icon ( ![Card view icon](/help/main/assets/icons/ViewCard.svg) ) or the [!UICONTROL List View] icon ( ![List view icon](/help/main/assets/icons/ViewList.svg) ) in the upper right corner of the content library.
+1. (Conditional) To toggle between the **[!UICONTROL Card View]** and the **[!UICONTROL List View]**, click the **[!UICONTROL Card View]** icon ( ![Card view icon](/help/main/assets/icons/ViewCard.svg) ) or the **[!UICONTROL List View]** icon ( ![List view icon](/help/main/assets/icons/ViewList.svg) ) in the upper right corner of the content library.
 1. Select the image offer or folder:
 
-    * In the [!UICONTROL Card View], hover over the image offer or folder, then click the **[!UICONTROL Select]** icon ( ![Select icon](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
-    * In the [!UICONTROL List View], click the thumbnail on the left side of the list.
+    * In the **[!UICONTROL Card View]**, hover over the image offer or folder, then click the **[!UICONTROL Select]** icon ( ![Select icon](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+    * In the **[!UICONTROL List View]**, click the thumbnail on the left side of the list.
 
 1. Click the **[!UICONTROL Delete]** icon ( ![Delete icon](/help/main/assets/icons/DeleteOutline.svg) ).
 

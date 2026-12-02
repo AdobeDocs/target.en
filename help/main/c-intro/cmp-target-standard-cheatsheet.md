@@ -94,7 +94,7 @@ Connect with fellow [!DNL Target] practitioners in the [Target Community Forum](
 +++See details
 Please read our [Supported Browsers](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} matrix for more details. Notice that there are two aspects: the [!DNL Target Standard/Premium ] interface support and the end-user browser support on desktop/devices.
 
-[!DNL Safari] is supported for the [!DNL Target] interface. You can create form-based activities in [!DNL Safari] and use all functionality, except the [!UICONTROL Visual Experience Composer] (VEC) and the [!UICONTROL Enhanced Experience Composer] (EEC), which are not supported in [!DNL Safari]. To edit experiences in the VEC or EEC, use [!DNL Google Chrome].
+[!DNL Safari] is supported for the [!DNL Target] interface. You can create form-based activities in [!DNL Safari] and use all functionality, except the **[!UICONTROL Visual Experience Composer]** (VEC) and the **[!UICONTROL Enhanced Experience Composer]** (EEC), which are not supported in [!DNL Safari]. To edit experiences in the VEC or EEC, use [!DNL Google Chrome].
 
 +++
 
@@ -165,7 +165,7 @@ So, in this case, you might choose "Increment Count, Release User & Bar from Ree
 **I have created multiple goals in my activity. Can I create a chain of goals as a funnel for reporting and analysis purposes? For example, I want to consider Goal B when the user has achieved Goal A so that I can track numbers for a particular funnel.**
 
 +++See details
-[!DNL Target] has a robust way to achieve this with our [!UICONTROL Metrics Dependency] feature. Simply [add dependencies on other success metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B). You have options like "Reached" and "Not Reached," along with ability to combine metrics in multiple ways to create any combination you want.
+[!DNL Target] has a robust way to achieve this with our **[!UICONTROL Metrics Dependency]** feature. Simply [add dependencies on other success metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B). You have options like "Reached" and "Not Reached," along with ability to combine metrics in multiple ways to create any combination you want.
 
 +++
 
@@ -174,9 +174,9 @@ So, in this case, you might choose "Increment Count, Release User & Bar from Ree
 +++See details
 This is where [goals](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md) come in.
 
-You should start by knowing what you want to optimize on. Is it [!UICONTROL Revenue], [!UICONTROL Conversion], or [!UICONTROL Engagement]? Each of these options is available in the goals section. And for each of these, you can further define which action a user would take on your site to qualify that the goal has been reached.
+You should start by knowing what you want to optimize on. Is it **[!UICONTROL Revenue]**, **[!UICONTROL Conversion]**, or **[!UICONTROL Engagement]**? Each of these options is available in the goals section. And for each of these, you can further define which action a user would take on your site to qualify that the goal has been reached.
 
-This is made possible by the [!UICONTROL Primary Goal] setting in Step 3 of the three-part guided workflow. You can add additional goals as well, which can help you for better reporting.
+This is made possible by the **[!UICONTROL Primary Goal]** setting in Step 3 of the three-part guided workflow. You can add additional goals as well, which can help you for better reporting.
 
 +++
 
@@ -185,14 +185,14 @@ This is made possible by the [!UICONTROL Primary Goal] setting in Step 3 of the 
 +++See details
 Use the [Scheduling feature in the [!UICONTROL Goals & Settings]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) step of the three-part activity workflow by specifying the start and end dates.
 
-Remember to activate the activity. Only live activities adhere to the specified schedule. After the end date is reached, the activity goes into the [!UICONTROL Ended] state.
+Remember to activate the activity. Only live activities adhere to the specified schedule. After the end date is reached, the activity goes into the **[!UICONTROL Ended]** state.
 
 +++
 
 **Can I make a change to just the [!UICONTROL Targeting] step and not go through the entire three-step guided workflow for editing?**
 
 +++See details
-You can easily do that by [directly entering the desired step of your choice from the [!UICONTROL Activity Overview] page](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C) and then exiting from that step by using the [!UICONTROL Save and Close] option.
+You can easily do that by [directly entering the desired step of your choice from the [!UICONTROL Activity Overview] page](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C) and then exiting from that step by using the **[!UICONTROL Save and Close]** option.
 
 +++
 
@@ -220,12 +220,12 @@ Use the power of [form-based activities](/help/main/c-experiences/form-experienc
 **Can I set the priority order of a few activities?**
 
 +++See details
-Use the [!UICONTROL Priority] setting available on Step 3 of the [!DNL Target] three-part guided workflow ([!UICONTROL ]Goals & Settings page) to [define the priority of the activities](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC).
+Use the **[!UICONTROL Priority]** setting available on Step 3 of the [!DNL Target] three-part guided workflow (**[!UICONTROL ]**Goals & Settings page) to [define the priority of the activities](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC).
 
 There are two options:
 
 * Default, with three levels (Low / Medium / High)
-* Custom, with a range from 0 to 999. For Custom, enable the [!UICONTROL Fine-Grained Priorities] feature ([!UICONTROL Administration] > [!UICONTROL Visual Experience Composer]).
+* Custom, with a range from 0 to 999. For Custom, enable the **[!UICONTROL Fine-Grained Priorities]** feature (**[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**).
 
 +++
 
@@ -316,14 +316,14 @@ Also read when and why the [Enhanced Experience Composer](/help/main/c-experienc
 **I have a responsive site. While creating an activity, how can I be sure that I am considering key devices?**
 
 +++See details
-Try out the [Mobile Viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports) feature. Note that it works only when the [!UICONTROL Enhanced Experience Composer] is enabled.
+Try out the [Mobile Viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports) feature. Note that it works only when the **[!UICONTROL Enhanced Experience Composer]** is enabled.
 
 +++
 
 **I have multiple domains. One of the domains needs the [!UICONTROL Enhanced Experience Composer] enabled, while others need it to be disabled. How can I do this?**
 
 +++See details
-You can always use [Enhanced Experience Composer option at the activity level](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) to override the default setting ([!UICONTROL Administration] > [!UICONTROL Visual Experience Composer]).
+You can always use [Enhanced Experience Composer option at the activity level](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) to override the default setting (**[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**).
 
 +++
 
@@ -344,7 +344,7 @@ You can easily achieve this with our [Multiple Experience Versions feature](/hel
 **How can I see what modifications I made in [!UICONTROL Visual Experience Composer] (VEC)?**
 
 +++See details
-We always show your changes in the [Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). The [!UICONTROL Modifications] tab shows the CSS Selector or mbox you applied to your offer.
+We always show your changes in the [Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). The **[!UICONTROL Modifications]** tab shows the CSS Selector or mbox you applied to your offer.
 
 Note that the CSS Selector is a Sizzle Selector. You can use this section to make minor modifications or delete certain offers quickly.
 
@@ -360,7 +360,7 @@ One of the ways is to use the [Custom Code Editor](/help/main/c-experiences/c-vi
 **Why cannot I go past the log-in page within the [!UICONTROL Visual Experience Composer] (VEC) or to a page buried deep within for which I do not have a specific URL?**
 
 +++See details
-Use the [!UICONTROL Compose] and [!UICONTROL Browse] features to navigate to the page of choice and start creating your experience.
+Use the **[!UICONTROL Compose]** and **[!UICONTROL Browse]** features to navigate to the page of choice and start creating your experience.
 
 ![Design and browse toggles](/help/main/c-experiences/c-visual-experience-composer/assets/design-browse-mode.png)
 
@@ -427,9 +427,9 @@ Check out following aspects of the product:
 **Can I slice and dice the reporting on multiple user segments?**
 
 +++See details
-This is where the [Audiences for Reporting feature](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF) available on the [!UICONTROL Goals & Settings] page in Step 3 of the three-part guided activity workflow comes in.
+This is where the [Audiences for Reporting feature](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF) available on the **[!UICONTROL Goals & Settings]** page in Step 3 of the three-part guided activity workflow comes in.
 
-You have the option to add 50 such segments and also the application point ([!UICONTROL Activity Entry] or a specific metric) to have a powerful way to slice and dice.
+You have the option to add 50 such segments and also the application point (**[!UICONTROL Activity Entry]** or a specific metric) to have a powerful way to slice and dice.
 
 Note that [!DNL Target] collects the data in this regard from the time you add these audiences, so if you miss adding segments before running the test, you are out of luck.
 
@@ -445,7 +445,7 @@ This is where [Analytics for Target (A4T)](/help/main/c-integrating-target-with-
 **Can I perform offline reporting calculations?**
 
 +++See details
-Use the [Export Reports to CSV and Download Order Details to CSV options](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) on the [!UICONTROL Reports] page to download the desired reporting data.
+Use the [Export Reports to CSV and Download Order Details to CSV options](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) on the **[!UICONTROL Reports]** page to download the desired reporting data.
 
 +++
 

@@ -25,23 +25,23 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to open the [!UICONTROL Visual Experience Composer] (VEC), edit experiences, and manage page loading.
+**On this page:** Learn how to open the **[!UICONTROL Visual Experience Composer]** (VEC), edit experiences, and manage page loading.
 
 >[!ENDSHADEBOX]
 
-The [!UICONTROL Visual Experience Composer] (VEC) in [!DNL Adobe Target] is a WYSIWYG editor for creating and testing personalized experiences directly on websites and mobile web pages, without editing code.
+The **[!UICONTROL Visual Experience Composer]** (VEC) in [!DNL Adobe Target] is a WYSIWYG editor for creating and testing personalized experiences directly on websites and mobile web pages, without editing code.
 
 Experiences and offers for [!DNL Target] activities are created by dragging and dropping elements, swapping content, and changing page layouts. The composer also provides options for editing HTML and JavaScript.
 
 ## Browser requirements {#browser-requirements}
 
-[!DNL Safari] is supported for the [!DNL Adobe Target] interface. Form-based activities can be created in [!DNL Safari] with all functionality, except the VEC and the [!UICONTROL Enhanced Experience Composer] (EEC). If the VEC is opened in [!DNL Safari], an overlay prompts the user to switch to [!DNL Google Chrome] to edit experiences.
+[!DNL Safari] is supported for the [!DNL Adobe Target] interface. Form-based activities can be created in [!DNL Safari] with all functionality, except the VEC and the **[!UICONTROL Enhanced Experience Composer]** (EEC). If the VEC is opened in [!DNL Safari], an overlay prompts the user to switch to [!DNL Google Chrome] to edit experiences.
 
 Browsers such as [!DNL Firefox] might block pages that contain mixed content, such as a non-secure page within a secure site, from displaying in the VEC. If a page does not display, click the icon next to the URL in the browser address bar, then click **[!UICONTROL Disable protection on this page]**. This issue does not affect how pages display to site visitors.
 
 ## Open the VEC {#open-the-vec}
 
-To set the page that opens by default in the VEC, enter a default [!UICONTROL Visual Experience Composer] URL on the [!DNL Target] **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]** tab. If no default URL is set, the VEC opens with a blank page where a URL can be specified.
+To set the page that opens by default in the VEC, enter a default **[!UICONTROL Visual Experience Composer]** URL on the [!DNL Target] **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]** tab. If no default URL is set, the VEC opens with a blank page where a URL can be specified.
 
 ![Administration page with the Visual experience composer tab highlighted, showing the Default URL, Enhanced Experience Composer, and Load Mixed Content settings](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -101,7 +101,7 @@ Canceling page loading in the VEC allows editing the activity without waiting fo
 * Correct an incorrectly entered page URL
 * Enable or disable JavaScript before loading the page in the VEC
 * Add template testing rules to the **[!UICONTROL Page Delivery]** criteria
-* Override the global [!UICONTROL Enhanced Experience Composer] (EEC) toggle when loading a page through the EEC or in iframe-only mode
+* Override the global **[!UICONTROL Enhanced Experience Composer]** (EEC) toggle when loading a page through the EEC or in iframe-only mode
 
 After page loading is canceled, it is possible to switch between experiences in the activity without waiting for the page to load. Click **[!UICONTROL Reload]** to display the page in the VEC again.
 

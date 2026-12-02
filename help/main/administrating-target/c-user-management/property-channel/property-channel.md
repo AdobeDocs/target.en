@@ -50,7 +50,7 @@ topic_v2:
 ---
 # Enterprise user permissions
 
-Enterprise user permissions are a means of formally administering enterprise-wide user access to [!DNL Adobe Target]. Add users to [!DNL Target], assign permissions based on their roles, and create workspaces for teams based on different departments, global locations, channels, and other logical groupings. You can assign users the roles of [!UICONTROL Observer], [!UICONTROL Editor], [!UICONTROL Approver], or [!UICONTROL Publisher].
+Enterprise user permissions are a means of formally administering enterprise-wide user access to [!DNL Adobe Target]. Add users to [!DNL Target], assign permissions based on their roles, and create workspaces for teams based on different departments, global locations, channels, and other logical groupings. You can assign users the roles of **[!UICONTROL Observer]**, **[!UICONTROL Editor]**, **[!UICONTROL Approver]**, or **[!UICONTROL Publisher]**.
 
 {{permissions-update}}
 
@@ -58,15 +58,15 @@ Enterprise user permissions are a means of formally administering enterprise-wid
 
 >[!NOTE]
 >
->[!UICONTROL Properties and Permissions] functionality is available as part of the [!DNL Target] Premium solution. They are not available in [!DNL Target] Standard without a [!DNL Target] Premium license.
+>**[!UICONTROL Properties and Permissions]** functionality is available as part of the [!DNL Target] Premium solution. They are not available in [!DNL Target] Standard without a [!DNL Target] Premium license.
 >
 >Your [!DNL Target] implementation can be using any version of at.js or [!DNL Adobe Experience Platform Web SDK].
 
-You can tell whether your organization has a Standard or Premium license by clicking the [!UICONTROL Administration] link at the top of the [!DNL Target] UI.
+You can tell whether your organization has a Standard or Premium license by clicking the **[!UICONTROL Administration]** link at the top of the [!DNL Target] UI.
 
-* **[!DNL Target Standard] Customers**: If you see the [!UICONTROL Users] tab ([!UICONTROL Administration > Users]) (and not the [!UICONTROL Properties] tab), your organization has a [!DNL Target Standard] license. [!DNL Target Standard] customers should follow the instructions in [Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) to add users and assign permissions in the [!DNL Adobe Admin Console].
+* **[!DNL Target Standard] Customers**: If you see the **[!UICONTROL Users]** tab (**[!UICONTROL Administration > Users]**) (and not the **[!UICONTROL Properties]** tab), your organization has a [!DNL Target Standard] license. [!DNL Target Standard] customers should follow the instructions in [Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) to add users and assign permissions in the [!DNL Adobe Admin Console].
 
-* **[!DNL Target Premium] Customers**: If you see the [!UICONTROL Properties] tab ([!UICONTROL Administration > Properties]) and the [!UICONTROL Users] tab, your organization has a [!DNL Target Premium] license. [!DNL Target Premium] customers should follow the instructions in this article and in [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
+* **[!DNL Target Premium] Customers**: If you see the **[!UICONTROL Properties]** tab (**[!UICONTROL Administration > Properties]**) and the **[!UICONTROL Users]** tab, your organization has a [!DNL Target Premium] license. [!DNL Target Premium] customers should follow the instructions in this article and in [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
 
 ## Before you get started with enterprise permissions
 
@@ -92,7 +92,7 @@ Properties belong to specific channels (Web, Mobile, Email, or API/Other).
 
 A workspace lets an organization assign a specific set of users to a specific set of properties. In many ways, a workspace is similar to a report suite in [!DNL Adobe Analytics].
 
-Note: Workspaces are known as [!UICONTROL Product Profiles] in the [!DNL Adobe Admin Console for Enterprise].
+Note: Workspaces are known as **[!UICONTROL Product Profiles]** in the [!DNL Adobe Admin Console for Enterprise].
 
 If you are part of a multi-national organization, you might have a workspace for your European web pages, properties, or sites and another workspace for your American web pages, properties, or sites. If you are part of a multi-brand organization, you might have a separate workspace for each of your brands.
 
@@ -126,10 +126,10 @@ Roles and permissions determine the access levels that users have to create and 
 
 | Role | Description |
 |--- |--- |
-|[!UICONTROL Approver]|Can create, edit, and activate or stop activities.|
-|[!UICONTROL Editor]|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
-|[!UICONTROL Observer]|Can view activities, but cannot create or edit them.|
-|[!UICONTROL Publisher]|Similar to the [!UICONTROL Observer] role (can view activities, but cannot create or edit them). However, the [!UICONTROL Publisher] role has the additional permission to activate activities.|
+|**[!UICONTROL Approver]**|Can create, edit, and activate or stop activities.|
+|**[!UICONTROL Editor]**|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
+|**[!UICONTROL Observer]**|Can view activities, but cannot create or edit them.|
+|**[!UICONTROL Publisher]**|Similar to the **[!UICONTROL Observer]** role (can view activities, but cannot create or edit them). However, the **[!UICONTROL Publisher]** role has the additional permission to activate activities.|
 
 ### Channel
 
@@ -139,15 +139,15 @@ When you create an activity, it is created in the currently selected workspace. 
 
 ## Permissions overview {#section_DC2172520DA84605B218A5E9FB6D187A}
 
-The following information explains the way permissions were enforced previously in [!DNL Target] and how they are enforced using the [!UICONTROL Properties] and [!UICONTROL Permissions] functionality.
+The following information explains the way permissions were enforced previously in [!DNL Target] and how they are enforced using the **[!UICONTROL Properties]** and **[!UICONTROL Permissions]** functionality.
 
-The new [!UICONTROL Permissions] functionality lets you create different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). Projects allow you to assign different permissions for a single user that dictate that user's access rights for each project. These distinct projects can be compared to the way that report suites work in [!DNL Adobe Analytics]. Each project can have specific users with specific roles that apply to a set of properties. The result is that customers are able to restrict the view, edit, and approval access to their users based on region, environment (dev/stage/prod), channel, or other custom criteria, as shown below:
+The new **[!UICONTROL Permissions]** functionality lets you create different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). Projects allow you to assign different permissions for a single user that dictate that user's access rights for each project. These distinct projects can be compared to the way that report suites work in [!DNL Adobe Analytics]. Each project can have specific users with specific roles that apply to a set of properties. The result is that customers are able to restrict the view, edit, and approval access to their users based on region, environment (dev/stage/prod), channel, or other custom criteria, as shown below:
 
 ![permissions image](assets/permissions.png)
 
 For example, a specific user might have "approval" access on the Americas websites but only "view" access on the European mobile app. That same user might not have any access to even view the activities offered on web and mobile properties in the APAC region.
 
-The [!DNL Target] [!UICONTROL Permissions] model has the following permission roles (Observer, Editor, Approver, and Observer). The Observer role is not shown in illustrations in this article.
+The [!DNL Target] **[!UICONTROL Permissions]** model has the following permission roles (Observer, Editor, Approver, and Observer). The Observer role is not shown in illustrations in this article.
 
 ![permissions_1 image](assets/permissions_1.png)
 
@@ -164,7 +164,7 @@ It is important to note that each user's role applies to every page, property, o
 
 ![permissions_2 image](assets/permissions_2.png)
 
-The new [!DNL Target] [!UICONTROL Permissions] model has the same three permission roles (Observer, Editor, and Approver); however, you can assign a user's permissions roles separately for individual pages, properties, or sites, as shown below:
+The new [!DNL Target] **[!UICONTROL Permissions]** model has the same three permission roles (Observer, Editor, and Approver); however, you can assign a user's permissions roles separately for individual pages, properties, or sites, as shown below:
 
 ![permissions_3 image](assets/permissions_3.png)
 
@@ -227,14 +227,14 @@ After a reorganization, using the personas in the illustrations above, you might
 
 The new Permissions functionality can be seen in various places in the [!DNL Target] UI.
 
-* **Workspace (Product Profile) drop-down list:** The Workspace drop-down list displays at the top of the [!UICONTROL Activities], [!UICONTROL Audiences], and [!UICONTROL Offers] pages. Select the desired workspace to filter the list to display only items in the selected workspace.
+* **Workspace (Product Profile) drop-down list:** The Workspace drop-down list displays at the top of the **[!UICONTROL Activities]**, **[!UICONTROL Audiences]**, and **[!UICONTROL Offers]** pages. Select the desired workspace to filter the list to display only items in the selected workspace.
 
 * **Activity Creation:** When you create an activity, it is created in the currently selected workspace. You see channel selection options in the first dialog box that lets you choose the desired channel for the activity: Web, Mobile App, Email, or Other/API.
 
 * **Audience Creation:** When you create an audience, it is created in the currently selected workspace.
-* **Audience list:** You can move audiences between workspaces by using the [!UICONTROL More Actions] > [!DNL Move] option on the [!UICONTROL Audiences] page.
+* **Audience list:** You can move audiences between workspaces by using the **[!UICONTROL More Actions]** > [!DNL Move] option on the **[!UICONTROL Audiences]** page.
 * **Offer Creation:** When you create an offer, it is created in the currently selected workspace. 
-* **Properties page (Administration > Properties):** You can use the [!UICONTROL Search] box to search the [!UICONTROL Property] list.
+* **Properties page (Administration > Properties):** You can use the **[!UICONTROL Search]** box to search the **[!UICONTROL Property]** list.
 
 ## Caveats {#section_9714311B1CD9497A86F4910F8AE635E2}
 
@@ -244,11 +244,11 @@ Consider the following when using or configuring properties and permissions in [
 * When using the All My Workspaces view:
 
     * You can see activities, audiences, and offers for all workspaces that you have the proper roles and permissions to access. 
-    * When you select the [!UICONTROL All My Workspaces] view, a new column is added to the Activities, Audiences, and Offers page. This column lists the item's workspace and your user permission associated with that item (Observer, Editor, or Approver), 
+    * When you select the **[!UICONTROL All My Workspaces]** view, a new column is added to the Activities, Audiences, and Offers page. This column lists the item's workspace and your user permission associated with that item (Observer, Editor, or Approver), 
     * When creating an activity, audience, or offer in the All My Workspaces view, you must select the workspace where the item is to be created. Only those workspaces can be selected for which you have the Editor or Approver permission. 
     * When copying an activity, audience, or offer in the All My Workspaces view, you must select the workspace where the item is to be copied. Only those workspaces can be selected for which you have the Editor or Approver permission.
 
-* Any setting on the following the [!UICONTROL Administration] pages can be controlled by any [!UICONTROL Approver] in any workspace:
+* Any setting on the following the **[!UICONTROL Administration]** pages can be controlled by any **[!UICONTROL Approver]** in any workspace:
 
     * Visual Experience Composer 
     * Reporting
@@ -292,7 +292,7 @@ FAQs about enterprise permissions include the following:
 
 ### What happens if a user has multiple roles and permissions? {#multiple-roles}
 
-If a user has multiple roles and permissions, the role with the hirer permissions is applied. For example, if a user has [!UICONTROL Observer] and [!UICONTROL Approver] roles, the [!UICONTROL Approver] role is applied.
+If a user has multiple roles and permissions, the role with the hirer permissions is applied. For example, if a user has **[!UICONTROL Observer]** and **[!UICONTROL Approver]** roles, the **[!UICONTROL Approver]** role is applied.
 
 ### Can I move an activity from one workspace to another?
 
@@ -302,7 +302,7 @@ Activities created before the migration continue to run the same way in the Defa
 
 ### Can I move an audience from one workspace to another? {#move-audience}
 
-Yes, you can move audiences between workspaces by using the [!UICONTROL More Actions] option on the [!UICONTROL Audiences] page.
+Yes, you can move audiences between workspaces by using the **[!UICONTROL More Actions]** option on the **[!UICONTROL Audiences]** page.
 
 1. Click the **[!UICONTROL More Actions]** button (the three ellipses), then click **[!UICONTROL Move]**.
 
@@ -359,7 +359,7 @@ This video is a recording of "Office Hours," an initiative led by the Adobe Cust
 
 >[!NOTE]
 >
->The [!DNL Target] [!UICONTROL Administration] menu UI (formerly [!UICONTROL Setup]) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following video is correct; however, options might be in slightly different locations.
+>The [!DNL Target] **[!UICONTROL Administration]** menu UI (formerly **[!UICONTROL Setup]**) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following video is correct; however, options might be in slightly different locations.
 
 >[!VIDEO](https://video.tv.adobe.com/v/23643/)
 

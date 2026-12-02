@@ -33,7 +33,7 @@ Learn how to configure settings for [!DNL Adobe Target Recommendations].
 
 {{permissions-update}}
 
-To access the [!DNL Recommendations] settings options, open [!DNL Target] in the [!DNL Adobe Experience Cloud], then click [!UICONTROL Administration] > [!UICONTROL Recommendations].
+To access the [!DNL Recommendations] settings options, open [!DNL Target] in the [!DNL Adobe Experience Cloud], then click **[!UICONTROL Administration]** > **[!UICONTROL Recommendations]**.
 
 You can configure the following settings:
 

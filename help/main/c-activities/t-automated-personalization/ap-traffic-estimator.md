@@ -47,7 +47,7 @@ The **[!UICONTROL Traffic Estimator]** determines whether there is enough traffi
 
 While you build an **[!UICONTROL Automated Personalization]** activity, the **[!UICONTROL Traffic Estimator]** lets you check whether the traffic to your page is sufficient for the personalized models to be ready in time. Running this check before you launch the activity helps you avoid a test that cannot reach enough visitors to deliver personalized content, and shows you how to adjust the number of offer combinations or the duration of the activity if the traffic is not sufficient.
 
-1. From your **[!UICONTROL Automated Personalization]** activity, access the **[!UICONTROL Experiences]** page of the **[!UICONTROL Visual Experience Composer].
+1. From your **[!UICONTROL Automated Personalization]** activity, access the **[!UICONTROL Experiences]** page of the **[!UICONTROL Visual Experience Composer]**.
 
 1. Click the **[!UICONTROL Traffic]** icon (![Traffic Estimator icon](/help/main/assets/icons/Gauge2.svg)).
 

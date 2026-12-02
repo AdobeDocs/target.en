@@ -87,7 +87,7 @@ The following table lists the activity types that support A4T with the [!DNL Ado
 |[A/B activity with Auto-Allocate](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)|Yes|See [A4T support for Auto-Allocate and Auto-Target activities](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).|
 |[A/B activity with Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md)|Yes|A4T support for Auto-Target activities is available for both the [!DNL Platform Web SDK] and at.js.|
 |[Experience Targeting (XT)](/help/main/c-activities/t-experience-target/experience-target.md)|Yes||
-|[Multivariate test (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md)|Yes|The [!UICONTROL Element Contribution] report requires an mbox-based goal metric. The [!UICONTROL Element Contribution] report does not currently support [!DNL Analytics] metrics.|
+|[Multivariate test (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md)|Yes|The **[!UICONTROL Element Contribution]** report requires an mbox-based goal metric. The **[!UICONTROL Element Contribution]** report does not currently support [!DNL Analytics] metrics.|
 |[Automated Personalization (AP) activity](/help/main/c-activities/t-automated-personalization/automated-personalization.md)|No||
 |[Recommendations activity](/help/main/c-recommendations/recommendations.md)|Yes||
 |[Any activity using a redirect offer](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)|Yes||
@@ -106,11 +106,11 @@ To view A4T reports in [!DNL Target], click **[!UICONTROL Activities]**, click a
 
 To toggle between the **[!UICONTROL Table View]** and the **[!UICONTROL Graph View]** of the report, click the corresponding icon at the upper right of the report.
 
-The following illustration shows the [!UICONTROL Graph View] of an A4T report, with the [!UICONTROL Report Metric] drop-down list displaying the available [!DNL Analytics] goal metrics:
+The following illustration shows the **[!UICONTROL Graph View]** of an A4T report, with the **[!UICONTROL Report Metric]** drop-down list displaying the available [!DNL Analytics] goal metrics:
 
 ![Graph View of an A4T report with the Report Metric drop-down list open on the list of Analytics goal metrics](assets/a4t_report_graph2.png)
 
-The following illustration shows the [!UICONTROL Table View] of an A4T report:
+The following illustration shows the **[!UICONTROL Table View]** of an A4T report:
 
 ![Table View of an A4T report with the Unique Visitors, Conversion Rate, Lift and Confidence columns for each experience](assets/a4t_report_graph1.png)
 

@@ -33,7 +33,7 @@ topic_v2:
 ---
 # Get started with administering [!DNL Target]
 
-Use **[!UICONTROL Administration]** to configure account-wide defaults for the [!UICONTROL Visual Experience Composer] (VEC), reporting, delivery infrastructure, access control, and [!DNL Recommendations].
+Use **[!UICONTROL Administration]** to configure account-wide defaults for the **[!UICONTROL Visual Experience Composer]** (VEC), reporting, delivery infrastructure, access control, and [!DNL Recommendations].
 
 If you are setting up [!DNL Target] for the first time, start with [Administrator first steps](/help/main/administrating-target/start-target.md). For help locating **[!UICONTROL Administration]** in the updated interface, see [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md).
 

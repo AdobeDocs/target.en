@@ -29,7 +29,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-The [!UICONTROL Activity URL] determines the page that is used in the activity. This is the page that opens in the [!UICONTROL Visual Experience Composer] (VEC) or in the [!UICONTROL Form-Based Experience Composer] when the activity is designed in [!DNL Adobe Target].
+The **[!UICONTROL Activity URL]** determines the page that is used in the activity. This is the page that opens in the **[!UICONTROL Visual Experience Composer]** (VEC) or in the **[!UICONTROL Form-Based Experience Composer]** when the activity is designed in [!DNL Adobe Target].
 
 ## Specify the activity URL {#specify-url}
 

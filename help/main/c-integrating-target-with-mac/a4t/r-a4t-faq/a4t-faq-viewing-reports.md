@@ -30,7 +30,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn the answers to frequently asked questions about viewing reports when [!DNL Analytics] is used as the reporting source for [!DNL Target] (A4T), including [!DNL Analysis Workspace], counting and attribution, persistence and [!UICONTROL Auto-Target] activities.
+**On this page:** Learn the answers to frequently asked questions about viewing reports when [!DNL Analytics] is used as the reporting source for [!DNL Target] (A4T), including [!DNL Analysis Workspace], counting and attribution, persistence and **[!UICONTROL Auto-Target]** activities.
 
 >[!ENDSHADEBOX]
 
@@ -42,7 +42,7 @@ This page answers frequently asked questions about viewing reports when [!DNL Ad
 
 [!DNL Analysis Workspace] can be used to analyze [!DNL Target] activities and experiences. The [Analytics for Target panel](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html) shows lift and confidence for as many as three success metrics. Tables and visualizations can be used to analyze the data further.
 
-For detailed information and examples, open the [Analytics & Target: Best Practices for Analysis tutorial](https://express.adobe.com/page/Lo3Spm4oBOvwF/), provided by [!UICONTROL Adobe Experience League].
+For detailed information and examples, open the [Analytics & Target: Best Practices for Analysis tutorial](https://express.adobe.com/page/Lo3Spm4oBOvwF/), provided by **[!UICONTROL Adobe Experience League]**.
 
 +++
 
@@ -240,7 +240,7 @@ Keep the following points in mind when viewing [!DNL Analytics] reports:
 
 * In general, as a best practice, the reporting window should begin from the start date of the activity.
 * If a conversion happens outside the window of the report, the conversion is not visible in [!DNL Analytics].
-* When in the "targeted" portion of traffic for [!UICONTROL Auto-Target] activities, visitors might see different experiences from one session to the next. For example, the profile or context of a visitor might have changed, and the machine-learning algorithms of [!DNL Target] decide that the visitor is more likely to convert on a new experience. As visitors move from experience to experience, the visit count increments for each experience seen. This is unlike regular A/B Testing activities, where experiences are sticky to a visitor across visits.
+* When in the "targeted" portion of traffic for **[!UICONTROL Auto-Target]** activities, visitors might see different experiences from one session to the next. For example, the profile or context of a visitor might have changed, and the machine-learning algorithms of [!DNL Target] decide that the visitor is more likely to convert on a new experience. As visitors move from experience to experience, the visit count increments for each experience seen. This is unlike regular A/B Testing activities, where experiences are sticky to a visitor across visits.
 * If a visitor sees multiple experiences across visits, any conversion is always attributed to the last experience that the visitor saw. As mentioned, the visit count increments for each experience that the visitor saw. This can artificially depress the per-experience conversion rates when viewing experiences under the **[!UICONTROL Targeted]** dimension in [!DNL Adobe Analytics] reports.
 
 +++

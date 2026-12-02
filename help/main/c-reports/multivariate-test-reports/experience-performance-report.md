@@ -23,7 +23,7 @@ topic_v2:
 ---
 # [!UICONTROL Experience Performance] report (MVT)
 
-The [!UICONTROL Experience Performance] report shows how each experience in the activity performs. This report includes information about the number of entrants, the conversion rate, the lift, and the confidence.
+The **[!UICONTROL Experience Performance]** report shows how each experience in the activity performs. This report includes information about the number of entrants, the conversion rate, the lift, and the confidence.
 
 You can select one or more experiences to compare them. Click an experience and select **[!UICONTROL Preview]** to open the experience in a browser tab.
 

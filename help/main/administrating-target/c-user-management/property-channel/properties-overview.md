@@ -74,7 +74,7 @@ For those tasks performed in the [!DNL Adobe Admin Console for Enterprise], acce
 
 ## Step 1. Add users (Optional) {#section_A92AF0F921B743FEB9E9033433BD816A}
 
-When you start using the new [!UICONTROL Properties] functionality, all user management must be performed in the [!DNL Adobe Admin Console for Enterprise]. However, all of your existing users in [!DNL Target] will be migrated from [!DNL Target] to the [!DNL Admin Console for Enterprise].
+When you start using the new **[!UICONTROL Properties]** functionality, all user management must be performed in the [!DNL Adobe Admin Console for Enterprise]. However, all of your existing users in [!DNL Target] will be migrated from [!DNL Target] to the [!DNL Admin Console for Enterprise].
 
 1. [In the Admin Console](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_79796E0227D048F59BAE0AB02E544EBE), click the **[!UICONTROL Users]** tab at the top of the page > **[!UICONTROL Add Users]** to create new users or to edit existing users. 
 1. Follow the instructions in [Manage Users and Groups in the Experience Cloud](https://helpx.adobe.com/enterprise/help/users.html).
@@ -115,7 +115,7 @@ Users can be part of multiple workspaces and can even have different roles withi
 
 You will need to pass the workspace ID to leverage Enterprise Permissions in [Target APIs](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}.
 
-1. In the [Adobe Admin Console](https://adminconsole.adobe.com), click the [!UICONTROL Products] tab, then click the product in the left menu to display the PLC(workspace) list.
+1. In the [Adobe Admin Console](https://adminconsole.adobe.com), click the **[!UICONTROL Products]** tab, then click the product in the left menu to display the PLC(workspace) list.
 1. Click the desired PLC(workspace), then locate the "profiles" ID in the URL, as shown below.
 
    ![workspaceID](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-id-newest.png)
@@ -135,7 +135,7 @@ Properties belong to specific channels (Web, Mobile, Email, and API/Other).
 
 **Tip**: See the training video below for more information about how to create properties.
 
-1. In [!DNL Target], click **[!UICONTROL Administration]** > **[!UICONTROL Properties]** to display the [!UICONTROL Properties] list. 
+1. In [!DNL Target], click **[!UICONTROL Administration]** > **[!UICONTROL Properties]** to display the **[!UICONTROL Properties]** list. 
 1. Click **Create Property**.
 
    Fill in the fields:
@@ -160,9 +160,9 @@ To use the [!DNL Target] user-permissions functionality, you must add the `at_pr
 
    Or
 
-   In [!DNL Target], click **[!UICONTROL Administration]** > **[!UICONTROL Properties]** to display the [!UICONTROL Properties] list.
+   In [!DNL Target], click **[!UICONTROL Administration]** > **[!UICONTROL Properties]** to display the **[!UICONTROL Properties]** list.
 
-    1. Hover your mouse pointer over the [!UICONTROL Last Updated] column for the desired property to display and click the [!UICONTROL Code] icon ( ![Code icon](/help/main/assets/icons/Code.svg) ).
+    1. Hover your mouse pointer over the **[!UICONTROL Last Updated]** column for the desired property to display and click the **[!UICONTROL Code]** icon ( ![Code icon](/help/main/assets/icons/Code.svg) ).
 
        ![Property hover code](/help/main/administrating-target/c-user-management/property-channel/assets/code_property_new.png)
 
@@ -202,11 +202,11 @@ To use the [!DNL Target] user-permissions functionality, you must add the `at_pr
 
 1. Click **[!UICONTROL Users]**.
 
-   The [!UICONTROL Users] tab displays all of the users in that workspace.
+   The **[!UICONTROL Users]** tab displays all of the users in that workspace.
 
    ![configuration users](/help/main/administrating-target/c-user-management/c-user-management/assets/configuration_users-new-publisher.png)
 
-1. Select the desired permissions role (Approver, Editor, Observer, or Publisher) by using the drop-down list for each user in the [!UICONTROL Product Role] column.
+1. Select the desired permissions role (Approver, Editor, Observer, or Publisher) by using the drop-down list for each user in the **[!UICONTROL Product Role]** column.
 
    ![Product Role drop-down list](/help/main/administrating-target/c-user-management/c-user-management/assets/product-role-new.png)
 
@@ -225,7 +225,7 @@ The following videos contain more information about the concepts discussed in th
 
 >[!NOTE]
 >
->The [!DNL Target] [!UICONTROL Administration] menu UI (formerly [!UICONTROL Setup]) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following videos is generally correct; however, options might be in slightly different locations. Updated videos will be posted soon.
+>The [!DNL Target] **[!UICONTROL Administration]** menu UI (formerly **[!UICONTROL Setup]**) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following videos is generally correct; however, options might be in slightly different locations. Updated videos will be posted soon.
 
 ### How to Configure Adobe Target Workspaces (6:55) ![Tutorial badge](/help/main/assets/tutorial.png)
 

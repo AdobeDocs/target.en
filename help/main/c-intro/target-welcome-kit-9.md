@@ -42,7 +42,7 @@ We've compiled an organized list of valuable information to help you gain even m
 
 ## Resource links
 
-* **Setting up Adobe Target**: Information to help you administer [!DNL Adobe Target], including configuration settings for the [!UICONTROL Visual Experience Composer] (VEC), reporting, [!DNL Scene7] configuration, implementation, hosts, environments, response tokens, and users. See [Administer Target Overview](/help/main/administrating-target/administrating-target.md).
+* **Setting up Adobe Target**: Information to help you administer [!DNL Adobe Target], including configuration settings for the **[!UICONTROL Visual Experience Composer]** (VEC), reporting, [!DNL Scene7] configuration, implementation, hosts, environments, response tokens, and users. See [Administer Target Overview](/help/main/administrating-target/administrating-target.md).
 * **Adobe Target Product Documentation**: Everything you need to know about Adobe Target. See the [Adobe Target product documentation](https://experienceleague.adobe.com/docs/target/using/target-home.html). 
 * **Adobe Target API and SDK documentation**: Learn how to implement [!DNL Target] on Client-Side Applications, Server-Side Applications, Mobile Apps, IoT and more. Also, learn how to exchange your [!DNL Target] data with third-party solutions. See [Adobe Target API overview](/help/main/api/api-overview.md).
 * **Adobe Target Activities Guide**: Introduction to the different activities you can use in [!DNL Target]. See [Target activity types](/help/main/c-activities/target-activities-guide.md).

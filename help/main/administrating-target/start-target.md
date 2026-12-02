@@ -45,7 +45,7 @@ After the administrator completes these steps, you receive an invitation email.
 
 ## Accept the invitation {#task_24FE66659E634B24AB61DB8497772E17}
 
-After you receive the invitation to join the [!DNL Adobe Experience Cloud], accept it, sign in, and accept the [!UICONTROL End User License Agreement] (EULA).
+After you receive the invitation to join the [!DNL Adobe Experience Cloud], accept it, sign in, and accept the **[!UICONTROL End User License Agreement]** (EULA).
 
 Use the following steps to accept the invitation and link [!DNL Target] to your [!DNL Experience Cloud] account:
 
@@ -54,7 +54,7 @@ Use the following steps to accept the invitation and link [!DNL Target] to your 
 
    If you already have an Adobe ID, sign in when prompted.
 
-1. Accept the [!UICONTROL Terms of Use].
+1. Accept the **[!UICONTROL Terms of Use]**.
 
 1. Review the summary of what you have done so far, then click **[!UICONTROL Continue to Experience Cloud]**.
 
@@ -64,7 +64,7 @@ Use the following steps to accept the invitation and link [!DNL Target] to your 
    >
    >If you do not link your account, you cannot access [!DNL Target].
 
-   All [!UICONTROL Experience Cloud] products appear on the linking page. Click **[!UICONTROL Link Target]**, then enter your [!DNL Target] username and password.
+   All **[!UICONTROL Experience Cloud]** products appear on the linking page. Click **[!UICONTROL Link Target]**, then enter your [!DNL Target] username and password.
 1. Click **[!UICONTROL Continue to Experience Cloud]**.
 
    At this point, you might not yet have product profiles with entitlements to link; your system administrator can assign those in the [!DNL Adobe Admin Console].
@@ -74,7 +74,7 @@ Use the following steps to accept the invitation and link [!DNL Target] to your 
 
 ## Assign yourself the Approver role {#task_15CAA437A71444E2932B333D5E66A3C7}
 
-After you accept the invitation and sign in, confirm that [!DNL Target] appears in your [!DNL Experience Cloud] account, then assign yourself the [!UICONTROL Approver] role for [!DNL Target].
+After you accept the invitation and sign in, confirm that [!DNL Target] appears in your [!DNL Experience Cloud] account, then assign yourself the **[!UICONTROL Approver]** role for [!DNL Target].
 
 Choose the guidance that matches your license:
 
@@ -85,9 +85,9 @@ You can then set up users for [!DNL Target Standard] or [!DNL Target Premium]. S
 
 ## Permissions required for editing [!UICONTROL Administration] settings {#admin-permissions}
 
-**Before April 22, 2025**: Users with [!UICONTROL Approvers] rights in the [!DNL Adobe Admin Console] could edit or change all settings on the [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md) pages in [!DNL Target], regardless of their [!DNL Target] role.
+**Before April 22, 2025**: Users with **[!UICONTROL Approvers]** rights in the [!DNL Adobe Admin Console] could edit or change all settings on the [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md) pages in [!DNL Target], regardless of their [!DNL Target] role.
 
-**Effective April 22, 2025**: Only [!UICONTROL Product] and [!UICONTROL Solutions] admins can update settings in the [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md) sections, regardless of their roles in [!DNL Target] workspaces. Users without this permission have read-only access to the [!UICONTROL Administration] sections.
+**Effective April 22, 2025**: Only **[!UICONTROL Product]** and **[!UICONTROL Solutions]** admins can update settings in the [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md) sections, regardless of their roles in [!DNL Target] workspaces. Users without this permission have read-only access to the **[!UICONTROL Administration]** sections.
 
 This change improves organizational control over [!DNL Target] instance configuration and helps prevent accidental updates that could affect activity delivery across testing and personalization teams.
 

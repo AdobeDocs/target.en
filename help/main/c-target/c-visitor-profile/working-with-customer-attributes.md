@@ -45,7 +45,7 @@ Data onboarded to the [!DNL Experience Cloud] is available for all [!DNL Experie
 
 Consider the following information as your work with customer attributes and [!DNL Target]:
 
-* There are some prerequisite requirements that you must meet before you can use the [!UICONTROL Customer Attributes] feature in the [!DNL People] service. For more information, see [Customer Attributes](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0). 
+* There are some prerequisite requirements that you must meet before you can use the **[!UICONTROL Customer Attributes]** feature in the [!DNL People] service. For more information, see [Customer Attributes](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0). 
 * Be aware of the limitations concerning file uploads, as documented in [Customer Attributes data files and sources](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=en). As best practice:
 
   * Upload single large files (within the [limits specified](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=en)). Single large files are preferred over multiple smaller files.
@@ -134,7 +134,7 @@ You can use customer attributes in [!DNL Target] in the following ways:
 
 ### Create targeting audiences
 
-In [!DNL Target], you can select a customer attribute from the [!UICONTROL Visitor Profile] section when creating an audience. All customer attributes have the prefix &lt; data_source_name &gt; in the list. Combine these attributes as required with other data attributes to build audiences.
+In [!DNL Target], you can select a customer attribute from the **[!UICONTROL Visitor Profile]** section when creating an audience. All customer attributes have the prefix &lt; data_source_name &gt; in the list. Combine these attributes as required with other data attributes to build audiences.
 
 ![Target Audience](/help/main/c-target/c-visitor-profile/assets/TargetAudience.png)
 

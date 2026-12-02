@@ -111,23 +111,23 @@ In [!DNL Target], you can create a personalization activity, an optimization act
 
 ## Activity-creation tools
 
-[!DNL Target] provides you with three main ways to set up your testing and personalization activities, the [!UICONTROL Visual Experience Composer] (VEC), the [!UICONTROL Form-based Experience Composer], and the [!UICONTROL Single Page Application (SPA) Visual Experience Composer]. Both guide you through the activity setup process in three-steps—defining the experiences, selecting or defining the audiences, and selecting the primary and secondary success metrics by which you will measure the results of your activity.
+[!DNL Target] provides you with three main ways to set up your testing and personalization activities, the **[!UICONTROL Visual Experience Composer]** (VEC), the **[!UICONTROL Form-based Experience Composer]**, and the **[!UICONTROL Single Page Application (SPA) Visual Experience Composer]**. Both guide you through the activity setup process in three-steps—defining the experiences, selecting or defining the audiences, and selecting the primary and secondary success metrics by which you will measure the results of your activity.
 
 |Tool|Details|
 | --- | --- |
-|[!UICONTROL Visual Experience Composer] (VEC)|A WYSIWYG user interface that lets you easily create and test personalized experiences and offers in the site context. You can create experiences and offers for [!DNL Target] activities by dragging and dropping, swapping, and modifying the layout and content of a web page (or offer) or mobile web page. [Learn more](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md).|
-|[!UICONTROL Form-based Experience Composer]|A non-visual experience and offer creation interface that is useful in creating experiences for use in A/B tests, Experience Targeting, Automated Personalization, and Recommendations activities when the Visual Experience Composer is not available or practical for use. For example, you might use the form-based composer to create experiences and offers for delivery in emails, kiosks, and voice assistants. [Learn more](/help/main/c-experiences/form-experience-composer.md).|
-|[!UICONTROL Single Page Application (SPA) Visual Experience Composer]|The VEC for SPAs enables marketers to create tests and personalize content on SPAs in a do-it-yourself fashion without continuous development dependencies. The VEC can be used to create A/B Test and Experience Targeting (XT) activities on popular frameworks, such as React and Angular. [Learn more](/help/main/c-experiences/spa-visual-experience-composer.md).|
+|**[!UICONTROL Visual Experience Composer]** (VEC)|A WYSIWYG user interface that lets you easily create and test personalized experiences and offers in the site context. You can create experiences and offers for [!DNL Target] activities by dragging and dropping, swapping, and modifying the layout and content of a web page (or offer) or mobile web page. [Learn more](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md).|
+|**[!UICONTROL Form-based Experience Composer]**|A non-visual experience and offer creation interface that is useful in creating experiences for use in A/B tests, Experience Targeting, Automated Personalization, and Recommendations activities when the Visual Experience Composer is not available or practical for use. For example, you might use the form-based composer to create experiences and offers for delivery in emails, kiosks, and voice assistants. [Learn more](/help/main/c-experiences/form-experience-composer.md).|
+|**[!UICONTROL Single Page Application (SPA) Visual Experience Composer]**|The VEC for SPAs enables marketers to create tests and personalize content on SPAs in a do-it-yourself fashion without continuous development dependencies. The VEC can be used to create A/B Test and Experience Targeting (XT) activities on popular frameworks, such as React and Angular. [Learn more](/help/main/c-experiences/spa-visual-experience-composer.md).|
 
 ## Governance and control
 
-To provide the right people the right roles and associated levels of access and permissions to [!DNL Target], we have an administrative console. For [!UICONTROL Target Premium] users, we offer more detailed governance and control
-with [!UICONTROL Enterprise Permissions].
+To provide the right people the right roles and associated levels of access and permissions to [!DNL Target], we have an administrative console. For **[!UICONTROL Target Premium]** users, we offer more detailed governance and control
+with **[!UICONTROL Enterprise Permissions]**.
 
 |Tool|Details|
 | --- | --- |
-|[!UICONTROL Adobe Admin Console for Enterprise]|Add users to Adobe Target and assign permissions from the Adobe Admin Console. [Learn more](/help/main/administrating-target/c-user-management/c-user-management/user-management.md).|
-|[!UICONTROL Enterprise Permission]s<br>(Premium)| A means of formal administering enterprise-wide user access to [!DNL Target]. Add users to [!DNL Target], assign permissions based on their roles, and create workspaces for teams based on different departments, global locations, channel, and other logical groupings. You can assign users the roles of Observer, Editor, Publisher, or Approver. [Learn more](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).|
+|**[!UICONTROL Adobe Admin Console for Enterprise]**|Add users to Adobe Target and assign permissions from the Adobe Admin Console. [Learn more](/help/main/administrating-target/c-user-management/c-user-management/user-management.md).|
+|**[!UICONTROL Enterprise Permission]**s<br>(Premium)| A means of formal administering enterprise-wide user access to [!DNL Target]. Add users to [!DNL Target], assign permissions based on their roles, and create workspaces for teams based on different departments, global locations, channel, and other logical groupings. You can assign users the roles of Observer, Editor, Publisher, or Approver. [Learn more](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).|
 
 ## Integrations
 
@@ -137,7 +137,7 @@ integrations can be valuable for giving you access to visitor and customer data 
 |Integration|Details|
 | --- | --- |
 |Adobe Experience Cloud|[!DNL Target] has embedded capabilities with other [!DNL Adobe Experience Cloud] solutions to personalize experiences at scale. Leverage the power of [!DNL Target] together with [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM), and [Adobe Experience Manager](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) (AEM).|
-|Target APIs (Premium)|[!UICONTROL Target] offers more than 40 APIs that you can use to integrate Adobe Target with first-, second-, and third-party systems. [Learn more](/help/main/api/api-overview.md).|
+|Target APIs (Premium)|**[!UICONTROL Target]** offers more than 40 APIs that you can use to integrate Adobe Target with first-, second-, and third-party systems. [Learn more](/help/main/api/api-overview.md).|
 
 ## Keep in mind
 

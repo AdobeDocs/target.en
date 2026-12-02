@@ -30,7 +30,7 @@ Use [!DNL Adobe Target] to estimate the revenue lift you would attain if all use
 
 >[!NOTE]
 >
->Estimated lift is not available for [!UICONTROL Experience Targeting] (XT) activities at this time.
+>Estimated lift is not available for **[!UICONTROL Experience Targeting]** (XT) activities at this time.
 
 The estimated lift feature is turned off by default. It can be enabled in your account preferences. Only Experience Cloud Admin users can enable or disable this feature. If estimated lift is disabled, the corresponding fields do not appear in the interface. Disabling the feature does not result in a loss of data, including the data used for your estimates. The estimates are based on data that is collected whether or not the feature is enabled.
 

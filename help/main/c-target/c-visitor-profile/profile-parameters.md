@@ -47,7 +47,7 @@ To set up profile attributes:
 
    | Parameter Type | Description |
    |--- |--- |
-   |mbox|Passed in directly through page code when creating the mbox. See [Pass Parameters to a Global Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}.<P>**Note**: [!DNL Target] has a limit of 50 unique profile attributes per mbox call. If you must pass more than 50 profile attributes to [!DNL Target], pass them using the [!UICONTROL Profile Update API] method. For more information, see [Update profiles](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html){target=_blank}.|
+   |mbox|Passed in directly through page code when creating the mbox. See [Pass Parameters to a Global Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}.<P>**Note**: [!DNL Target] has a limit of 50 unique profile attributes per mbox call. If you must pass more than 50 profile attributes to [!DNL Target], pass them using the **[!UICONTROL Profile Update API]** method. For more information, see [Update profiles](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html){target=_blank}.|
    |Profile|Defined directly with a JavaScript code snippet. These snippets can store running totals, such as total money spent by consumer, and are executed on each mbox request. See *Profile script attributes* below.|
 
 ## Profile script attributes {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -60,13 +60,13 @@ Profile scripts are not the same as profile parameters. Profile parameters captu
 
 ## Create profile scripts {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-Profile scripts are available under the [!UICONTROL Audiences] tab in the [!DNL Target] interface.
+Profile scripts are available under the **[!UICONTROL Audiences]** tab in the [!DNL Target] interface.
 
 To add a profile script, click the **[!UICONTROL Profile Scripts]** tab, **[!UICONTROL Create Script]**, then write your script.
 
 Or
 
-To copy an existing profile script, from the [!UICONTROL Profile Scripts] list, click the ellipsis icon for the desired script, then click **[!UICONTROL Duplicate]**.
+To copy an existing profile script, from the **[!UICONTROL Profile Scripts]** list, click the ellipsis icon for the desired script, then click **[!UICONTROL Duplicate]**.
 
 You can then edit the audience to create a similar audience.
 
@@ -99,9 +99,9 @@ Keep the following information in mind:
 
 You can view profile script information pop-up cards similar to offer information cards. These profile script information cards let you view the list of activities that reference the selected profile script, along with other useful metadata.
 
-For example, the following profile script information card is accessed by clicking the [!UICONTROL Info] icon for the desired profile script from the list ([!UICONTROL Audiences] > [!UICONTROL Profile Scripts]).
+For example, the following profile script information card is accessed by clicking the **[!UICONTROL Info]** icon for the desired profile script from the list (**[!UICONTROL Audiences]** > **[!UICONTROL Profile Scripts]**).
 
-The [!UICONTROL Script Info] tab contains the following information: Name, Description, and script code.
+The **[!UICONTROL Script Info]** tab contains the following information: Name, Description, and script code.
 
 ![Profile Script info card](assets/profile_script_info_card.png)
 
@@ -111,9 +111,9 @@ Click **[!UICONTROL View full details]** to see the audiences and activities tha
 
 >[!NOTE]
 >
->The [!UICONTROL Script Usage] tab does not display activities that reference the selected profile script in the following situations:
+>The **[!UICONTROL Script Usage]** tab does not display activities that reference the selected profile script in the following situations:
 >
-> * The activity is in the [!UICONTROL Draft] state.
+> * The activity is in the **[!UICONTROL Draft]** state.
 > * The content or offer used in the activity uses script variables (either an inline offer within the activity or an offer within the Offer library).
 
 ## Target disables profile scripts in certain situations {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -178,7 +178,7 @@ The following methods can be used to debug profile scripts:
 
 * **Use the mboxTrace debugging tool to debug profile scripts.**
 
-  This method requires an authorization token that you can generate by clicking **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implementation]** > **[!UICONTROL Generate Authorization Token]** in the [!UICONTROL Debugger tools] section.
+  This method requires an authorization token that you can generate by clicking **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implementation]** > **[!UICONTROL Generate Authorization Token]** in the **[!UICONTROL Debugger tools]** section.
 
   You then add these two parameters to your page URL after the "?": `mboxTrace=window&authorization=YOURTOKEN`.
 

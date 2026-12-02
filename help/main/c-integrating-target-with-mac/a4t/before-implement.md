@@ -52,7 +52,7 @@ Enabling [!DNL Adobe Analytics] as the reporting source for [!DNL Adobe Target] 
 
 >[!NOTE]
 >
->This page applies to at.js implementations only. For information about implementing [!UICONTROL Analytics for Target] (A4T) with the [!DNL Adobe Experience Platform Web SDK], see [Adobe Analytics for Target (A4T) logging in the Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
+>This page applies to at.js implementations only. For information about implementing **[!UICONTROL Analytics for Target]** (A4T) with the [!DNL Adobe Experience Platform Web SDK], see [Adobe Analytics for Target (A4T) logging in the Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
 
 ## Implementation requirements {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -84,15 +84,15 @@ Setting up [!DNL Analytics] as the reporting source for [!DNL Target] includes s
 
 ### Shared audiences {#shared-audiences}
 
-The provisioning form includes the **[!UICONTROL Shared Audiences]** option under "[!UICONTROL For which capabilities are you requesting provisioning]?". Note the following information before filling in the form.
+The provisioning form includes the **[!UICONTROL Shared Audiences]** option under "**[!UICONTROL For which capabilities are you requesting provisioning]**?". Note the following information before filling in the form.
 
 ![Request form](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
-Requesting **[!UICONTROL Shared Audiences]** enables [!UICONTROL Target] and [!UICONTROL Adobe Audience Manager] (AAM) to share information, in this case audiences.
+Requesting **[!UICONTROL Shared Audiences]** enables **[!UICONTROL Target]** and **[!UICONTROL Adobe Audience Manager]** (AAM) to share information, in this case audiences.
 
 >[!IMPORTANT]
 >
->This integration between [!UICONTROL Target] and AAM comes with extra costs. Each [!UICONTROL Target] call in AAM is billed.
+>This integration between **[!UICONTROL Target]** and AAM comes with extra costs. Each **[!UICONTROL Target]** call in AAM is billed.
 
 ## Data collection changes {#data-collection-changes}
 

@@ -60,7 +60,7 @@ Uploaded entities and entity attributes expire after 61 days. This means:
 
 ### Feeds list
 
-The [!UICONTROL Feeds] list (**[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]**) provides information about any feeds that you have created. It contains the following columns:
+The **[!UICONTROL Feeds]** list (**[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]**) provides information about any feeds that you have created. It contains the following columns:
 
 | Column | Description |
 |---|---|

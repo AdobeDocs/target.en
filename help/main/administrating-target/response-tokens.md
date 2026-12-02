@@ -49,7 +49,7 @@ topic_v2:
 
 Response tokens let you automatically output information specific to [!DNL Adobe Target] to your brand's web page. This information can include details about the activity, offer, experience, user profile, geo information, and more. These details provide extra response data to share with internal or 3rd-party tools or to use for debugging.
 
-Response tokens let you choose which variables (in key value pairs) to use and then enable them to be sent as part of a [!DNL Target] response. You enable a variable using the switch and the variable is sent with [!DNL Target] responses, which can be validated in network calls. Response tokens also work in [!UICONTROL Preview] mode.
+Response tokens let you choose which variables (in key value pairs) to use and then enable them to be sent as part of a [!DNL Target] response. You enable a variable using the switch and the variable is sent with [!DNL Target] responses, which can be validated in network calls. Response tokens also work in **[!UICONTROL Preview]** mode.
 
 A key difference between plug-ins and response tokens is that plug-ins deliver JavaScript to the page that executes upon delivery. Response tokens, however, deliver an object that can then be read and acted upon using event listeners. The response token approach is safer and allows for easier development and maintenance of 3rd-party integrations.
 
@@ -92,7 +92,7 @@ A key difference between plug-ins and response tokens is that plug-ins deliver J
    ||`profile.categoryAffinities`|Returns an array of the visitor's top 5 categories as strings.|
    |Activity|`activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id`|Details of the current activity.<br> Note that values for offer parameters are evaluated on the experience level.|
    |Geo|`geo.country`<br>`geo.countryCode`<br>`geo.state`<br>`geo.city`<br>`geo.zip`<br>`geo.dma`<br>`geo.domainName`<br>`geo.ispName`<br>`geo.connectionSpeed`<br>`geo.mobileCarrier`|See [Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md) for more information about using geo targeting in activities.|
-   |Traffic Allocation Method<br>(Applies to [!UICONTROL Auto-Target] and [!UICONTROL Automated Personalization] activities only.)|`experience.trafficAllocationId`|Returns 0 if a visitor received an experience from being in "control" traffic and 1 if a visitor received an experience from the "targeted" traffic distribution.|
+   |Traffic Allocation Method<br>(Applies to **[!UICONTROL Auto-Target]** and **[!UICONTROL Automated Personalization]** activities only.)|`experience.trafficAllocationId`|Returns 0 if a visitor received an experience from being in "control" traffic and 1 if a visitor received an experience from the "targeted" traffic distribution.|
    ||`experience.trafficAllocationType`|Return "control" or "targeted."|
 
    User profile attributes and Customer Attributes also display in the list.
@@ -101,7 +101,7 @@ A key difference between plug-ins and response tokens is that plug-ins deliver J
    >
    >Parameters with special characters do not display in the list. Only alphanumeric characters and underscores are supported.
 
-1. (Conditional) To use a profile parameter as a response token, but the parameter has not been passed through a [!DNL Target] request and, thus, has not loaded into the [!DNL Target] UI, you can use the [!UICONTROL Add Response Token] button to add the profile to the UI.
+1. (Conditional) To use a profile parameter as a response token, but the parameter has not been passed through a [!DNL Target] request and, thus, has not loaded into the [!DNL Target] UI, you can use the **[!UICONTROL Add Response Token]** button to add the profile to the UI.
 
    Click **[!UICONTROL Add Response Token]**, provide the token name, then click **[!UICONTROL Activate]**.
 
@@ -205,7 +205,7 @@ The following code sample adds an [!DNL at.js] custom event handler directly to 
 
 **Which role is required to activate or deactivate response tokens?**
 
-Response tokens can be activated or deactivated only by users with the [!DNL Target] [!UICONTROL Administrator] role.
+Response tokens can be activated or deactivated only by users with the [!DNL Target] **[!UICONTROL Administrator]** role.
 
 **What happens if I am running [!DNL Platform Web SDK] 2.6.0 (or earlier)?**
 
@@ -455,7 +455,7 @@ The following video explains how to use response tokens and at.js custom events 
 
 >[!NOTE]
 >
->The [!DNL Target] [!UICONTROL Administration] menu UI (formerly [!UICONTROL Setup]) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following video is correct; however, options are in slightly different locations.
+>The [!DNL Target] **[!UICONTROL Administration]** menu UI (formerly **[!UICONTROL Setup]**) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following video is correct; however, options are in slightly different locations.
 >
 >The video mentions `option.name` and `option.id`, which have been replaced with `offer.name` and `offer.id`, respectively. 
 

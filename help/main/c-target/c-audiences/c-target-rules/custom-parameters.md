@@ -32,13 +32,13 @@ When creating a custom audience based on an mbox parameter, `mboxParameter` no l
    To select the desired parameter:
 
    * While creating an audience, select a parameter name from the list, start typing the first characters of the desired parameter name, or type the full name of the desired parameter name. 
-   * If you remember the mbox name, but not the parameter name, use the [!UICONTROL Filter by] drop-down list to filter on a known mbox passing the desired parameter.
+   * If you remember the mbox name, but not the parameter name, use the **[!UICONTROL Filter by]** drop-down list to filter on a known mbox passing the desired parameter.
 
    Using either method, there is no link between the mbox and the parameter. The audience works based on the parameter across all mboxes that pass that parameter.
 
    >[!NOTE]
    >
-   >The mbox you select from the [!UICONTROL Filter By] drop-down list is not saved on activity creation. This option lets you filter the parameters based on the selected mbox.
+   >The mbox you select from the **[!UICONTROL Filter By]** drop-down list is not saved on activity creation. This option lets you filter the parameters based on the selected mbox.
 
    If you edit an existing audience, the filtering criteria displays with the mbox name that was supplied during creation.
 
