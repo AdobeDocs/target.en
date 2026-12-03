@@ -59,7 +59,7 @@ On the **[!UICONTROL Code Offers]** page, the actions on an offer or a folder ar
 
 If you have access to [!DNL Coworker] with your organization, the **[!UICONTROL Code Offers]** page provides an **[!UICONTROL Ask Coworker]** menu next to each offer. The menu is not available in the offer picker of an activity, on the **[!UICONTROL Image Offers]** page, or for [!DNL Visual] and [!DNL Offer Decisions] offers.
 
-![Coworker menu for Offers list](assets/offers_coworker.png)
+![Coworker menu for Offers list](assets/offers_coworker.png){zoomable="yes"}
 
 Choose one of the following items to open [!DNL Coworker] with a question about that offer:
 

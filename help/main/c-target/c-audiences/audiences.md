@@ -86,7 +86,7 @@ You can sort the [!UICONTROL Audiences] list by audience name or by the date whe
 
 If you have access to [!DNL Coworker] with your organization, the [!UICONTROL Audiences] list provides an **[!UICONTROL Ask Coworker]** menu next to each audience created in [!DNL Target]. The menu is not available for imported audiences, activity-only audiences, or the audience picker of an activity. 
 
-![Coworker menu for Audiences list](assets/audience_coworker.png)
+![Coworker menu for Audiences list](assets/audience_coworker.png){zoomable="yes"}
 
 Choose one of the following items to open [!DNL Coworker] with a question about that audience:
 
