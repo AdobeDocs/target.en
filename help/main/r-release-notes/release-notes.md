@@ -36,6 +36,29 @@ Explore the latest features, enhancements, and fixes in [!DNL Adobe Target]. The
 
 The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 
+## [!DNL Target Standard/Premium] 26.12.1 (December 10, 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Coworker menu added to the Audiences and Offers libraries</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>If your organization has access to [!DNL Coworker], each audience in the <strong>Audiences</strong> library and each code offer in the <strong>Offers</strong> library now has an <strong>Ask Coworker</strong> menu. Choose a question to open [!DNL Coworker] with a prompt about the selected audience or offer, or choose the last item to start a chat with the audience or offer as context.</p>
+<ul>
+<li>For audiences created in [!DNL Target], the menu helps you explain the rules of an audience, create an improved copy, find duplicate or overlapping audiences, and check where an audience is used.</li>
+<li>For code offers, the menu helps you check an offer for errors, write A/B test variants, personalize an offer for your audiences, copy an offer to another workspace, and check where an offer is used.</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>Issue reference: TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
+
 ## [!DNL Target Standard/Premium] 26.11.1 (November 12, 2026)
 
 <table>

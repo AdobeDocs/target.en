@@ -55,6 +55,23 @@ On the **[!UICONTROL Code Offers]** page, the actions on an offer or a folder ar
 * **[!UICONTROL Delete]**: Click the **[!UICONTROL More Actions]** icon > **[!UICONTROL Delete]** to delete the offer or the folder. See [Considerations when deleting items](#delete).
 * **[!UICONTROL Move]**: Click the **[!UICONTROL More Actions]** icon > **[!UICONTROL Move]**, navigate to the destination of the offer or folder, then click **[!UICONTROL Move]**. For example, moving one or more folders into another folder creates subfolders.
 
+## Use Coworker from the Code Offers library {#coworker}
+
+If you have access to [!DNL Coworker] with your organization, the **[!UICONTROL Code Offers]** page provides an **[!UICONTROL Ask Coworker]** menu next to each offer. The menu is not available in the offer picker of an activity, on the **[!UICONTROL Image Offers]** page, or for [!DNL Visual] and [!DNL Offer Decisions] offers.
+
+![Coworker menu for Offers list](assets/offers_coworker.png)
+
+Choose one of the following items to open [!DNL Coworker] with a question about that offer:
+
+* **[!UICONTROL Check this offer for errors]**: Have [!DNL Coworker] explain what the offer shows visitors and check it for broken HTML or invalid JSON, missing links, and personalization tokens that do not resolve. This item is available for HTML and JSON offers, including AEM offers.
+* **[!UICONTROL Write A/B test variants]**: Have [!DNL Coworker] write three variants of the offer for an A/B test, each with a hypothesis. This item is available for HTML and JSON offers, except AEM offers.
+* **[!UICONTROL Personalize for my audiences]**: Have [!DNL Coworker] suggest the three of your audiences that fit the offer best and write a version of the offer for each. This item is available for HTML and JSON offers, except AEM offers.
+* **[!UICONTROL Copy to another workspace]**: Have [!DNL Coworker] copy the offer to another workspace where you can edit. This item is available only if you can edit the offer and another workspace, and not for AEM offers.
+* **[!UICONTROL Check where this offer is used]**: Have [!DNL Coworker] list the activities and experiences that use the offer, and flag the live activities that a change to the offer would affect.
+* **[!UICONTROL Ask Coworker about this offer]**: Open [!DNL Coworker] with the offer as context, then ask your own question.
+
+For more information about the available skills, see [Coworker skills for Adobe Target](/help/main/c-intro/coworker-skills.md).
+
 ## [!UICONTROL Image Offers] options {#image-offers-options}
 
 On the **[!UICONTROL Image Offers]** page, an offer or a folder is selected by clicking its thumbnail on the left side of the **[!UICONTROL Title]** column. The action is then selected for that item.
