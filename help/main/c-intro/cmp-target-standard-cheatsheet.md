@@ -452,14 +452,14 @@ Use the [Export Reports to CSV and Download Order Details to CSV options](/help/
 **Can I change the control experience for evaluating reports or change the counting methodology from [!UICONTROL Visitors] to [!UICONTROL Visits]?**
 
 +++See details
-Make these changes using the [Settings gear on the reports page](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA). Read more about these settings to understand how the calculations vary.
+Make these changes using the [Settings gear on the reports page](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972). Read more about these settings to understand how the calculations vary.
 
 +++
 
 **How should I interpret reports?**
 
 +++See details
-The [!DNL Target] team tried to make reports as intuitive as possible with features like [confidence Interval bars, lift bounds, significance/confidence and multiple metric selections, table and graph views, running averages, and more](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) to allow for powerful, yet easy, report analysis. You can look into [!DNL Analytics] if you are using [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) activities for further analysis on audiences.
+The [!DNL Target] team tried to make reports as intuitive as possible with features like [confidence Interval bars, lift bounds, significance/confidence and multiple metric selections, table and graph views, running averages, and more](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972) to allow for powerful, yet easy, report analysis. You can look into [!DNL Analytics] if you are using [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) activities for further analysis on audiences.
 
 +++
 
