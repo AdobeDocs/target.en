@@ -82,6 +82,23 @@ Use the **[!UICONTROL Search audiences]** box to search your **[!UICONTROL Audie
 
 You can sort the **[!UICONTROL Audiences]** list by audience name or by the date when it was last modified. To sort by name or date, click the column header, then select to display audiences in ascending or descending order.
 
+## Use Coworker from the Audiences list {#coworker}
+
+If you have access to [!DNL Coworker] with your organization, the [!UICONTROL Audiences] list provides an **[!UICONTROL Ask Coworker]** menu next to each audience created in [!DNL Target]. The menu is not available for imported audiences, activity-only audiences, or the audience picker of an activity. 
+
+![Coworker menu for Audiences list](assets/audience_coworker.png){zoomable="yes"}
+
+Choose one of the following items to open [!DNL Coworker] with a question about that audience:
+
+* **[!UICONTROL Explain this audience's rules]**: Have [!DNL Coworker] explain the rules of the audience in plain language.
+* **[!UICONTROL Create an improved copy]**: Have [!DNL Coworker] create a new audience based on the selected one, with suggested improvements. This item is available only if you can edit and duplicate audiences.
+* **[!UICONTROL Find duplicate or overlapping audiences]**: Have [!DNL Coworker] compare the rules of the audience with the other audiences in the library and recommend whether to merge, keep, or delete them.
+* **[!UICONTROL Check where this audience is used]**: Have [!DNL Coworker] list the activities that use the audience, and flag the live activities that a change to the audience would affect.
+* **[!UICONTROL Ask Coworker about this audience]**: Open [!DNL Coworker] with the audience as context, then ask your own question.
+
+
+For more information about the available skills, see [Coworker skills for Adobe Target](/help/main/c-intro/coworker-skills.md).
+
 ## View audience definitions {#section_11B9C4A777E14D36BA1E925021945780}
 
 You can view audience definition details on a pop-up card in various places in the [!DNL Target] UI without opening the audience. This functionality applies to audiences created in [!DNL Target Standard/Premium] and audiences imported from [!DNL Target Classic] or created via API.
