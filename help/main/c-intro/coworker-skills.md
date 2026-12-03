@@ -43,7 +43,7 @@ The following table is a high-level comparison of related capabilities.
 
 The following skills are available under the **Target** plugin:
 
-* **Target Browse**
+* **Browse Target Entities**
 
   Provides read-only discovery, inspection, and counting of Target entities, including activities, audiences, offers, and related configuration.
 
@@ -71,7 +71,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target Design**
+* **Manage Target Entities**
 
   Creates and configures activities and offers, generates QA URLs, and authors or optimizes offer content.
 
@@ -85,7 +85,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target VEC**
+* **Target Visual Experience Composer**
 
   Creates and edits Visual Experience Composer activities and their page-delivery audiences.
 
@@ -99,7 +99,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target Setup**
+* **Set Up Target Activity**
 
   Guides complete A/B, Experience Targeting, or Visual Experience Composer activity creation, including prerequisites, scheduling, QA, and activation.
 
@@ -127,7 +127,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target Strategist**
+* **Target Strategy**
 
   Analyzes historical Target data for winning patterns and recommends future tests.
 
@@ -141,7 +141,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target Test Calculator**
+* **Calculate Target Test Size**
 
   Plans A/B/n sample size, duration, and detectable lift for conversion and revenue metrics, with Bonferroni correction for multiple comparisons.
 
@@ -169,7 +169,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target Audience Composer**
+* **Compose Target Audience**
 
   Creates or edits Target-native audiences from natural-language descriptions or explicit rules.
 
@@ -183,7 +183,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target Recommendations**
+* **Manage Target Recommendations**
 
   Manages and works with Target Recommendations activities and configurations.
 
@@ -197,7 +197,7 @@ The following skills are available under the **Target** plugin:
     
 >[!ENDSHADEBOX]
 
-* **Target Recommendations Diagnose**
+* **Diagnose Target Recommendations**
 
   Diagnoses Recommendations delivery, configuration, catalog, and feed issues.
 
