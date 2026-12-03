@@ -17,8 +17,16 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Analytics for Adobe Target (A4T) reporting
+# Analytics for Adobe Target (A4T) reporting {#analytics-for-target-reporting}
 
-Using Analytics as your reporting source for Target (A4T) gives you access to Analytics reports for your Target activities.
+>[!BEGINSHADEBOX]
 
-For more information about A4T reports, see [A4T Reporting](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting) in the [Adobe Analytics as the Reporting Source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) section.
+**On this page:** Learn how Analytics reports give you access to the data of your [!DNL Target] activities when Analytics is the reporting source.
+
+>[!ENDSHADEBOX]
+
+When [!DNL Adobe Analytics] is the reporting source for [!DNL Target] (A4T), you have access to [!DNL Analytics] reports for your [!DNL Target] activities.
+
+➡️ Learn more about the [A4T reports](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)
+
+➡️ Learn more about using [Adobe Analytics as the reporting source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)

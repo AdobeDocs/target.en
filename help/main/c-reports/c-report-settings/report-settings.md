@@ -156,7 +156,7 @@ The available options vary depending on the selected activity type. To configure
 
    +++ Exclude Extreme Values
 
-   The **[!UICONTROL Exclude Extreme Values]** toggle applies only to activities with **[!UICONTROL Revenue]** and **[!UICONTROL Engagement]** metric types. For more information, see [Excluding Extreme Orders](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#task_2AE7743FFCDD466DAEEB720BE5F33DAA).
+   The **[!UICONTROL Exclude Extreme Values]** toggle applies only to activities with **[!UICONTROL Revenue]** and **[!UICONTROL Engagement]** metric types. For more information, see [Excluding Extreme Orders](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values).
 
    +++
 
