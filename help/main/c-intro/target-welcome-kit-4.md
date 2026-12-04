@@ -1,7 +1,7 @@
 ---
 keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Read tips from our panel of experts about using Adobe [!DNL Target] as part of your testing and personalization efforts.
-title: Where Can I Find Tips and Tricks for Using Target?
+title: "Chapter 4: Tips for using Target"
 feature: Overview
 role: User, Admin
 level: Beginner, Intermediate
@@ -40,191 +40,259 @@ topic_v2:
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
 ---
-# Chapter 4: Tips for using Target
 
-Based on our work with many [!DNL Target] users, we've observed ways that you can get more value from your [!DNL Target] solution. We've summarized those in the many tips we've included in this chapter. Although you might not be ready to use all of these ideas right away, hold on to this list. The more experience you get with the solution and the more your program matures, the more you will see how these tips can help you accomplish more with [!DNL Target].
+# Chapter 4: Tips for using Target {#welcome-kit-4}
 
-## Tip 1: Deepen personalization by augmenting the visitor profile with additional data.
+>[!BEGINSHADEBOX]
 
-You can personalize experiences with [!DNL Target] data right out of the box. But personalize more deeply by adding your own data into the mix. You can augment your profile with historical data from [!DNL Adobe Analytics] and real-time data out of [!DNL Adobe Audience Manager]. You can also use Customer Attributes, a feature within the People core service in [!DNL Adobe Experience Cloud], to easily bring CRM data, second-party partner data, and third-party purchased data into [!DNL Target]. 
+**On this page:** Learn 22 tips for getting more value from [!DNL Target], from using visitor data and audiences to designing tests and optimizing for mobile.
 
-For example, you can associate purchase data from your point-of-sale system with a visitor profile. To do that, just create a CSV file with up to 200 offline variables, and either upload it directly into [!DNL Adobe Experience Cloud] via a file upload, or use FTP to host and schedule your file to be updated regularly. Once your Customer Attributes are in [!DNL Adobe Experience Cloud], you can map them to [!DNL Experience Cloud] solutions like [!DNL Adobe Analytics] and [!DNL Target] where they will be available for analysis, testing, and personalization.
+>[!ENDSHADEBOX]
 
-See [Custom attributes](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html) for step-by-step instructions.
+Based on work with many [!DNL Target] users, this chapter summarizes ways to get more value from [!DNL Target]. Not all of these ideas apply right away, so keep this list at hand: as experience grows and the program matures, these tips help accomplish more with [!DNL Target].
 
-**Good to know**: Because [!DNL Target] is an open and agnostic platform that works well with different technologies, you can add CRM or purchased data in many different ways. That means you can choose a method that works best for your organization.
+## Data and audiences
 
-See [Methods to get data into Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank} for more information.
+The following tips explain how to deepen personalization by enriching visitor data and building better audiences.
 
-## Tip 2: Personalize more deeply by blending [!DNL Target] audiences with other Adobe Experience Cloud audiences.
++++ Deepen personalization by augmenting the visitor profile with additional data
 
-Blending audiences that live in different [!DNL Adobe Experience Cloud] solutions can give you a much broader understanding of your customers, as well as the ability to personalize more deeply. For example, although [!DNL Target] provides real-time audience data, [!DNL Adobe Analytics] provides historical audience data. Combining the two can help you identify when a customer's behavior is consistent, and when there might be an opportunity to act on a new behavior. Simply click the drop-down menu next to "All Visitors" when creating an activity. Next, check the boxes of up to twenty audiences, click "Combine Multiple Audiences," and click "Save."
+Personalization with [!DNL Target] data works out of the box. Personalizing more deeply is possible by adding other data. The profile can be augmented with historical data from [!DNL Adobe Analytics] and real-time data from [!DNL Adobe Audience Manager]. Customer Attributes, a feature within the People core service in [!DNL Adobe Experience Cloud], also brings CRM data, second-party partner data, and third-party purchased data into [!DNL Target].
 
-See [Combining multiple audiences](/help/main/c-target/combining-multiple-audiences.md) for step-by-step instructions.
+For example, purchase data from a point-of-sale system can be associated with a visitor profile. To do that, create a CSV file with up to 200 offline variables, and either upload it directly into [!DNL Adobe Experience Cloud] through a file upload, or use FTP to host the file and schedule regular updates. Once the Customer Attributes are in [!DNL Adobe Experience Cloud], they can be mapped to [!DNL Experience Cloud] solutions like [!DNL Adobe Analytics] and [!DNL Target], where they are available for analysis, testing, and personalization.
 
-**Good to know**: [!DNL Adobe Audience Manager] audiences are available in [!DNL Target] automatically. But [!DNL Adobe Analytics] audience sharing requires a bit of manual set up. Simply check the box labeled "Make this an Experience Cloud audience" during the audience building process in [!DNL Analytics]. Then from [!DNL Target], click "Import Experience Cloud audiences."
+For step-by-step instructions, see [Custom attributes](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html).
 
-## Tip 3: Export data from [!DNL Target] to use with third-party tools.
+**Good to know:** [!DNL Target] is an open and agnostic platform that works well with different technologies, so CRM or purchased data can be added in many different ways. This allows choosing the method that works best for the organization.
 
-With response tokens, administrators can easily get data out of [!DNL Target] and into third-party tools. This can be helpful when you want to add your data to data collected in a survey tool. For example, if a survey shows a sample of a population scored an experience a "9," and another scored an experience a "4," you can use your data to see who saw experience A and who saw experience B. You can also use response tokens to export [!DNL Target] data to your internal data warehouse. Simply click "Administration," then toggle the switch next to the desired Response Token to the on position. Next, create an activity. The data is then ready to be transferred to the third-party vendor. You can verify that [!DNL Target] is exporting the data using debugging tools.
+For more information, see [Methods to get data into Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}.
 
-See [Response tokens](/help/main/administrating-target/response-tokens.md) for step-by-step instructions.
++++
 
-**Helpful hint**: Before an administrator can activate a response token associated with a third party, a developer to needs to set up a partnership with that third-party company.
++++ Personalize more deeply by blending Target audiences with other Adobe Experience Cloud audiences
 
-See [Response tokens](/help/main/administrating-target/response-tokens.md) for step-by-step instructions.
+Blending audiences that live in different [!DNL Adobe Experience Cloud] solutions provides a much broader understanding of customers and the ability to personalize more deeply. For example, although [!DNL Target] provides real-time audience data, [!DNL Adobe Analytics] provides historical audience data. Combining the two can help identify when the behavior of a customer is consistent, and when there might be an opportunity to act on a new behavior. To do this, click the drop-down menu next to **[!UICONTROL All Visitors]** when creating an activity, select the check boxes of up to twenty audiences, click **[!UICONTROL Combine Multiple Audiences]**, and click **[!UICONTROL Save]**.
 
-**Do this first**: Make sure you are using at.js version 1.1 or later. If you are using a previous version, you will see the response tokens, but at.js will not be able to use them.
+For step-by-step instructions, see [Combining multiple audiences](/help/main/c-target/combining-multiple-audiences.md).
 
-## Tip 4: Build audiences from these key variables to increase the value of your activity.
+**Good to know:** [!DNL Adobe Audience Manager] audiences are available in [!DNL Target] automatically. [!DNL Adobe Analytics] audience sharing requires some manual setup: select the check box labeled **[!UICONTROL Make this an Experience Cloud audience]** during the audience building process in [!DNL Analytics]. Then, from [!DNL Target], click **[!UICONTROL Import Experience Cloud audiences]**.
+
++++
+
++++ Export data from Target to use with third-party tools
+
+With response tokens, administrators can get data out of [!DNL Target] and into third-party tools. This can be helpful to add [!DNL Target] data to data collected in a survey tool. For example, if a survey shows that a sample of a population scored an experience a "9" and another scored an experience a "4", the [!DNL Target] data shows who saw experience A and who saw experience B. Response tokens can also export [!DNL Target] data to an internal data warehouse. To do this, click **[!UICONTROL Administration]**, then toggle the switch next to the desired response token to the on position. Next, create an activity. The data is then ready to be transferred to the third-party vendor. Debugging tools verify that [!DNL Target] is exporting the data.
+
+For step-by-step instructions, see [Response tokens](/help/main/administrating-target/response-tokens.md).
+
+**Helpful hint:** Before an administrator can activate a response token associated with a third party, a developer needs to set up a partnership with that third-party company.
+
+**Do this first:** Make sure that at.js version 1.1 or later is used. With a previous version, the response tokens are visible, but at.js cannot use them.
+
++++
+
++++ Build audiences from these key variables to increase the value of an activity
 
 When building audiences for targeting or testing promotions and offers, first consider these variables:
 
-* Behavioral. Site visit patterns and purchase patterns
-* Referrer. Referring sites and campaigns
-* Temporal. Times of day, days of the week, and seasonal factors
-* Offline. Visit and purchase patterns at physical stores
-* Environment. Country of origin, operating system, browser type
+* **Behavioral:** site visit patterns and purchase patterns
+* **Referrer:** referring sites and campaigns
+* **Temporal:** times of day, days of the week, and seasonal factors
+* **Offline:** visit and purchase patterns at physical stores
+* **Environment:** country of origin, operating system, and browser type
 
-## Tip 5: Give users the level of access they need to do their job.
++++
 
-Make it easy to work with your organization's data while keeping it safe. [!DNL Target Premium] allows administrators to control the level of access given to different internal and external teams.
+## Administration and activity setup
 
-See [Enterprise user permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) for more information.
+The following tips cover user access, activity setup options, and QA.
 
-**Helpful hint**: When adding users, if the name of a team member has not been previously added to your organization, such as might be the case with a third-party agency employee, entering their email address and password will trigger an email invitation to join a team's workspace.
++++ Give users the level of access needed to do their job
 
-Using Target Standard? You can still [assign three levels of access](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) for your users with read-only, editor, and approver roles!
+[!DNL Target Premium] allows administrators to control the level of access given to different internal and external teams, which makes it possible to work with the data of the organization while keeping it safe.
 
-## Tip 6: Discover how an offer performs across a customer journey by testing it across each page in the journey.
+For more information, see [Enterprise user permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
 
-See how an offer, such as free shipping, performs during a customer journey that takes place across multiple pages on your website.
+**Helpful hint:** When adding users, if the name of a team member has not been previously added to the organization, such as might be the case with a third-party agency employee, entering their email address and password triggers an email invitation to join the workspace of a team.
 
-See [Multipage activity](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) for step-by-step instructions.
+In [!DNL Target Standard], [three levels of access](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) can still be assigned, with read-only, editor, and approver roles.
 
-**Helpful hint**: Changing the URL after you have specified a page range will reset the experience. That means the variations you specified will no longer appear. If you need to change the URL, remember to re-define the experience.
++++
 
-## Tip 7: Test an offer with different audiences to discover if audiences hae different preferences.
++++ Discover how an offer performs across a customer journey by testing it across each page in the journey
 
-With Experience Versions, you can run one test with variations for as many audiences as you like. For example, you can create a banner ad offering free shipping—with imagery and currency variations for customers in the U.S., U.K., and the U.A.E.—without having to run tests for three different audiences.
+Testing an offer, such as free shipping, across each page of a customer journey shows how the offer performs during a journey that takes place across multiple pages of a website.
 
-See for [Multiple experience audiences in an A/B Test](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md) for step-by-step instructions.
+For step-by-step instructions, see [Multipage activity](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md).
 
-## Tip 8: Save time by replicating activity experiences on similar pages.
+**Helpful hint:** Changing the URL after a page range is specified resets the experience, so the variations that were specified no longer appear. When the URL needs to change, redefine the experience.
 
-Create a variation on one web page, such as a new button color, and automatically apply it to all pages that share the same template. You can specify pages, or apply the variations to all similar pages across your website. 
++++
 
-See [Include the same experience on similar pages](/help/main/c-experiences/c-visual-experience-composer/temtest.md) for step-by-step instructions.
++++ Test an offer with different audiences to discover if audiences have different preferences
 
-## Tip 9: Reduce clutter in your Audience Library by creating one-time audiences.
+With Experience Versions, one test can run with variations for as many audiences as needed. For example, a banner ad offering free shipping can use imagery and currency variations for customers in the U.S., U.K., and the U.A.E. without running tests for three different audiences.
 
-If you are targeting a segment you know will not target again--for example, customers affected by an unexpected weather event--creating a one-time-use audience can help you get the job done without adding clutter to your Audience Library. This makes it easier to find audiences you use over and over again. 
+For step-by-step instructions, see [Multiple experience audiences in an A/B Test](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md).
 
-See [Create an activity-only audience](/help/main/c-target/creating-activity-only-audience.md) for step-by-step instructions.
++++
 
-**Highly requested capability**: Our customers asked us to make it possible to keep single-use audiences from being automatically saved to the Audience Library. Now, they no longer have to manually delete audiences to keep their libraries organized.
++++ Save time by replicating activity experiences on similar pages
 
-## Tip 10: Run simple tests faster by not putting them through the standard QA process.
+A variation created on one web page, such as a new button color, can be applied automatically to all pages that share the same template. Pages can be specified, or the variations can be applied to all similar pages across the website.
 
-There is nothing worse than having an activity ready to go and then waiting weeks for it to complete the standard QA process. You can QA most activities by simply passing around a few QA links to colleagues to try them on various browsers. You will most likely want to do more QA testing for efforts that dramatically change site function, but in reality, you should have fewer of those activities and far more of the more basic activities. Adding better rights controls so that fewer people can push things fully live also adds meaningful limits and lets you accomplish what you need to without sacrificing speed and efficiency. Another option is to have a designated IT resource to provide timely oversight of the QA process.
+For step-by-step instructions, see [Include the same experience on similar pages](/help/main/c-experiences/c-visual-experience-composer/temtest.md).
 
-See [Activity QA](/help/main/c-activities/c-activity-qa/activity-qa.md) for step-by-step instructions.
++++
 
-## Tip 11: Run tests on high-traffic pages so they reach statistical significance quicker.
++++ Reduce clutter in the Audience Library by creating one-time audiences
 
-Many marketers launch optimization programs for audience segmentation and targeting without checking whether traffic levels and audiences represented will provide significant results within the testing time frame for their optimization and conversion goals. To avoid this common mistake, answer these questions in advance:
+When targeting a segment that is known not to be targeted again, for example customers affected by an unexpected weather event, a one-time-use audience helps get the job done without adding clutter to the Audience Library. This makes it easier to find audiences that are used over and over again.
 
-* How many daily unique visitors does the page have?
-* What is the conversion rate for the page?
-* How long do you anticipate needing to run the test before you can confidently call it complete?
+For step-by-step instructions, see [Create an activity-only audience](/help/main/c-target/creating-activity-only-audience.md).
 
-**Helpful Tip**: Use the [!DNL Adobe Target] [Sample Size Calculator](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) to help determine the sample size needed for a successful test.
+**Highly requested capability:** Customers asked for the ability to keep single-use audiences from being automatically saved to the Audience Library. They no longer have to delete audiences manually to keep their libraries organized.
 
-## Tip 12: Design simpler tests to make sure you can create and implement them.
++++
 
-After considering all aspects of how to design a test, a plan can get very complex. Based on where your business is with testing, and your group's ability to design, code,execute, and analyze the results, determine if the test seems too ambitious. If it is, be prepared to reduce its scope and complexity. Better to start small than not perform the test at all. You cannot deliver impactful lift if you never launch the test. It is important to balance the aspirations of the team with the realities of your resources and abilities.
++++ Run simple tests faster by not putting them through the standard QA process
 
-## Tip 13: Break complex tests into smaller test activities to make them achievable.
+Waiting weeks for an activity that is ready to go to complete the standard QA process slows down testing. Most activities can be QA-tested by passing a few QA links to colleagues to try them on various browsers. Efforts that dramatically change site function most likely need more QA testing, but there should be fewer of those activities and far more basic activities. Adding better rights controls so that fewer people can push things fully live also adds meaningful limits and makes it possible to accomplish what is needed without sacrificing speed and efficiency. Another option is to designate an IT resource to provide timely oversight of the QA process.
 
-Instead of developing one large test with multiple variables and complex development, develop a less complex series of smaller tests with minimal variables. This allows for a deeper understanding of test performance based on specific variables. It also reduces possible technical issues that come with the development of larger projects.
+For step-by-step instructions, see [Activity QA](/help/main/c-activities/c-activity-qa/activity-qa.md).
+
++++
+
+## Test design and traffic
+
+The following tips cover where to test, how complex a test should be, and where in the funnel to test.
+
++++ Run tests on high-traffic pages so they reach statistical significance quicker
+
+Many marketers launch optimization programs for audience segmentation and targeting without checking whether the traffic levels and the audiences represented provide significant results within the testing time frame for their optimization and conversion goals. To avoid this common mistake, determine the following in advance:
+
+* The number of daily unique visitors of the page
+* The conversion rate of the page
+* How long the test is expected to run before it can confidently be called complete
+
+**Helpful tip:** Use the [!DNL Adobe Target] [Sample Size Calculator](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) to determine the sample size needed for a successful test.
+
++++
+
++++ Design simpler tests to make sure they can be created and implemented
+
+After all aspects of test design are considered, a plan can get very complex. Based on where the business is with testing, and on the ability of the group to design, code, execute, and analyze the results, determine whether the test seems too ambitious. If it is, reduce its scope and complexity. It is better to start small than not to perform the test at all, because impactful lift cannot be delivered if the test never launches. It is important to balance the aspirations of the team with the realities of resources and abilities.
+
++++
+
++++ Break complex tests into smaller test activities to make them achievable
+
+Instead of developing one large test with multiple variables and complex development, develop a series of smaller, less complex tests with minimal variables. This allows a deeper understanding of test performance based on specific variables. It also reduces the technical issues that come with the development of larger projects.
 
 ![Break complex tests illustration](/help/main/c-intro/assets/break-complex-tasks.png)
 
-## Tip 14: Maximize your test impact by testing closer to the end of the conversion funnel.
++++
 
-Testing as close to the page where visitors click Complete Purchase, Submit Application, or otherwise complete a conversion tends to deliver the most impactful results. Visitors who reach the end of the funnel are more qualified, have invested more time, and are ready to purchase, so testing insights about their preferences and actions can help you make profitable changes. Because pages on the purchase path are critical to conversion rates, tests being conducted on those pages should be socialized to key stakeholders before rolling them out.
++++ Maximize test impact by testing closer to the end of the conversion funnel
+
+Testing as close as possible to the page where visitors click Complete Purchase, Submit Application, or otherwise complete a conversion tends to deliver the most impactful results. Visitors who reach the end of the funnel are more qualified, have invested more time, and are ready to purchase, so testing insights about their preferences and actions can help make profitable changes. Pages on the purchase path are critical to conversion rates, so tests conducted on those pages should be socialized to key stakeholders before they are rolled out.
 
 ![Conversion funnel illustration](/help/main/c-intro/assets/conversion-funnel.png)
 
-## Tip 15: Constantly update your tests to make iterative improvements.
++++
 
-If your hypothesis did not prove to be true, think of ways to improve your test. Remember that even if none of the tested experiences performed better, your experiment was not a waste of time. A successful test does not always mean a boost in revenue or conversions. If the test actually supported your hypothesis, then you are on your way to developing a general theory. But even when you do have a clear winning result, do not stop there. Too often, marketers make the mistake of testing once and then banking on those results without really understanding what led to the success. Instead, plan to iterate on those results to figure out why the front-runner was ahead. This will lead you to deeper insights that you can use in future campaigns.
+## Results, iteration, and communication
 
-## Tip 16: Compare tests and personalization activities for ideas to improve targeting.
+The following tips cover how to act on test results and how to share them.
 
-Comparing the conversion performance of different audiences within different tests at different locations can help focus and refine a company's optimization strategy. Use test comparisons to identify which audiences are most valuable to test, which should receive targeted experiences, and what types of experiences are most likely to elicit a response. 
++++ Constantly update tests to make iterative improvements
+
+If the hypothesis did not prove to be true, think of ways to improve the test. Even if none of the tested experiences performed better, the experiment was not a waste of time. A successful test does not always mean a boost in revenue or conversions. If the test supported the hypothesis, the work is on the way to developing a general theory. Even when there is a clear winning result, do not stop there. Too often, marketers test once and then bank on those results without understanding what led to the success. Instead, plan to iterate on those results to figure out why the front-runner was ahead. This leads to deeper insights for future campaigns.
+
++++
+
++++ Compare tests and personalization activities for ideas to improve targeting
+
+Comparing the conversion performance of different audiences within different tests at different locations can help focus and refine the optimization strategy of a company. Test comparisons identify which audiences are most valuable to test, which should receive targeted experiences, and what types of experiences are most likely to elicit a response.
 
 For example, a financial services customer ran a promotional campaign for a credit card that involved professional sporting event incentives. Through partial factorial multivariate testing of its landing pages, the customer was able to optimally balance messaging about credit card benefits with sporting incentives to target distinct audiences from its customer base. This approach allowed the company to capitalize on and maximize conversion during a time-sensitive window surrounding a major sporting event.
 
-## Tip 17: Make tests useful by only launching them if you know you can act on the data.
++++
 
-A test is pointless if you are not clear about how you are going to act on the data. This includes knowing your key success metric, what needs to happen to push a winner, how you will follow up on test results, and what you will do with the audience information. For a speedy and successful test, it is vital that every group involved in the test (developers, creatives, testing specialists, and others) is aware of its role before the test launch.
++++ Make tests useful by launching them only if the data can be acted on
 
-## Tip 18: Before launching a test, be sure the business supports pushing the winner.
+A test is pointless without clarity about how to act on the data. This includes knowing the key success metric, what needs to happen to push a winner, how to follow up on test results, and what to do with the audience information. For a speedy and successful test, every group involved in the test (developers, creatives, testing specialists, and others) needs to be aware of its role before the test launches.
 
-Successful optimization organizations believe in the concept of testing and understand that their professional opinions about what experience will win the test do not always prove true. They determine the winner based on a solid foundation of data, and are eager and willing to push the winning experience live after the results are in, even if it is not in line with their expectations or seems counterintuitive. 
++++
 
-For example, an Adobe healthcare services customer recently demonstrated the value of testing by showing how a hero banner that the team had considered a slam dunk actually negatively impacted conversion. If your organization has not yet fully embraced testing, it is best to first conduct simpler, smaller scope tests so that changes from test results can be made incrementally.
++++ Before launching a test, be sure the business supports pushing the winner
 
-## Tip 19: Let everyone know you have launched a test to avoid concern when the site changes.
+Successful optimization organizations believe in the concept of testing and understand that professional opinions about which experience will win a test do not always prove true. They determine the winner based on a solid foundation of data, and are eager and willing to push the winning experience live after the results are in, even if it is not in line with expectations or seems counterintuitive.
 
-One of the benefits of setting up your activities to use QA parameters is that you can share those links with everyone on your team. You make more people aware of the activity and ensure they do not assume the site is not functioning properly when they hit a test variant. 
+For example, an Adobe healthcare services customer recently demonstrated the value of testing by showing that a hero banner that the team had considered certain to succeed actually negatively impacted conversion. If an organization has not yet fully embraced testing, it is best to first conduct simpler, smaller scope tests so that changes from test results can be made incrementally.
 
-After you finish your tests, communicating campaign launches, test results, and especially lessons learned helps you build awareness of and interest in the test results. Sharing the results with everyone in the organization also avoids retesting a hypothesis, educates everyone about what works, and helps them fundamentally challenge their own ideas of what works based on what you have found. It is a good idea to prepare a template that you use each time for sharing your findings and key learnings.
-Then consider creating a sharable book or Microsoft PowerPoint deck that cumulatively captures these learnings.
++++
 
-## Tip 20: Tap into mobile functionality to create more innovative mobile activities.
++++ Announce the launch of a test to avoid concern when the site changes
 
-The tablet and smartphone user experiences need to focus on touch-driven controls as the primary visitor interaction rather than mouse clicks and keyboard controls. Take advantage of mobile display controls, including finger swipe, touch, drag, pinch, and zoom. Use simple, large buttons to designate interactions and navigation,such as a large shopping cart or video play button. If designing for mobile retail, incorporate rich product visualization that is optimized for the device type. Always look for opportunities to shift the user experience focus to embedded, large viewers or full-screen interactive zoom and pan, 360-degree spin, and enhanced video functionality.
+One of the benefits of setting up activities to use QA parameters is that the links can be shared with everyone on the team. This makes more people aware of the activity and ensures that they do not assume the site is not functioning properly when they encounter a test variant.
 
-## Tip 21: Help mobile visitors find what they want by optimizing mobile search.
+After the tests finish, communicating campaign launches, test results, and especially lessons learned builds awareness of and interest in the test results. Sharing the results with everyone in the organization also avoids retesting a hypothesis, educates everyone about what works, and helps them fundamentally challenge their own ideas of what works based on the findings. It is a good idea to prepare a template to use each time for sharing findings and key learnings. Then consider creating a sharable book or Microsoft PowerPoint deck that cumulatively captures these learnings.
 
-Mobile users have high intent. The majority of them use search before they do anything else on m-commerce sites, making mobile site search optimization crucial. To improve your search engine optimization (SEO) for mobile, use explicit navigational cues for easy browsing. Also, implement auto-suggest and autocorrect in search input boxes to address the difficulty of mobile typing. Provide compelling, relevant search results optimized for screen size and location.
++++
 
-## Tip 22: Reach mobile audiences better using time-of-day targeting for mobile SEM campaigns.
+## Mobile
 
-Understand how and when to reach your audience and how to better manage your daily advertising spend by "day parting" your mobile campaigns into different segments throughout the day.
+The following tips cover mobile activities, search, and campaigns.
 
-Many marketers make the mistake of failing to allocate enough budget to capture that share of voice in the hours when the use of particular devices is heaviest, thus leaving a lot of revenue and leads on the table. 
++++ Tap into mobile functionality to create more innovative mobile activities
 
-For instance, tablet usage typically spikes in the evening hours, and many users browse while watching television. In contrast, smartphone users typically access content on the go. Peak conversion times also vary by industry, so it is important to understand when your unique customers are most likely to act.
+The tablet and smartphone user experiences need to focus on touch-driven controls as the primary visitor interaction rather than mouse clicks and keyboard controls. Take advantage of mobile display controls, including finger swipe, touch, drag, pinch, and zoom. Use simple, large buttons to designate interactions and navigation, such as a large shopping cart or video play button. When designing for mobile retail, incorporate rich product visualization that is optimized for the device type. Always look for opportunities to shift the user experience focus to embedded, large viewers or full-screen interactive zoom and pan, 360-degree spin, and enhanced video functionality.
+
++++
+
++++ Help mobile visitors find what they want by optimizing mobile search
+
+Mobile users have high intent. The majority of them use search before they do anything else on m-commerce sites, which makes mobile site search optimization crucial. To improve search engine optimization (SEO) for mobile, use explicit navigational cues for easy browsing. Also implement auto-suggest and autocorrect in search input boxes to address the difficulty of mobile typing. Provide compelling, relevant search results optimized for screen size and location.
+
++++
+
++++ Reach mobile audiences better using time-of-day targeting for mobile SEM campaigns
+
+Day parting mobile campaigns into different segments throughout the day helps understand how and when to reach the audience and how to better manage the daily advertising spend.
+
+Many marketers make the mistake of failing to allocate enough budget to capture that share of voice in the hours when the use of particular devices is heaviest, which forgoes a lot of revenue and leads.
+
+For instance, tablet usage typically spikes in the evening hours, and many users browse while watching television. In contrast, smartphone users typically access content on the go. Peak conversion times also vary by industry, so it is important to understand when the unique customers of a business are most likely to act.
+
++++
 
 ## Keep in mind
 
-Consider the following ideas before we move on to the next chapter: "Inspiration for testing and personalization activities."
+The following ideas are worth considering before moving on to [Chapter 5: Inspiration for testing and personalization activities](/help/main/c-intro/target-welcome-kit-5.md).
 
-### When you create your tests, do not decorate, be intentional.
+### Be intentional when creating tests
 
-* Control the flow with intentional Eye Paths focused on conversion points.
-* Ensure you use your Real Estate to your advantage.
-* Leverage Image Focus to ensure images are not decoration, but are working for you.
-* Reduce clutter, friction, and blur with Simplified Copy.
-* Be sure you have Effective Calls To Actions when you need the user to take action.
-* Add credibility through User Generated Content where possible.
+* Control the flow with intentional eye paths focused on conversion points.
+* Use real estate to advantage.
+* Use image focus so that images work for the test and are not decoration.
+* Reduce clutter, friction, and blur with simplified copy.
+* Include effective calls to action when the user needs to take action.
+* Add credibility through user-generated content where possible.
 
-### Simplify your website.
+### Simplify the website
 
 * Do not "make" customers read. They will not.
-* Make it easy to scan.
+* Make content easy to scan.
 * Use bulleted copy blocks.
-* Ensure your copy follows a clear, sequential thought process.
+* Ensure that the copy follows a clear, sequential thought process.
 
-### Use effective Call to Actions (CTAs)
+### Use effective calls to action (CTAs)
 
-* Put yourself in the customer's shoes.
+* Consider the perspective of the customer.
 * Use action-oriented language.
 * Consider the motivation for conversion.
 * Address the result of conversion.
-* Make sure CTAs are seen!
+* Make sure that CTAs are seen.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

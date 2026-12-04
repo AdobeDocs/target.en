@@ -1,7 +1,7 @@
 ---
 keywords: Target Standard;faq;frequently asked questions;cheat sheet;cheatsheet
-description: Explore a list of frequently asked questions about using the features in [!DNL Target], along with information and links for more information.
-title: Where Can I Find Answers to My Optimization and Personalization Questions?
+description: Explore frequently asked questions about using the features in Adobe [!DNL Target], with links to more information.
+title: Target optimization and personalization FAQ
 feature: Overview
 role: User
 level: Beginner, Intermediate
@@ -48,228 +48,300 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Target optimization and personalization FAQ
+# Target optimization and personalization FAQ {#target-faq}
 
-Explore answers to frequently asked questions about using [!DNL Adobe Target] features. Learn how to optimize your experiments, personalize experiences, and access helpful resources with direct links for deeper insights.
+>[!BEGINSHADEBOX]
 
-## General information {#section_CE5713B5AAC341C9A75586C107797FA3}
+**On this page:** Find answers to frequently asked questions about [!DNL Adobe Target] features, with links to more information.
 
-**Where can I find information about the updated [!DNL Target] UI and [!UICONTROL Visual Experience Composer] (VEC)?**
+>[!ENDSHADEBOX]
 
-+++See details
+This FAQ answers common questions about optimizing experiments, personalizing experiences, and finding helpful resources in [!DNL Adobe Target]. Each answer links to the topics that provide deeper insights.
 
-The user interface is arranged in a logical and user-friendly format to help you get the most out of [!DNL Target]. The following brief overview helps you get familiarized with [!DNL Target] and the VEC and provides links for more in-depth information and step-by-step instructions.
+## General information {#general}
 
-See [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md) for more information.
++++ Where can I find information about the updated [!DNL Target] UI and Visual Experience Composer (VEC)?
 
-+++
+The user interface is arranged in a logical and user-friendly format to help get the most out of [!DNL Target]. The following brief overview introduces [!DNL Target] and the VEC and provides links for more in-depth information and step-by-step instructions.
 
-**How can I see how other customers have leveraged [!DNL Target] for better results?**
-
-+++See details
-Explore real-world [customer success stories](https://www.adobe.com/in/marketing-cloud/target/resources.html#x) to see how organizations are using [!DNL Target] to boost optimization, personalize experiences, and achieve measurable business outcomes.
+For more information, see [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md).
 
 +++
 
-**Where can I learn about the latest [!DNL Target] features?**
++++ How can I see how other customers have leveraged [!DNL Target] for better results?
 
-+++See details
-Stay updated with [!DNL Target] releases.
-
-* **Latest release**: Check out the [[!DNL Target] release notes (current)](/help/main/r-release-notes/release-notes.md) for details on new features, enhancements, and bug fixes.
-* **Upcoming releases**: Visit [[!DNL Target] release notes (prerelease)](/help/main/r-release-notes/target-release-notes.md) to preview what's coming next.
-* **Previous versions**: Browse [Release notes for previous releases](/help/main/r-release-notes/release-notes-for-previous-releases.md) for historical updates and changes.
+Explore real-world [customer success stories](https://www.adobe.com/in/marketing-cloud/target/resources.html#x) to see how organizations use [!DNL Target] to boost optimization, personalize experiences, and achieve measurable business outcomes.
 
 +++
 
-**Does [!DNL Adobe] have a Community/Forum where I can find answers and more information about [!DNL Target]?**
++++ Where can I learn about the latest [!DNL Target] features?
 
-+++See details
-Connect with fellow [!DNL Target] practitioners in the [Target Community Forum](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}. Share your expertise, ask questions, and collaborate with others who use [!DNL Target] to drive personalization and experimentation. A thriving community depends on active participation. Your insights and experiences can help others succeed. Jump in, contribute, and find the answers you need.
+The following release notes cover the [!DNL Target] releases:
 
-+++
-
-**Which browsers does [!DNL Target] support?**
-
-+++See details
-Please read our [Supported Browsers](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} matrix for more details. Notice that there are two aspects: the [!DNL Target Standard/Premium ] interface support and the end-user browser support on desktop/devices.
-
-[!DNL Safari] is supported for the [!DNL Target] interface. You can create form-based activities in [!DNL Safari] and use all functionality, except the **[!UICONTROL Visual Experience Composer]** (VEC) and the **[!UICONTROL Enhanced Experience Composer]** (EEC), which are not supported in [!DNL Safari]. To edit experiences in the VEC or EEC, use [!DNL Google Chrome].
+* **Latest release:** [[!DNL Target] release notes (current)](/help/main/r-release-notes/release-notes.md) describe new features, enhancements, and bug fixes.
+* **Upcoming releases:** [[!DNL Target] release notes (prerelease)](/help/main/r-release-notes/target-release-notes.md) preview what is coming next.
+* **Previous versions:** [Release notes for previous releases](/help/main/r-release-notes/release-notes-for-previous-releases.md) list historical updates and changes.
 
 +++
 
-## Activities {#section_CB95B3BF9934445DB98E8A7E22FC2CF6}
++++ Does [!DNL Adobe] have a Community/Forum where I can find answers and more information about [!DNL Target]?
 
-**Can I perform a statistically rigorous activity to find a winning and losing experience while using a control experience?**
+The [Target Community Forum](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank} connects [!DNL Target] practitioners. Members share expertise, ask questions, and collaborate with others who use [!DNL Target] to drive personalization and experimentation. A thriving community depends on active participation, so contributing insights and experiences helps others succeed.
 
-+++See details
++++
+
++++ Which browsers does [!DNL Target] support?
+
+The [Supported Browsers](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} matrix has more details. Support has two aspects: the [!DNL Target Standard] and [!DNL Target Premium] interface, and the end-user browser support on desktop and devices.
+
+[!DNL Safari] is supported for the [!DNL Target] interface. Form-based activities can be created in [!DNL Safari] with all functionality except the **[!UICONTROL Visual Experience Composer]** (VEC) and the **[!UICONTROL Enhanced Experience Composer]** (EEC), which are not supported in [!DNL Safari]. To edit experiences in the VEC or EEC, use [!DNL Google Chrome].
+
++++
+
+## Activities {#activities}
+
++++ Can I perform a statistically rigorous activity to find a winning and losing experience while using a control experience?
+
 Use [A/B Testing](/help/main/c-activities/t-test-ab/test-ab.md#test-ab) (Manual Targeting option) along with the [Sample Size Calculator](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) for best results.
 
 +++
 
-**How do I know when to stop an activity?**
++++ How do I know when to stop an activity?
 
-+++See details
-Stopping activities prematurely can result in wrong conclusions. Be aware of [common pitfalls and how to avoid them](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F). See also, [How long should you run an A/B Test](/help/main/c-activities/t-test-ab/sample-size-determination.md)?
+Stopping activities prematurely can result in wrong conclusions. For more information, see [common pitfalls and how to avoid them](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F) and [How long should you run an A/B Test?](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 
 +++
 
-**How can I perform an activity if the time-window is small and can I optimize for my goal as I test?**
++++ How can I perform an activity if the time-window is small and can I optimize for my goal as I test?
 
-+++See details
 See [reports to determine the winning experience](/help/main/c-activities/automated-traffic-allocation/determine-winner.md#interpret-auto-allocate-reports).
 
 +++
 
-**Can I perform an activity with a level of personalization as an integral part of the activity?**
++++ Can I perform an activity with a level of personalization as an integral part of the activity?
 
-+++See details
-Check out the [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) activity type.
-
-+++
-
-**How can I know which type of activity best fits my needs?**
-
-+++See details
-Read the [Target Activities Guide](/help/main/c-activities/target-activities-guide.md) to understand the scenarios where each of the options provided by [!DNL Target] makes sense.
-
-Be sure to also consider [Recommendations activities](/help/main/c-recommendations/recommendations.md).
+The [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) activity type provides this level of personalization.
 
 +++
 
-**How can I discover which combinations of elements on my page contribute to its success and to what degree each element helps?**
++++ How can I know which type of activity best fits my needs?
 
-+++See details
-Check out our [Full Factorial Multivariate (MVT) activities](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt) with Element contribution analysis to see if it meets your needs.
-
-Note that the traffic requirement increases with MVT activities.
+The [Target Activities Guide](/help/main/c-activities/target-activities-guide.md) explains the scenarios where each of the options provided by [!DNL Target] makes sense. Also consider [Recommendations activities](/help/main/c-recommendations/recommendations.md).
 
 +++
 
-**Can I run an activity spanning multiple pages where the page structure is different? Can I apply offers at different locations (for example, the checkout funnel)?**
++++ How can I discover which combinations of elements on my page contribute to its success and to what degree each element helps?
 
-+++See details
-Try out the [Multi-page activity feature](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity) that lets you use multiple pages within experiences.
-
-+++
-
-**How can I ensure that once a goal (Primary or Secondary) has been reached, a user never enters the activity again and instead sees a different activity going forward?**
-
-+++See details
-This is easy to achieve by using the [Advanced Settings](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_E2FE441AFB324E498793ABB025ED9974) option available with every goal. You have options to decide what should happen after user reaches the goal and how you want the counting to be incremented.
-
-So, in this case, you might choose "Increment Count, Release User & Bar from Reentry" along with "Default/Other Activity Content" to achieve the objective. Check out other options as well.
+[Full Factorial Multivariate (MVT) activities](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt) with Element contribution analysis show which combinations of elements contribute to success. Note that the traffic requirement increases with MVT activities.
 
 +++
 
-**I have created multiple goals in my activity. Can I create a chain of goals as a funnel for reporting and analysis purposes? For example, I want to consider Goal B when the user has achieved Goal A so that I can track numbers for a particular funnel.**
++++ Can I run an activity spanning multiple pages where the page structure is different? Can I apply offers at different locations (for example, the checkout funnel)?
 
-+++See details
-[!DNL Target] has a robust way to achieve this with our **[!UICONTROL Metrics Dependency]** feature. Simply [add dependencies on other success metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B). You have options like "Reached" and "Not Reached," along with ability to combine metrics in multiple ways to create any combination you want.
-
-+++
-
-**How can I be clear as to how to set up an activity to achieve my objectives?**
-
-+++See details
-This is where [goals](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md) come in.
-
-You should start by knowing what you want to optimize on. Is it **[!UICONTROL Revenue]**, **[!UICONTROL Conversion]**, or **[!UICONTROL Engagement]**? Each of these options is available in the goals section. And for each of these, you can further define which action a user would take on your site to qualify that the goal has been reached.
-
-This is made possible by the **[!UICONTROL Primary Goal]** setting in Step 3 of the three-part guided workflow. You can add additional goals as well, which can help you for better reporting.
+The [Multi-page activity feature](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity) allows using multiple pages within experiences.
 
 +++
 
-**Can I schedule an activity to start and end at a fixed time?**
++++ How can I ensure that once a goal (Primary or Secondary) has been reached, a user never enters the activity again and instead sees a different activity going forward?
 
-+++See details
+The [Advanced Settings](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_E2FE441AFB324E498793ABB025ED9974) option available with every goal makes this possible. The options decide what happens after a user reaches the goal and how the counting is incremented.
+
+For this case, choose "Increment Count, Release User & Bar from Reentry" along with "Default/Other Activity Content". The other options are also worth checking.
+
++++
+
++++ Can I create a chain of goals as a funnel for reporting and analysis? For example, can Goal B count only when the user has achieved Goal A?
+
+The **[!UICONTROL Metrics Dependency]** feature provides this. To set it up, [add dependencies on other success metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B). Options such as "Reached" and "Not Reached" can be combined in multiple ways to create any combination needed.
+
++++
+
++++ How can I be clear as to how to set up an activity to achieve my objectives?
+
+[Goals](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md) define how an activity is set up to achieve its objectives.
+
+Start by identifying what to optimize on: **[!UICONTROL Revenue]**, **[!UICONTROL Conversion]**, or **[!UICONTROL Engagement]**. Each of these options is available in the goals section. For each of them, define the action that a user takes on the site to qualify that the goal has been reached.
+
+This is done with the **[!UICONTROL Primary Goal]** setting in Step 3 of the three-part guided workflow. Additional goals can also be added, which improves reporting.
+
++++
+
++++ Can I schedule an activity to start and end at a fixed time?
+
 Use the [Scheduling feature in the [!UICONTROL Goals & Settings]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) step of the three-part activity workflow by specifying the start and end dates.
 
-Remember to activate the activity. Only live activities adhere to the specified schedule. After the end date is reached, the activity goes into the **[!UICONTROL Ended]** state.
+Remember to activate the activity, because only live activities adhere to the specified schedule. After the end date is reached, the activity goes into the **[!UICONTROL Ended]** state.
 
 +++
 
-**Can I make a change to just the [!UICONTROL Targeting] step and not go through the entire three-step guided workflow for editing?**
++++ Can I make a change to just the Targeting step and not go through the entire three-step guided workflow for editing?
 
-+++See details
-You can easily do that by [directly entering the desired step of your choice from the [!UICONTROL Activity Overview] page](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C) and then exiting from that step by using the **[!UICONTROL Save and Close]** option.
-
-+++
-
-**Can I stay on a particular step, keep modifying the activity (offer text or custom code, for example), and then perform QA in another tab?**
-
-+++See details
-This is possible. Simply [use the [!UICONTROL Save] option available to make incremental changes without leaving the step](/help/main/c-activities/edit-activity.md#section_29EE2ECA6B88473A8F9AC5600FFBB174).
+[Enter the desired step directly from the [!UICONTROL Activity Overview] page](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C), and then exit the step with the **[!UICONTROL Save and Close]** option.
 
 +++
 
-**How can I preview and QA an activity I just created?**
++++ Can I stay on a particular step, keep modifying the activity (offer text or custom code, for example), and then perform QA in another tab?
 
-+++See details
-Use our [powerful QA Mode feature](/help/main/c-activities/c-activity-qa/activity-qa.md) to perform QA. You can share links with your QA team and also test the activity end-to-end, including reporting, to be fully sure that after the activity is live, it works as intended and as tested.
-
-+++
-
-**How can I use [!DNL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
-
-+++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) to meet your goal.
+Yes. [Use the [!UICONTROL Save] option to make incremental changes without leaving the step](/help/main/c-activities/edit-activity.md#section_29EE2ECA6B88473A8F9AC5600FFBB174).
 
 +++
 
-**Can I set the priority order of a few activities?**
++++ How can I preview and QA an activity I just created?
 
-+++See details
-Use the **[!UICONTROL Priority]** setting available on Step 3 of the [!DNL Target] three-part guided workflow (**[!UICONTROL ]**Goals & Settings page) to [define the priority of the activities](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC).
+Use the [QA Mode feature](/help/main/c-activities/c-activity-qa/activity-qa.md) to perform QA. Links can be shared with the QA team, and the activity can be tested end-to-end, including reporting, to be sure that it works as intended and as tested after it is live.
+
++++
+
++++ How can I use the decisioning power of [!DNL Target] to receive an experience or offer for Single Page Applications (SPAs) or server-side integrations?
+
+Use [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers).
+
++++
+
++++ Can I set the priority order of a few activities?
+
+Use the **[!UICONTROL Priority]** setting on Step 3 of the [!DNL Target] three-part guided workflow (the **[!UICONTROL Goals & Settings]** page) to [define the priority of the activities](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC).
 
 There are two options:
 
-* Default, with three levels (Low / Medium / High)
+* Default, with three levels (Low, Medium, High)
 * Custom, with a range from 0 to 999. For Custom, enable the **[!UICONTROL Fine-Grained Priorities]** feature (**[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**).
 
 +++
 
-## Audiences {#section_FA6314777ABC46D8B198D6F388051460}
+## Audiences {#audiences}
 
-**Can I create an audience segment in an activity that is specific to the activity? I do not feel that such an audience should be created in the [!UICONTROL Audience Library] because there is no re-use factor.**
++++ Can I create an audience segment in an activity that is specific to the activity? Such an audience should not be created in the Audience Library because there is no reuse.
 
-+++See details
-Start using our [Activity-Only Audience feature](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) to define audiences that are local to the activity.
-
-+++
-
-**How can I target users based on their locations?**
-
-+++See details
-Try out [Geo audiences](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670). Read about the accuracy levels of this feature.
+The [Activity-Only Audience feature](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) defines audiences that are local to the activity.
 
 +++
 
-**Can I target users based on some of the attributes on the page in the session?**
++++ How can I target users based on their locations?
 
-+++See details
-The best way would be to use mboxes and [custom audiences](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) to deliver the right experience.
-
-+++
-
-**Can I deliver experiences based on visitor attributes across multiple visits? Can I randomly split the traffic in two buckets?**
-
-+++See details
-Try the [Profile Scripts feature](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2). It is a powerful way to personalize experiences; although, it requires you to write code.
+[Geo audiences](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) target users based on location. The page also describes the accuracy levels of this feature.
 
 +++
 
-**Can I start an activity with a fewer number of visitors?**
++++ Can I target users based on some of the attributes on the page in the session?
 
-+++See details
-Use the percentage allocation controls available from [Step 2 of the Target three-part guided workflow (Targeting page)](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience) to decide how you want to set up the activity.
+The best way is to use mboxes and [custom audiences](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) to deliver the right experience.
 
 +++
 
-**I also have [!DNL Adobe Analytics] and want to leverage it with [!DNL Target]. What key capabilities do I get by integrating the two solutions?**
++++ Can I deliver experiences based on visitor attributes across multiple visits? Can I randomly split the traffic in two buckets?
 
-+++ See details
-Check out following aspects of the product:
+The [Profile Scripts feature](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) is a powerful way to personalize experiences, although it requires writing code.
+
++++
+
++++ Can I start an activity with a smaller number of visitors?
+
+Use the percentage allocation controls in [Step 2 of the Target three-part guided workflow (Targeting page)](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience) to decide how to set up the activity.
+
++++
+
+## Experiences {#experiences}
+
++++ Can I run an activity on multiple pages where the page structure is common?
+
+[Template Rules](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages) include many similarly structured pages in the activity while the experience is still created on the single URL provided.
+
++++
+
++++ How can I avoid the "allow your browser to load scripts" message when I load my page in the Visual Experience Composer (VEC)?
+
+The message appears because the site has mixed content, which means that it fetches both HTTP and HTTPS resources. Request that the IT team move to HTTPS completely.
+
+Until then, follow the instructions in [Enabling Mixed Content in Your Browser](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content) to allow the browser to load mixed content. The message is a security feature of most modern browsers.
+
++++
+
++++ Can I try the Visual Experience Composer (VEC) on my site even though the [!DNL Target] at.js library has not yet been deployed?
+
+Try loading the page with the [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec).
+
++++
+
++++ Why is my site not loading within the Visual Experience Composer (VEC)?
+
+Try the [troubleshooting information](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer). If none of these approaches work, contact [Adobe Support](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+The [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) can also unblock the work. The [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) can be useful as well, and the IT department might have to [allowlist Adobe proxy servers](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices).
+
++++
+
++++ I have a responsive site. While creating an activity, how can I be sure that I am considering key devices?
+
+Use the [Mobile Viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports) feature. Note that it works only when the **[!UICONTROL Enhanced Experience Composer]** is enabled.
+
++++
+
++++ I have multiple domains. One domain needs the Enhanced Experience Composer enabled, while the others need it disabled. How can I do this?
+
+Use the [Enhanced Experience Composer option at the activity level](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) to override the default setting (**[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**).
+
++++
+
++++ Why do I not see an option to swap images?
+
+Contact Adobe to [ensure that the account is set up for Scene7](/help/main/administrating-target/scene7-settings.md#task_37AD0768EFBA4E588955FE3D5DD670A5). Once the account is provisioned, images can be swapped with other images.
+
++++
+
++++ I want to test two different experiences, for example Flat discount versus Percentage discount, and target them properly (different locale text or currency for people coming from different countries). How can I do this?
+
+Use the [Multiple Experience Versions feature](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md#use-case). Note the nuances around delivery in such tests.
+
++++
+
++++ How can I see what modifications I made in the Visual Experience Composer (VEC)?
+
+The [Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor) always shows the changes. The **[!UICONTROL Modifications]** tab shows the CSS Selector or mbox applied to the offer.
+
+The CSS Selector is a Sizzle Selector. This section can be used to make minor modifications or to delete certain offers quickly.
+
++++
+
++++ I want to deliver JavaScript as part of the experiment or activity, either to modify dynamic elements on the fly or to send a call to a third-party solution. How can I do this?
+
+One way is to use the [Custom Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). The JavaScript entered in the editor is delivered with the experience, either in the head or at the top of the body, depending on the need.
+
++++
+
++++ Why can I not go past the log-in page within the Visual Experience Composer (VEC), or reach a page buried deep within the site for which I do not have a specific URL?
+
+Use the **[!UICONTROL Compose]** and **[!UICONTROL Browse]** features to navigate to the page of choice and start creating the experience.
+
+![Design and browse toggles](/help/main/c-experiences/c-visual-experience-composer/assets/design-browse-mode.png)
+
++++
+
++++ I am a former [!DNL Target Classic] user. Can I leverage my mboxes for certain use cases?
+
+Use the [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) to create activities.
+
++++
+
+## Offers {#offers}
+
++++ I want to test a brand new, completely different page instead of minor changes, for example by directing users to a landing page for a new launch. How can I do this?
+
+The [Redirect URL feature](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) redirects users to the page of choice, with or without the current query parameters.
+
++++
+
++++ Why is content delivery not happening in my QA process?
+
+The site might have dynamic IDs, duplicate IDs, or dynamic classes on elements. In that case, evaluate the site preference options at the account level, or at the activity level if the issue is specific to a domain or a page. For more information, see [CSS Selectors](/help/main/administrating-target/visual-experience-composer-set-up.md#css).
+
++++
+
+## Reports {#reports}
+
++++ I also have [!DNL Adobe Analytics] and want to leverage it with [!DNL Target]. What key capabilities does integrating the two solutions provide?
+
+The following aspects of the integration provide key capabilities:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [Customer Attributes](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
@@ -277,223 +349,69 @@ Check out following aspects of the product:
 
 +++
 
-## Experiences {#section_5959536B8D6A4BEA8FAA1273338F3451}
++++ Can I slice and dice the reporting on multiple user segments?
 
-**Can I run an activity on multiple pages where the page structure is common?**
+The [Audiences for Reporting feature](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF) on the **[!UICONTROL Goals & Settings]** page in Step 3 of the three-part guided activity workflow provides this. Up to 50 such segments can be added, along with the application point (**[!UICONTROL Activity Entry]** or a specific metric), for powerful slicing and dicing.
 
-+++See details
-Check out [Template Rules](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages) to include many similar structured pages to the activity while still creating the experience on the single URL provided.
-
-+++
-
-**I am tired of the "allow your browser to load scripts" message when I attempt to load my page in the [!UICONTROL Visual Experience Composer] (VEC). How can I avoid this?**
-
-+++See details
-This is because your site has mixed content—it is a site that fetches both HTTP and HTTPS resources. Request that your IT team move to HTTPS completely.
-
-Until this happens, follow the instructions in [Enabling Mixed Content in Your Browser](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content) to allow your browser to load mixed content. This is a security feature of most modern browsers.
+Note that [!DNL Target] collects the data for these audiences only from the time they are added, so segments must be added before the test runs.
 
 +++
 
-**Can I try the [!UICONTROL Visual Experience Composer] (VEC) on my site even though the [!DNL Target] at.js library has yet not been deployed?**
++++ I cannot define audiences prior to running the activity. How can I make reporting audiences in [!DNL Target] activities less restrictive?
 
-+++See details
-Try loading the page with the [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec).
-
-+++
-
-**Why is my site not loading within the [!UICONTROL Visual Experience Composer] (VEC)?**
-
-+++See details
-Try out the [troubleshooting information](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) outlined in our help page. Reach out to [Adobe Support](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) if none of these approaches work.
-
-We also have [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) which can unblock you.
-
-Also read when and why the [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) can be useful. You might have to reach out to your IT department to [allowlist Adobe's proxy servers](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices) as well.
+[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) removes this restriction. With [!DNL Adobe Analytics], choose [!DNL Analytics] as the source. Analysis can then be performed on any audience at any point, and the reporting audiences do not need to be defined up front.
 
 +++
 
-**I have a responsive site. While creating an activity, how can I be sure that I am considering key devices?**
++++ Can I perform offline reporting calculations?
 
-+++See details
-Try out the [Mobile Viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports) feature. Note that it works only when the **[!UICONTROL Enhanced Experience Composer]** is enabled.
-
-+++
-
-**I have multiple domains. One of the domains needs the [!UICONTROL Enhanced Experience Composer] enabled, while others need it to be disabled. How can I do this?**
-
-+++See details
-You can always use [Enhanced Experience Composer option at the activity level](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) to override the default setting (**[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**).
-
-+++
-
-**Why do not I see an option to swap images?**
-
-+++See details
-Reach out to Adobe to [ensure that your account is set up for Scene7](/help/main/administrating-target/scene7-settings.md#task_37AD0768EFBA4E588955FE3D5DD670A5). Once provisioned, you will be able to swap an image with another image with ease.
-
-+++
-
-**I want to test between two different experiences, for example Flat discount versus Percentage discount, but I want to target the experiences properly (show different locale text or different currency for people coming from different countries). How can I do this?**
-
-+++See details
-You can easily achieve this with our [Multiple Experience Versions feature](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md#use-case). Note the nuances around delivery in such tests.
-
-+++
-
-**How can I see what modifications I made in [!UICONTROL Visual Experience Composer] (VEC)?**
-
-+++See details
-We always show your changes in the [Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). The **[!UICONTROL Modifications]** tab shows the CSS Selector or mbox you applied to your offer.
-
-Note that the CSS Selector is a Sizzle Selector. You can use this section to make minor modifications or delete certain offers quickly.
-
-+++
-
-**I want to deliver JavaScript as part of the experiment/activity to either make modifications on the fly for some dynamic elements or simply to send a call to a 3rd-party solution. How can I do this?**
-
-+++See details
-One of the ways is to use the [Custom Code Editor](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). Go ahead and put your JavaScript in the section and it will get delivered. You have the option to deliver it in the head or at the top of the body, depending on your needs.
-
-+++
-
-**Why cannot I go past the log-in page within the [!UICONTROL Visual Experience Composer] (VEC) or to a page buried deep within for which I do not have a specific URL?**
-
-+++See details
-Use the **[!UICONTROL Compose]** and **[!UICONTROL Browse]** features to navigate to the page of choice and start creating your experience.
-
-![Design and browse toggles](/help/main/c-experiences/c-visual-experience-composer/assets/design-browse-mode.png)
-
-+++
-
-**I am a former [!DNL Target Classic] user. Can I leverage my mboxes for certain use cases?**
-
-+++See detail
-Use [form-based approach](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) to create activities.
-
-+++
-
-**Why am I not seeing the desired offer/experience and am instead seeing some other activity?**
-
-+++See details
-Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) and check for [activity collisions](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
-
-+++
-
-## Offers {#section_A547B1EAD0B34FD38D3B87AAF62E3963}
-
-**I do not want to try minor changes, but instead want to test a brand new, completely different page. I want to direct users to a landing page, for example, a new launch. How can I do this?**
-
-
-+++See details
-We have [Redirect URL feature](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) that lets you redirect users to the page of choice (with or without the current query parameters).
-
-+++
-
-**Why is content delivery not happening in my QA process?**
-
-+++See details
-It is possible that your site might have dynamic IDs, duplicate IDs, or dynamic classes on elements. You might have to evaluate the site preference options at the account level (or at activity level if the issue is specific to a domain or a page). See [CSS Selectors](/help/main/administrating-target/visual-experience-composer-set-up.md#css).
-
-+++
-
-**Why am I not seeing the desired offer/experience and am instead seeing some other activity?**
-
-+++See details
-Use our [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) and check for [activity collisions](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
-
-+++
-
-**Can I use [!UICONTROL Target]'s decisioning power to receive an experience/offer that can be used in Single Page Applications (SPAs) or server-side integrations?**
-
-+++See details
-Use the power of [form-based activities](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) with [JSON offers](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) to meet your goal.
-
-+++
-
-## Reports (Including Analytics for Target—A4T) {#section_8AECC69BEEB7422E894E7EC44A50BA0A}
-
-**I also have [!DNL Adobe Analytics] and want to leverage it with [!DNL Target]. What key capabilities do I get by integrating the two solutions?**
-
-+++See details
-Check out following aspects of the product:
-
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 
-* [Customer Attributes](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
-* [Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
-    
-+++
-
-**Can I slice and dice the reporting on multiple user segments?**
-
-+++See details
-This is where the [Audiences for Reporting feature](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF) available on the **[!UICONTROL Goals & Settings]** page in Step 3 of the three-part guided activity workflow comes in.
-
-You have the option to add 50 such segments and also the application point (**[!UICONTROL Activity Entry]** or a specific metric) to have a powerful way to slice and dice.
-
-Note that [!DNL Target] collects the data in this regard from the time you add these audiences, so if you miss adding segments before running the test, you are out of luck.
-
-+++
-
-**I cannot define audiences prior to running the activity. I find this aspect of reporting audiences in [!DNL Target] activities restrictive. What can I do to make this process easier?**
-
-+++See details
-This is where [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) is handy. If you have [!DNL Adobe Analytics], simply choose the source as [!DNL Analytics], which eliminates this restriction. Now you can perform analysis on any audience at any point and you do not need to define the reporting audiences up front.
-
-+++
-
-**Can I perform offline reporting calculations?**
-
-+++See details
 Use the [Export Reports to CSV and Download Order Details to CSV options](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) on the **[!UICONTROL Reports]** page to download the desired reporting data.
 
 +++
 
-**Can I change the control experience for evaluating reports or change the counting methodology from [!UICONTROL Visitors] to [!UICONTROL Visits]?**
++++ Can I change the control experience for evaluating reports or change the counting methodology from Visitors to Visits?
 
-+++See details
-Make these changes using the [Settings gear on the reports page](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972). Read more about these settings to understand how the calculations vary.
-
-+++
-
-**How should I interpret reports?**
-
-+++See details
-The [!DNL Target] team tried to make reports as intuitive as possible with features like [confidence Interval bars, lift bounds, significance/confidence and multiple metric selections, table and graph views, running averages, and more](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972) to allow for powerful, yet easy, report analysis. You can look into [!DNL Analytics] if you are using [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) activities for further analysis on audiences.
+Make these changes with the [Settings gear on the reports page](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972). The settings description explains how the calculations vary.
 
 +++
 
-## Response Tokens {#section_C2A7118B4B62482A9D630C2212112A3D}
++++ How should I interpret reports?
 
-**Can I perform an integration with a 3rd-party system, such as [!DNL Google Analytics] or [!DNL ClickTal]e, to pass the activity information delivered to an end-user for analysis?**
-
-+++See details
-We have a solution for that too with our [Response Tokens feature](/help/main/administrating-target/response-tokens.md#concept_2B21B222F6A344D68CA5929817E836C4).
+The [!DNL Target] reports are designed to be as intuitive as possible, with features such as [confidence interval bars, lift bounds, significance and confidence, multiple metric selections, table and graph views, running averages, and more](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972) that allow powerful, yet easy, report analysis. For [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) activities, [!DNL Analytics] allows further analysis on audiences.
 
 +++
 
-## Troubleshooting {#section_6B8B4DC62AE34066A8C55915E9EC6C19}
+## Integrations and APIs {#integrations-apis}
 
-**How can I know the availability status of [!DNL Target]?**
++++ Can I integrate with a third-party system, such as [!DNL Google Analytics] or [!DNL ClickTale], to pass the activity information delivered to an end user for analysis?
 
-+++See details
-Use the [Adobe System Status page](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) to view the status of [!DNL Adobe] products and [!DNL Experience Cloud] solutions, including [!DNL Target]. This page helps you determine whether problems you might encounter are due to system updates or routine maintenance.
-
-+++
-
-**Do you have a troubleshooting guide?**
-
-+++See details
-We are sorry to hear that you are having problems. Check out [Troubleshooting Target](/help/main/r-troubleshooting-target/troubleshooting-target.md#troubleshoot-target) for links to many troubleshooting topics.
+The [Response Tokens feature](/help/main/administrating-target/response-tokens.md#concept_2B21B222F6A344D68CA5929817E836C4) provides this.
 
 +++
 
-## [!DNL Target] APIs {#section_714E85EFF6E3400389EF2E40D538E1DA}
++++ Where can I learn more about [!DNL Target] APIs?
 
-**Where can I learn more about [!DNL Target] APIs?**
+[Delivery APIs, NodeJS SDK, and Recommendations APIs documentation](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank} provides exhaustive documentation about the APIs.
 
-+++See details
-We have exhaustive documentation around APIs. See [Delivery APIs, NodeJS SDK, and Recommendations APIs documentation](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}. 
++++
+
+## Troubleshooting {#troubleshooting}
+
++++ How can I know the availability status of [!DNL Target]?
+
+The [Adobe System Status page](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) shows the status of [!DNL Adobe] products and [!DNL Experience Cloud] solutions, including [!DNL Target]. The page helps determine whether a problem is due to system updates or routine maintenance.
+
++++
+
++++ Do you have a troubleshooting guide?
+
+[Troubleshooting Target](/help/main/r-troubleshooting-target/troubleshooting-target.md#troubleshoot-target) links to many troubleshooting topics.
+
++++
+
++++ Why am I not seeing the desired offer or experience and am instead seeing some other activity?
+
+Use the [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) and check for [activity collisions](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
 
 +++
 

@@ -1,7 +1,7 @@
 ---
 keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Kick start your optimization and personalization program with Adobe Target. The Adobe [!DNL Target] Welcome Kit is a good starting place.
-title: How Do I Get Started with Target?
+title: "Chapter 1: Introduction"
 feature: Overview
 role: User, Leader
 level: Beginner
@@ -24,22 +24,32 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 ---
-# Chapter 1: Introduction
 
-If you are like most businesses today, you have modernized your digital marketing channels. Now you are looking for ways to distinguish your brand--to break away from the pack, and in doing so increase revenue, conversion rates, and other key business metrics. One way to do that is by optimizing and personalizing the digital experiences you deliver your customers by using what you know about them to get the most out of their interactions on your website, mobile site, mobile app, or any other brand touchpoint. You might even want to extend this optimization and personalization beyond your traditional digital touch points to touch points like kiosks, Internet of Things (IoT) devices, call center interactions, and voice assistants like Alexa. Brands that have used [!DNL Target] to test and personalize their digital experiences have realized incredible results.
+# Chapter 1: Introduction {#welcome-kit-1}
 
-For example:
+>[!BEGINSHADEBOX]
 
-* A major bank tested and streamlined a loan application form. Application starts tripled and application completes increased by more than 50 percent.
-* A large B2B technology company personalized product pages with assets such as guides and white papers. Asset clicks increased by more than 25 percent.
-* A major hotel company personalized its mobile app content. Conversion rates doubled compared to its mobile site, and the app drove over $1.5 billion in bookings.
+**On this page:** Learn why optimizing and personalizing digital experiences matters and how the welcome kit helps launch a first [!DNL Target] activity.
 
-Engaging with your customers this way requires a solution that can be used on just about any touchpoint using almost any source of data to understand them. [!DNL Adobe Target], part of [!DNL Adobe Experience Cloud], is that solution. [!DNL Target] gives you the optimization and personalization capabilities you need to deliver your customers the highly relevant and timely experiences that yield more revenue and higher conversion.
+>[!ENDSHADEBOX]
 
-If you are reviewing this welcome kit, you have already decided to build your optimization and personalization program on [!DNL Adobe Target]. We are glad you did.
+Many businesses have modernized their digital marketing channels and now look for ways to distinguish their brand, break away from the pack, and increase revenue, conversion rates, and other key business metrics.
 
-Now we want to make sure that you start using it the right way, right away.
+One way to do that is to optimize and personalize the digital experiences delivered to customers, using what is known about them to get the most out of their interactions. This approach applies to:
 
-To assist with that, we’ve created this welcome kit, with key information, tools, and resources to help you prepare for and launch your first [!DNL Target] activity. Long term, these contents also provide the foundation for building a successful optimization and personalization program.
+* **Traditional digital touch points:** a website, mobile site, mobile app, or any other brand touchpoint.
+* **Other touch points:** kiosks, Internet of Things (IoT) devices, call center interactions, and voice assistants like Alexa.
+
+Brands that use [!DNL Target] to test and personalize their digital experiences have achieved strong results:
+
+|Company|Activity|Result|
+|---|---|---|
+|A major bank|Tested and streamlined a loan application form.|Application starts tripled, and application completes increased by more than 50 percent.|
+|A large B2B technology company|Personalized product pages with assets such as guides and white papers.|Asset clicks increased by more than 25 percent.|
+|A major hotel company|Personalized its mobile app content.|Conversion rates doubled compared to its mobile site, and the app drove over $1.5 billion in bookings.|
+
+Engaging with customers this way requires a solution that works on nearly any touchpoint and uses almost any source of data to understand customers. [!DNL Adobe Target], part of [!DNL Adobe Experience Cloud], is that solution. [!DNL Target] provides the optimization and personalization capabilities needed to deliver highly relevant and timely experiences that yield more revenue and higher conversion.
+
+The welcome kit provides key information, tools, and resources to prepare for and launch a first [!DNL Target] activity and to use [!DNL Target] correctly from the start. Long term, these contents also provide the foundation for building a successful optimization and personalization program.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

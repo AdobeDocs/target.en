@@ -1,7 +1,7 @@
 ---
 keywords: welcome kit;target welcome kit;intro;introduction;getting started
 description: Learn six steps that outline a proven process for improving your testing and personalization ideas before creating activities in Adobe Target.
-title: How Can I Develop My Testing and Personalization Ideas?
+title: "Chapter 3: Develop your testing and personalization ideas"
 feature: Overview
 role: User
 level: Beginner
@@ -32,81 +32,76 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 ---
-# Chapter 3: Develop your testing and personalization ideas
 
-For your first activity, you might test something super simple like changing the color or copy on a call to action button. Just to get your feet wet. Longer term, though, you will want to establish a formal, repeatable process for coming up with ideas for testing and personalization activities that helps mature your optimization and personalization program. The following six steps outline a proven process for doing just that, along with details about what to do at each step.
+# Chapter 3: Develop your testing and personalization ideas {#welcome-kit-3}
+
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn a six-step process for developing and improving testing and personalization ideas before creating activities in [!DNL Target].
+
+>[!ENDSHADEBOX]
+
+A first activity can be a simple test, such as changing the color or copy of a call to action button. Longer term, a formal, repeatable process for coming up with ideas for testing and personalization activities helps mature an optimization and personalization program. The following six steps outline a proven process, with details about what to do at each step.
 
 ![Iterative Execution of Optimization and Personalization Strategy diagram](/help/main/c-intro/assets/six-steps.png)
 
 ## Step 1: Strategize
 
-Identify opportunities for activities that align with business objectives. 
-
-Do this by:
+Identify opportunities for activities that align with business objectives. The key actions are:
 
 * Brainstorming potential [!DNL Target] activities based on site performance data, competitor analysis, and past test results.
 * Developing ideas for activities for review, feedback, and sign-off.
 
-For example, look for a page on your site with a high bounce rate, consider what might be causing the issue, and brainstorm ways to reduce bounce rate.
+For example, look for a page on the site with a high bounce rate, consider what might be causing the issue, and brainstorm ways to reduce the bounce rate.
 
 ## Step 2: Prioritize
 
-Rank and schedule activities based on business alignment, level of effort, and potential impact.
+Rank and schedule activities based on business alignment, level of effort, and potential impact. The key actions are:
 
-Do this by:
-
-* Ranking potential activities based on multiple criteria to increase chances of success and align with business goals.
-* Researching past test experience results to determine the potential of follow-up testing.
+* Ranking potential activities based on multiple criteria to increase the chances of success and to align with business goals.
+* Researching the results of past tests to determine the potential of follow-up testing.
 * Reviewing and sharing the prioritized testing roadmap with internal stakeholders.
 
-For example, prioritize an easy-to-implement activity that can deliver good results based on previous similar activities over one that might deliver good results, but requires significant effort and technical resources or might get push-back from stakeholders.
+For example, prioritize an activity that is easy to implement and can deliver good results, based on previous similar activities, over one that might deliver good results but requires significant effort and technical resources or might get push-back from stakeholders.
 
 ## Step 3: Design
 
-Design and develop activity plan with detailed information and approved experience visuals. 
+Design and develop the activity plan with detailed information and approved experience visuals. The key actions are:
 
-Do this by: 
+* Finalizing the activity entry criteria and the metrics needed to determine the performance of the activity.
+* Completing and approving the final designs for the activity experiences.
+* Documenting the requirements for the [!DNL Target] activity, including test entry criteria, reporting metrics, and experience changes.
 
-* Finalizing activity entry criteria and metrics needed to determine the performance of the activity.
-* Completing and approving final designs for activity experiences.
-* Documenting requirements for the [!DNL Target] activity, including test entry criteria, reporting metrics, and experience changes.
-
-Use the Activity Planner, provided later in the welcome kit, to document the details of the activity, including the metrics you will use to measure activity performance, such as clicks on a call to action button, video launches, or revenue generated. Be sure to include screenshots or images of the experience designs you plan to test or personalize.
+Use the Activity Planner, described in [Chapter 7: Create and run your first Target activity](/help/main/c-intro/target-welcome-kit-7.md), to document the details of the activity, including the metrics that measure activity performance, such as clicks on a call to action button, video launches, or revenue generated. Include screenshots or images of the experience designs to be tested or personalized.
 
 ## Step 4: Build and run
 
-Build and run the activity within [!DNL Target], develop any code if necessary, conduct QA testing, and launch the activity.
+Build and run the activity within [!DNL Target], develop any code if necessary, conduct QA testing, and launch the activity. The key actions are:
 
-Do this by:
-
-* Building an activity, applying any audiences, developing any code if necessary, and applying metrics to your activity.
+* Building an activity, applying any audiences, developing any code if necessary, and applying metrics to the activity.
 * Securing sign-off from all required stakeholders.
 * Launching the activity and reviewing metrics at one hour, at 24 hours, and periodically for the duration of the activity.
 
-For example, if you want to target new visitors with a lightbox offer for 10% off their first order, you’d have your creatives develop the lightbox design and copy, get stakeholder sign off on the design, have your developers write the code for it, QA it in a staging environment, and then launch your activity. You’d then monitor the activity to make sure it does not cause any major negative impact.
+For example, to target new visitors with a lightbox offer for 10% off their first order, creatives develop the lightbox design and copy, stakeholders sign off on the design, developers write the code, and the activity is tested in a staging environment and then launched. The activity is then monitored to make sure that it does not cause any major negative impact.
 
 ## Step 5: Analyze
 
-Analyze activity performance and summarize activity results, insights, and recommendations. 
+Analyze activity performance and summarize activity results, insights, and recommendations. The key actions are:
 
-Do this by: 
-
-* Leveraging data analysis and best practices to understand activity results.
+* Using data analysis and best practices to understand activity results.
 * Analyzing audience performance to find valuable visitor segments.
 * Documenting insights, results, and recommendations.
 
-For example, you might discover that your returning visitors prefer a different experience than your new visitors.
+For example, the analysis might show that returning visitors prefer a different experience than new visitors.
 
 ## Step 6: Act and iterate
 
-Operationalize winning experiences to realize business value, and iterate on insights. 
-
-Do this by:
+Operationalize winning experiences to realize business value, and iterate on insights. The key actions are:
 
 * Communicating activity insights, results, and recommendations to stakeholders.
 * Gaining stakeholder approval to execute against activity recommendations.
 * Defining and executing the plan to implement the winning experience.
 
-For example, if your lightbox activity succeeded in increasing first-time visitor purchases, you might want to keep this activity going. Be sure to communicate the value the test drove to stakeholders and executives using the executive summary template included in the welcome kit. And consider how you can reapply this learning; perhaps you can target those first-time buyers with a second offer to get more value from each customer.
+For example, if the lightbox activity succeeded in increasing first-time visitor purchases, it can be worth keeping the activity going. Communicate the value that the test drove to stakeholders and executives using the executive summary template described in [Chapter 8: Communicate your activity results](/help/main/c-intro/target-welcome-kit-8.md). Also consider how to reapply the learning: perhaps first-time buyers can be targeted with a second offer to get more value from each customer.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

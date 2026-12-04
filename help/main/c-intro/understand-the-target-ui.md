@@ -1,7 +1,7 @@
 ---
 keywords: target user interface;user interface;ui;announcements;events;notifications
 description: Familiarize yourself with the user interface and find links to more in-depth information to help you get the most out of [!DNL Target].
-title: How Do I Use the [!DNL Target] UI?
+title: Understand the [!DNL Target] UI
 feature: Overview
 role: User
 level: Beginner
@@ -30,198 +30,151 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Understand the [!DNL Target] UI
 
-The user interface is arranged in a logical and user-friendly format to help you get the most out of [!DNL Adobe Target]. The following brief overview helps you get familiarized with [!DNL Target] and provides links for more in-depth information and step-by-step instructions.
+# Understand the [!DNL Target] UI {#understand-target-ui}
+
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how the [!DNL Adobe Target] user interface is organized: the header, the navigation tabs, and the notifications.
+
+>[!ENDSHADEBOX]
+
+The [!DNL Target] user interface gives access to activities, audiences, offers, recommendations, and administration from a single header. The following overview describes each part of the interface and links to more in-depth information and step-by-step instructions.
 
 {{updated-ui}}
 
-## [!DNL Target] UI header
+## [!DNL Target] UI header {#target-ui-header}
 
-The header at the top of the [!DNL Target] UI contains tabs and options to help you navigate the different capabilities of the solution. You can also switch organizations and [!DNL Adobe Experience Cloud] solutions, provide feedback if you are part of a Beta program, access AI Assistant, get help and notifications, manage your [!DNL Adobe] profile, and log out of [!DNL Target].
+The header at the top of the [!DNL Target] UI contains tabs and options to navigate the different capabilities of the solution. The options let users switch organizations and [!DNL Adobe Experience Cloud] solutions, provide feedback in a Beta program, access AI Assistant, get help and notifications, manage the [!DNL Adobe] profile, and log out of [!DNL Target].
 
 ![Target header](/help/main/c-intro/assets/target-header.png)
 
-The tabs along the left side let you access the various capabilities of [!DNL Target], which is discussed later. Let's start by discussing the options on the right side before discussing the tabs.
+The tabs along the left side of the header, numbered in the previous image, give access to the various capabilities of [!DNL Target]:
 
-### [!UICONTROL Organization]
+* **[!UICONTROL Activities]** list, which is the default view when [!DNL Target] opens. For more information, see [Activities](/help/main/c-activities/activities.md).
 
-An *organization* is the entity that enables an administrator to configure groups and users, and to control single sign-on in the [!DNL Adobe Experience Cloud]. The organization functions like a log-in company that spans all the [!DNL Experience Cloud] products and solutions. Most often, an organization is your company name. However, a company can have many organizations.
+* **[!UICONTROL Audiences]**: create audiences and manage existing audiences in the **[!UICONTROL Audiences]** list. For more information, see [Create audiences](/help/main/c-target/c-audiences/create-audience.md).
 
-Select the desired organization from the **[!UICONTROL Organization]** drop-down list if your company has multiple organizations:
+   +++ Learn more on Activities
 
-![Organization drop-down list](/help/main/c-intro/assets/organizations.png)
+   An audience is a group of activity entrants with the same characteristics, such as a new visitor, a returning visitor, or returning visitors from the Midwest, who see a targeted activity. The **[!UICONTROL Audience]** feature targets different content and experiences to specific audiences, which optimizes digital marketing by displaying the right messages to the right people at the right time. If a visitor is identified as part of a target audience, [!DNL Target] determines which experience to display, based on criteria defined during activity creation.
 
-### [!UICONTROL Beta Feedback]
+   +++
 
-(Conditional) If you are part of an official [!DNL Target] Beta program, you might see the **[!UICONTROL Beta Feedback]** icon. 
+* **[!UICONTROL Offers]**: create experiences and offers and manage existing experiences and offers in the **[!UICONTROL Offers]** list. For more information, see [Offers](/help/main/c-experiences/c-manage-content/manage-content.md).
 
-![Beta Feedback icon](/help/main/c-intro/assets/beta-feedback.png)
+   +++ Learn more on Experiences
 
-Provide a description for your feedback, include applicable files or screenshots, and any additional details, as necessary, then click **[!UICONTROL Submit]**.
+   An experience can be an offer, image, text, button, video, a combination of these elements on a page, an entire web page, or a set of pages that perhaps form a purchase funnel or some other logical sequence of pages. It can also be the response of a voice assistant, a customer service script, or even a personalized flavor from a drink machine. Experiences are tested or personalized in [!DNL Target] activities.
 
-### [!DNL Coworker]
+   +++
 
-(Conditional) If you have been granted the rights to use [!DNL Coworker] by your organization, click the [!DNL Coworker] icon.
+* **[!UICONTROL Recommendations]**: access [!DNL Target Recommendations]. For more information, see [Recommendations](/help/main/c-recommendations/recommendations.md).
 
-For more information, see [Coworker skills for Adobe Target](/help/main/c-intro/coworker-skills.md).
+   +++ Learn more on Recommendations
 
-### Help
+   >[!NOTE]
+   >
+   >**[!UICONTROL Recommendations]** activities are available as part of the [!DNL Target Premium] solution. They are not available in [!DNL Target Standard] without a [!DNL Target Premium] license. For more information, see [Target Premium](/help/main/c-intro/intro.md#premium).
 
-Clicking the **[!UICONTROL Help]** icon ( ![Help icon](/help/main/assets/icons/HelpOutline.svg) ) lets you access information, videos, blogs, and more to help you use [!DNL Target] more effectively. You can create a support ticket, find support telephone numbers, ask questions via Twitter, or provide feedback about [!DNL Target] to let us know how the [!DNL Target] team is doing.
+   **[!UICONTROL Recommendations]** activities automatically display products or content that might interest customers, based on previous user activity or other algorithms. Recommendations help direct customers to relevant items that they might otherwise not know about.
 
-![Help](/help/main/c-intro/assets/help.png)
+   +++
 
-### Requests, notifications, and announcements {#notifications-announcements}
+* **[!UICONTROL Administration]**: access the **[!UICONTROL Administration]** pages to administer [!DNL Target]. For more information, see [Administer Target overview](/help/main/administrating-target/administrating-target.md).
 
-The **[!UICONTROL Requests]**, **[!UICONTROL Notifications]**, and **[!UICONTROL Announcements]** panels help keep you up to date about all things [!DNL Adobe Target]. Proactive notifications help keep you abreast of the status of [!DNL Adobe Experience Cloud] solutions and [!DNL Target] events. Proactive announcements alert you to outage events and maintenance events.
+   +++ Learn more on Administration settings
 
-Click the **[!UICONTROL Notifications]** icon ( ![Notifications icon](/help/main/assets/icons/Bell.svg) ) from the header to view notifications:
+   The **[!UICONTROL Administration]** pages are used to administer [!DNL Target], including configuration settings for the **[!UICONTROL Visual Experience Composer]** (VEC), reporting, [!DNL Scene7] configuration, implementation, hosts, environments, response tokens, users, and recommendations.
 
-The panel contains tabs for **[!UICONTROL Requests]**, **[!UICONTROL Notifications]**, and **[!UICONTROL Announcements]**.
+   +++
+
+These pages give in-depth information about the activity types, audience types, and offer types in [!DNL Target], and about the user interface of each list.
+
+Familiarity with the VEC user interface is also recommended, in addition to the [!DNL Target] UI. For more information, see [[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+
+## Header options {#header-options}
+
+The options on the right side of the header give access to organizations, feedback, help, notifications, other [!DNL Adobe Experience Cloud] solutions, and the user profile.
+
+|Option|Use it to|
+|---|---|
+|**[!UICONTROL Organization]**|Select another organization, if the company has multiple organizations.|
+|**[!UICONTROL Beta Feedback]**|(Conditional) The **[!UICONTROL Beta Feedback]** icon can display for participants in an official [!DNL Target] Beta program. To provide feedback, enter a description, include applicable files or screenshots and any additional details as necessary, then click **[!UICONTROL Submit]**.|
+|**[!UICONTROL Organization]**|(Conditional) An *organization* is the entity that enables an administrator to configure groups and users, and to control single sign-on in the [!DNL Adobe Experience Cloud]. It spans all the [!DNL Experience Cloud] products and solutions and is most often the company, but a company can have many organizations. If the company has multiple organizations, select the desired one from the **[!UICONTROL Organization]** drop-down list.|
+|[!DNL Coworker] ![Coworker icon](/help/main/c-intro/assets/coworker-icon.png)|(Conditional) Use [!DNL Coworker], if the organization has granted the rights. See [Coworker skills for Adobe Target](/help/main/c-intro/coworker-skills.md).|
+|**[!UICONTROL Help]** ![Help icon](/help/main/assets/icons/HelpOutline.svg)|Access information, videos, blogs, and more to help use [!DNL Target] more effectively. From there, it is possible to create a support ticket, find support telephone numbers, ask questions via Twitter, or provide feedback to tell the [!DNL Target] team how it is doing.<br>![Help](/help/main/c-intro/assets/help.png)|
+|**[!UICONTROL Notifications]** ![Notifications icon](/help/main/assets/icons/Bell.svg)|View requests, notifications, and announcements. See [Requests, notifications, and announcements](#notifications-announcements).|
+|Apps switcher|Access the [!DNL Adobe Experience Cloud] solutions available to the user.<br>![Apps switcher](/help/main/c-intro/assets/apps.png)|
+|Profile|Click the profile avatar to edit the [!DNL Adobe Experience Cloud] preferences or to sign out of [!DNL Target]. The [!DNL Adobe] profile can also be accessed or edited from there.<br>![Profile avatar](/help/main/c-intro/assets/change-language.png)|
+
+## Requests, notifications, and announcements {#notifications-announcements}
+
+The **[!UICONTROL Requests]**, **[!UICONTROL Notifications]**, and **[!UICONTROL Announcements]** panels keep users up to date about all things [!DNL Adobe Target]. Notifications report the status of [!DNL Adobe Experience Cloud] solutions and [!DNL Target] events, and announcements alert users to outage events and maintenance events.
+
+Click the **[!UICONTROL Notifications]** icon ( ![Notifications icon](/help/main/assets/icons/Bell.svg) ) in the header to open the panel, which contains tabs for **[!UICONTROL Requests]**, **[!UICONTROL Notifications]**, and **[!UICONTROL Announcements]**.
 
 ![Notifications](assets/notifications.png)
 
-The following sections contain information about each tab, and how to configure notifications and announcements:
+### [!UICONTROL Requests]
 
-#### [!UICONTROL Requests]
+The **[!UICONTROL Requests]** panel provides important information about [!DNL Adobe] products and solutions, collaboration with fellow users, and other relevant updates.
 
-Receive important information about [!DNL Adobe] products and solutions, your collaboration with fellow users, and other relevant updates in the **[!UICONTROL Requests]** panel.
+When someone sends a request to approve an object or to grant access to an object, the request displays in the **[!UICONTROL Requests]** panel.
 
-When someone sends you a request to approve an object or to grant access to an object, that request displays in the **[!UICONTROL Requests]** panel.
-
-#### Notifications {#notifications}
+### Notifications {#notifications}
 
 [!DNL Target] event notifications include the following:
 
-* **Activities**: Notifications for all activity types when an activity is approved or deactivated, either manually or when it reaches its start or end date. The notification includes the name of the activity with a link to the activity's overview page.
+|Event|Notification sent when|Default recipients|Sample messages|
+|---|---|---|---|
+|Activities|An activity is approved or deactivated, either manually or when it reaches its start or end date, for all activity types. The notification includes the name of the activity with a link to the overview page of the activity.|[!DNL Target Premium] accounts: product admins, publishers, and approvers in the workspace of the activity.<br>[!DNL Target Standard] accounts: all publishers and approvers.|`Activity {target.activity.name} has been activated`<br>`Activity {target.activity.name} has been deactivated`|
+|Profile scripts|A profile script is activated or deactivated, either manually or by [!DNL Target].|Product admins and approvers, for both [!DNL Target Premium] and [!DNL Target Standard] accounts.|`Profile Script {target.profileScript.name} has been activated`<br>`Profile Script {target.profileScript.name} has been deactivated`|
+|[!DNL Recommendations] feeds|A [!DNL Recommendations] feed is activated or deactivated, either manually or by [!DNL Target], or when a feed fails.|Product admins and approvers, for [!DNL Target Premium] accounts.|`Feed {target.feed.name} has been activated`<br>`Feed {target.feed.name} has been deactivated`<br>`Feed {target.feed.name} has failed`<br>`Feed {target.feed.name} has failed to import from source`|
 
-  Notifications are configurable and are received, by default, by product admins, publishers, and approvers in the activity's workspace for [!DNL Target Premium] accounts. For [!DNL Target Standard] accounts, notifications are received by all publishers and approvers.
+All of these notifications are configurable. [!DNL Recommendations] is a [!DNL Target Premium] feature and is not available in [!DNL Target Standard].
 
-  Notifications are formatted like the following samples:
+To mark an individual notification as read, hover over the notification and click the **[!UICONTROL Mark as Read]** ( ![Mark as Read icon](/help/main/assets/icons/CheckmarkCircle.svg) ) icon. To mark all notifications as read or to view all notifications, click **[!UICONTROL Mark as Read]** or **[!UICONTROL View All]** at the bottom of the panel.
 
-  * `Activity {target.activity.name} has been activated`
-  
-  * `Activity {target.activity.name} has been deactivated`
+To set a reminder to be notified again, hover over a notification and click the **[!UICONTROL Snooze]** ( ![Snooze icon](/help/main/assets/icons/Clock.svg) ) icon. Then select when to be notified: 5 minutes, 15 minutes, one hour, or tomorrow.
 
-* **Profile scripts**: Notifications when a profile script is activated or deactivated, either manually or by [!DNL Target].
+### Announcements
 
-  Notifications are configurable and are received, by default, by product admins and approvers for both [!DNL Target Premium] and [!DNL Target Standard] accounts.
-
-  Notifications are formatted like the following samples:
-
-  * `Profile Script {target.profileScript.name} has been activated`
-  * `Profile Script {target.profileScript.name} has been deactivated`
-
-* **Recommendations feeds**: Notifications when a [!DNL Recommendations] feed is activated or deactivated, either manually or by [!DNL Target]. Notifications are also sent when a [!DNL Recommendations] feed fails.
-
-  Notifications are configurable and are received, by default, by product admins and approvers for [!DNL Target Premium] accounts. [!DNL Recommendations] is a [!DNL Target Premium] feature and is not available in [!DNL Target Standard].
-
-  Notifications are formatted like the following samples:
-
-  * `Feed  {target.feed.name} has been activated`
-  * `Feed {target.feed.name} has been deactivated`
-  * `Feed {target.feed.name} has failed`
-  * `Feed {target.feed.name} has failed to import from source`
-
-You can mark individual notifications as read by hovering over the desired notification and then clicking the **[!UICONTROL Mark as Read]** ( ![Mark as Read icon](/help/main/assets/icons/CheckmarkCircle.svg) ) icon. You can mark all notifications as read or view all notifications by clicking **[!UICONTROL Mark as Read]** or **[!UICONTROL View All]** at the bottom of the panel.
-
-You can also set a reminder to be notified again by hovering over a notification, clicking the **[!UICONTROL Snooze]** ( ![Snooze icon](/help/main/assets/icons/Clock.svg) ) icon. You can then select when you want to be notified: 5 minutes, 15 minutes, one hour, or tomorrow.
-
-#### Announcements
-
-Proactive announcements alert you to outage events and maintenance events.
-
-More in-depth information can be found on the [Adobe Status](https://status.adobe.com/) page.
+Announcements alert users to outage events and maintenance events. More in-depth information is available on the [Adobe Status](https://status.adobe.com/) page.
 
 ### Configure notifications and announcements
 
-To edit your notifications preferences:
+The notification preferences control how and when [!DNL Target] notifications are delivered.
 
 1. Click the **[!UICONTROL Edit Preferences]** ( ![Edit Preferences icon](/help/main/assets/icons/Setting.svg) ) icon, then click **[!UICONTROL Notifications]** in the left rail.
-1. Under **[!UICONTROL Target]**, select how you want to be notified:
+
+    ![Edit Preferences icon](assets/edit_pref.png)
+
+1. Under **[!UICONTROL Target]**, select how to be notified:
 
    * **[!UICONTROL In-app]**
    * **[!UICONTROL Email]**
    * [!DNL Slack]
 
-1. Select the categories that you want to be considered high priority.
+1. Select the categories to be considered high priority.
 
    >[!NOTE]
    >
    >**[!UICONTROL New releases]** and **[!UICONTROL Updates on content]** are the only notification categories that apply to [!DNL Target]. The other categories apply to other [!DNL Adobe] solutions.
 
-1. Select the notifications for which you would like to see alerts display in your browser. 
+1. Select the notifications for which alerts display in the browser.
 
-   These alerts appear in the top-right corner of your browser for a few seconds. You can choose to see high-priority categories, all categories, or to hide all notification pop-ups. You can also configure if you want the notifications to remain visible until you dismiss them or you can configure the notification duration.
+   These alerts appear in the top-right corner of the browser for a few seconds. Choose to see high-priority categories, all categories, or to hide all notification pop-ups. It is also possible to configure whether the notifications remain visible until dismissed, or to configure the notification duration.
 
-1. Select the frequency at which you want to receive notification emails:
+    ![Edit Preferences icon](assets/edit_pref_2.png)
+
+1. Select the frequency at which notification emails are received:
 
    * **[!UICONTROL Do not send emails]**
    * **[!UICONTROL Instant notifications]**
    * **[!UICONTROL Daily digest]**
    * **[!UICONTROL Weekly digest]**
 
-1. Configure Slack notifications for a workspace. 
-
-### Apps switcher
-
-The Apps switcher lets you quickly access the [!DNL Adobe Experience Cloud] solutions that you have access to.
-
-![Apps switcher](/help/main/c-intro/assets/apps.png)
-
-### Profile
-
-Click your profile avatar to edit your [!DNL Adobe Experience Cloud] preferences or to sign out of [!DNL Target]. You can also access or edit your [!DNL Adobe] profile.
-
-![Profile avatar](/help/main/c-intro/assets/change-language.png)
-
-Now, let's discuss the tabs along the left side of the [!DNL Target] header.
-
-## Activities
-
-The **[!UICONTROL Activities]** list is the default view when you open [!DNL Target]. You can create activities from this page and manage existing activities.
-
-See [Activities](/help/main/c-activities/activities.md) for in-depth information about the activity types available in [!DNL Target] and to learn more about the **[!UICONTROL Activity]** list's user interface.
-
-## Audiences
-
-Click the **[!UICONTROL Audiences]** tab to display the **[!UICONTROL Audiences]** list where you can create audiences and manage existing audiences.
-
-An audience is a group of similar activity entrants who see a targeted activity. An audience is a group of people with the same characteristics, such as a new visitor, a returning visitor, or returning visitors from the Midwest. The **[!UICONTROL Audience]** feature allows you to target different content and experiences to specific audiences to optimize your digital marketing by displaying the right messages to the right people at the right time. If a visitor is identified as part of a target audience, [!DNL Target] determines which experience to display, based on criteria defined during activity creation.
-
-See [Create audiences](/help/main/c-target/c-audiences/create-audience.md) for in-depth information about the audience types in [!DNL Target] and to learn more about the **[!UICONTROL Audience]** list's user interface.
-
-## Offers
-
-Click the **[!UICONTROL Offers]** tab to display the **[!UICONTROL Offers]** list where you can create experiences and offers and manage existing experiences and offers.
-
-An experience can be an offer, image, text, button, video, combination of these various elements on a page, an entire web page, or a set of pages that perhaps form a purchase funnel or some other logical sequence of pages. It can also be the response of a voice assistant, a customer service script, or even a personalized flavor from a drink machine. You test or personalize experiences in [!DNL Target] activities.
-
-See [Offers](/help/main/c-experiences/c-manage-content/manage-content.md) for in-depth information about the offer types in [!DNL Target] and to learn more about the **[!UICONTROL Offer]** list's user interface.
-
-## Recommendations
-
-Click the **[!UICONTROL Recommendations]** tab to access [!DNL Target Recommendations].
-
->[!NOTE]
->
->**[!UICONTROL Recommendations]** activities are available as part of the [!DNL Target Premium] solution. **[!UICONTROL Recommendations]** activities are not available in [!DNL Target Standard] without a [!DNL Target Premium] license. For more information, see [Target Premium](/help/main/c-intro/intro.md#premium).
-
-**[!UICONTROL Recommendations]** activities automatically display products or content that might interest your customers based on previous user activity or other algorithms. Recommendations help direct customers to relevant items that they might otherwise not know about.
-
-See [Recommendations](/help/main/c-recommendations/recommendations.md) for in-depth information about **[!UICONTROL Recommendations]** in [!DNL Target] and to learn more about the **[!UICONTROL Recommendations]** user interface.
-
-## Administration
-
-Click the **[!UICONTROL Administration]** tab to access the **[!UICONTROL Administration]** pages.
-
-The **[!UICONTROL Administration]** pages let you administer [!DNL Target], including configuration settings for the **[!UICONTROL Visual Experience Composer]** (VEC), reporting, [!DNL Scene7] configuration, implementation, hosts, environments, response tokens, users, and recommendations.
-
-See [Administer Target overview](/help/main/administrating-target/administrating-target.md) for in-depth information and to learn more about the user interface.
-
-## Visual Experience Composer (VEC)
-
-In addition to the [!DNL Target] UI, you should familiarize yourself with the VEC UI. For more information, see [[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). 
+1. Configure Slack notifications for a workspace.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}
