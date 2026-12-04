@@ -66,7 +66,7 @@ Enterprise user permissions are a means of formally administering enterprise-wid
 
 {{permissions-update}}
 
-[!DNL Target Premium] customers follow the instructions in this article and in [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md). To tell which license applies to the organization, see [User management](/help/main/administrating-target/c-user-management/user-management.md).
+[!DNL Target Premium] customers follow the instructions in this article and in [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md). To tell which license applies to the organization, see [Manage users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md).
 
 >[!IMPORTANT]
 >

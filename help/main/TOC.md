@@ -62,9 +62,7 @@ feature-set: Target
    + [Environments](/help/main/administrating-target/environments.md)
    + [Allowlisted URLs](administrating-target/allowlisted-urls.md)
    + [Response tokens](administrating-target/response-tokens.md)
-   + Manage users {#manage-users}
-      + [User management](administrating-target/c-user-management/user-management.md)
-      + [Get started with users](administrating-target/c-user-management/c-user-management/user-management.md)
+   + [Manage users](administrating-target/c-user-management/c-user-management/user-management.md)
    + [Recommendations](/help/main/administrating-target/recommendations-settings.md)
 + Implement Target {#implement-target}
     + [Get started with implementing Target](c-implementing-target/implementing-target.md) 

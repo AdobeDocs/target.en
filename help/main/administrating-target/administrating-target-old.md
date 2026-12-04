@@ -29,6 +29,6 @@ To access the **[!UICONTROL Administration]** menu items, click **[!UICONTROL Ad
 * [Hosts](/help/main/administrating-target/hosts.md)
 * [Environments](/help/main/administrating-target/environments.md)
 * [Response Tokens](/help/main/administrating-target/response-tokens.md)
-* [Users](/help/main/administrating-target/c-user-management/user-management.md)
+* [Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)
 
 ![Adobe Target Administration menu](/help/main/administrating-target/assets/administration.png)

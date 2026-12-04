@@ -32,7 +32,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-The first tasks are to get invited, accept the invitation and link the [!DNL Target] account, and assign the **[!UICONTROL Approver]** role. After these tasks, set up the users for [!DNL Target Standard] or [!DNL Target Premium] as described in [User management](/help/main/administrating-target/c-user-management/user-management.md).
+The first tasks are to get invited, accept the invitation and link the [!DNL Target] account, and assign the **[!UICONTROL Approver]** role. After these tasks, set up the users for [!DNL Target Standard] or [!DNL Target Premium] as described in [Manage users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md).
 
 When ready to configure account defaults, see [Get started with administering Target](/help/main/administrating-target/administrating-target.md). For help finding **[!UICONTROL Administration]** in the UI, see [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md).
 
