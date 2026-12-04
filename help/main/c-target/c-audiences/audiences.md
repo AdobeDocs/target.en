@@ -113,7 +113,7 @@ The following audience definition card is accessed by clicking the **[!UICONTROL
 
 The audience definition card shows they audience's type, source, and attributes. Click **[!UICONTROL View full details]** to see other activities that reference that audience, if applicable. If you are viewing an audience definition card from an activity's **[!UICONTROL Overview]** page, click **[!UICONTROL Audience Usage]**.
 
-The audience usage information can help you avoid accidental impact to other activities while editing audiences. Information includes **[!UICONTROL Live Activities]**, **[!UICONTROL Inactive Activities]**, **[!UICONTROL Archived Activities]**, and **[!UICONTROL Syncing Activities]**. This feature is available for all audiences (Library audiences and [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
+The audience usage information can help you avoid accidental impact to other activities while editing audiences. Information includes **[!UICONTROL Live Activities]**, **[!UICONTROL Inactive Activities]**, **[!UICONTROL Archived Activities]**, and **[!UICONTROL Syncing Activities]**. This feature is available for all audiences (Library audiences and [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)).
 
 If an audience is [combined with another audience](/help/main/c-target/combining-multiple-audiences.md) and the combined audience is used to create an activity, the usage information for both audiences lists that newly created activity.
 

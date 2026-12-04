@@ -29,11 +29,11 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn the answers to frequently asked questions about sharing metrics, audiences and reports when [!DNL Analytics] is used as the reporting source for [!DNL Target] (A4T).
+**On this page:** Learn the answers to frequently asked questions about sharing metrics, audiences, and reports when [!DNL Analytics] is used as the reporting source for [!DNL Target] (A4T).
 
 >[!ENDSHADEBOX]
 
-This page answers frequently asked questions about sharing metrics, audiences and reports when [!DNL Adobe Analytics] is used as the reporting source for [!DNL Adobe Target] (A4T).
+Analytics for [!DNL Target] (A4T) enables [!DNL Adobe Analytics] reporting for [!DNL Adobe Target] activities. The following answers explain how to share the metrics, audiences (segments), and reports of such activities with other users.
 
 +++ Curating a report for different groups of users
 

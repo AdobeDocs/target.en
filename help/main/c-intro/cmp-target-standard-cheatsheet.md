@@ -213,7 +213,7 @@ There are two options:
 
 +++ Can I create an audience segment in an activity that is specific to the activity? Such an audience should not be created in the Audience Library because there is no reuse.
 
-The [Activity-Only Audience feature](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) defines audiences that are local to the activity.
+The [Activity-Only Audience feature](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) defines audiences that are local to the activity.
 
 +++
 

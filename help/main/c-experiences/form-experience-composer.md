@@ -74,9 +74,9 @@ Each activity needs a name, at least one location and the audiences that qualify
 
     ![](assets/form_2.png)
 
-1. Click **[!UICONTROL Add Audience Refinements]**, select one or more [audiences](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522), then click **[!UICONTROL Done]**.
+1. Click **[!UICONTROL Add Audience Refinements]**, select one or more [audiences](/help/main/c-target/target.md#get-started-audiences), then click **[!UICONTROL Done]**.
 
-   In the **[!UICONTROL Form-Based Experience Composer]**, full audience functionality has replaced refinements. Refinements of existing activities were migrated to [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+   In the **[!UICONTROL Form-Based Experience Composer]**, full audience functionality has replaced refinements. Refinements of existing activities were migrated to [activity-only audiences](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience).
 
 ## Add content to a location {#add-content}
 

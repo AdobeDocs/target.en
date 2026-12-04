@@ -214,8 +214,7 @@ feature-set: Target
       + [Customer attributes](c-target/c-visitor-profile/working-with-customer-attributes.md)
       + [Real-time profile syncing for mbox3rdPartyId](c-target/c-visitor-profile/3rd-party-id.md)
       + [Profile and variable glossary](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-   + Targets and audiences FAQ {#faq-audiences}
-      + [Targets and audiences FAQ](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+   + [Targets and audiences FAQ](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + Experiences and offers {#experiences}
    + [Get started with experiences and offers](c-experiences/experiences.md)
    + Visual Experience Composer (VEC) {#vec}
