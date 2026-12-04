@@ -60,7 +60,7 @@ Uploaded entities and entity attributes expire after 61 days. This means:
 
 ### Feeds list
 
-The [!UICONTROL Feeds] list (**[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]**) provides information about any feeds that you have created. It contains the following columns:
+The **[!UICONTROL Feeds]** list (**[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]**) provides information about any feeds that you have created. It contains the following columns:
 
 | Column | Description |
 |---|---|
@@ -229,7 +229,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] product classifications {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-The [!DNL Adobe Analytics] Product classification is the only classification available for recommendations. For more information about this classification file, see [About classifications](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html) in the *Analytics Components* guide. It is possible that not all the information you need for recommendations is available in your current implementation, so follow this user guide if you want to add to your classifications file.
+The [!DNL Adobe Analytics] Product classification is the only classification available for recommendations. For more information about this classification file, see [About classifications](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html). It is possible that not all the information you need for recommendations is available in your current implementation, so follow this user guide if you want to add to your classifications file.
 
 >[!IMPORTANT]
 >
@@ -312,7 +312,7 @@ The source determines where [!DNL Recommendations] retrieves the entity data tha
 
 1. (Optional) If you want the feed to belong to an environment (host group), select the host group.
 
-   By default the feed belongs to all host groups. This ensures that items in this feed are available in any environment. For more information, see [Hosts](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E).
+   By default the feed belongs to all host groups. This ensures that items in this feed are available in any environment. For more information, see [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
 1. Click **[!UICONTROL Save]**.
 

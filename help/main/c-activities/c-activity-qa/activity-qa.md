@@ -194,7 +194,7 @@ The following table lists the parameters that can be allowlisted in your domain:
 |`at_preview_evaluate_as_true_audience_ids`|String|Empty|Underscore-separated ("_") list of segment IDs that should always (at targeting and reporting level) be evaluated as "true" in the scope of the [!DNL Target] request.|
 |`_AT_Debug`|String|Window or console|Console logging or new window.|
 |`adobe_mc_ref`|||Passes the referring URL of the default page to the new page. When used with `AppMeasurement.js` version 2.1 (or later), [!DNL Adobe Analytics] uses this parameter value as the referring URL on the new page.|
-|`adobe_mc_sdid`|||Passes the [!DNL Supplemental Data Id] (SDID) and [!DNL Experience Cloud Org Id] from the default page to the new page. Passing these IDs allows [!UICONTROL Analytics for Target] (A4T) to "stitch" together the [!DNL Target] request on the default page with the [!DNL Analytics] request on the new page.|
+|`adobe_mc_sdid`|||Passes the [!DNL Supplemental Data Id] (SDID) and [!DNL Experience Cloud Org Id] from the default page to the new page. Passing these IDs allows **[!UICONTROL Analytics for Target]** (A4T) to "stitch" together the [!DNL Target] request on the default page with the [!DNL Analytics] request on the new page.|
 
 +++
 
@@ -210,12 +210,12 @@ The following table lists the various activity types and indicates whether **[!U
 
 |Activity type|at.js 1.x|at.js 2.x|Platform Web SDK|
 | --- | --- | --- | --- |
-|[!UICONTROL A/B Test]|Yes|Yes|Yes|
-|[!UICONTROL Auto-Allocate]|Yes|Yes|Yes|
-|[!UICONTROL Auto-Target]|Yes|Yes|Yes|
-|[!UICONTROL Automated Personalization] (AP)|Yes|Yes|Yes|
-|[!UICONTROL Experience Targeting] (XT)|Yes|Yes|Yes|
-|[!UICONTROL Multivariate Test] (MVT)|Yes|Yes|Yes|
-|[!UICONTROL Recommendations]|Yes|Yes|Yes|
+|**[!UICONTROL A/B Test]**|Yes|Yes|Yes|
+|**[!UICONTROL Auto-Allocate]**|Yes|Yes|Yes|
+|**[!UICONTROL Auto-Target]**|Yes|Yes|Yes|
+|**[!UICONTROL Automated Personalization]** (AP)|Yes|Yes|Yes|
+|**[!UICONTROL Experience Targeting]** (XT)|Yes|Yes|Yes|
+|**[!UICONTROL Multivariate Test]** (MVT)|Yes|Yes|Yes|
+|**[!UICONTROL Recommendations]**|Yes|Yes|Yes|
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

@@ -25,11 +25,11 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to add, edit, and delete a recommendation as an offer in [!UICONTROL A/B Test] and [!UICONTROL Experience Targeting] (XT) activities.
+**On this page:** Learn how to add, edit, and delete a recommendation as an offer in **[!UICONTROL A/B Test]** and **[!UICONTROL Experience Targeting]** (XT) activities.
 
 >[!ENDSHADEBOX]
 
-In addition to [!UICONTROL Recommendations] activities, recommendations can be included inside [!UICONTROL A/B Test] (including [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target]) and [!UICONTROL Experience Targeting] (XT) activities. This allows the following:
+In addition to **[!UICONTROL Recommendations]** activities, recommendations can be included inside **[!UICONTROL A/B Test]** (including **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]**) and **[!UICONTROL Experience Targeting]** (XT) activities. This allows the following:
 
 * Test and target recommendations and non-recommendations content within the same activity.
 * Experiment with the placement of recommendations on the page, including the order of multiple recommendations.
@@ -38,7 +38,7 @@ In addition to [!UICONTROL Recommendations] activities, recommendations can be i
 
 ## Add a recommendation as an offer {#add-recs-offer}
 
-A recommendation is added as an offer while an experience is created with the [!UICONTROL Visual Experience Composer] (VEC) in an [!UICONTROL A/B Test] or XT activity.
+A recommendation is added as an offer while an experience is created with the **[!UICONTROL Visual Experience Composer]** (VEC) in an **[!UICONTROL A/B Test]** or XT activity.
 
 1. Start the three-step guided workflow of the VEC to create an [A/B Test](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) or [Experience Targeting](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT) activity.
 
@@ -67,7 +67,7 @@ A recommendation is added as an offer while an experience is created with the [!
 
 1. Click **[!UICONTROL Save]**.
 
-1. Finish configuring the [!UICONTROL A/B Test] or XT activity with the three-step guided workflow.
+1. Finish configuring the **[!UICONTROL A/B Test]** or XT activity with the three-step guided workflow.
 
 ## Edit a recommendations offer {#edit-recs-offer}
 
@@ -96,7 +96,7 @@ Click the offer to remove, then click the bin icon ( ![Bin icon](assets/Smock_De
 
 ## View the status of a recommendations offer {#status}
 
-The status of the recommendations offer (algorithm) displays at the bottom of the **[!UICONTROL Overview]** page for [!UICONTROL A/B Test] and XT activities that contain recommendations offers. The status is one of the following:
+The status of the recommendations offer (algorithm) displays at the bottom of the **[!UICONTROL Overview]** page for **[!UICONTROL A/B Test]** and XT activities that contain recommendations offers. The status is one of the following:
 
 * **[!UICONTROL Results Ready]**
 * **[!UICONTROL Results Not Ready]**

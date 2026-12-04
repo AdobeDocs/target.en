@@ -47,11 +47,11 @@ Audience URL targeting looks for an exact URL match. If the URL matches, Target 
 
 Beyond audience targeting on the URL, you can also specify specific values that can be in the query.
 
-Audience URL targeting and URL targeting added via [!UICONTROL Template Rules] evaluate as URL targeting (see URL targeting below).
+Audience URL targeting and URL targeting added via **[!UICONTROL Template Rules]** evaluate as URL targeting (see URL targeting below).
 
 ### URL targeting {#url-targeting}
 
-To apply URL targeting, while creating an audience, click drag **[!UICONTROL Site Pages]** and drop it into the [!UICONTROL Create Audiences] pane, click **[!UICONTROL Site Pages]**, select an option from the first drop-down list ([!UICONTROL Current Page], [!UICONTROL Previous Page], or [!UICONTROL Landing Page]), select [!UICONTROL URL] from the second drop-down list, specify an evaluator, then specify the desired URL.
+To apply URL targeting, while creating an audience, click drag **[!UICONTROL Site Pages]** and drop it into the **[!UICONTROL Create Audiences]** pane, click **[!UICONTROL Site Pages]**, select an option from the first drop-down list (**[!UICONTROL Current Page]**, **[!UICONTROL Previous Page]**, or **[!UICONTROL Landing Page]**), select **[!UICONTROL URL]** from the second drop-down list, specify an evaluator, then specify the desired URL.
 
 ![Site Pages > Current Page > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -88,7 +88,7 @@ By default, traffic is split evenly between experiences. However, you can specif
 
 ## Which experience displays if a user qualifies for an activity that contains multiple experiences with multiple qualifying audiences? {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-The user qualifies for the first experience/audience that displays on the activity's [!UICONTROL Target] page.
+The user qualifies for the first experience/audience that displays on the activity's **[!UICONTROL Target]** page.
 
 For example, assume that the experience/audience lists Windows as Experience A, iOS as Experience B, and California as Experience C. A user from California using a Windows device qualifies for both Experience A (Windows audience) and Experience C (California audience). This user would be shown Experience A because it displays in the list above Experience C on the Targets page.
 
@@ -104,7 +104,7 @@ Some Target audiences are predefined, such as "New Visitors" and "Returning Visi
 
 ## Why are all profile parameters not showing in the [!DNL Target] user interface? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] has a limit of 50 unique profile attributes per mbox call. If you need to pass more than 50 profile attributes to [!DNL Target], you can pass them using the [!UICONTROL Profile Update] API method. For more information, see [Profile Update](https://developers.adobetarget.com/api/#authentication-tokens) in the Adobe Target API documentation.
+[!DNL Target] has a limit of 50 unique profile attributes per mbox call. If you need to pass more than 50 profile attributes to [!DNL Target], you can pass them using the **[!UICONTROL Profile Update]** API method. For more information, see [Profile Update](https://developers.adobetarget.com/api/#authentication-tokens) in the Adobe Target API documentation.
 
 ## Why are visitors seeing experiences for an AP activity that they should not see? {#section_41CECEAE0881446A8D9F3B016857914B}
 

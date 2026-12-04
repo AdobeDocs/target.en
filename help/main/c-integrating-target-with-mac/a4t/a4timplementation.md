@@ -67,11 +67,11 @@ The following steps deploy the integration to a site that uses at.js. The requir
 
 1. Implement the Experience Cloud Visitor ID service, which identifies users across [!DNL Adobe Experience Cloud] solutions. Implement or migrate to the required version of the Experience Cloud Visitor ID.
 
-    For setup instructions, see [Implement the Experience Cloud ID Service for Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html) in the *Experience Cloud Visitor ID Service* documentation.
+    For setup instructions, see [Implement the Experience Cloud ID Service for Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html).
 
 1. Update AppMeasurement for JavaScript or s_code. Implement or migrate to the required version of appMeasurement.js.
 
-    For a new implementation, see [JavaScript implementation overview](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html) in the *Analytics Implementation Guide*. For a migration, see [Migrating to AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html) in the same guide.
+    For a new implementation, see [JavaScript implementation overview](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html). For a migration, see [Migrating to AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html).
 
 1. Download and update at.js. Implement or migrate to the required version of at.js using the production account. No modifications are required in the code.
 
@@ -111,7 +111,7 @@ The following steps deploy the integration to a site that uses at.js. The requir
     }
     ```
 
-    The payload can then be forwarded to [!DNL Analytics] via the [Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). For Auto-Allocate and Auto-Target activities, the sessionId must also be forwarded. For more information, see [Analytics for Target (A4T) reporting](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} in the *Adobe Target SDKs* guide.
+    The payload can then be forwarded to [!DNL Analytics] via the [Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). For Auto-Allocate and Auto-Target activities, the sessionId must also be forwarded. For more information, see [Analytics for Target (A4T) reporting](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}.
 
     +++
 

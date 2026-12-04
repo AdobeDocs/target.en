@@ -1,7 +1,7 @@
 ---
 keywords: workspaces;manage property;permissions;product configuration;product profile;roles;project;observer;editor;approver;publisher
 description: Learn how to create separate workspaces (product profiles) and then assign users different roles and permissions for individual pages, properties, or web sites.
-title: What Are Enterprise User Permissions and How Do I Use Them?
+title: Enterprise user permissions
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Administration & Configuration
 role: Admin
@@ -48,123 +48,81 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Enterprise user permissions
+# Enterprise user permissions {#enterprise-permissions}
 
-Enterprise user permissions are a means of formally administering enterprise-wide user access to [!DNL Adobe Target]. Add users to [!DNL Target], assign permissions based on their roles, and create workspaces for teams based on different departments, global locations, channels, and other logical groupings. You can assign users the roles of [!UICONTROL Observer], [!UICONTROL Editor], [!UICONTROL Approver], or [!UICONTROL Publisher].
+>[!BEGINSHADEBOX]
 
-{{permissions-update}}
+**On this page:** Learn how enterprise user permissions work in [!DNL Target Premium]: the terms, the permissions model, example scenarios, caveats, and answers to common questions.
 
-## Determine whether you have access to enterprise user permissions
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
->[!UICONTROL Properties and Permissions] functionality is available as part of the [!DNL Target] Premium solution. They are not available in [!DNL Target] Standard without a [!DNL Target] Premium license.
+>**[!UICONTROL Properties and Permissions]** functionality is available as part of the [!DNL Target] Premium solution. They are not available in [!DNL Target] Standard without a [!DNL Target] Premium license.
 >
->Your [!DNL Target] implementation can be using any version of at.js or [!DNL Adobe Experience Platform Web SDK].
+>The [!DNL Target] implementation can use any version of at.js or [!DNL Adobe Experience Platform Web SDK].
 
-You can tell whether your organization has a Standard or Premium license by clicking the [!UICONTROL Administration] link at the top of the [!DNL Target] UI.
+Enterprise user permissions are a means of formally administering enterprise-wide user access to [!DNL Adobe Target]. Add users to [!DNL Target], assign permissions based on their roles, and create workspaces for teams based on different departments, global locations, channels, and other logical groupings. Users can be assigned the roles of **[!UICONTROL Observer]**, **[!UICONTROL Editor]**, **[!UICONTROL Approver]**, or **[!UICONTROL Publisher]**.
 
-* **[!DNL Target Standard] Customers**: If you see the [!UICONTROL Users] tab ([!UICONTROL Administration > Users]) (and not the [!UICONTROL Properties] tab), your organization has a [!DNL Target Standard] license. [!DNL Target Standard] customers should follow the instructions in [Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) to add users and assign permissions in the [!DNL Adobe Admin Console].
+{{permissions-update}}
 
-* **[!DNL Target Premium] Customers**: If you see the [!UICONTROL Properties] tab ([!UICONTROL Administration > Properties]) and the [!UICONTROL Users] tab, your organization has a [!DNL Target Premium] license. [!DNL Target Premium] customers should follow the instructions in this article and in [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
-
-## Before you get started with enterprise permissions
+[!DNL Target Premium] customers follow the instructions in this article and in [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md). To tell which license applies to the organization, see [Manage users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md).
 
 >[!IMPORTANT]
 >
->Ensure that you read the [Caveats](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#section_9714311B1CD9497A86F4910F8AE635E2) section below before proceeding with enterprise permissions.
+>Read the [Caveats](#caveats) section before proceeding with enterprise permissions.
 
-## Terms and definitions used in this section {#section_F8D229544FEA41C3BC2EFD1F95AA0116}
+## Terms and definitions {#terms}
 
-The following terms are used throughout this section and might be new to users wanting to use the Properties and Permissions functionality in [!DNL Target] Premium.
+The following terms are used throughout this article and might be new to users wanting to use the Properties and Permissions functionality in [!DNL Target] Premium.
 
-### Property
-
-Properties are similar in nature to properties within [!DNL Adobe Experience Platform] in that they use a unique snippet of code to differentiate them.
-
-A web property is a library of rules and one embed code. A web property can be any grouping of one or more domains and subdomains.
-
-Properties are enabled by adding a specific name/value pair as a parameter with any call (Target call, api call, and so on) to [!DNL Target].
-
-Properties belong to specific channels (Web, Mobile, Email, or API/Other).
-
-### Workspace (Product Profile) {#workspace}
-
-A workspace lets an organization assign a specific set of users to a specific set of properties. In many ways, a workspace is similar to a report suite in [!DNL Adobe Analytics].
-
-Note: Workspaces are known as [!UICONTROL Product Profiles] in the [!DNL Adobe Admin Console for Enterprise].
-
-If you are part of a multi-national organization, you might have a workspace for your European web pages, properties, or sites and another workspace for your American web pages, properties, or sites. If you are part of a multi-brand organization, you might have a separate workspace for each of your brands.
-
-Users can be part of multiple workspaces and can even have different roles within each workspace.
-
-Users can have different views of [!DNL Adobe Target] by moving between workspaces, similar to how [!DNL Analytics] users have different views of [!DNL Analytics] by moving between Report Suites.
-
-Workspaces can include completely different audiences, code offers, and activities.
-
-All audiences and activities created before the new Enterprise Permissions model migration are grouped in the "Default Workspace," discussed below.
-
-All activities created via [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe Mobile Services], and [!DNL Adobe Target Classic] are part of the "Default Workspace."
-
-### Default workspace
-
-All existing workspaces (product profiles) within [!DNL Admin Console] are merged into a single workspace called "Default Workspace" during your organization's migration to the new Enterprise Permissions model.
+|Term|Definition|
+|---|---|
+|Property|Properties are similar in nature to properties within [!DNL Adobe Experience Platform] in that they use a unique snippet of code to differentiate them. A web property is a library of rules and one embed code, and it can be any grouping of one or more domains and subdomains.<br><br>Properties are enabled by adding a specific name/value pair as a parameter with any call (Target call, API call, and so on) to [!DNL Target]. Properties belong to specific channels (Web, Mobile, Email, or API/Other).|
+|Workspace (Product Profile)|A workspace lets an organization assign a specific set of users to a specific set of properties. In many ways, a workspace is similar to a report suite in [!DNL Adobe Analytics]. Workspaces are known as **[!UICONTROL Product Profiles]** in the [!DNL Adobe Admin Console for Enterprise].<br><br>Users can be part of multiple workspaces and can even have different roles within each workspace. Users can have different views of [!DNL Adobe Target] by moving between workspaces, similar to how [!DNL Analytics] users have different views of [!DNL Analytics] by moving between Report Suites. Workspaces can include completely different audiences, code offers, and activities.<br><br>All audiences and activities created before the migration to the new Enterprise Permissions model are grouped in the "Default Workspace." All activities created via [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe Mobile Services], and [!DNL Adobe Target Classic] are also part of the "Default Workspace."|
+|Default workspace|All existing workspaces (product profiles) within the [!DNL Admin Console] are merged into a single workspace called "Default Workspace" during the migration of an organization to the new Enterprise Permissions model. All user roles and access to all [!DNL Target] functionality remain the same as they were before the migration.|
+|User groups|User groups, such as Developers, Analysts, Marketers, and Executives, can be created, and privileges can then be assigned across multiple Adobe products and workspaces. Assigning a new team member all the appropriate privileges across different Adobe products can be as easy as adding the team member to a specific user group.|
+|Roles and permissions|Roles and permissions determine the access levels that users have to create and manage activities in the [!DNL Target] implementation. The roles are described in the table that follows.|
+|Channel|Channel refers to the content type of where [!DNL Target] activities are delivered: webpages, mobile apps, email messages, and so forth. An activity is created in the currently selected workspace, and the first dialog box offers channel selection options to choose the desired channel for the activity: Web, Mobile App, Email, or Other/API.|
 
 >[!IMPORTANT]
 >
 >Do not delete the Default Workspace.
 
-All user roles and access to all [!DNL Target] functionality remains the same as they were before the migration to the new Enterprise Permissions model.
+In [!DNL Target], roles include the following:
 
-### User groups
+|Role|Description|
+|---|---|
+|**[!UICONTROL Approver]**|Can create, edit, and activate or stop activities.|
+|**[!UICONTROL Editor]**|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
+|**[!UICONTROL Observer]**|Can view activities, but cannot create or edit them.|
+|**[!UICONTROL Publisher]**|Similar to the **[!UICONTROL Observer]** role (can view activities, but cannot create or edit them). However, the **[!UICONTROL Publisher]** role has the additional permission to activate activities.|
 
-You can create user groups, such as Developers, Analysts, Marketers, and Executives. You can then assign privileges across multiple Adobe products and workspaces. Assigning a new team member all the appropriate privileges across different Adobe products can be as easy as adding them to a specific user group.
+## Permissions overview {#permissions-overview}
 
-### Roles and permissions {#roles-permissions}
+The following information explains the way permissions were enforced previously in [!DNL Target] and how they are enforced with the **[!UICONTROL Properties]** and **[!UICONTROL Permissions]** functionality.
 
-Roles and permissions determine the access levels that users have to create and manage activities in your [!DNL Target] implementation. In [!DNL Target], roles include the following:
+The [!DNL Target] **[!UICONTROL Permissions]** model has the following permission roles: Observer, Editor, and Approver. The Observer role is not shown in the illustrations in this article.
 
-| Role | Description |
-|--- |--- |
-|[!UICONTROL Approver]|Can create, edit, and activate or stop activities.|
-|[!UICONTROL Editor]|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
-|[!UICONTROL Observer]|Can view activities, but cannot create or edit them.|
-|[!UICONTROL Publisher]|Similar to the [!UICONTROL Observer] role (can view activities, but cannot create or edit them). However, the [!UICONTROL Publisher] role has the additional permission to activate activities.|
+![permissions_1 image](assets/permissions_1.png)
 
-### Channel
+Each role has different levels of permissions, as described in [Terms and definitions](#terms).
 
-Channel refers to the content type of where your [!DNL Target] activities are delivered: webpages, mobile apps, email messages, and so forth.
+### Previously {#permissions-previous}
 
-When you create an activity, it is created in the currently selected workspace. You see channel selection options in the first dialog box that lets you choose the desired channel for the activity: Web, Mobile App, Email, or Other/API.
+The role of each user applied to every page, property, or site in the account that includes [!DNL Target] tags, as shown below:
 
-## Permissions overview {#section_DC2172520DA84605B218A5E9FB6D187A}
+![permissions_2 image](assets/permissions_2.png)
 
-The following information explains the way permissions were enforced previously in [!DNL Target] and how they are enforced using the [!UICONTROL Properties] and [!UICONTROL Permissions] functionality.
+### Now {#permissions-now}
 
-The new [!UICONTROL Permissions] functionality lets you create different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). Projects allow you to assign different permissions for a single user that dictate that user's access rights for each project. These distinct projects can be compared to the way that report suites work in [!DNL Adobe Analytics]. Each project can have specific users with specific roles that apply to a set of properties. The result is that customers are able to restrict the view, edit, and approval access to their users based on region, environment (dev/stage/prod), channel, or other custom criteria, as shown below:
+The new **[!UICONTROL Permissions]** functionality allows creating different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). Projects allow assigning different permissions to a single user that dictate the access rights of that user for each project. These distinct projects can be compared to the way that report suites work in [!DNL Adobe Analytics]. Each project can have specific users with specific roles that apply to a set of properties. The result is that customers can restrict the view, edit, and approval access of their users based on region, environment (dev/stage/prod), channel, or other custom criteria, as shown below:
 
 ![permissions image](assets/permissions.png)
 
 For example, a specific user might have "approval" access on the Americas websites but only "view" access on the European mobile app. That same user might not have any access to even view the activities offered on web and mobile properties in the APAC region.
 
-The [!DNL Target] [!UICONTROL Permissions] model has the following permission roles (Observer, Editor, Approver, and Observer). The Observer role is not shown in illustrations in this article.
-
-![permissions_1 image](assets/permissions_1.png)
-
-Each role has different levels of permissions:
-
-| Role | Description |
-|--- |--- |
-|Approver|Can create, edit, and activate or stop activities.|
-|Editor|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
-|Observer|Can view activities, but cannot create or edit them.|
-|Publisher|Similar to the Observer role (can view activities, but cannot create or edit them). However, the Publisher role has the additional permission to activate activities.|
-
-It is important to note that each user's role applies to every page, property, or site in your account that includes [!DNL Target] tags, as shown below:
-
-![permissions_2 image](assets/permissions_2.png)
-
-The new [!DNL Target] [!UICONTROL Permissions] model has the same three permission roles (Observer, Editor, and Approver); however, you can assign a user's permissions roles separately for individual pages, properties, or sites, as shown below:
+The new [!DNL Target] **[!UICONTROL Permissions]** model has the same three permission roles (Observer, Editor, and Approver). However, the permission roles of a user can be assigned separately for individual pages, properties, or sites, as shown below:
 
 ![permissions_3 image](assets/permissions_3.png)
 
@@ -176,153 +134,149 @@ Furthermore, Jan cannot see pages, properties, or sites in [!DNL Target] that sh
 
 In this example, Jan cannot see the Product Pages, Russia Site, and the Careers Site.
 
-## Use-case scenarios {#section_F3CE8576959E4F4CB13BEEED38311DD8}
+## Use-case scenarios {#use-cases}
 
-The following use cases might be helpful to understand how properties, projects, roles, and permissions can help you achieve your marketing goals with [!DNL Target]:
+The following use cases might be helpful to understand how properties, projects, roles, and permissions can help achieve marketing goals with [!DNL Target]:
 
 ### Multi-national organization
 
-If you are part of a multi-national organization, you might have a workspace for your European web pages, properties, or sites and another workspace for your American web pages, properties, or sites.
-After a reorganization, using the personas in the illustrations above, you might set up workspaces and permissions similar to the following:
+A multi-national organization might have a workspace for its European web pages, properties, or sites and another workspace for its American web pages, properties, or sites. After a reorganization, using the personas in the illustrations above, workspaces and permissions might be set up similar to the following:
 
-* **Jan**: Jan is the Head of Optimization in the Center of Excellence for her organization's United States web pages, properties, and sites. She most likely has System Admin rights in the Adobe Experience Cloud.
+* **Jan:** Jan is the Head of Optimization in the Center of Excellence for the United States web pages, properties, and sites of her organization. She most likely has System Admin rights in the [!DNL Adobe Experience Cloud].
 
   In her role, she has Approver permissions for the US Homepage and the US Site. With Approver permission, she can create, edit, and activate or stop activities.
 
-  Jan also consults with the optimization team in France and, therefore, has Observer permissions for the France Site that give her read-only access to activities. Jan can view activities, but cannot create or edit them.
+  Jan also consults with the optimization team in France and, therefore, has Observer permissions for the France Site, which give her read-only access to activities. Jan can view activities, but cannot create or edit them.
 
   Because Jan has no role that necessitates her seeing the Product Pages, Russia Site, or Careers Site, she cannot see activities for those sites.
 
-* **Ernie**: Ernie is a Marketing Manager for the organization in charge of marketing in the United States.
+* **Ernie:** Ernie is a Marketing Manager for the organization in charge of marketing in the United States.
 
-  Because Ernie is fairly new to the organization and inexperienced with Target, he has Editor permissions for the US Homepage, US Site, and Product Pages. With Editor permissions, Ernie can create and edit activities before they are live. He cannot approve the launch of an activity—someone with Approval permission, such as Jan, must approve the activity before it can be put into production.
+  Because Ernie is fairly new to the organization and inexperienced with [!DNL Target], he has Editor permissions for the US Homepage, US Site, and Product Pages. With Editor permissions, Ernie can create and edit activities before they are live. He cannot approve the launch of an activity. Someone with Approval permission, such as Jan, must approve the activity before it can be put into production.
 
   Because Ernie has no role that necessitates him seeing the Russia Site, France Site, or Careers Site, he cannot see activities for those sites.
 
-* **Diana**: Diana is now an Analyst for the organization and has been granted Observer permissions for the US Homepage US Site, Product Pages, Russia Site, and the France Site that give her read-only access to activities. Diana can view activities, but cannot create or edit them.
+* **Diana:** Diana is now an Analyst for the organization and has been granted Observer permissions for the US Homepage, US Site, Product Pages, Russia Site, and the France Site, which give her read-only access to activities. Diana can view activities, but cannot create or edit them.
 
-  Because Diana has no role that necessitates her seeing the Careers Site, she cannot see activities for those sites.
+  Because Diana has no role that necessitates her seeing the Careers Site, she cannot see activities for that site.
 
 ### Multi-brand organization
 
-If you are part of a multi-brand organization, you might have a separate workspace for each brand's web pages, properties, or sites.
+A multi-brand organization might have a separate workspace for the web pages, properties, or sites of each brand. After a reorganization, using the personas in the illustrations above, projects and permissions might be set up similar to the following:
 
-After a reorganization, using the personas in the illustrations above, you might set up projects and permissions similar to the following:
-
-* **Jan**: Jan is the Head of Optimization in the Center of Excellence for a heath-care organization that operates in the hospital-product and consumer-product spaces. She most likely has System Admin rights in the Adobe Experience Cloud.
+* **Jan:** Jan is the Head of Optimization in the Center of Excellence for a health-care organization that operates in the hospital-product and consumer-product spaces. She most likely has System Admin rights in the [!DNL Adobe Experience Cloud].
 
   In her role, she has Approver permissions for the Hospital Site. With Approver permission, she can create, edit, and activate or stop activities.
 
-  Jan also consults with the optimization team in the consumer-products space and, therefore, has Observer permissions for that site that give her read-only access to activities. Jan can view activities, but cannot create or edit them.
+  Jan also consults with the optimization team in the consumer-products space and, therefore, has Observer permissions for that site, which give her read-only access to activities. Jan can view activities, but cannot create or edit them.
 
-* **Ernie**: Ernie is a Marketing Manager for the organization in charge of marketing in the consumer-product space.
+* **Ernie:** Ernie is a Marketing Manager for the organization in charge of marketing in the consumer-product space.
 
-  Because Ernie is fairly new to the organization and inexperienced with Target, he has Editor permission for the Consumer Site. With Editor permissions, Ernie can create and edit activities before they are live. He cannot approve the launch of an activity—someone with Approval permissions for the Consumer Site, but not Jan in this scenario, must approve the activity before it can be put into production.
+  Because Ernie is fairly new to the organization and inexperienced with [!DNL Target], he has Editor permission for the Consumer Site. With Editor permissions, Ernie can create and edit activities before they are live. He cannot approve the launch of an activity. Someone with Approval permissions for the Consumer Site, but not Jan in this scenario, must approve the activity before it can be put into production.
 
   Because Ernie has no role that necessitates him seeing the Hospital Site, he cannot see activities for that site.
 
-* **Diana**: Diana is now an Analyst for the organization and has been granted Observer permissions for the Hospital Site and the Consumer Site that give her read-only access to activities. Diana can view activities, but cannot create or edit them.
+* **Diana:** Diana is now an Analyst for the organization and has been granted Observer permissions for the Hospital Site and the Consumer Site, which give her read-only access to activities. Diana can view activities, but cannot create or edit them.
 
-## Target UI Property and Permissions touch points {#section_3414371393BB42999A268628B5456EC9}
+## [!DNL Target] UI touch points for properties and permissions {#touch-points}
 
-The new Permissions functionality can be seen in various places in the [!DNL Target] UI.
+The new Permissions functionality can be seen in various places in the [!DNL Target] UI:
 
-* **Workspace (Product Profile) drop-down list:** The Workspace drop-down list displays at the top of the [!UICONTROL Activities], [!UICONTROL Audiences], and [!UICONTROL Offers] pages. Select the desired workspace to filter the list to display only items in the selected workspace.
+* **Workspace (Product Profile) drop-down list:** The Workspace drop-down list displays at the top of the **[!UICONTROL Activities]**, **[!UICONTROL Audiences]**, and **[!UICONTROL Offers]** pages. Select the desired workspace to filter the list to display only the items in that workspace.
+* **Activity creation:** An activity is created in the currently selected workspace. The first dialog box offers channel selection options to choose the desired channel for the activity: Web, Mobile App, Email, or Other/API.
+* **Audience creation:** An audience is created in the currently selected workspace.
+* **Audience list:** Audiences can be moved between workspaces by using the **[!UICONTROL More Actions]** > [!DNL Move] option on the **[!UICONTROL Audiences]** page.
+* **Offer creation:** An offer is created in the currently selected workspace.
+* **Properties page (Administration > Properties):** Use the **[!UICONTROL Search]** box to search the **[!UICONTROL Property]** list.
 
-* **Activity Creation:** When you create an activity, it is created in the currently selected workspace. You see channel selection options in the first dialog box that lets you choose the desired channel for the activity: Web, Mobile App, Email, or Other/API.
+## Caveats {#caveats}
 
-* **Audience Creation:** When you create an audience, it is created in the currently selected workspace.
-* **Audience list:** You can move audiences between workspaces by using the [!UICONTROL More Actions] > [!DNL Move] option on the [!UICONTROL Audiences] page.
-* **Offer Creation:** When you create an offer, it is created in the currently selected workspace. 
-* **Properties page (Administration > Properties):** You can use the [!UICONTROL Search] box to search the [!UICONTROL Property] list.
+Consider the following when using or configuring properties and permissions in [!DNL Target] Premium.
 
-## Caveats {#section_9714311B1CD9497A86F4910F8AE635E2}
+**Workspaces**
 
-Consider the following when using or configuring properties and permissions in [!DNL Target] Premium:
-
-* **Important**: Do not delete workspaces with activities. If you delete a workspace with activities, work with Client Care to recover those activities.
+* **Important:** Do not delete workspaces with activities. If a workspace with activities is deleted, work with Client Care to recover those activities.
+* Users cannot move resources from one workspace (product profile) to another. Copy, however, is supported.
 * When using the All My Workspaces view:
 
-    * You can see activities, audiences, and offers for all workspaces that you have the proper roles and permissions to access. 
-    * When you select the [!UICONTROL All My Workspaces] view, a new column is added to the Activities, Audiences, and Offers page. This column lists the item's workspace and your user permission associated with that item (Observer, Editor, or Approver), 
-    * When creating an activity, audience, or offer in the All My Workspaces view, you must select the workspace where the item is to be created. Only those workspaces can be selected for which you have the Editor or Approver permission. 
-    * When copying an activity, audience, or offer in the All My Workspaces view, you must select the workspace where the item is to be copied. Only those workspaces can be selected for which you have the Editor or Approver permission.
+  * Activities, audiences, and offers are visible for all the workspaces that the user has the proper roles and permissions to access.
+  * Selecting the **[!UICONTROL All My Workspaces]** view adds a column to the Activities, Audiences, and Offers pages. This column lists the workspace of the item and the user permission associated with that item (Observer, Editor, or Approver).
+  * When creating an activity, audience, or offer in the All My Workspaces view, the workspace where the item is to be created must be selected. Only workspaces for which the user has the Editor or Approver permission can be selected.
+  * When copying an activity, audience, or offer in the All My Workspaces view, the workspace where the item is to be copied must be selected. Only workspaces for which the user has the Editor or Approver permission can be selected.
 
-* Any setting on the following the [!UICONTROL Administration] pages can be controlled by any [!UICONTROL Approver] in any workspace:
+**Administration settings**
 
-    * Visual Experience Composer 
-    * Reporting
-    * Scene7 Configuration
-    * Implementation
-    * Properties
-    * Hosts 
-    * Environments 
-    * Response Tokens
-    * Users
+* Any setting on the following **[!UICONTROL Administration]** pages can be controlled by any **[!UICONTROL Approver]** in any workspace: **[!UICONTROL Visual Experience Composer]**, **[!UICONTROL Reporting]**, **[!UICONTROL Scene7 Configuration]**, **[!UICONTROL Implementation]**, **[!UICONTROL Properties]**, **[!UICONTROL Hosts]**, **[!UICONTROL Environments]**, **[!UICONTROL Response Tokens]**, and **[!UICONTROL Users]**.
 
-* Users cannot move resources from one workspace (product profile) to another. Copy, however, is supported. 
-* When viewing audiences from the [!DNL Audiences] page, the page loads slower than expected. If you interact with the search bar in any way, audiences display faster. This issue is known and will be fixed in an upcoming update. This issue does not affect selecting audiences during the activity-creation workflow. 
-* The following resources are part of the new Enterprise Permissions model:
+**Resources in the Enterprise Permissions model**
 
-  * Activities, audiences, and code offer created within [!DNL Target Standard/Premium] are available for use after the customer is enabled for permissions. (Note: customers must be entitled to [!DNL Target Premium].)
-  * Properties can be added to existing activities in the Default Workspace; however, this approach is subject to change.
-  * Only new resources (such as activities, code offers, and audiences) created within Target Premium (after Enterprise Permissions are enabled) are available to restrict by permissions.
-  * External resources are available only to users in the Default Workspace. A user's role in the Default Workspace applies globally (to all Target requests and all Target resources).
+* Activities, audiences, and code offers created within [!DNL Target Standard] or [!DNL Target Premium] are available for use after the customer is enabled for permissions. Customers must be entitled to [!DNL Target Premium].
+* Properties can be added to existing activities in the Default Workspace. However, this approach is subject to change.
+* Only new resources (such as activities, code offers, and audiences) created within [!DNL Target Premium] after Enterprise Permissions are enabled can be restricted by permissions.
+* External resources are available only to users in the Default Workspace. The role of a user in the Default Workspace applies globally (to all [!DNL Target] requests and all [!DNL Target] resources).
 
-* The following resources are *not* part of the new Enterprise Permissions model:
+**Resources outside the Enterprise Permissions model**
 
-  * Image offers
-  * All Recommendations resources, including Criteria Library, Design Library, Catalog, Recommendations Setup.
-  * Existing resources (such as activities, code offers, and audiences) created within Target Premium before enabling Enterprise Permissions can be copied but cannot be moved to other workspaces.
-  * Activities, audiences, code offers, image offers, or any other resource created using the following solutions or methods cannot be controlled by the Enterprise Permissions model, but are part of the Default Workspace: Target Classic, Adobe Experience Manager (AEM), Adobe Mobile Services, and resources created via API. Resources created via API include activities, audiences, code offers, and image offers).
-  * Image offers (assets stored under `https://[tenantName].marketing.adobe.com/content/mac/[tenantName]/target/offers.html#image-library` cannot currently be controlled by the Enterprise Permissions model.
-  * clickTracking and redirects work when the destination link or destination page are part of a property that is included in the activity. Also, clickTracking might not work when using the `targetPageParams()` function. The `targetPageParamsAll()` is the recommended function.
-
-  [!DNL Target] currently requires an `at_property` token to be present on any page where tracking occurs. If the token is (1) not present, (2) not detected at the time of activity setup (within the VEC), or (3) not passed to the clickTracking Target call via the `targetPageParamsAll()` function, the metric is not incremented and appears as "0."
-
-  The same applies for activities using redirects. The destination page must have an `at_property` token and be recognized at the time of setup within the VEC.
-
-  In a future release, Target will work on pages where no `at_property` token is present or pages where a different `at_property` token is present.
-
+* Image offers. Assets stored under `https://[tenantName].marketing.adobe.com/content/mac/[tenantName]/target/offers.html#image-library` cannot currently be controlled by the Enterprise Permissions model.
+* All Recommendations resources, including Criteria Library, Design Library, Catalog, and Recommendations Setup.
+* Existing resources (such as activities, code offers, and audiences) created within [!DNL Target Premium] before enabling Enterprise Permissions can be copied but cannot be moved to other workspaces.
+* Activities, audiences, code offers, image offers, or any other resource created with the following solutions or methods cannot be controlled by the Enterprise Permissions model, but are part of the Default Workspace: [!DNL Target Classic], [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe Mobile Services], and resources created via API. Resources created via API include activities, audiences, code offers, and image offers.
 * The Enterprise User Permissions functionality is not supported in Adobe Developer API calls.
 
-## Frequently Asked Questions {#faqs}
+**Click tracking and redirects**
 
-FAQs about enterprise permissions include the following:
+* The `clickTracking` and redirects work when the destination link or destination page is part of a property that is included in the activity. Also, `clickTracking` might not work when using the `targetPageParams()` function. The `targetPageParamsAll()` function is recommended.
+* [!DNL Target] currently requires an `at_property` token to be present on any page where tracking occurs. If the token is (1) not present, (2) not detected at the time of activity setup (within the VEC), or (3) not passed to the `clickTracking` [!DNL Target] call via the `targetPageParamsAll()` function, the metric is not incremented and appears as "0."
+* The same applies to activities that use redirects. The destination page must have an `at_property` token and be recognized at the time of setup within the VEC.
+* In a future release, [!DNL Target] will work on pages where no `at_property` token is present or pages where a different `at_property` token is present.
 
-### What happens if a user has multiple roles and permissions? {#multiple-roles}
+**Known issue**
 
-If a user has multiple roles and permissions, the role with the hirer permissions is applied. For example, if a user has [!UICONTROL Observer] and [!UICONTROL Approver] roles, the [!UICONTROL Approver] role is applied.
+* When viewing audiences from the **[!UICONTROL Audiences]** page, the page loads slower than expected. Interacting with the search bar in any way makes audiences display faster. This issue is known and will be fixed in an upcoming update. It does not affect selecting audiences during the activity-creation workflow.
 
-### Can I move an activity from one workspace to another?
+## Frequently asked questions {#faqs}
 
-Unfortunately, you cannot move activities from one workspace to another. However, you can copy an activity to any workspace knowing that reporting data does not carry over. For more information, see "Copying/Editing an Activity When Using Workspaces" in [Copying/Editing an Activity When Using Workspaces](/help/main/c-activities/edit-activity.md#section_45A92E1DD3934523B07E71EF90C4F8B6).
++++ What happens if a user has multiple roles and permissions? {#multiple-roles}
 
-Activities created before the migration continue to run the same way in the Default Workspace unless they are edited and assigned properties. Activities under a specific workspace honor property assigned to that workspace and, therefore, behavior might not remain same as before the migration.
+If a user has multiple roles and permissions, the role with the higher permission is applied. For example, if a user has the **[!UICONTROL Observer]** and **[!UICONTROL Approver]** roles, the **[!UICONTROL Approver]** role is applied.
 
-### Can I move an audience from one workspace to another? {#move-audience}
++++
 
-Yes, you can move audiences between workspaces by using the [!UICONTROL More Actions] option on the [!UICONTROL Audiences] page.
++++ Can I move an activity from one workspace to another?
 
-1. Click the **[!UICONTROL More Actions]** button (the three ellipses), then click **[!UICONTROL Move]**.
+Activities cannot be moved from one workspace to another. However, an activity can be copied to any workspace, but reporting data does not carry over. For more information, see [Copying/Editing an Activity When Using Workspaces](/help/main/c-activities/edit-activity.md#section_45A92E1DD3934523B07E71EF90C4F8B6).
+
+Activities created before the migration continue to run the same way in the Default Workspace unless they are edited and assigned properties. Activities under a specific workspace honor the property assigned to that workspace and, therefore, the behavior might not remain the same as before the migration.
+
++++
+
++++ Can I move an audience from one workspace to another? {#move-audience}
+
+Yes, audiences can be moved between workspaces by using the **[!UICONTROL More Actions]** option on the **[!UICONTROL Audiences]** page.
+
+1. Click the **[!UICONTROL More Actions]** button (the three ellipses), and then click **[!UICONTROL Move]**.
 
    ![More Actions > Move](/help/main/administrating-target/c-user-management/property-channel/assets/move-audience.png)
 
-1. Select the desired workspace from the **[!UICONTROL Workspace]** drop-down list, then click **[!UICONTROL Move]**.
+1. Select the desired workspace from the **[!UICONTROL Workspace]** drop-down list, and then click **[!UICONTROL Move]**.
 
    ![Select desired audience to move to new workspace](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
 
 >[!NOTE]
 >
->You must have the appropriate rights to edit an audience. In addition, the audience must not be used in other activities. If the audience is being used in other activities and you still want to move the audience to another workplace, remove the audience from the other activities where they are being used.
+>The user must have the appropriate rights to edit an audience. In addition, the audience must not be used in other activities. If the audience is used in other activities and still needs to be moved to another workspace, remove the audience from the other activities where it is used.
 
-### Why do I get an error message indicating that no property is associated with this activity, even though there is a property assigned?
++++
 
-If you implemented [!DNL Target] with tags in [!DNL Adobe Experience Platform] and get an error message indicating that there is no property associated with the activity, pass the `at_property` parameter with the `targetPageParams` function.
++++ Why do I get an error message indicating that no property is associated with this activity, even though there is a property assigned?
 
-### Are click-track conversions recorded if a redirected page and the activity URL belong to different properties?
+If [!DNL Target] was implemented with tags in [!DNL Adobe Experience Platform] and an error message indicates that there is no property associated with the activity, pass the `at_property` parameter with the `targetPageParams` function.
 
-Click tracking is not recorded on pages where the page and activity URL belong to different properties.
++++
+
++++ Are click-track conversions recorded if a redirected page and the activity URL belong to different properties?
+
+Click tracking is not recorded on pages where the page and the activity URL belong to different properties.
 
 Consider the following scenario:
 
@@ -330,37 +284,41 @@ Consider the following scenario:
 * Page2 belongs to Property2.
 * In the activity, Page1 redirects to Page2, which contains clicktracks.
 
-When a visitor opens Page1 in a browser, the visitor is redirected to Page2. Because Page2 does not qualify to deliver the activity, its Target call does not contain clicktracks in its response. 
+When a visitor opens Page1 in a browser, the visitor is redirected to Page2. Because Page2 does not qualify to deliver the activity, its [!DNL Target] call does not contain clicktracks in its response.
 
 If the redirect page and the activity URL belong to the same property, clicktracks work as expected. For more information, see [Click tracking](/help/main/c-activities/r-success-metrics/click-tracking.md).
 
-## Training videos
++++
+
+## Training videos {#training-videos}
 
 The following videos contain more information about the concepts discussed in this article.
 
-### Training Video: Enterprise Permissions Training Video ![Overview badge](/help/main/assets/overview.png)
++++ Enterprise permissions training video
 
 Learning objectives:
 
-* The three role levels that Adobe Target users can hold 
-* The concepts of Properties and Workspaces, and how these boundaries and groupings work to allow for control over users' access levels 
-* Different Property examples for your organization to consider
+* The three role levels that [!DNL Adobe Target] users can hold
+* The concepts of Properties and Workspaces, and how these boundaries and groupings work to allow control over the access levels of users
+* Different Property examples for an organization to consider
 
 >[!VIDEO](https://video.tv.adobe.com/v/19042/)
 
-### Office hours: [!DNL Target] Premium Workspaces
++++
 
-This video is a recording of "Office Hours," an initiative led by the Adobe Customer Care team.
++++ Office hours: Target Premium workspaces
+
+This video is a recording of "Office Hours," an initiative led by the Adobe Customer Care team. It covers the following topics:
 
 * Creating a workspace (product profile)
 * Creating properties
 * Adding users
 * Updating implementation
 
->[!NOTE]
->
->The [!DNL Target] [!UICONTROL Administration] menu UI (formerly [!UICONTROL Setup]) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following video is correct; however, options might be in slightly different locations.
+The [!DNL Target] **[!UICONTROL Administration]** menu UI (formerly **[!UICONTROL Setup]**) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and improve the user experience across the product. The information in the following video is correct, but options might be in slightly different locations.
 
 >[!VIDEO](https://video.tv.adobe.com/v/23643/)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-property-channel.md}}

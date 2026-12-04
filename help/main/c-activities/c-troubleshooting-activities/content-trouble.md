@@ -54,7 +54,7 @@ You must have one of the following user permissions to generate an authenticatio
 
 * At least **[!UICONTROL Editor]** permission (or **[!UICONTROL Approver]**)
 
-  For more information for [!DNL Target Standard] customers, see [Specify roles and Permissions](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) in *Users*. For more information for [!DNL Target Premium] customers, see [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
+  For more information for [!DNL Target Standard] customers, see [Specify roles and Permissions](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). For more information for [!DNL Target Premium] customers, see [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
 
 * Admin role on the workspace/product profile level
 
@@ -193,7 +193,7 @@ at.js does not fire [!DNL Target] requests if you are using an invalid doctype. 
 
 The **[!UICONTROL Activity URL]** determines the page that qualifies visitors for the activity and renders the activity experiences to users. When prompted during activity creation, typing the complete URL does not always ensure that the content is delivered on that site page, especially with URLs that contain query string parameters.
 
-By default, the [!UICONTROL Visual Experience Composer] (VEC) opens the page that is specified in your [Visual Experience Composer settings](/help/main/administrating-target/visual-experience-composer-set-up.md). You can also specify a different page during activity creation.
+By default, the **[!UICONTROL Visual Experience Composer]** (VEC) opens the page that is specified in your [Visual Experience Composer settings](/help/main/administrating-target/visual-experience-composer-set-up.md). You can also specify a different page during activity creation.
 
 To display a different page after the VEC opens, click the **[!UICONTROL Configure gear icon]** > select **[!UICONTROL Page Delivery]** > then specify the desired URL in the **[!UICONTROL Activity URL]** field.
 

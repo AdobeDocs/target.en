@@ -31,46 +31,46 @@ You can target visitors using [!DNL Adobe Target] who access a specific page on 
 
 1. Click the **[!UICONTROL Select]** drop-down list, select one of the following options, then configure the rule as desired.
 
-    The available options and evaluators in subsequent drop-down lists in the rule vary depending on which option you choose. The following illustration shows the available options if you choose [!UICONTROL Current Page]:
+    The available options and evaluators in subsequent drop-down lists in the rule vary depending on which option you choose. The following illustration shows the available options if you choose **[!UICONTROL Current Page]**:
 
     ![Current Page](assets/current-page.png) 
 
-    The following options are available in the initial drop-down list when you choose [!UICONTROL Select].
+    The following options are available in the initial drop-down list when you choose **[!UICONTROL Select]**.
 
     * **[!UICONTROL Current Page]:** The page the user is viewing.
 
       The following options are available in the second drop-down list if you choose this option:
 
-      * [!UICONTROL URL] (For more information about how [!DNL Target] evaluates URLs, see [Targets and audiences FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-      * [!UICONTROL Domain]
-      * [!UICONTROL Query]
-      * [!UICONTROL Subdomain]
-      * [!UICONTROL Top-Level Domain]
-      * [!UICONTROL Path]
-      * [!UICONTROL Hash (#) fragment]
+      * **[!UICONTROL URL]** (For more information about how [!DNL Target] evaluates URLs, see [Targets and audiences FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+      * **[!UICONTROL Domain]**
+      * **[!UICONTROL Query]**
+      * **[!UICONTROL Subdomain]**
+      * **[!UICONTROL Top-Level Domain]**
+      * **[!UICONTROL Path]**
+      * **[!UICONTROL Hash (#) fragment]**
 
     * **[!UICONTROL Previous Page]:** The page the user was viewed before clicking to the current page. The user must click from the previous page to the current page for the page to be tracked. The previous page is not tracked if the user types a new URL in the browser. The actual content of this page depends on the design of your site. For example, if the current page displays information about a specific product, the previous page might be a category page where the visitor selects the specific item. For example, a page displaying several cameras of a certain type, or it might be the home page that leads to the final page.
 
       The following options are available in the second drop-down list if you choose this option:
 
-      * [!UICONTROL URL] (For more information about how Target evaluates URLs, see [Targets and audiences FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-      * [!UICONTROL Domain]
-      * [!UICONTROL Query]
-      * [!UICONTROL Subdomain]
-      * [!UICONTROL Top-Level Domain]
-      * [!UICONTROL Path]
+      * **[!UICONTROL URL]** (For more information about how Target evaluates URLs, see [Targets and audiences FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+      * **[!UICONTROL Domain]**
+      * **[!UICONTROL Query]**
+      * **[!UICONTROL Subdomain]**
+      * **[!UICONTROL Top-Level Domain]**
+      * **[!UICONTROL Path]**
 
     * **[!UICONTROL Landing Page]:** The landing page is the first page the visitor sees when accessing your site. For example, if the visitor clicks a link on Google that leads to a category page, then the category page is the landing page. If the link leads to your home page, then the home page is the landing page. The landing page is remembered for the visitor's session. You can target deeper in the site based on what the visitor's landing page was in this session.
 
       The following options are available in the second drop-down list if you choose this option:
 
-      * [!UICONTROL URL] (For more information about how Target evaluates URLs, see [Targets and audiences FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-      * [!UICONTROL Domain]
-      * [!UICONTROL Query]
-      * [!UICONTROL Subdomain]
-      * [!UICONTROL Top-Level Domain]
-      * [!UICONTROL Path]
-      * [!UICONTROL Hash (#) fragment]
+      * **[!UICONTROL URL]** (For more information about how Target evaluates URLs, see [Targets and audiences FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+      * **[!UICONTROL Domain]**
+      * **[!UICONTROL Query]**
+      * **[!UICONTROL Subdomain]**
+      * **[!UICONTROL Top-Level Domain]**
+      * **[!UICONTROL Path]**
+      * **[!UICONTROL Hash (#) fragment]**
 
       >[!NOTE]
       >
@@ -80,37 +80,37 @@ You can target visitors using [!DNL Adobe Target] who access a specific page on 
 
       The following options are available in the second drop-down list if you choose this option:
 
-      * [!UICONTROL Accept]
-      * [!UICONTROL Accept-Charset]
-      * [!UICONTROL Accept-Encoding]
-      * [!UICONTROL Accept-Language]
-      * [!UICONTROL Authorization]
-      * [!UICONTROL Cache-Control]
-      * [!UICONTROL Connection]
-      * [!UICONTROL Content-Length]
-      * [!UICONTROL Content-MDS]
-      * [!UICONTROL Content-Type]
-      * [!UICONTROL Date]
-      * [!UICONTROL Expect]
-      * [!UICONTROL From]
-      * [!UICONTROL Host]
-      * [!UICONTROL If-Match]
-      * [!UICONTROL If-Modified-Since]
-      * [!UICONTROL If-None-Match]
-      * [!UICONTROL If-Range]
-      * [!UICONTROL If-Unmodified-Since]
-      * [!UICONTROL Max-Forwards]
-      * [!UICONTROL Pragma]
-      * [!UICONTROL Proxy-Authorization]
-      * [!UICONTROL Range]
-      * [!UICONTROL Referrer]
-      * [!UICONTROL TE]
-      * [!UICONTROL Upgrade]
-      * [!UICONTROL User-Agent]
-      * [!UICONTROL Via]
-      * [!UICONTROL Warning]
+      * **[!UICONTROL Accept]**
+      * **[!UICONTROL Accept-Charset]**
+      * **[!UICONTROL Accept-Encoding]**
+      * **[!UICONTROL Accept-Language]**
+      * **[!UICONTROL Authorization]**
+      * **[!UICONTROL Cache-Control]**
+      * **[!UICONTROL Connection]**
+      * **[!UICONTROL Content-Length]**
+      * **[!UICONTROL Content-MDS]**
+      * **[!UICONTROL Content-Type]**
+      * **[!UICONTROL Date]**
+      * **[!UICONTROL Expect]**
+      * **[!UICONTROL From]**
+      * **[!UICONTROL Host]**
+      * **[!UICONTROL If-Match]**
+      * **[!UICONTROL If-Modified-Since]**
+      * **[!UICONTROL If-None-Match]**
+      * **[!UICONTROL If-Range]**
+      * **[!UICONTROL If-Unmodified-Since]**
+      * **[!UICONTROL Max-Forwards]**
+      * **[!UICONTROL Pragma]**
+      * **[!UICONTROL Proxy-Authorization]**
+      * **[!UICONTROL Range]**
+      * **[!UICONTROL Referrer]**
+      * **[!UICONTROL TE]**
+      * **[!UICONTROL Upgrade]**
+      * **[!UICONTROL User-Agent]**
+      * **[!UICONTROL Via]**
+      * **[!UICONTROL Warning]**
 
-   If you chose [!UICONTROL Current Page], [!UICONTROL Previous Page], or [!UICONTROL Landing Page], the [!UICONTROL Domain] and [!UICONTROL Query] options are available. Consider the following when choosing these options:
+   If you chose **[!UICONTROL Current Page]**, **[!UICONTROL Previous Page]**, or **[!UICONTROL Landing Page]**, the **[!UICONTROL Domain]** and **[!UICONTROL Query]** options are available. Consider the following when choosing these options:
 
     * **Domain:** The full domain of the page. When specifying a domain, best practice is to use "contains." For example, "Domain equals facebook.com" does not accept `m.facebook.com` or `www.facebook.com`. "Domain contains facebook.com" accepts any variant of facebook.com. 
     * **Query:** The content of the URL after the first question mark (?).
@@ -124,7 +124,7 @@ You can also create site pages audiences using you own "user-defined query param
 
 Use a:
 
-* Query parameter if the rule selected by the user is [!UICONTROL Current Page], [!UICONTROL Landing Page], or [!UICONTROL Previous Page] 
+* Query parameter if the rule selected by the user is **[!UICONTROL Current Page]**, **[!UICONTROL Landing Page]**, or **[!UICONTROL Previous Page]** 
 * Header if the rule selected by the user is an HTTP header
 
 ## Troubleshooting {#ts}

@@ -29,7 +29,7 @@ For example, using the [combined, ad hoc audiences feature](/help/main/c-target/
 
    ![target_timeframe_dialog image](assets/target_timeframe_dialog.png)
 
-1. Specify the [!UICONTROL Start] and [!UICONTROL End] dates and times for the audience.
+1. Specify the **[!UICONTROL Start]** and **[!UICONTROL End]** dates and times for the audience.
 
    Leave the start date empty to start targeting according to the activity's schedule. Leave the end date empty to continue targeting until the activity's end date and time.
 
@@ -47,13 +47,13 @@ For example, using the [combined, ad hoc audiences feature](/help/main/c-target/
 
    ![Week and Day Parting](assets/week_and_day_parting.png)
 
-   You could use [!UICONTROL Frequency] options, for example, to display a "Chat Now" option to visitors only during the days and hours that your call center is staffed.
+   You could use **[!UICONTROL Frequency]** options, for example, to display a "Chat Now" option to visitors only during the days and hours that your call center is staffed.
 
    Select one or more days of the week, then set the start and end times. Click **[!UICONTROL Add frequency]** to specify additional patterns, as desired.
 
    >[!NOTE]
    >
-   >The time zone for [!UICONTROL Week and Day Parting] is displayed as GMT +/- NN:NN, where NN:NN is the offset from GMT and reflects the account-level time zone rather than the visitor's time zone. For example, California's time zone for Pacific Daylight Time would be displayed as GMT -07:00.
+   >The time zone for **[!UICONTROL Week and Day Parting]** is displayed as GMT +/- NN:NN, where NN:NN is the offset from GMT and reflects the account-level time zone rather than the visitor's time zone. For example, California's time zone for Pacific Daylight Time would be displayed as GMT -07:00.
 
 1. (Optional) Set up additional rules for the audience.
 

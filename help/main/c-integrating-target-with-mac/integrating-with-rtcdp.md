@@ -64,13 +64,13 @@ The following table shows which type of personalization use case (next-session o
 
 | Implementation | Solutions | Use case enabled |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) and [!DNL Target] | Next-session personalization |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium or Ultimate) and [!DNL Target] | Next-session personalization |
-| [!UICONTROL at.js] | [!DNL RTCDP] (any SKU), [!DNL AAM], and [!DNL Target] | Next-session personalization |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) and [!DNL Target] | Next-session personalization |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium or Ultimate) and [!DNL Target] | Next-session personalization |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (any SKU), [!DNL AAM], and [!DNL Target] | Next-session personalization |
 | [!DNL Adobe Experience Platform Web SDK] or [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (any SKU) and [!DNL Target] | <ul><li>Next-session personalization</li><li>Same-page personalization via Edge</li><li>Governance enforced when sharing segments</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] or [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (any SKU), [!DNL AAM], and [!DNL Target] | <ul><li>Next-session personalization<ul><li>[!DNL AAM] segments</li><li>3rd-party segments via [!DNL AAM]</li></ul></li><li>Same-page personalization via Edge<ul><li>[!DNL RTCDP] segments</li><li>Governance enforced when sharing segments</li></ul></li></ul> |
-| Mix of [!UICONTROL at.js] and [!DNL Platform Web SDK] | [!DNL RTCDP] (any SKU) and [!DNL Target] | <ul><li>Next-session personalization<ul><li>For all pages with [!UICONTROL at.js]</li></ul></li><li>Same-page personalization<ul><li>For all pages with [!DNL Platform Web SDK]</li></ul></li></ul> |
-| Mix of [!UICONTROL at.js] and [!DNL Platform Web SDK] | [!DNL RTCDP] (any SKU), [!DNL AAM], and [!DNL Target] | <ul><li>Next-session personalization<ul><li>For all pages with [!UICONTROL at.js]</li><li>[!DNL AAM] segments</li><li>3rd-party segments via [!DNL AAM]</li></ul></li></ul> |
+| Mix of **[!UICONTROL at.js]** and [!DNL Platform Web SDK] | [!DNL RTCDP] (any SKU) and [!DNL Target] | <ul><li>Next-session personalization<ul><li>For all pages with **[!UICONTROL at.js]**</li></ul></li><li>Same-page personalization<ul><li>For all pages with [!DNL Platform Web SDK]</li></ul></li></ul> |
+| Mix of **[!UICONTROL at.js]** and [!DNL Platform Web SDK] | [!DNL RTCDP] (any SKU), [!DNL AAM], and [!DNL Target] | <ul><li>Next-session personalization<ul><li>For all pages with **[!UICONTROL at.js]**</li><li>[!DNL AAM] segments</li><li>3rd-party segments via [!DNL AAM]</li></ul></li></ul> |
 
 ## Segment evaluation time {#segment-evaluation-time}
 
@@ -79,7 +79,7 @@ The following table shows the segment evaluation time for events coming from dif
 |Scenario|Edge segment (millisecond evaluation)|Streaming segment (minute evaluation)|Batch segment evaluation|
 | --- | --- | --- | --- |
 |Events/data from [!DNL Adobe Experience Platform] SDKs|Yes|Yes|N/A|
-|Events from [!UICONTROL at.js]|No|Yes|N/A|
+|Events from **[!UICONTROL at.js]**|No|Yes|N/A|
 |Events from [!DNL Target Mobile] SDKs|No|Yes|N/A|
 |Events from batch upload|No|No|Yes|
 |Events from offline data (stream)|No|Yes|Yes|

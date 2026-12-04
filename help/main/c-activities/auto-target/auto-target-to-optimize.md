@@ -144,7 +144,7 @@ You can [select a specific experience to use as control](/help/main/c-activities
 
 Consider **[!UICONTROL Auto-Target]** instead of **[!UICONTROL Automated Personalization]** when you want to define the entire experience, use the full set of **[!UICONTROL Visual Experience Composer]** (VEC) features, or make structural changes to your page.
 
-| | [!UICONTROL Auto-Target] | [!UICONTROL Automated Personalization] |
+| | **[!UICONTROL Auto-Target]** | **[!UICONTROL Automated Personalization]** |
 |---|---|---|
 | **Experience definition** | You define the entire experience, which can contain multiple changes. | Individual offers are automatically combined to form an experience. |
 | **[!UICONTROL Visual Experience Composer] features** | **[!UICONTROL Auto-Target]** is embedded in the A/B activity workflow, so it benefits from the more mature and full-fledged VEC. You can also use [QA links](/help/main/c-activities/c-activity-qa/activity-qa.md). | The custom code editor, multiple experience audiences, and other features are not supported. |

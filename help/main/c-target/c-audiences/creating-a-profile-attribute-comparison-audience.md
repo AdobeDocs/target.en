@@ -31,7 +31,7 @@ Define an audience in [!DNL Adobe Target] to compare two profile attributes for 
 
 ## Overview {#section_303CBC78194D49A2A004945D425441E1}
 
-Audiences are defined by rules that determine who is included or excluded from a [!DNL Target] activity. An audience definition can include multiple rules, and each rule can include multiple parameters. If one of the rules you include uses the [!UICONTROL Visitor Profile] category, you can define a rule based on a visitor profile attribute's specific value or compare the value of that attribute to another visitor profile attribute.
+Audiences are defined by rules that determine who is included or excluded from a [!DNL Target] activity. An audience definition can include multiple rules, and each rule can include multiple parameters. If one of the rules you include uses the **[!UICONTROL Visitor Profile]** category, you can define a rule based on a visitor profile attribute's specific value or compare the value of that attribute to another visitor profile attribute.
 
 For example, let's assume you work for a furniture company and uploaded two customer propensity scores into [!DNL Target]:
 

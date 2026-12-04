@@ -32,7 +32,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Previewing the recommendations before launching an activity confirms that results are available. This applies to [!UICONTROL Recommendations], [!UICONTROL A/B Test], and [!UICONTROL Experience Targeting] (XT) activities that contain [Recommendations offers](/help/main/c-recommendations/recommendations-as-an-offer.md). [!DNL Target Recommendations] offers multiple ways to preview the recommendations.
+Previewing the recommendations before launching an activity confirms that results are available. This applies to **[!UICONTROL Recommendations]**, **[!UICONTROL A/B Test]**, and **[!UICONTROL Experience Targeting]** (XT) activities that contain [Recommendations offers](/help/main/c-recommendations/recommendations-as-an-offer.md). [!DNL Target Recommendations] offers multiple ways to preview the recommendations.
 
 ## Check the algorithm status {#check-status}
 

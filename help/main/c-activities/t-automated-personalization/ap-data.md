@@ -77,7 +77,7 @@ The following table shows the customer-provided data collected by **[!UICONTROL 
 
 Features can be blocked from [!DNL Target] machine-learning algorithms, preventing them from being used in any **[!UICONTROL Automated Personalization]** or **[!UICONTROL Auto-Target]** model or activity.
 
-For more information, see [Models API (Blocklisting) Overview](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html){target=_blank} in the *[!DNL Adobe Target] Developer Guide*.
+For more information, see [Models API (Blocklisting) Overview](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html){target=_blank}.
 
 ## Device and mobile data {#device-mobile}
 

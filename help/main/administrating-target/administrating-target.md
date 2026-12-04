@@ -1,7 +1,7 @@
 ---
 keywords: setting up;setup;set-up;set up;administration
 description: Set up Adobe Target, including preferences, implementation, user management, properties, Scene7 configuration, host management, and response tokens.
-title: How Do I Administer Target?
+title: Get started with administering [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 exl-id: 89023213-b109-4d07-af4e-4b8da481806d
@@ -31,24 +31,30 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Get started with administering [!DNL Target]
+# Get started with administering [!DNL Target] {#administer-target}
 
-Use **[!UICONTROL Administration]** to configure account-wide defaults for the [!UICONTROL Visual Experience Composer] (VEC), reporting, delivery infrastructure, access control, and [!DNL Recommendations].
+>[!BEGINSHADEBOX]
 
-If you are setting up [!DNL Target] for the first time, start with [Administrator first steps](/help/main/administrating-target/start-target.md). For help locating **[!UICONTROL Administration]** in the updated interface, see [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md).
+**On this page:** Learn where to find the **[!UICONTROL Administration]** settings and what each tab configures.
 
-To open an administration page, click **[!UICONTROL Administration]** in the top menu bar, then click the tab you want along the left side:
+>[!ENDSHADEBOX]
 
-| Administration tab | Description |
-| --- | --- |
-| [Visual Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md) | Set the default page URL and options used when you build experiences in the VEC. |
-| [Reporting](/help/main/administrating-target/reporting.md) | Choose the reporting solution, time zone, currency, and other reporting defaults for your organization. See also [Estimating lift in revenue](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md). |
-| [Scene7 Configuration](/help/main/administrating-target/scene7-settings.md) | Connect [!DNL Dynamic Media] (Scene7) for image delivery in offers and experiences. |
-| [Implementation](/help/main/administrating-target/implementation.md) | Review global implementation settings on the **[!UICONTROL Administration]** page. For full implementation guidance, see [Implement Target](/help/main/c-implementing-target/implementing-target.md). |
-| [Hosts](/help/main/administrating-target/hosts.md) | Organize the sites and pre-production environments where [!DNL Target] receives requests. |
-| [Environments](/help/main/administrating-target/environments.md) | Group hosts into environments such as Production, Staging, and Development. |
-| [Allowlisted URLs](/help/main/administrating-target/allowlisted-urls.md) | Manage trusted URL patterns for remote offers and related validations. |
-| [Response Tokens](/help/main/administrating-target/response-tokens.md) | Include profile and activity data in [!DNL Target] responses for debugging and integrations. |
-| [Properties](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) | Create workspaces and assign enterprise roles ([Target Premium](/help/main/c-intro/intro.md#premium) only). |
-| [Users](/help/main/administrating-target/c-user-management/user-management.md) | Add users and assign [!DNL Target] roles and permissions. |
-| [Recommendations](/help/main/administrating-target/recommendations-settings.md) | Configure default settings for [!DNL Recommendations] activities. |
+Use **[!UICONTROL Administration]** to configure account-wide defaults for the **[!UICONTROL Visual Experience Composer]** (VEC), reporting, delivery infrastructure, access control, and [!DNL Recommendations].
+
+When setting up [!DNL Target] for the first time, start with [Administrator first steps](/help/main/administrating-target/start-target.md). For help locating **[!UICONTROL Administration]** in the updated interface, see [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md).
+
+To open an administration page, click **[!UICONTROL Administration]** in the top menu bar, and then click the tab along the left side:
+
+|Administration tab|Description|
+|---|---|
+|[Visual Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md)|Set the default page URL and options used when building experiences in the VEC.|
+|[Reporting](/help/main/administrating-target/reporting.md)|Choose the reporting solution, time zone, currency, and other reporting defaults for the organization. See also [Estimating lift in revenue](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).|
+|[Scene7 Configuration](/help/main/administrating-target/scene7-settings.md)|Connect [!DNL Dynamic Media] (Scene7) for image delivery in offers and experiences.|
+|[Implementation](/help/main/administrating-target/implementation.md)|Review global implementation settings on the **[!UICONTROL Administration]** page. For full implementation guidance, see [Implement Target](/help/main/c-implementing-target/implementing-target.md).|
+|[Hosts](/help/main/administrating-target/hosts.md)|Organize the sites and pre-production environments where [!DNL Target] receives requests.|
+|[Environments](/help/main/administrating-target/environments.md)|Group hosts into environments such as Production, Staging, and Development.|
+|[Allowlisted URLs](/help/main/administrating-target/allowlisted-urls.md)|Manage trusted URL patterns for remote offers and related validations.|
+|[Response Tokens](/help/main/administrating-target/response-tokens.md)|Include profile and activity data in [!DNL Target] responses for debugging and integrations.|
+|[Properties](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)|Create workspaces and assign enterprise roles ([Target Premium](/help/main/c-intro/intro.md#premium) only).|
+|[Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)|Add users and assign [!DNL Target] roles and permissions.|
+|[Recommendations](/help/main/administrating-target/recommendations-settings.md)|Configure default settings for [!DNL Recommendations] activities.|

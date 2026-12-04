@@ -59,7 +59,7 @@ A website might not open reliably in the VEC for the following reasons:
 * The website uses [Service Workers](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API){target=_blank} (SW), which the VEC currently supports only with limitations. See the following section.
 * The website is opened in [!DNL Chrome] 80 or later, which enforces the SameSite cookie policies. For more information, see [Google Chrome SameSite cookie policies](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite).
 
-The VEC Helper browser extension for [!DNL Chrome] solves the site-loading issues for which customers otherwise rely on the [!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) or on third-party extensions such as Requestly.
+The VEC Helper browser extension for [!DNL Chrome] solves the site-loading issues for which customers otherwise rely on the [!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) or on third-party extensions such as Requestly.
 
 ### Service workers
 

@@ -148,6 +148,6 @@ The following sections contain information to help you use a category affinity a
 
 ### Use the category affinity audience in an activity {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
-You can use category affinity audiences in any activity. During the three-step guided workflow, on the [!UICONTROL Target] step, choose the desired audience.
+You can use category affinity audiences in any activity. During the three-step guided workflow, on the **[!UICONTROL Target]** step, choose the desired audience.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

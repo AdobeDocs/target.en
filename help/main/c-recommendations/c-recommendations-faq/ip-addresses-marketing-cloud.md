@@ -33,7 +33,7 @@ topic_v2:
 >
 >The [!DNL Target] team is currently updating the NAT gateway addresses for downloading [!DNL Recommendations] feeds. When IP allowlisting is implemented, allowlist the following new AWS hosts. The existing hosts are scheduled to be decommissioned on June 30, 2024. To ensure a smooth transition, allowlist all nine addresses. There is no urgency to remove the existing addresses.
 
-[!DNL Target] [!UICONTROL Recommendations] activities use the following AWS hosts when accessing the FTP servers of customers.
+[!DNL Target] **[!UICONTROL Recommendations]** activities use the following AWS hosts when accessing the FTP servers of customers.
 
 **New hosts**:
 
@@ -54,4 +54,4 @@ topic_v2:
 | Oregon | `44.232.167.82` |
 | Oregon | `52.41.252.205` |
 
-The [!DNL Target] [!UICONTROL Recommendations] APIs also use the same AWS hosts. 
+The [!DNL Target] **[!UICONTROL Recommendations]** APIs also use the same AWS hosts. 

@@ -32,7 +32,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Use metrics in an [!DNL Adobe Target] A/B, [!UICONTROL Experience Targeting] (XT), or [!UICONTROL Multivariate Test] (MVT) activity to determine when a visit is successful. For detailed information about success metrics, see [Success Metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
+Use metrics in an [!DNL Adobe Target] A/B, **[!UICONTROL Experience Targeting]** (XT), or **[!UICONTROL Multivariate Test]** (MVT) activity to determine when a visit is successful. For detailed information about success metrics, see [Success Metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
 
 >[!NOTE]
 >

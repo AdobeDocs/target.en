@@ -25,7 +25,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how element selectors work in the [!UICONTROL Visual Experience Composer] (VEC), how to choose which selectors are used, and how [!DNL Target] generates a selector for an element.
+**On this page:** Learn how element selectors work in the **[!UICONTROL Visual Experience Composer]** (VEC), how to choose which selectors are used, and how [!DNL Target] generates a selector for an element.
 
 >[!ENDSHADEBOX]
 

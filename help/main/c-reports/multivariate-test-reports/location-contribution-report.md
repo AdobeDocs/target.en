@@ -19,31 +19,45 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# [!UICONTROL Location Contribution] report (MVT)
+# [!UICONTROL Location Contribution] report (MVT) {#location-contribution-report}
 
-The [!UICONTROL Location Contribution] report shows the performance of each element and each offer.
+>[!BEGINSHADEBOX]
 
-The top of the report shows the metric, start and end dates, and audience used in the report. You can change any of these factors.
+**On this page:** Learn how to read the **[!UICONTROL Location Contribution]** report of a multivariate test, including its element table and its offer table.
 
->[!NOTE]
->
->Keep in mind the following information as you work with the [!UICONTROL Location Contribution] report:
->
->* The audience and metric pickers are available only if [!DNL Analytics] is used as the reporting source (A4T).
->
->* Data for the [!UICONTROL Location Contribution] report is fetched from the [!DNL Target] backend even if the activity is configured to use [!UICONTROL Analytics as the reporting source] (A4T).
->
->* Data for the [!UICONTROL Location Contribution] report is fetched for the "Production" environment even if a different default environment is defined at the [!DNL Target] account level.
+>[!ENDSHADEBOX]
 
-The [!UICONTROL Location Contribution] report includes two tables.
+The **[!UICONTROL Location Contribution]** report shows the performance of each element and each offer of a multivariate test (MVT) activity. The top of the report shows the metric, the start and end dates, and the audience used in the report. You can change any of these factors.
 
-The first table shows the relative influence of each element. This table shows you which of the elements where you have added offers is resulting in the most conversions.
+To display the report, click the **[!UICONTROL Location Contribution]** ( ![Location Contribution icon](/help/main/assets/icons/LocationContribution.svg) ) icon on the **[!UICONTROL Reports]** tab of the activity. For the other views and reports, see [Display a report](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
 
-The second table provides an offer-level report. It shows the conversion rate, lift, and confidence for each offer in each element. This table helps you determine which offers are the most successful. The second column shows values for the selected metric (conversion rate, RPV, AOV, orders, or engagement metrics) of the offer and one standardization.
+## Considerations
+
+Keep in mind the following information as you work with the **[!UICONTROL Location Contribution]** report:
+
+* The audience and metric pickers are available only if [!DNL Analytics] is used as the reporting source (A4T).
+* The data for the report is fetched from the [!DNL Target] backend, even if the activity is configured to use **[!UICONTROL Analytics as the reporting source]** (A4T).
+* The data for the report is fetched for the "Production" environment, even if a different default environment is defined at the [!DNL Target] account level.
+
+## Report tables
+
+The **[!UICONTROL Location Contribution]** report includes two tables.
+
+### Element table
+
+The first table shows the relative influence of each element. It shows which of the elements where you have added offers results in the most conversions.
+
+![Location Contribution report with the influence chart and the table of elements](/help/main/c-reports/assets/locationcontributiontop.png)
+
+### Offer table
+
+The second table provides an offer-level report. It shows the conversion rate, the lift, and the confidence of each offer in each element. This table helps you determine which offers are the most successful. The second column shows the values of the selected metric (conversion rate, RPV, AOV, orders, or engagement metrics) for the offer and one standardization.
+
+![Location Contribution report with the table of offers](/help/main/c-reports/assets/locationcontributionbottom.png)
 
 ## Training video: Create an MVT Test
 
-This video demonstrates how to create a multivariate test using the [!DNL Target] three-step guided workflow. The Location Contribution report is described beginning at 8:45.
+This video demonstrates how to create a multivariate test using the [!DNL Target] three-step guided workflow. The **[!UICONTROL Location Contribution]** report is described beginning at 8:45.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
 

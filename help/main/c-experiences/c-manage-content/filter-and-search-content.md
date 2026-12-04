@@ -24,15 +24,15 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to search for code offers and image offers by keyword in the [!UICONTROL Offers] library of [!DNL Adobe Target], and how to refine the results with filters.
+**On this page:** Learn how to search for code offers and image offers by keyword in the **[!UICONTROL Offers]** library of [!DNL Adobe Target], and how to refine the results with filters.
 
 >[!ENDSHADEBOX]
 
-The [!UICONTROL Offers] library of [!DNL Adobe Target] can be searched by keyword to locate code offers and image offers. Filters then refine the results.
+The **[!UICONTROL Offers]** library of [!DNL Adobe Target] can be searched by keyword to locate code offers and image offers. Filters then refine the results.
 
 ## Search for code offers by keyword
 
-A keyword search on the [!UICONTROL Code Offers] page locates code offers by name or by their AEM paths and tags.
+A keyword search on the **[!UICONTROL Code Offers]** page locates code offers by name or by their AEM paths and tags.
 
 1. Click **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]**.
 1. Type the keywords in the **[!UICONTROL Search In]** box.
@@ -45,10 +45,10 @@ A keyword search on the [!UICONTROL Code Offers] page locates code offers by nam
 
 ## Search for image offers by keyword {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
-A keyword search on the [!UICONTROL Image Offers] page locates image offers, and the filters of the search pane narrow the results by file properties, status and scores.
+A keyword search on the **[!UICONTROL Image Offers]** page locates image offers, and the filters of the search pane narrow the results by file properties, status and scores.
 
 1. Click **[!UICONTROL Offers]** > **[!UICONTROL Image Offers]**.
-1. (Optional) To toggle between the [!UICONTROL Card View] and the [!UICONTROL List View], click the [!UICONTROL Card View] icon ( ![Card view icon](/help/main/assets/icons/ViewCard.svg) ) or the [!UICONTROL List View] icon ( ![List view icon](/help/main/assets/icons/ViewList.svg) ) in the upper right corner of the [!UICONTROL Offers] library.
+1. (Optional) To toggle between the **[!UICONTROL Card View]** and the **[!UICONTROL List View]**, click the **[!UICONTROL Card View]** icon ( ![Card view icon](/help/main/assets/icons/ViewCard.svg) ) or the **[!UICONTROL List View]** icon ( ![List view icon](/help/main/assets/icons/ViewList.svg) ) in the upper right corner of the **[!UICONTROL Offers]** library.
 1. Click the **[!UICONTROL Content Only]** icon ( ![Content Only icon](/help/main/assets/icons/RailLeft.svg) ) in the upper left corner to display the search box.
 1. In the search box, type a keyword for the assets to locate, then press **[!UICONTROL Enter]**.
 1. (Conditional) To refine the search, use the **[!UICONTROL Filters & Options]** pane on the left side.

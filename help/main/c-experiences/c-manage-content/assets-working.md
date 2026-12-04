@@ -27,11 +27,11 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn which tasks are available on code offers, image offers and folders in the [!UICONTROL Offers] library of [!DNL Adobe Target].
+**On this page:** Learn which tasks are available on code offers, image offers and folders in the **[!UICONTROL Offers]** library of [!DNL Adobe Target].
 
 >[!ENDSHADEBOX]
 
-Code offers, image offers and their folders are managed in the [!UICONTROL Offers] library of [!DNL Adobe Target]. The available tasks include annotating, copying, deleting, downloading, editing, sharing, and viewing properties.
+Code offers, image offers and their folders are managed in the **[!UICONTROL Offers]** library of [!DNL Adobe Target]. The available tasks include annotating, copying, deleting, downloading, editing, sharing, and viewing properties.
 
 ## Access the Offers library
 
@@ -39,9 +39,9 @@ The library gives access to every code offer and image offer, so that they can b
 
 1. Click **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]** or **[!UICONTROL Image Offers]**.
 
-   For information about searching the [!UICONTROL Offers] library, see [Search and filter content](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
+   For information about searching the **[!UICONTROL Offers]** library, see [Search and filter content](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
 
-1. (Conditional) For image offers, to toggle between the [!UICONTROL Card View] and the [!UICONTROL List View], click the [!UICONTROL Card View] icon ( ![Card view icon](/help/main/assets/icons/ViewCard.svg) ) or the [!UICONTROL List View] icon ( ![List view icon](/help/main/assets/icons/ViewList.svg) ) in the upper right corner of the library.
+1. (Conditional) For image offers, to toggle between the **[!UICONTROL Card View]** and the **[!UICONTROL List View]**, click the **[!UICONTROL Card View]** icon ( ![Card view icon](/help/main/assets/icons/ViewCard.svg) ) or the **[!UICONTROL List View]** icon ( ![List view icon](/help/main/assets/icons/ViewList.svg) ) in the upper right corner of the library.
 
 The available actions are described in [Code Offers options](#code-offers-options) and [Image Offers options](#image-offers-options).
 
@@ -100,6 +100,6 @@ The following points apply when offers and folders are deleted. For the steps, s
 
 * An entire folder can be deleted, with any number of assets and subfolders inside. This feature is available in the [!DNL Target] UI and in the [!DNL Adobe Experience Cloud Assets] UI.
 * When a folder with a large number of images is deleted, the background process can take several minutes before the UI refreshes and shows the final state. The time depends on the number of images, not on their size: a good estimate is ten minutes for 2,000 images. Other work can continue in the meantime, and the final state can be checked later to verify the deletion.
-* Non-empty folders in the [!UICONTROL Image Offers] library can be deleted. When no image in the folder is referenced in an activity, the entire folder and its contents are deleted. When some images in the folder are referenced in an activity, all the unreferenced images are deleted, and the referenced images and the folders that contain them are retained.
+* Non-empty folders in the **[!UICONTROL Image Offers]** library can be deleted. When no image in the folder is referenced in an activity, the entire folder and its contents are deleted. When some images in the folder are referenced in an activity, all the unreferenced images are deleted, and the referenced images and the folders that contain them are retained.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

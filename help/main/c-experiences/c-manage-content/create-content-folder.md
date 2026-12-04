@@ -24,17 +24,17 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create folders in the [!UICONTROL Offers] library of [!DNL Adobe Target] to organize code offers, image offers and other folders.
+**On this page:** Learn how to create folders in the **[!UICONTROL Offers]** library of [!DNL Adobe Target] to organize code offers, image offers and other folders.
 
 >[!ENDSHADEBOX]
 
-Folders in the [!UICONTROL Offers] library hold code offers and image offers. A folder can also hold other folders, which builds a sub-folder structure.
+Folders in the **[!UICONTROL Offers]** library hold code offers and image offers. A folder can also hold other folders, which builds a sub-folder structure.
 
 Code offers and image offers use slightly different steps, which the following sections describe.
 
 ## [!UICONTROL Code Offer] folders
 
-Code offer folders organize the code offers of the [!UICONTROL Code Offers] tab. To create one:
+Code offer folders organize the code offers of the **[!UICONTROL Code Offers]** tab. To create one:
 
 1. Click **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]**.
 1. Click **[!UICONTROL Create Folder]**.
@@ -42,14 +42,14 @@ Code offer folders organize the code offers of the [!UICONTROL Code Offers] tab.
     ![Offers page](assets/offers-1.png)
 
 1. Enter a name that describes the folder.
-1. (Conditional) When the account is [Target Premium](/help/main/c-intro/intro.md#premium) and uses [workspaces](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), select the workspace of the folder.
+1. (Conditional) When the account is [Target Premium](/help/main/c-intro/intro.md#premium) and uses [workspaces](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace), select the workspace of the folder.
 1. Click **[!UICONTROL Create]**.
 
 For the tasks available on offers and folders, see [Work with content in the library](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Image Offer] folders
 
-Image offer folders organize the image offers of the [!UICONTROL Image Offers] tab. To create one:
+Image offer folders organize the image offers of the **[!UICONTROL Image Offers]** tab. To create one:
 
 1. Click **[!UICONTROL Offers]** > **[!UICONTROL Image Offers]**.
 1. Click **[!UICONTROL Create]** > **[!UICONTROL Folder]**.
@@ -59,7 +59,7 @@ Image offer folders organize the image offers of the [!UICONTROL Image Offers] t
 
 1. (Optional) Enter a **[!UICONTROL Name]** for the folder.
 1. (Optional) Select **[!UICONTROL Private]** to make the folder and its contents visible only to its creator.
-1. (Optional) Select **[!UICONTROL Reorder-able in List View]** to let its creator and others change the position of the folder in the [!UICONTROL List View].
+1. (Optional) Select **[!UICONTROL Reorder-able in List View]** to let its creator and others change the position of the folder in the **[!UICONTROL List View]**.
 1. Click **[!UICONTROL Create]**.
 
 >[!NOTE]

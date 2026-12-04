@@ -53,7 +53,7 @@ The [!DNL Recommendations] activity in [!DNL Target] improves on [!DNL Recommend
 
 ## Recommendations as an offer {#recs-as-offer}
 
-Recommendations can be included inside [!UICONTROL A/B Test] (including [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target]) and [!UICONTROL Experience Targeting] (XT) activities. This allows testing and targeting recommendations and non-recommendations content within the same activity, among other capabilities. For more information, see [Recommendations as an offer](/help/main/c-recommendations/recommendations-as-an-offer.md).
+Recommendations can be included inside **[!UICONTROL A/B Test]** (including **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]**) and **[!UICONTROL Experience Targeting]** (XT) activities. This allows testing and targeting recommendations and non-recommendations content within the same activity, among other capabilities. For more information, see [Recommendations as an offer](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 ## Criteria {#criteria-comparison}
 

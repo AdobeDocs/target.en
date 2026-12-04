@@ -47,7 +47,7 @@ Examples of remote offers include:
 
 >[!NOTE]
 >
->Remote offers can be created on the **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]** page or in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). They cannot be created or applied in the [!UICONTROL Visual Experience Composer] (VEC), because content is injected in the [!DNL Target] request locations, which are most likely not appropriate for a global [!DNL Target] request.
+>Remote offers can be created on the **[!UICONTROL Offers]** > **[!UICONTROL Code Offers]** page or in the [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). They cannot be created or applied in the **[!UICONTROL Visual Experience Composer]** (VEC), because content is injected in the [!DNL Target] request locations, which are most likely not appropriate for a global [!DNL Target] request.
 
 ## Best practices for using remote offers {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -67,7 +67,7 @@ The following best practices apply to remote offers in activities.
 * When the offer resides in the same domain as the [!DNL Target] requests, the **[!UICONTROL Onsite Cached]** option allows relative URLs for the offer location. When the activity moves from the staging servers to production, the content then remains accessible without a manual change of the URL.
 
 * For a test that involves data generated dynamically by the server, the **[!UICONTROL Onsite Dynamic]** option might be the right choice.
-* To test only the appearance of existing remote offer content, use the [!UICONTROL Visual Experience Composer] to change the look and feel of the content returned from the content management system.
+* To test only the appearance of existing remote offer content, use the **[!UICONTROL Visual Experience Composer]** to change the look and feel of the content returned from the content management system.
 * The [remote offer selection matrix](#reference_B23BEDD29DDD47709A7651AFD27E776B) helps choose the type of offer best suited to a specific case. For questions, consult the account representative.
 
 ## [!UICONTROL Onsite Cached] and [!UICONTROL Onsite Dynamic] URLs {#url-type}
@@ -122,7 +122,7 @@ The remote offer selection matrix helps decide which type of remote offer to cho
 
 ## Create a remote offer from the [!UICONTROL Code Offers] page {#create-from-code-offers}
 
-A remote offer created on the [!UICONTROL Code Offers] page references content hosted in a CMS or in another system, so that [!DNL Target] can deliver this content in activities.
+A remote offer created on the **[!UICONTROL Code Offers]** page references content hosted in a CMS or in another system, so that [!DNL Target] can deliver this content in activities.
 
 1. Click **[!UICONTROL Offers]**, then select the **[!UICONTROL Code Offers]** tab.
 1. Click **[!UICONTROL Create Offer]** > **[!UICONTROL Remote Offer]**.
@@ -131,9 +131,9 @@ A remote offer created on the [!UICONTROL Code Offers] page references content h
 
 1. In the **[!UICONTROL Create Remote Offer]** dialog, enter a descriptive name for the offer.
 
-   A descriptive name helps users locate the offer quickly in the [!UICONTROL Offers] library.
+   A descriptive name helps users locate the offer quickly in the **[!UICONTROL Offers]** library.
 
-1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Select the URL type, **[!UICONTROL Onsite Cached]** or **[!UICONTROL Onsite Dynamic]**. See [Onsite Cached and Onsite Dynamic URLs](#url-type).
 
@@ -159,9 +159,9 @@ A remote offer can also be created while an activity is built in the [Form-Based
 
 1. Enter a descriptive name for the offer.
 
-   A descriptive name helps users locate the offer quickly in the [!UICONTROL Assets] library.
+   A descriptive name helps users locate the offer quickly in the **[!UICONTROL Assets]** library.
 
-1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Select the URL type, **[!UICONTROL Onsite Cached]** or **[!UICONTROL Onsite Dynamic]**. See [Onsite Cached and Onsite Dynamic URLs](#url-type).
 
@@ -173,9 +173,9 @@ A remote offer can also be created while an activity is built in the [Form-Based
 
 ## Use remote offers in activities {#use-remote-offers}
 
-Remote offers are applied with the [[!UICONTROL Form-Based Experience Composer]](/help/main/c-experiences/form-experience-composer.md), a non-visual interface for creating experiences and offers. The composer is useful in [!UICONTROL A/B Tests], [!UICONTROL Experience Targeting] (XT), [!UICONTROL Automated Personalization] (AP), and [!UICONTROL Recommendations] activities when the [!UICONTROL Visual Experience Composer] is not available or practical, for example to create experiences that use remote offers. Remote offers cannot currently be applied in the [!UICONTROL Visual Experience Composer] (VEC).
+Remote offers are applied with the [[!UICONTROL Form-Based Experience Composer]](/help/main/c-experiences/form-experience-composer.md), a non-visual interface for creating experiences and offers. The composer is useful in **[!UICONTROL A/B Tests]**, **[!UICONTROL Experience Targeting]** (XT), **[!UICONTROL Automated Personalization]** (AP), and **[!UICONTROL Recommendations]** activities when the **[!UICONTROL Visual Experience Composer]** is not available or practical, for example to create experiences that use remote offers. Remote offers cannot currently be applied in the **[!UICONTROL Visual Experience Composer]** (VEC).
 
-1. Create or edit an activity in the [!UICONTROL Form-Based Experience Composer].
+1. Create or edit an activity in the **[!UICONTROL Form-Based Experience Composer]**.
 
    See [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) for detailed step-by-step instructions.
 

@@ -21,15 +21,15 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how the updated [!UICONTROL Visual Experience Composer] (VEC) introduced in the [!DNL Adobe Target Standard/Premium] 25.2.1 release differs from the previous version.
+**On this page:** Learn how the updated **[!UICONTROL Visual Experience Composer]** (VEC) introduced in the [!DNL Adobe Target Standard/Premium] 25.2.1 release differs from the previous version.
 
 >[!ENDSHADEBOX]
 
-The [!DNL Adobe Target Standard/Premium] 25.2.1 release (February 17, 2025) introduces an updated [!UICONTROL Visual Experience Composer] (VEC). This article explains the differences between the previous and updated versions of the VEC.
+The [!DNL Adobe Target Standard/Premium] 25.2.1 release (February 17, 2025) introduces an updated **[!UICONTROL Visual Experience Composer]** (VEC). This article explains the differences between the previous and updated versions of the VEC.
 
 >[!IMPORTANT]
 >
->The updated [!UICONTROL Visual Experience Composer] requires the [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper]** extension](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) available in the [!DNL Chrome Web Store].
+>The updated **[!UICONTROL Visual Experience Composer]** requires the [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper]** extension](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) available in the [!DNL Chrome Web Store].
 
 The VEC displays when an activity is created or an existing activity is edited.
 
@@ -129,7 +129,7 @@ The following illustration shows the high-level UI changes made to the updated V
 
 ## More information about the updated UI
 
-* [[!DNL Target Standard/Premium] 25.2.1 (February 17, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Provides a summary of the key UI changes in [!DNL Target] for **[!UICONTROL Activities]**, **[!UICONTROL Recommendations]**, and the [!UICONTROL Visual Experience Composer] (VEC).
+* [[!DNL Target Standard/Premium] 25.2.1 (February 17, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Provides a summary of the key UI changes in [!DNL Target] for **[!UICONTROL Activities]**, **[!UICONTROL Recommendations]**, and the **[!UICONTROL Visual Experience Composer]** (VEC).
 
 * [[!DNL Target Standard/Premium] 25.1.1 (January 9, 2025) release notes](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Provides a summary of the key UI changes in [!DNL Target] for the **[!UICONTROL Offers Library]**.
 
@@ -137,6 +137,6 @@ The following illustration shows the high-level UI changes made to the updated V
 
 * [[!UICONTROL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): Explains the updated VEC UI and its options.
 
-* [[!DNL Target] UI update FAQs](/help/main/c-intro/updated-ui-faq.md): Addresses common questions about the new [!DNL Target] UI and [!UICONTROL Visual Experience Composer] (VEC), including navigation changes, feature locations, and the deprecation of the temporary UI version toggle. 
+* [[!DNL Target] UI update FAQs](/help/main/c-intro/updated-ui-faq.md): Addresses common questions about the new [!DNL Target] UI and **[!UICONTROL Visual Experience Composer]** (VEC), including navigation changes, feature locations, and the deprecation of the temporary UI version toggle. 
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

@@ -23,11 +23,11 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to view, edit, delete, and add modifications in the **[!UICONTROL Modifications]** panel of the [!UICONTROL Visual Experience Composer] (VEC), and how to use custom code.
+**On this page:** Learn how to view, edit, delete, and add modifications in the **[!UICONTROL Modifications]** panel of the **[!UICONTROL Visual Experience Composer]** (VEC), and how to use custom code.
 
 >[!ENDSHADEBOX]
 
-The **[!UICONTROL Modifications]** panel in [!DNL Adobe Target] shows all changes that have been made to the page in the [!UICONTROL Visual Experience Composer] (VEC), and allows additional changes by clicking each element on the page and [selecting an action](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Each change appears as a separate action or element in the **[!UICONTROL Modifications]** list. Modifications can also be added directly, of the following types: CSS Selector, Mbox, and Custom Code.
+The **[!UICONTROL Modifications]** panel in [!DNL Adobe Target] shows all changes that have been made to the page in the **[!UICONTROL Visual Experience Composer]** (VEC), and allows additional changes by clicking each element on the page and [selecting an action](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Each change appears as a separate action or element in the **[!UICONTROL Modifications]** list. Modifications can also be added directly, of the following types: CSS Selector, Mbox, and Custom Code.
 
 ## Modifications overview {#modifications-overview}
 

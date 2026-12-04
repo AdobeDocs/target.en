@@ -42,22 +42,22 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to set up [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities that use [!DNL Analytics] as the reporting source (A4T), which goal metrics are supported, and which limitations apply.
+**On this page:** Learn how to set up **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** activities that use [!DNL Analytics] as the reporting source (A4T), which goal metrics are supported, and which limitations apply.
 
 >[!ENDSHADEBOX]
 
-The [!DNL Adobe Target]-to-[!DNL Adobe Analytics] integration, known as [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), supports [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities. The A4T integration makes the following possible:
+The [!DNL Adobe Target]-to-[!DNL Adobe Analytics] integration, known as [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), supports **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** activities. The A4T integration makes the following possible:
 
 * The [Auto-Allocate](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) multi-armed bandit capability drives traffic to winning experiences.
-* The [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) ensemble machine-learning algorithm chooses the best experience for each visitor. [!UICONTROL Auto-Target] chooses the best experience based on the profile, behavior and context of each user, while using an [!DNL Adobe Analytics] goal metric and the reporting and analysis capabilities of [!DNL Adobe Analytics].
+* The [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md) ensemble machine-learning algorithm chooses the best experience for each visitor. **[!UICONTROL Auto-Target]** chooses the best experience based on the profile, behavior and context of each user, while using an [!DNL Adobe Analytics] goal metric and the reporting and analysis capabilities of [!DNL Adobe Analytics].
 
 ## Before you begin {#before-you-begin}
 
-A4T must be [implemented for use with A/B Test and Experience Targeting activities](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). When `analyticsLogging = client_side` is used, the `sessionId` value must also be passed to [!DNL Analytics]. For more information, see [Analytics for Target (A4T) reporting](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} in the *Adobe Target Developer Guide*.
+A4T must be [implemented for use with A/B Test and Experience Targeting activities](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). When `analyticsLogging = client_side` is used, the `sessionId` value must also be passed to [!DNL Analytics]. For more information, see [Analytics for Target (A4T) reporting](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}.
 
 ## Set up the activity {#set-up-activity}
 
-The following steps create an [!UICONTROL Auto-Allocate] or [!UICONTROL Auto-Target] activity that uses [!DNL Analytics] as the reporting source.
+The following steps create an **[!UICONTROL Auto-Allocate]** or **[!UICONTROL Auto-Target]** activity that uses [!DNL Analytics] as the reporting source.
 
 1. While [creating an **[!UICONTROL A/B Test]** activity](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md), click the **[!UICONTROL Traffic Allocation]** control on the **[!UICONTROL Targeting]** page, then choose **[!UICONTROL Auto-Allocate to best experience]** or **[!UICONTROL Auto-Target for personalized experiences]** in the right pane.
 
@@ -78,13 +78,13 @@ The following steps create an [!UICONTROL Auto-Allocate] or [!UICONTROL Auto-Tar
 
 1. Save and activate the activity.
 
-   [!UICONTROL Auto-Allocate] uses the selected metric to optimize the activity, driving visitors to the experience that maximizes the goal metric. [!UICONTROL Auto-Target] uses the selected metric to optimize the activity, driving visitors to a personalized best experience.
+   **[!UICONTROL Auto-Allocate]** uses the selected metric to optimize the activity, driving visitors to the experience that maximizes the goal metric. **[!UICONTROL Auto-Target]** uses the selected metric to optimize the activity, driving visitors to a personalized best experience.
 
 1. Use the **[!UICONTROL Reports]** tab to view the reporting of the activity by the chosen [!DNL Adobe Analytics] metrics. Click **[!UICONTROL View in Analytics]** to analyze the data further and segment the reporting data.
 
 ## Supported goal metrics {#supported}
 
-[!UICONTROL A4T] for [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] allows any of the following metric types as the primary goal metric for optimization:
+**[!UICONTROL A4T]** for **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** allows any of the following metric types as the primary goal metric for optimization:
 
 * [!DNL Adobe Target] conversion metrics
 * [!DNL Adobe Analytics] conversion metrics
@@ -94,7 +94,7 @@ The following steps create an [!UICONTROL Auto-Allocate] or [!UICONTROL Auto-Tar
 >
 >After **[!UICONTROL Use an Analytics Metric]** is selected, select **[!UICONTROL Maximize Unique Visitor Conversion Rate]** to view the available [!DNL Adobe Analytics] conversion metrics, and **[!UICONTROL Maximize Metric Value per Visitor]** to explore [!DNL Adobe Analytics] custom events.
 
-[!DNL Target] allows metrics based on binomial events or on continuous events when [!UICONTROL A4T] is used for [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities.
+[!DNL Target] allows metrics based on binomial events or on continuous events when **[!UICONTROL A4T]** is used for **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** activities.
 
 | Metric type | Description | Examples |
 |---|---|---|
@@ -111,16 +111,16 @@ The following steps create an [!UICONTROL Auto-Allocate] or [!UICONTROL Auto-Tar
 
 |Metric name|No longer supported in:|
 | --- | --- |
-|[!UICONTROL averagepagedepth]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL averagetimespentonsite]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL bouncerate]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL bounces]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL entries]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL exits]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL pageviews]|Maximize Metric Value|
-|[!UICONTROL reloads]|Maximize Metric Value|
-|[!UICONTROL visitors]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL visits]|Maximize Metric Value|
+|**[!UICONTROL averagepagedepth]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL averagetimespentonsite]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL bouncerate]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL bounces]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL entries]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL exits]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL pageviews]**|Maximize Metric Value|
+|**[!UICONTROL reloads]**|Maximize Metric Value|
+|**[!UICONTROL visitors]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL visits]**|Maximize Metric Value|
 
 +++
 
@@ -128,20 +128,20 @@ The following steps create an [!UICONTROL Auto-Allocate] or [!UICONTROL Auto-Tar
 
 |Metric name|No longer supported in:|
 | --- | --- |
-|[!UICONTROL cartremovals]|Maximize Metric Value|
-|[!UICONTROL pageviews]|Maximize Metric Value|
-|[!UICONTROL visitors]|Conversion Rate, Maximize Metric Value|
-|[!UICONTROL visits]|Maximize Metric Value|
+|**[!UICONTROL cartremovals]**|Maximize Metric Value|
+|**[!UICONTROL pageviews]**|Maximize Metric Value|
+|**[!UICONTROL visitors]**|Conversion Rate, Maximize Metric Value|
+|**[!UICONTROL visits]**|Maximize Metric Value|
 
 +++
 
 ## Limitations and notes {#limitations}
 
-Some limitations and notes apply to both [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities. Other limitations and notes apply to one activity type or the other.
+Some limitations and notes apply to both **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** activities. Other limitations and notes apply to one activity type or the other.
 
 ### Auto-Allocate and Auto-Target {#both}
 
-* When [!DNL Adobe Analytics] is the reporting source for [!UICONTROL Auto-Allocate] or [!UICONTROL Auto-Target], reports should always be viewed in [!DNL Analytics].
+* When [!DNL Adobe Analytics] is the reporting source for **[!UICONTROL Auto-Allocate]** or **[!UICONTROL Auto-Target]**, reports should always be viewed in [!DNL Analytics].
 * The reporting source cannot be changed from [!DNL Analytics] to [!DNL Target], or the reverse, after an activity has been activated.
 * Calculated metrics are not supported as primary goal metrics, but the intended result can often be achieved by selecting a custom event as the primary goal metric instead. For example, to optimize for a metric such as "form completions per visitor", select a custom event that corresponds to "form completions" as the primary goal metric. [!DNL Target] automatically normalizes conversion metrics on a per-visit basis to account for uneven traffic distribution, so a calculated metric is not needed to perform normalization.
 
@@ -149,25 +149,25 @@ Some limitations and notes apply to both [!UICONTROL Auto-Allocate] and [!UICONT
 
 +++ Training frequency
 
-[!UICONTROL Auto-Allocate] models continue to train every hour, as usual.
+**[!UICONTROL Auto-Allocate]** models continue to train every hour, as usual.
 
 +++
 
 +++ Attribution models
 
-[!DNL Target] uses the [!DNL Adobe Analytics] default attribution model for [!UICONTROL Auto-Allocate] activities that use A4T.
+[!DNL Target] uses the [!DNL Adobe Analytics] default attribution model for **[!UICONTROL Auto-Allocate]** activities that use A4T.
 
 +++
 
 +++ Confidence
 
-The confidence formula that [!UICONTROL Auto-Allocate] activities use is different from the formula shown by default in the [!DNL Adobe Analytics] [!UICONTROL A4T] panel. [As described here](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), [!UICONTROL Auto-Allocate] uses more conservative confidence intervals than regular [!UICONTROL A/B Test] activities. These conservative confidence levels compensate for repeated evaluations (peeks) at the data. As a result, the default report in [!DNL Adobe Analytics] shows narrower confidence intervals than the intervals that the [!UICONTROL Auto-Allocate] algorithm uses. The experience that the algorithms favor can still be determined from the experience that receives more unique visitors.
+The confidence formula that **[!UICONTROL Auto-Allocate]** activities use is different from the formula shown by default in the [!DNL Adobe Analytics] **[!UICONTROL A4T]** panel. [As described here](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), **[!UICONTROL Auto-Allocate]** uses more conservative confidence intervals than regular **[!UICONTROL A/B Test]** activities. These conservative confidence levels compensate for repeated evaluations (peeks) at the data. As a result, the default report in [!DNL Adobe Analytics] shows narrower confidence intervals than the intervals that the **[!UICONTROL Auto-Allocate]** algorithm uses. The experience that the algorithms favor can still be determined from the experience that receives more unique visitors.
 
 +++
 
 +++ Winner status
 
-Currently, the ["No Winner Yet" and "Winner" badges](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) are not available in the [!UICONTROL A4T] panel in [!DNL Analysis Workspace]. These badges are also not available when the same report is viewed in [!DNL Target]. A winner "star" badge shown in a [!DNL Target] report for an [!UICONTROL Auto-Allocate] activity that uses A4T should be ignored. This badge reflects regular confidence calculations, not the calculations that [!UICONTROL Auto-Allocate] uses.
+Currently, the ["No Winner Yet" and "Winner" badges](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) are not available in the **[!UICONTROL A4T]** panel in [!DNL Analysis Workspace]. These badges are also not available when the same report is viewed in [!DNL Target]. A winner "star" badge shown in a [!DNL Target] report for an **[!UICONTROL Auto-Allocate]** activity that uses A4T should be ignored. This badge reflects regular confidence calculations, not the calculations that **[!UICONTROL Auto-Allocate]** uses.
 
 +++
 
@@ -175,27 +175,27 @@ Currently, the ["No Winner Yet" and "Winner" badges](/help/main/c-activities/aut
 
 +++ Training frequency and data delay
 
-[!UICONTROL Auto-Target] models continue to train every 24 hours, as usual. However, conversion event data that comes from [!DNL Analytics] is delayed by an extra six to 24 hours. As a result, the distribution of traffic by [!DNL Target] trails the latest events recorded in [!DNL Analytics]. This delay has the largest effect in the first 48 hours after an activity is initially activated. After five days have elapsed, the performance of the activity more closely mirrors the [!DNL Analytics] conversion behavior.
+**[!UICONTROL Auto-Target]** models continue to train every 24 hours, as usual. However, conversion event data that comes from [!DNL Analytics] is delayed by an extra six to 24 hours. As a result, the distribution of traffic by [!DNL Target] trails the latest events recorded in [!DNL Analytics]. This delay has the largest effect in the first 48 hours after an activity is initially activated. After five days have elapsed, the performance of the activity more closely mirrors the [!DNL Analytics] conversion behavior.
 
-Consider using [!UICONTROL Auto-Allocate] instead of [!UICONTROL Auto-Target] for short-duration activities in which most traffic occurs within the first five days of the activity.
+Consider using **[!UICONTROL Auto-Allocate]** instead of **[!UICONTROL Auto-Target]** for short-duration activities in which most traffic occurs within the first five days of the activity.
 
 +++
 
 +++ Session length
 
-When [!DNL Analytics] is the data source for an [!UICONTROL Auto-Target] activity, sessions end after six hours have elapsed. Conversions that occur after six hours are not counted.
+When [!DNL Analytics] is the data source for an **[!UICONTROL Auto-Target]** activity, sessions end after six hours have elapsed. Conversions that occur after six hours are not counted.
 
-For more information, see [Attribution models and lookback windows](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) in the *Analytics Tools Guide*.
+For more information, see [Attribution models and lookback windows](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html).
 
 +++
 
 ## Tutorials {#tutorials}
 
-[!DNL Adobe Analytics] [!UICONTROL Analysis Workspace] provides extensive analysis capabilities, but a few modifications to the default [!UICONTROL Analytics for Target] panel are required to interpret [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities correctly. The modifications are required because of the differences between experimentation activities (manual A/B and [!UICONTROL Auto-Allocate]) and personalization activities ([!UICONTROL Auto-Target]). Each of the following tutorials walks through the recommended modifications for analyzing the activities in [!DNL Analysis Workspace].
+[!DNL Adobe Analytics] **[!UICONTROL Analysis Workspace]** provides extensive analysis capabilities, but a few modifications to the default **[!UICONTROL Analytics for Target]** panel are required to interpret **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** activities correctly. The modifications are required because of the differences between experimentation activities (manual A/B and **[!UICONTROL Auto-Allocate]**) and personalization activities (**[!UICONTROL Auto-Target]**). Each of the following tutorials walks through the recommended modifications for analyzing the activities in [!DNL Analysis Workspace].
 
 | Activity type | Tutorial |
 |---|---|
-| [!UICONTROL Auto-Allocate] | [How to set up A4T reports in Analysis Workspace for Auto-Allocate activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html){target=_blank} in *Adobe Target Tutorials* |
-| [!UICONTROL Auto-Target] | [How to set up A4T reports in Analysis Workspace for Auto-Target activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html){target=_blank} in *Adobe Target Tutorials* |
+| **[!UICONTROL Auto-Allocate]** | [How to set up A4T reports in Analysis Workspace for Auto-Allocate activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html){target=_blank} |
+| **[!UICONTROL Auto-Target]** | [How to set up A4T reports in Analysis Workspace for Auto-Target activities](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html){target=_blank} |
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

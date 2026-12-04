@@ -45,8 +45,8 @@ Data onboarded to the [!DNL Experience Cloud] is available for all [!DNL Experie
 
 Consider the following information as your work with customer attributes and [!DNL Target]:
 
-* There are some prerequisite requirements that you must meet before you can use the [!UICONTROL Customer Attributes] feature in the [!DNL People] service. For more information, see "Prerequisites for uploading Customer Attributes" in [Customer Attributes](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0) in the *Experience Cloud interface and administration* guide. 
-* Be aware of the limitations concerning file uploads, as documented in [Customer Attributes data files and sources](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=en) in the *Experience Cloud interface and administration* guide. As best practice:
+* There are some prerequisite requirements that you must meet before you can use the **[!UICONTROL Customer Attributes]** feature in the [!DNL People] service. For more information, see [Customer Attributes](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0). 
+* Be aware of the limitations concerning file uploads, as documented in [Customer Attributes data files and sources](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=en). As best practice:
 
   * Upload single large files (within the [limits specified](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=en)). Single large files are preferred over multiple smaller files.
   * If you must split the upload into several files, ensure that files are fully processed before submitting new files. Ensure that each file in a batch is fully processed prior to submitting the next file in the batch.
@@ -75,7 +75,7 @@ Complete the following steps to use CRM data in [!DNL Target], as illustrated be
 
 ![crm workflow](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-Detailed instructions for completing each of the following tasks can be found in [Create a customer attribute source and upload the data file](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html) in the *Experience Cloud interface and administration* guide.
+Detailed instructions for completing each of the following tasks can be found in [Create a customer attribute source and upload the data file](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html).
 
 1. Create a data file.
 
@@ -134,7 +134,7 @@ You can use customer attributes in [!DNL Target] in the following ways:
 
 ### Create targeting audiences
 
-In [!DNL Target], you can select a customer attribute from the [!UICONTROL Visitor Profile] section when creating an audience. All customer attributes have the prefix &lt; data_source_name &gt; in the list. Combine these attributes as required with other data attributes to build audiences.
+In [!DNL Target], you can select a customer attribute from the **[!UICONTROL Visitor Profile]** section when creating an audience. All customer attributes have the prefix &lt; data_source_name &gt; in the list. Combine these attributes as required with other data attributes to build audiences.
 
 ![Target Audience](/help/main/c-target/c-visitor-profile/assets/TargetAudience.png)
 
@@ -158,11 +158,11 @@ Pass `mbox3rdPartyId` as a parameter to the global mbox inside the `targetPagePa
 
 ### Use the Experience Cloud ID Service
 
-If you are using the Experience Cloud ID service, you must set a Customer ID and Authentication State to use customer attributes in targeting. For more information, see [Customer IDs and Authentication State](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html) in the *Experience Cloud ID Service* guide.
+If you are using the Experience Cloud ID service, you must set a Customer ID and Authentication State to use customer attributes in targeting. For more information, see [Customer IDs and Authentication State](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html).
 
 For more information about using Customer Attributes in [!DNL Target], see the following resources:
 
-* [Create and upload customer attribute data](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html) in the *Experience Cloud interface and administration* guide 
+* [Create and upload customer attribute data](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html) 
 
 ## Issues frequently encountered by customers {#section_BE0F70E563F64294B17087DE2BC1E74C}
 

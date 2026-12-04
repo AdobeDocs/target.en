@@ -19,7 +19,7 @@ topic_v2:
 ---
 # Build audiences in [!DNL Target]
 
-Create customized audiences and save them to the [!DNL Adobe Target] [!UICONTROL Audiences] library for use in your activities. You can also copy an existing audience that you can then edit to create a similar audience and combine multiple audiences.
+Create customized audiences and save them to the [!DNL Adobe Target] **[!UICONTROL Audiences]** library for use in your activities. You can also copy an existing audience that you can then edit to create a similar audience and combine multiple audiences.
 
 ## Audience overview
 
@@ -45,11 +45,11 @@ For example, the following rule targets visitors who use either [!DNL Chrome] *o
 
    ![audiences_list image](assets/audiences_list.png)
 
-1. From the [!UICONTROL Audiences] list, click **[!UICONTROL Create Audience]**.
+1. From the **[!UICONTROL Audiences]** list, click **[!UICONTROL Create Audience]**.
 
    Or
 
-   To copy an existing audience, from the [!UICONTROL Audiences] list, click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallListVert.svg) ) for the audience that you want to copy, then click **[!UICONTROL Duplicate]**. You can then edit the audience to create a similar audience. 
+   To copy an existing audience, from the **[!UICONTROL Audiences]** list, click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallListVert.svg) ) for the audience that you want to copy, then click **[!UICONTROL Duplicate]**. You can then edit the audience to create a similar audience. 
 
 1. Type a unique, descriptive audience name and an optional description.
 

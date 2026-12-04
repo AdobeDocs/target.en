@@ -28,13 +28,13 @@ topic_v2:
 
 Choose a success metric that qualifies the user for the reporting audience in [!DNL Adobe Target].
 
-For all activities, the [!UICONTROL Applied At] drop-down list lets you apply an audience to a success metric so you can view reporting numbers after the metric has been reached and for subsequent actions.
+For all activities, the **[!UICONTROL Applied At]** drop-down list lets you apply an audience to a success metric so you can view reporting numbers after the metric has been reached and for subsequent actions.
 
 ![success_metric image](assets/success_metric.png)
 
 For example, suppose you have created an activity for all visitors entering from your home page and reaching the conversion page, but you also want to drill down more on visitors who have added more than $50 into the cart before converting.
 
-The [!UICONTROL Applied At] drop-down list potentially provides three categories: 
+The **[!UICONTROL Applied At]** drop-down list potentially provides three categories: 
 
 * Any visitors to the activity
 * Only visitors who reach a certain step in the activity
@@ -44,7 +44,7 @@ Or, to phrase it another way, you can specify that a visitor must have reached a
 
 >[!NOTE]
 >
->[Success metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) are available only if you have configured them for your activity. If you have not defined success metrics, you see only two options from the drop-down list: [!UICONTROL Campaign Entry] and [!UICONTROL Conversion].
+>[Success metrics](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) are available only if you have configured them for your activity. If you have not defined success metrics, you see only two options from the drop-down list: **[!UICONTROL Campaign Entry]** and **[!UICONTROL Conversion]**.
 
 
 ## Considerations
@@ -53,11 +53,11 @@ Consider the following information when applying a reporting audience to a succe
 
 * Only success metrics starting from the one to which the audience is applied will show reporting data segmented by the audience
 * Success metrics preceding the ones to which the audience is applied will not be segmented by the audience, and will show all visitor data
-* The metrics are considered based on their order in the activity definition, with the [!UICONTROL Primary Goal] being the last.
+* The metrics are considered based on their order in the activity definition, with the **[!UICONTROL Primary Goal]** being the last.
 
 ## View segmentation in reporting
 
-To view the segmentation in reporting, select the desired audience from the [!UICONTROL Audience] drop-down list in the activity's report.
+To view the segmentation in reporting, select the desired audience from the **[!UICONTROL Audience]** drop-down list in the activity's report.
 
 ![reporting_audience_dropdown image](assets/reporting_audience_dropdown.png)
 

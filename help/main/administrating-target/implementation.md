@@ -1,7 +1,7 @@
 ---
 keywords: implement;implementing
-description: Learn how to  implement Adobe [!DNL Target] on your site. Set your global settings, implementation method (AEP Web SDK or at.js), and more.
-title: How Do Implement [!DNL Target] on My Site?
+description: Learn how to implement Adobe [!DNL Target] on a site, including the global settings and the implementation method (AEP Web SDK or at.js).
+title: Implementation
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -29,16 +29,22 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Implementation
+# Implementation {#implementation}
 
-Before you start using [!DNL Adobe Target], you should implement it on your site, understand a few basic concepts and terms; be familiar with how [!DNL Target] works and integrates with your infrastructure; and understand how visitors are tracked by the [!DNL Target] system.
+>[!BEGINSHADEBOX]
 
-For more information, see the various topics under [Implement Target](/help/main/c-implementing-target/implementing-target.md).
+**On this page:** Learn how to open the **[!UICONTROL Implementation]** page and where to find the guidance for implementing [!DNL Target] on a site.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] must be implemented on the site before it can be used. The implementation requires an understanding of a few basic concepts and terms, of how [!DNL Target] works and integrates with the infrastructure, and of how the [!DNL Target] system tracks visitors. For more information, see the topics under [Implement Target](/help/main/c-implementing-target/implementing-target.md).
 
 >[!NOTE]
 >
->Tags in [!DNL Adobe Experience Platform] is the preferred method to implement [!DNL Target]. Tags in [!DNL Adobe Experience Platform] are the next generation of tag management capabilities from [!DNL Adobe]. Tags give customers a simple way to deploy and manage the analytics, marketing, and advertising tags necessary to power relevant customer experiences. For more information, see [Implement [!DNL Target] using [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}.  
+>Tags in [!DNL Adobe Experience Platform] is the preferred method to implement [!DNL Target]. Tags are the next generation of tag management capabilities from [!DNL Adobe], and give customers a simple way to deploy and manage the analytics, marketing, and advertising tags necessary to power relevant customer experiences. For more information, see [Implement [!DNL Target] using [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}.
 
-1. To access the [!UICONTROL Implementation] page, click **[!UICONTROL Administration]** > **[!UICONTROL Implementation]**.
+1. To access the **[!UICONTROL Implementation]** page, click **[!UICONTROL Administration]** > **[!UICONTROL Implementation]**.
 
-1. For information applicable to the settings on this page, see [Implement Target without a tag manager](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.
+    ![Reporting page](/help/main/administrating-target/assets/implementation.png)
+
+1. For information about the settings on this page, see [Implement Target without a tag manager](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.

@@ -35,7 +35,7 @@ topic_v2:
 
 +++ Do [!DNL Recommendations] objects created through the API display in the [!DNL Target] UI?
 
-Yes. [!UICONTROL Recommendations] objects (**[!UICONTROL Criteria]**, **[!UICONTROL Designs]**, **[!UICONTROL Collections]**, and **[!UICONTROL Exclusions]**) created through the API are available in the UI, and can be edited through the API or the [!DNL Target] UI.
+Yes. **[!UICONTROL Recommendations]** objects (**[!UICONTROL Criteria]**, **[!UICONTROL Designs]**, **[!UICONTROL Collections]**, and **[!UICONTROL Exclusions]**) created through the API are available in the UI, and can be edited through the API or the [!DNL Target] UI.
 
 +++
 
@@ -159,7 +159,7 @@ The available criteria depend on the current category. When recommendations offe
 ![Recommendations Settings page with the Filter Incompatible Criteria option highlighted](assets/recs_settings_filter.png)
 
 * If the **[!UICONTROL Filter Incompatible Criteria]** setting is not enabled, [!DNL Target] does not filter the algorithms in the algorithm picker, and all algorithms are displayed.
-* If the setting is enabled, in [!UICONTROL Visual Experience Composer] (VEC) activities, [!DNL Target] reads the entityId and the category ID from the selected location. It then displays algorithms based on `currentItem|currentCategory`, if the respective values are present on that location. As a result, only the algorithms that are compatible with the selected location are shown in the algorithm picker by default. The non-compatible algorithms can still be viewed by clearing the **[!UICONTROL Compatible]** check box while selecting criteria.
+* If the setting is enabled, in **[!UICONTROL Visual Experience Composer]** (VEC) activities, [!DNL Target] reads the entityId and the category ID from the selected location. It then displays algorithms based on `currentItem|currentCategory`, if the respective values are present on that location. As a result, only the algorithms that are compatible with the selected location are shown in the algorithm picker by default. The non-compatible algorithms can still be viewed by clearing the **[!UICONTROL Compatible]** check box while selecting criteria.
 
   ![Select Criteria screen with the Compatible check box highlighted](assets/compatible_checkbox.png)
 
@@ -172,7 +172,7 @@ The available criteria depend on the current category. When recommendations offe
 
 >[!NOTE]
 >
->The **[!UICONTROL Filter Incompatible Criteria]** setting applies to activities created in the [!UICONTROL Visual Experience Composer] (VEC) only. This setting does not apply to activities created in the **[!UICONTROL Form-Based Experience Composer]**, because [!DNL Target] does not have location context.
+>The **[!UICONTROL Filter Incompatible Criteria]** setting applies to activities created in the **[!UICONTROL Visual Experience Composer]** (VEC) only. This setting does not apply to activities created in the **[!UICONTROL Form-Based Experience Composer]**, because [!DNL Target] does not have location context.
 
 +++
 
@@ -347,7 +347,7 @@ This error typically occurs when the activity has a very large result set. The g
 
 ## Known issues {#known-issues}
 
-The following are known issues with [!UICONTROL Recommendations] activities:
+The following are known issues with **[!UICONTROL Recommendations]** activities:
 
 * When [!DNL Target] returns a JSON offer with `getOffer()`, it returns a type of JSON. A JSON [!DNL Recommendations] design, however, returns a type of HTML.
 * Expired entities are correctly expired after 60 days of receiving no updates through a feed or the API. However, the expired entities are not removed from the **[!UICONTROL Catalog Search]** index after expiration. Entities deleted through a feed or the API are also not currently removed from the **[!UICONTROL Catalog Search]** index. (IRI-857)

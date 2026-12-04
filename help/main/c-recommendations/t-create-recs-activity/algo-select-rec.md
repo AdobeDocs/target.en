@@ -35,7 +35,7 @@ If you select multiple criteria, traffic is split evenly between the selected cr
 
 1. While [creating a new recommendation](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity), in the **[!UICONTROL Select Criteria]** dialog box, locate and select one or more criteria.
 
-   You can use the [!UICONTROL Industry Type] filter, [!UICONTROL Page Type] filter, and [!UICONTROL Compatible] checkbox to filter the list of criteria. These options help you locate the desired criteria.
+   You can use the **[!UICONTROL Industry Type]** filter, **[!UICONTROL Page Type]** filter, and **[!UICONTROL Compatible]** checkbox to filter the list of criteria. These options help you locate the desired criteria.
 
    * **Industry Type:** The industry type is used to help categorize [!DNL Recommendations] criteria. To change your default industry vertical, click **[!UICONTROL Recommendations]** > **[!UICONTROL Settings]** and select your desired default **[!UICONTROL Industry Vertical]** setting. 
    * **Page Type:** The page type helps you categorize your recommendations. There are also built-in criteria that can be chosen for each page type. 

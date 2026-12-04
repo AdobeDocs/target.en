@@ -29,7 +29,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-After the [!UICONTROL Classifications Importer] is used to download classifications, the `post_tnt_action` value can be matched with an activity name. This page explains how, and describes the format of the TNT string.
+After the **[!UICONTROL Classifications Importer]** is used to download classifications, the `post_tnt_action` value can be matched with an activity name. This page explains how, and describes the format of the TNT string.
 
 ## Download the classifications
 
@@ -46,7 +46,7 @@ The format of the TNT string depends on the activity type.
 | Standard **[!UICONTROL A/B Test]** and **[!UICONTROL Experience Targeting]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-The `targettype` and `algorithmId` values are internal identifiers used by [!UICONTROL Auto-Allocate] and [!UICONTROL Auto-Target] activities.
+The `targettype` and `algorithmId` values are internal identifiers used by **[!UICONTROL Auto-Allocate]** and **[!UICONTROL Auto-Target]** activities.
 
 The `event` value is one of the following:
 

@@ -1,7 +1,7 @@
 ---
 keywords: welcome kit;target welcome kit;intro;introduction;getting started
-description: Ust the Executive Summary Results template to help you communicate your successes with your Adobe [!DNL Target] activities.
-title: How Can I Share the Results of My [!DNL Target] Actities with My Organization?
+description: Use the Executive Summary Results template to help you communicate your successes with your Adobe [!DNL Target] activities.
+title: "Chapter 8: Communicate your activity results"
 feature: Overview
 role: User
 level: Beginner
@@ -22,12 +22,30 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 ---
-# Chapter 8: Communicate your activity results
 
-If you run an activity and have amazing results, you need to share those results with the organization. Maybe you just acquired more customers, increased revenue, saved money by reducing call center calls, or raised the average order value. Show stakeholders what you can accomplish for the business by optimizing and personalizing with [!DNL Target].
+# Chapter 8: Communicate your activity results {#welcome-kit-8}
 
-When communicating these results, it is helpful to approach it like you are telling a story. Make it interesting and clearly explain what it was tested or personalized and why, and what the results were. Use the language and terminology understood by those who are reviewing the results.
+>[!BEGINSHADEBOX]
 
-We’ve included an [Executive Summary Results template](/help/main/assets/executive-summary.zip) in Microsoft PowerPoint. Rebrand it with your organization’s color scheme and logo, and use it to present the results of your first test or personalization activity. Like the Activity Planner, it is included with the welcome kit as a standalone file, but we’ve also added an image of it here, along with an example of the type of information to include in each area of the template.
+**On this page:** Learn how to communicate the results of an activity to the organization with the Executive Summary Results template.
+
+>[!ENDSHADEBOX]
+
+The results of an activity, especially strong ones, need to be shared with the organization. They might show, for example:
+
+* More customers acquired
+* Increased revenue
+* Money saved by reducing call center calls
+* A higher average order value
+
+Sharing these results shows stakeholders what can be accomplished for the business by optimizing and personalizing with [!DNL Target].
+
+When communicating the results, it helps to approach the task as telling a story:
+
+* Make the story interesting.
+* Explain clearly what was tested or personalized, why, and what the results were.
+* Use language and terminology that the people reviewing the results understand.
+
+The welcome kit includes an [Executive Summary Results template](/help/main/assets/executive-summary.zip) in Microsoft PowerPoint. Rebrand the template with the color scheme and logo of the organization, and use it to present the results of a first test or personalization activity. Like the Activity Planner, the template is included with the welcome kit as a standalone file. The following image shows the template, with an example of the type of information to include in each area.
 
 ![Executive Summary report](/help/main/c-intro/assets/executive-summary-report.png)

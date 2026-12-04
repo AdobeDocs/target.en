@@ -63,13 +63,13 @@ If the "unspecified" row is broken down by the **[!UICONTROL Analytics for Targe
 
 **This is expected with metrics that are not [!DNL Target]-specific.**
 
-An "[!UICONTROL Unspecified]" events row can be shown in a report, depending on the metric used to display the data.
+An **[!UICONTROL Unspecified]** events row can be shown in a report, depending on the metric used to display the data.
 
-Typically, this row displays when a common metric that is not [!DNL Target]-specific is chosen in the report (for example, **[!UICONTROL Page Views]**, **[!UICONTROL Visits]** or **[!UICONTROL Unique Visitors]**). In this case, the "[!UICONTROL Unspecified]" row includes all the page views, visits and unique visitors that are not associated with [!DNL Target] activities.
+Typically, this row displays when a common metric that is not [!DNL Target]-specific is chosen in the report (for example, **[!UICONTROL Page Views]**, **[!UICONTROL Visits]** or **[!UICONTROL Unique Visitors]**). In this case, the **[!UICONTROL Unspecified]** row includes all the page views, visits and unique visitors that are not associated with [!DNL Target] activities.
 
-That row has no [!DNL Target]-associated information (for example, no visitors, visits or impressions). For more information, see ["Unspecified," "None," "Other," and "Unknown" in reporting](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=en) in the *Analytics tech notes*.
+That row has no [!DNL Target]-associated information (for example, no visitors, visits or impressions). For more information, see ["Unspecified," "None," "Other," and "Unknown" in reporting](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=en).
 
-When a [!DNL Target]-specific metric is chosen in the report, the "[!UICONTROL Unspecified]" row does not display. The only way to avoid the row in the report altogether is to set a [!DNL Target] call on every request sent from that page, which is not common or necessary.
+When a [!DNL Target]-specific metric is chosen in the report, the **[!UICONTROL Unspecified]** row does not display. The only way to avoid the row in the report altogether is to set a [!DNL Target] call on every request sent from that page, which is not common or necessary.
 
 +++
 

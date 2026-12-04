@@ -17,41 +17,54 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# View multiple metrics in a report
+# View multiple metrics in a report {#view-multiple-metrics}
 
-You can select multiple metrics to view in an [!DNL Adobe Target] report.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select multiple metrics to display in a report and how to view them in the table and graph views.
+
+>[!ENDSHADEBOX]
+
+You can select multiple metrics to view in an [!DNL Adobe Target] report. The selected metrics are displayed in both the **[!UICONTROL Table View]** and the **[!UICONTROL Graph View]** of the report.
+
+## Considerations
 
 Be aware of the following information as you work with multiple metrics in reports:
 
-* The ability to view multiple metrics is available for [A/B Test](/help/main/c-activities/t-test-ab/test-ab.md), [Auto-Allocate](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md), and [Experience Targeting](/help/main/c-activities/t-experience-target/experience-target.md) (XT) activities only. 
-* You cannot add more than 20 metrics to a report for an activity that uses [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). You can add as many metrics as you have in your activity to reports for activities that do *not* use A4T. 
-* You cannot use the [Download option](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) to download reports to CSV if you have selected multiple metrics. You must select a single metric only to enable the [!UICONTROL Download] option. 
+* The ability to view multiple metrics is available for [A/B Test](/help/main/c-activities/t-test-ab/test-ab.md), [Auto-Allocate](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), [Auto-Target](/help/main/c-activities/auto-target/auto-target-to-optimize.md), and [Experience Targeting](/help/main/c-activities/t-experience-target/experience-target.md) (XT) activities only.
+* You cannot add more than 20 metrics to a report for an activity that uses [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). For activities that do *not* use A4T, you can add to reports as many metrics as you have in your activity.
+* You cannot use the [Download option](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) to download reports to CSV if you have selected multiple metrics. You must select a single metric to enable the **[!UICONTROL Download]** option.
 * You cannot view multiple metrics for activities created before the July 2015 [!DNL Target] release (July 30, 2015).
 
-**To select multiple metrics to display in the report:**
+## Select the metrics {#select-multiple-metrics}
 
-1. To display a report, click **[!UICONTROL Activities]**, click the desired activity from the list, then click the **[!UICONTROL Reports]** tab. 
-1. Click the **[!UICONTROL Report Metric]** drop-down list to display the [!UICONTROL Shown Metrics] and [!UICONTROL Hidden Metrics] lists.
+The metrics to display are selected from the **[!UICONTROL Report Metric]** drop-down list of the report.
 
-   You can use the [!UICONTROL Search] box to quickly find available metrics to add to the [!UICONTROL Shown Metrics] list.
+1. To display a report, click **[!UICONTROL Activities]**, click the desired activity from the list, then click the **[!UICONTROL Reports]** tab.
+1. Click the **[!UICONTROL Report Metric]** drop-down list to display the **[!UICONTROL Shown Metrics]** and **[!UICONTROL Hidden Metrics]** lists.
 
-   Note that you can select multiple metrics from both the [!UICONTROL Table View] and [!UICONTROL Graph View] modes of the report. 
+   You can use the **[!UICONTROL Search]** box to quickly find the available metrics to add to the **[!UICONTROL Shown Metrics]** list. You can select multiple metrics in both the **[!UICONTROL Table View]** and the **[!UICONTROL Graph View]** of the report.
 
-1. Hover your mouse pointer over the desired metrics in the [!UICONTROL Hidden Metrics] list, then click **[!UICONTROL Select]** to move them to the [!UICONTROL Shown Metrics] list.
+   ![Report Metric drop-down list with the Shown Metrics and Hidden Metrics lists](/help/main/c-reports/c-report-settings/assets/multiple_metrics.png)
 
-   Or
+1. Move the desired metrics from the **[!UICONTROL Hidden Metrics]** list to the **[!UICONTROL Shown Metrics]**.
 
-   Drag and drop the desired metrics from the [!UICONTROL Hidden Metrics] list to the [!UICONTROL Shown Metrics] list.
+1. (Optional) Drag and drop the metrics in the **[!UICONTROL Shown Metrics]** list into the desired order. The selected order is reflected in the **[!UICONTROL Table View]** and the **[!UICONTROL Graph View]**. To remove a metric from the **[!UICONTROL Shown Metrics]** list, hover your mouse pointer over the metric, then click the **X** icon.
 
-   There must be at least one metric in the [!UICONTROL Shown Metrics] list.
+1. Click **[!UICONTROL Save]** when finished.
 
-   You can rearrange the metrics by dragging and dropping them into the desired order in the [!UICONTROL Shown Metrics] list. The selected order will be reflected in the [!UICONTROL Table View] and [!UICONTROL Graph View]. To remove a metric from the [!UICONTROL Shown Metrics] list, hover your mouse pointer over the metric, then click the **X** icon. 
+## View the metrics {#view-the-metrics}
 
-1. Click **[!UICONTROL Save]** when finished. 
-1. (Conditional) While viewing the report in the [!UICONTROL Table View], hover your mouse pointer on any metric's column header to display a blue arrow. Click the arrow to expand the table to display the [!UICONTROL Lift] and [!UICONTROL Confidence] for that metric.
+After you save the selection, the report displays the selected metrics. The way you work with them depends on the view.
 
-   You can expand only one metric/column at a time. Click the arrow again to collapse the columns. 
+### Table View
 
-1. (Conditional) While viewing the report in the [!UICONTROL Graph View], you can select individual metrics to display from the drop-down list.
+While viewing the report in the **[!UICONTROL Table View]**, hover your mouse pointer over the column header of any metric to display a blue arrow. Click the arrow to expand the table to display the **[!UICONTROL Lift]** and **[!UICONTROL Confidence]** of that metric. You can expand only one metric (column) at a time. 
+
+### Graph View
+
+While viewing the report in the **[!UICONTROL Graph View]**, you can select the individual metrics to display from the drop-down list.
+
+![Graph View with the metrics drop-down list](/help/main/c-reports/c-report-settings/assets/multiple_metrics_graph.png)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

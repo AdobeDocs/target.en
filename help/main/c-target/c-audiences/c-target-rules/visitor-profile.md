@@ -31,13 +31,13 @@ Create audiences in [!DNL Adobe Target] to target visitors who meet specific pro
 
    Visitor profile parameters are passed via the mbox (profile). You can target either new or returning visitors, or include all users.
 
-    * [!UICONTROL New Visitor] 
-    * [!UICONTROL Returning Visitor] 
-    * [!UICONTROL In Other Tests] 
-    * [!UICONTROL Not In Other Tests] 
-    * [!UICONTROL First Page of Session] 
-    * [!UICONTROL Not First Page of Session] 
-    * [!UICONTROL Category Affinity]
+    * **[!UICONTROL New Visitor]** 
+    * **[!UICONTROL Returning Visitor]** 
+    * **[!UICONTROL In Other Tests]** 
+    * **[!UICONTROL Not In Other Tests]** 
+    * **[!UICONTROL First Page of Session]** 
+    * **[!UICONTROL Not First Page of Session]** 
+    * **[!UICONTROL Category Affinity]**
 
    A visitor profile is created in the local edge memory for each mbox call with new `mboxPC`. After 30 minutes of inactivity, the profile is saved to the [!DNL Target] database and is accessible from other edges.
 

@@ -35,7 +35,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Activities do not always go as expected. Use the following list to identify the cause of common problems in [!UICONTROL Automated Personalization] (AP) activities and to apply the suggested solution.
+Activities do not always go as expected. Use the following list to identify the cause of common problems in **[!UICONTROL Automated Personalization]** (AP) activities and to apply the suggested solution.
 
 ## Models and lift {#models-and-lift}
 
