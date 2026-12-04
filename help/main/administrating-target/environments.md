@@ -1,7 +1,7 @@
 ---
 keywords: environment;troubleshooting;best practices;ubox;redirects;redirect;whitelist;blacklist;blocklist;allowlist
-description: Learn how to use environments in Adobe [!DNL Target] to organize your sites and pre-production environments for easy management and separated reporting.
-title: What are Environments and How Do I Use Them?
+description: Learn how to use environments in Adobe [!DNL Target] to organize the sites and pre-production environments for easy management and separated reporting.
+title: Environments
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -31,87 +31,94 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Environments
+# Environments {#environments}
 
-Organize your sites and pre-production environments for easy management and separated reporting.
+>[!BEGINSHADEBOX]
 
-Hosts are bundled into environments for ease of management. For example, you might have dozens of hosts grouped in two or three environments. The preset environments include **[!UICONTROL Production]**, **[!UICONTROL Staging]**, and **[!UICONTROL Development]**. You can add new environments and rename your environments, if desired.
+**On this page:** Learn how to add, rename, and delete environments, set the default environment for reporting, and filter Recommendations collections and exclusions by environment.
 
-One environment, the default environment, is pre-named **[!UICONTROL Production]**. This default environment cannot be deleted, even if you rename it. [!DNL Target] assumes that this is where you will serve final, approved activities and tests.
+>[!ENDSHADEBOX]
 
-When a [!DNL Target] request is received from new websites or domains, these new domains always appear in the **[!UICONTROL Production]** environment. The **[!UICONTROL Production]** environment cannot have its settings changed, so unknown or new sites are guaranteed to see only content that is active and ready. Host management also lets you easily ensure the quality of new activities and content in your test, staging, and development environments before you activate the activities.
+Organize the sites and pre-production environments for easy management and separated reporting.
+
+Hosts are bundled into environments for ease of management. For example, dozens of hosts can be grouped in two or three environments. The preset environments are **[!UICONTROL Production]**, **[!UICONTROL Staging]**, and **[!UICONTROL Development]**. New environments can be added, and the existing environments can be renamed.
+
+One environment, the default environment, is pre-named **[!UICONTROL Production]**. This default environment cannot be deleted, even if it is renamed. [!DNL Target] assumes that this is where the final, approved activities and tests are served.
+
+When a [!DNL Target] request is received from a new website or domain, the domain always appears in the **[!UICONTROL Production]** environment. The settings of the **[!UICONTROL Production]** environment cannot be changed, so unknown or new sites are guaranteed to see only content that is active and ready. Host management also ensures the quality of new activities and content in the test, staging, and development environments before the activities are activated.
 
 {{permissions-update}}
 
 To manage environments, click **[!UICONTROL Administration]** > **[!UICONTROL Environments]**.
 
-## Add an environment {#section_32097D0993724DF3A202D164D3F18674}
+## Manage environments {#manage-environments}
 
-1. From the **[!UICONTROL Environments]** list, click **[!UICONTROL Add Environment]**. 
-1. Specify a descriptive name for the environment. 
-1. Specify the desired active mode for the environment: **[!UICONTROL Active Activities]** or **[!UICONTROL Active and Inactive Activities]**. 
+>[!NOTE]
+>
+>The **[!UICONTROL Production]** environment cannot be deleted, but it can be renamed.
 
-   If you specify **[!UICONTROL Active and Inactive Activities]**, hosts from this environment also display inactive activities.
-   
+New environments group hosts beyond the preset **[!UICONTROL Production]**, **[!UICONTROL Staging]**, and **[!UICONTROL Development]** environments, for easier management and separated reporting. Environments can also be renamed or deleted when they are no longer needed.
+
+To add an environment:
+
+1. From the **[!UICONTROL Environments]** list, click **[!UICONTROL Add Environment]**.
+
+    ![](assets/env_create_1.png)
+
+1. Specify a descriptive name for the environment.
+
+1. Specify the desired active mode for the environment: **[!UICONTROL Active Activities]** or **[!UICONTROL Active and Inactive Activities]**.
+
+   When **[!UICONTROL Active and Inactive Activities]** is specified, the hosts from this environment also display inactive activities.
+
+    ![](assets/env_create_2.png)
+
 1. Click **[!UICONTROL Save]**.
 
-## Set the default environment for reporting {#section_4F8539B07C0C45E886E8525C344D5FB0}
+1. To manage your created **[!UICONTROL Environment]**, click the **[!UICONTROL Edit]** icon.
 
-You can select the environment you want to use as the default for all activity reports.
+    ![](assets/env_create_3.png)
 
-If you use **[!UICONTROL Production]** as your default, all unknown hosts automatically are added here and report data from there is included in the default report view. Instead, creating a "clean" environment ensures only your core sites/domains are included.
+1. To delete an environment when it is no longer needed, click the **[!UICONTROL Delete]** icon.
 
-To set the default environment for reporting:
+1. Click **[!UICONTROL Delete]** to confirm the deletion.
 
-1. From the **[!UICONTROL Environments]** list, click the Star icon
+## Set the default environment for reporting {#default-environment}
+
+One environment can be selected as the default for all activity reports. When **[!UICONTROL Production]** is the default, all unknown hosts are automatically added there, and the report data from those hosts is included in the default report view. Creating a "clean" environment instead ensures that only the core sites and domains are included.
+
+To set the default environment for reporting, from the **[!UICONTROL Environments]** list, click the Star icon.
+
+![](assets/env_create_4.png)
 
 >[!NOTE]
 >
 >[!DNL Recommendations] users must rebuild their behavior database and product database if hosts switch host groups.
 >
->If you specify a [default environment in an [!DNL Adobe Experience Platform] datastream](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, this setting overrides the setting in [!DNL Target]. 
+>When a [default environment is specified in an [!DNL Adobe Experience Platform] datastream](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, this setting overrides the setting in [!DNL Target].
 
-## Change the name of an environment {#section_9F5F94285F8E495E9CE69810CE94CA08}
-
-1. From the **[!UICONTROL Environment]** list, click the **[!UICONTROL Edit]** icon. 
-1. Change the environment name. 
-1. Click **[!UICONTROL Save]**.
-
-## Delete an environment {#section_737F8869612047868D03FC755B1223D3}
-
-You can delete an environment when it is no longer needed.
-
-1. From the **[!UICONTROL Environment]** list, click the **[!UICONTROL Delete]** icon. 
-1. Click **[!UICONTROL Delete]** to confirm the deletion.
-
->[!NOTE]
->
->You cannot delete the **[!UICONTROL Production]** environment, but you can rename it.
-
-## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="See what's included in Target Premium."} Recommendations: filter collections and exclusions by environment (host group)
-
-You can preview the contents of Recommendations collections and exclusions for a selected environment (host group).
+## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="See what's included in Target Premium."} Recommendations: filter collections and exclusions by environment (host group) {#recs-environment}
 
 {{premium-note}}
 
-An environment can be used to separate the available items in your catalog for different uses. For example, you can use host groups for **[!UICONTROL Development]** and **[!UICONTROL Production]** environments, different brands, or different geographies. By default, preview results in Catalog Search, Collections, and Exclusions are based on the default host group. (You can also select a different host group to preview results, by using the Environment filter.) By default, newly added items are available in all host groups unless an environment ID is specified when creating or updating the item. 
+The contents of Recommendations collections and exclusions can be previewed for a selected environment (host group). An environment can be used to separate the available items in the catalog for different uses, for example the **[!UICONTROL Development]** and **[!UICONTROL Production]** environments, different brands, or different geographies.
+
+By default, the preview results in Catalog Search, Collections, and Exclusions are based on the default host group. A different host group can be selected to preview results by using the **[!UICONTROL Environment]** filter. After changing the selected environment, click **[!UICONTROL Search]** to update the returned results.
+
+By default, newly added items are available in all host groups unless an environment ID is specified when creating or updating the item.
 
 >[!NOTE]
 >
->Delivered recommendations depend on the host group or environment id specified in the request.
+>Delivered recommendations depend on the host group or environment ID specified in the request.
 
+When products are not visible, make sure that the correct host group is used. For example, when a recommendation is set up to use a staging environment and the host group is set to Staging, the collections might need to be re-created in the staging environment for the products to show. To see which products are available in each environment, use Catalog Search with each environment.
 
-If you do not see your products, make sure that you are using the correct host group. For example, if you set up your recommendation to use a staging environment and you set your host group to Staging, you might need to re-create your collections in the staging environment for the products to show. To see which products are available in each environment, use Catalog Search with each environment. You can also preview the contents of Recommendations collections and exclusions for a selected environment (host group).
+The **[!UICONTROL Environment]** filter is available from the following places in the [!DNL Target] UI:
 
->[!NOTE]
->After changing the selected environment, you must click Search to update the returned results.
-
-The **[!UICONTROL Environment]** filter is available from the following places in the Target UI:
-
-* Catalog Search (**[!UICONTROL Recommendations > Catalog Search]**)
-* Create Collection dialog box (**[!UICONTROL Recommendations > Collections > Create New]**)
-* Update Collection dialog box (**[!UICONTROL Recommendations > Collections > Edit]**)
-* Create Exclusion dialog box (**[!UICONTROL Recommendations > Exclusions > Create New]**)
-* Update Exclusion dialog box (**[!UICONTROL Recommendations > Exclusions > Edit]**)
+* Catalog Search (**[!UICONTROL Recommendations]** > **[!UICONTROL Catalog Search]**)
+* Create Collection dialog box (**[!UICONTROL Recommendations]** > **[!UICONTROL Collections]** > **[!UICONTROL Create New]**)
+* Update Collection dialog box (**[!UICONTROL Recommendations]** > **[!UICONTROL Collections]** > **[!UICONTROL Edit]**)
+* Create Exclusion dialog box (**[!UICONTROL Recommendations]** > **[!UICONTROL Exclusions]** > **[!UICONTROL Create New]**)
+* Update Exclusion dialog box (**[!UICONTROL Recommendations]** > **[!UICONTROL Exclusions]** > **[!UICONTROL Edit]**)
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

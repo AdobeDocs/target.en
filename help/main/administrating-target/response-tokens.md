@@ -1,7 +1,7 @@
 ---
 keywords: response tokens;tokens;plugins;plug-ins;at.js;response;platform web sdk;google analytics
-description: Learn how to use response tokens in [!DNL Adobe Target] to output-specific information for debugging and integrating with 3rd-party tools.
-title: What are Response Tokens and How Do I Use Them?
+description: Learn how to use response tokens in Adobe [!DNL Target] to output specific information for debugging and integrating with third-party tools.
+title: Response tokens
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -45,55 +45,63 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Response tokens
+# Response tokens {#response-tokens}
 
-Response tokens let you automatically output information specific to [!DNL Adobe Target] to your brand's web page. This information can include details about the activity, offer, experience, user profile, geo information, and more. These details provide extra response data to share with internal or 3rd-party tools or to use for debugging.
+>[!BEGINSHADEBOX]
 
-Response tokens let you choose which variables (in key value pairs) to use and then enable them to be sent as part of a [!DNL Target] response. You enable a variable using the switch and the variable is sent with [!DNL Target] responses, which can be validated in network calls. Response tokens also work in **[!UICONTROL Preview]** mode.
+**On this page:** Learn how response tokens output [!DNL Target] information to the page, how to activate them and read their values, how to send the data to Google Analytics, and how to debug.
 
-A key difference between plug-ins and response tokens is that plug-ins deliver JavaScript to the page that executes upon delivery. Response tokens, however, deliver an object that can then be read and acted upon using event listeners. The response token approach is safer and allows for easier development and maintenance of 3rd-party integrations.
+>[!ENDSHADEBOX]
+
+Response tokens automatically output information specific to [!DNL Adobe Target] to the web page of a brand. This information can include details about the activity, offer, experience, user profile, geo information, and more. These details provide extra response data to share with internal or third-party tools or to use for debugging.
+
+Response tokens allow choosing which variables (in key-value pairs) to send as part of a [!DNL Target] response. A variable is enabled with a switch, and it is then sent with [!DNL Target] responses, where it can be validated in network calls. Response tokens also work in **[!UICONTROL Preview]** mode.
+
+A key difference between plug-ins and response tokens is that plug-ins deliver JavaScript to the page that executes upon delivery, while response tokens deliver an object that can then be read and acted upon with event listeners. The response token approach is safer and allows easier development and maintenance of third-party integrations.
 
 {{permissions-update}}
 
->[!NOTE]
->
->Response tokens are available with at.js version 1.1 or later. 
+## Requirements {#requirements}
 
-| Target SDK | Suggested actions |
-|--- |--- |
-|[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}|Ensure that you are using Platform Web SDK version 2.6.0 or later. For information about downloading the latest version of Platform Web SDK, see [Install the SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank}. For information about new functionality in each version of the Platform Web SDK, see [Release notes](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html).|
-|[at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}|Ensure that you are using at.js version 1.1 or later. For information about downloading the latest version of at.js, see [Download at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}. For information about new functionality in each version of at.js, see [at.js Version Details](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.<br>Customers using at.js are encouraged to use response tokens and move away from plugins. Some plugins that rely on internal methods that existed in mbox.js (now deprecated), but not in at.js, are delivered but fail.|
+Response tokens are available with [!DNL Platform Web SDK] version 2.6.0 or later and with at.js version 1.1 or later.
 
-## Using response tokens {#section_A9E141DDCBA84308926E68D05FD2AC62}
+|Target SDK|Suggested actions|
+|---|---|
+|[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}|Use [!DNL Platform Web SDK] version 2.6.0 or later. For information about downloading the latest version, see [Install the SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank}. For information about new functionality in each version, see [Release notes](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html).|
+|[at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}|Use at.js version 1.1 or later. For information about downloading the latest version, see [Download at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}. For information about new functionality in each version, see [at.js Version Details](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.<br>Customers using at.js are encouraged to use response tokens and move away from plugins. Some plugins that rely on internal methods that existed in mbox.js (now deprecated), but not in at.js, are delivered but fail.|
 
-1. Ensure that you are using Platform Web SDK version 2.6.0 (or later) or at.js version 1.1 (or later).
+## Use response tokens {#using-response-tokens}
 
-   For more information:
-   
-   * **Platform Web SDK**: See [Install the SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html).
-   * **at.js**: See [Download at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}. 
+A response token is sent with the [!DNL Target] responses only after it is activated, so that its value can be validated in network calls and used by internal or third-party tools.
+
+1. Make sure that the requirements are met: [!DNL Platform Web SDK] version 2.6.0 (or later) or at.js version 1.1 (or later).
 
 1. In [!DNL Target], click **[!UICONTROL Administration]** > **[!UICONTROL Response Tokens]**.
+
+    s![General Settings section](assets/response_token_create.png)
 
 1. Activate the desired response tokens, such as `activity.id` and `offer.id`.
 
    The following parameters are available by default:
 
-   | Type | Parameter | Notes |
-   |--- |--- |--- |
-   |Built-in Profiles|`profile.activeActivities`|Returns an array of the `activityIds` the visitor is qualified for. It increments as users are qualified. For example, on a page with two [!DNL Target] requests delivering two different activities, the second request includes both activities.|
-   ||`profile.isFirstSession`|Returns "true" or "false."|
-   ||`profile.isNewSession`|Returns "true" or "false."|
-   ||`profile.daysSinceLastVisit`|Returns the number of days since the visitor's last visit.|
-   ||`profile.tntId`|Returns the visitor's tntID|
-   ||`profile.marketingCloudVisitorId`|Returns the visitor's Experience Cloud Visitor ID.|
-   ||`profile.thirdPartyId`|Returns the visitor's third-party ID.|
-   ||`profile.categoryAffinity`|Returns the visitor's favorite category.|
-   ||`profile.categoryAffinities`|Returns an array of the visitor's top 5 categories as strings.|
-   |Activity|`activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id`|Details of the current activity.<br> Note that values for offer parameters are evaluated on the experience level.|
-   |Geo|`geo.country`<br>`geo.countryCode`<br>`geo.state`<br>`geo.city`<br>`geo.zip`<br>`geo.dma`<br>`geo.domainName`<br>`geo.ispName`<br>`geo.connectionSpeed`<br>`geo.mobileCarrier`|See [Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md) for more information about using geo targeting in activities.|
-   |Traffic Allocation Method<br>(Applies to **[!UICONTROL Auto-Target]** and **[!UICONTROL Automated Personalization]** activities only.)|`experience.trafficAllocationId`|Returns 0 if a visitor received an experience from being in "control" traffic and 1 if a visitor received an experience from the "targeted" traffic distribution.|
-   ||`experience.trafficAllocationType`|Return "control" or "targeted."|
+   <table>
+   <thead><tr><th>Type</th><th>Parameter</th><th>Notes</th></tr></thead>
+   <tbody>
+   <tr><td rowspan="9">Built-in Profiles</td><td><code>profile.activeActivities</code></td><td>Returns an array of the <code>activityIds</code> that the visitor is qualified for. It increments as users are qualified. For example, on a page with two [!DNL Target] requests delivering two different activities, the second request includes both activities.</td></tr>
+   <tr><td><code>profile.isFirstSession</code></td><td>Returns "true" or "false."</td></tr>
+   <tr><td><code>profile.isNewSession</code></td><td>Returns "true" or "false."</td></tr>
+   <tr><td><code>profile.daysSinceLastVisit</code></td><td>Returns the number of days since the last visit of the visitor.</td></tr>
+   <tr><td><code>profile.tntId</code></td><td>Returns the tntID of the visitor.</td></tr>
+   <tr><td><code>profile.marketingCloudVisitorId</code></td><td>Returns the Experience Cloud Visitor ID of the visitor.</td></tr>
+   <tr><td><code>profile.thirdPartyId</code></td><td>Returns the third-party ID of the visitor.</td></tr>
+   <tr><td><code>profile.categoryAffinity</code></td><td>Returns the favorite category of the visitor.</td></tr>
+   <tr><td><code>profile.categoryAffinities</code></td><td>Returns an array of the top 5 categories of the visitor as strings.</td></tr>
+   <tr><td>Activity</td><td><code>activity.name</code><br><code>activity.id</code><br><code>experience.name</code><br><code>experience.id</code><br><code>offer.name</code><br><code>offer.id</code></td><td>Details of the current activity.<br>Note that the values for offer parameters are evaluated on the experience level.</td></tr>
+   <tr><td>Geo</td><td><code>geo.country</code><br><code>geo.countryCode</code><br><code>geo.state</code><br><code>geo.city</code><br><code>geo.zip</code><br><code>geo.dma</code><br><code>geo.domainName</code><br><code>geo.ispName</code><br><code>geo.connectionSpeed</code><br><code>geo.mobileCarrier</code></td><td>See <a href="/help/main/c-target/c-audiences/c-target-rules/geo.md">Geo</a> for more information about using geo targeting in activities.</td></tr>
+   <tr><td rowspan="2">Traffic Allocation Method<br>(Applies to <b>[!UICONTROL Auto-Target]</b> and <b>[!UICONTROL Automated Personalization]</b> activities only.)</td><td><code>experience.trafficAllocationId</code></td><td>Returns 0 if a visitor received an experience from being in "control" traffic and 1 if a visitor received an experience from the "targeted" traffic distribution.</td></tr>
+   <tr><td><code>experience.trafficAllocationType</code></td><td>Returns "control" or "targeted."</td></tr>
+   </tbody>
+   </table>
 
    User profile attributes and Customer Attributes also display in the list.
 
@@ -101,24 +109,21 @@ A key difference between plug-ins and response tokens is that plug-ins deliver J
    >
    >Parameters with special characters do not display in the list. Only alphanumeric characters and underscores are supported.
 
-1. (Conditional) To use a profile parameter as a response token, but the parameter has not been passed through a [!DNL Target] request and, thus, has not loaded into the [!DNL Target] UI, you can use the **[!UICONTROL Add Response Token]** button to add the profile to the UI.
-
-   Click **[!UICONTROL Add Response Token]**, provide the token name, then click **[!UICONTROL Activate]**.
-
+1. If needed, add a profile parameter that has not been passed through a [!DNL Target] request, and so has not loaded into the [!DNL Target] UI, to use it as a response token. Click **[!UICONTROL Add Response Token]**, provide the token name, and then click **[!UICONTROL Activate]**.
 1. Create an activity.
 
-## Listen for responses and read response tokens
+## Listen for responses and read response tokens {#listen}
 
-The process you use to listen for [!DNL Target] responses and read response tokens differs depending on whether you have a [!DNL Platform Web SDK] or at.js implementation.
+The process for listening for [!DNL Target] responses and reading response tokens differs depending on whether the implementation uses [!DNL Platform Web SDK] or at.js.
 
 ### ![Adobe Experience Platform Web SDK badge](/help/main/assets/platform.png) [!DNL Platform Web SDK] using the Handle object class {#platform-web-sdk}
 
-Use the Handle object class, which has a meta data object and a data object to listen for [!DNL Target] responses and read the response tokens.
+Use the Handle object class, which has a metadata object and a data object, to listen for [!DNL Target] responses and read the response tokens.
 
-The following response example adds a [!DNL Platform Web SDK] custom event handler directly to the HTML page (the table explains objects used in the code):
+The following response example adds a [!DNL Platform Web SDK] custom event handler directly to the HTML page. The table explains the objects used in the code.
 
 |Object|Information|
-| --- | --- |
+|---|---|
 |Type – Personalization.decision|Whether the decision was made by the [!DNL Target] or Offer Decisioning provider.|
 |DecisionProvider – TGT|TGT-[!DNL Target]. [!DNL Target] provides the response token metadata and values to the page.|
 |Meta|Metadata that is passed to the page.|
@@ -178,7 +183,7 @@ The following response example adds a [!DNL Platform Web SDK] custom event handl
 </html>
 ```
 
-### ![at.js badge](/help/main/assets/atjs.png) at.js using custom events
+### ![at.js badge](/help/main/assets/atjs.png) at.js using custom events {#atjs-custom-events}
 
 Use [at.js custom events](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank} to listen for the [!DNL Target] response and read the response tokens.
 
@@ -201,63 +206,83 @@ The following code sample adds an [!DNL at.js] custom event handler directly to 
 </html>
 ```
 
-## Response token FAQs {#section_3DD5F32C668246289CDF9B4CDE1F536D}
+## Response token FAQs {#response-token-faqs}
 
-**Which role is required to activate or deactivate response tokens?**
++++ Which role is required to activate or deactivate response tokens?
 
 Response tokens can be activated or deactivated only by users with the [!DNL Target] **[!UICONTROL Administrator]** role.
 
-**What happens if I am running [!DNL Platform Web SDK] 2.6.0 (or earlier)?**
++++
 
-You do not have access to response tokens.
++++ What happens if I am running [!DNL Platform Web SDK] 2.6.0 (or earlier)?
 
-**What happens if I am running at.js 1.0 (or earlier)?**
+There is no access to response tokens.
 
-You see the response tokens, but at.js cannot use them.
++++
 
-**Can I have both [!DNL Target Classic] plugins and response tokens active at the same time?**
++++ What happens if I am running at.js 1.0 (or earlier)?
 
-Plugins and response tokens are available in parallel; however, plugins will be deprecated in the future.
+The response tokens are visible, but at.js cannot use them.
 
-**Are response tokens delivered through all [!DNL Target] responses or only through [!DNL Target] responses delivering an activity?**
++++
+
++++ Can I have both [!DNL Target Classic] plugins and response tokens active at the same time?
+
+Plugins and response tokens are available in parallel. However, plugins will be deprecated in the future.
+
++++
+
++++ Are response tokens delivered through all [!DNL Target] responses or only through [!DNL Target] responses delivering an activity?
 
 Response tokens are delivered only through [!DNL Target] responses delivering an activity.
 
-**My [!DNL Target Classic] plugin included JavaScript. How do I replicate its functionality using response tokens?**
++++
 
-When migrating to response tokens, this type of JavaScript must be kept in your codebase or tag management solution. You can trigger this code using [!DNL Platform Web SDK] or [!DNL at.js] custom events and pass the response token values to your JavaScript functions.
++++ My [!DNL Target Classic] plugin included JavaScript. How do I replicate its functionality using response tokens?
 
-**Why does my profile/Customer Attributes parameter not display in the response tokens list?**
+When migrating to response tokens, this type of JavaScript must be kept in the codebase or tag management solution. The code can be triggered with [!DNL Platform Web SDK] or [!DNL at.js] custom events, passing the response token values to the JavaScript functions.
 
-[!DNL Target] normally refreshes parameters every 15 minutes. This refresh depends on user action and data is refreshed only when you view the response tokens page. If your parameters do not display in the response token list, [!DNL Target] has not yet refreshed the data.
++++
 
-Also, if your parameter contains anything but non-alphanumeric characters or any symbol other than underscores, the parameter does not appear in the list. Currently, only alphanumeric and underscore characters are supported.
++++ Why does my profile or Customer Attributes parameter not display in the response tokens list?
 
-**Does the response token still deliver content if it uses a deleted profile script or a profile parameter?**
+[!DNL Target] normally refreshes parameters every 15 minutes. The refresh depends on user action, and data is refreshed only when the response tokens page is viewed. When the parameters do not display in the response token list, [!DNL Target] has not yet refreshed the data.
 
-Response tokens extract information from user profiles and then deliver that information. If you delete a profile script or parameter, that does not mean that the information has been removed from the user profiles. The user profiles still have data corresponding to the profile script. The response token continues delivering the content. For users that do not have that information saved in their profiles, or for new visitors, that token is not delivered because the data is not present in their profiles.
+A parameter also does not appear in the list when it contains characters other than alphanumeric characters and underscores. Currently, only alphanumeric and underscore characters are supported.
 
-[!DNL Target] does not toggle off the token automatically. If you delete a profile script and no longer want the token to be delivered, you must toggle off the token yourself.
++++
 
-**I renamed my profile script, but why is the token using that script still active with the old name?**
++++ Does the response token still deliver content if it uses a deleted profile script or a profile parameter?
 
-As mentioned above, response tokens work on the profile information saved for users. Even though you renamed your profile script, users who have visited your website have the old profile script value saved in their profiles. The token continues to pick up the old value that is already saved in the user profiles. If you now want to deliver content on the new name, you must toggle off the previous token and toggle on the new token.
+Response tokens extract information from user profiles and then deliver that information. Deleting a profile script or parameter does not remove the information from the user profiles, which still have the data corresponding to the profile script. The response token continues delivering the content. For users that do not have that information saved in their profiles, or for new visitors, the token is not delivered because the data is not present in their profiles.
 
-**If my attributes have changed, when are they be removed from the list?**
+[!DNL Target] does not toggle off the token automatically. When a profile script is deleted and the token should no longer be delivered, toggle off the token.
 
-[!DNL Target] performs a refresh of attributes at regular intervals. Any attribute that is not toggled on is removed during the next refresh. However, if you have an attribute that was toggled on and has been removed, that script is not removed from the attribute list until you toggle it off. As an example, you removed a profile script that was used as a token. [!DNL Target] removes only the toggled-off attributes from the list when they are deleted or renamed.
++++
 
-## Send data to Google Analytics
++++ I renamed my profile script. Why is the token using that script still active with the old name?
 
-The following sections describe how to send [!DNL Target] data to Google Analytics 4. Data sent by response tokens can also be sent to other other 3rd-party integrations.
+As explained in the previous answer, response tokens work on the profile information saved for users. Even when a profile script is renamed, users who have visited the website have the old profile script value saved in their profiles, and the token continues to pick up that old value. To deliver content on the new name, toggle off the previous token and toggle on the new token.
 
-### ![AEP badge](/help/main/assets/platform.png) Sending data to Google Analytics via Platform Web SDK
++++
 
-Google Analytics can be sent data via Platform Web SDK version 2.6.0 (or later) by adding the following code in the HTML page.
++++ When are attributes that have changed removed from the list?
+
+[!DNL Target] refreshes the attributes at regular intervals, and any attribute that is not toggled on is removed during the next refresh. However, an attribute that was toggled on and has since been removed stays in the attribute list until it is toggled off. For example, a profile script that was used as a token and then removed stays in the list until the token is toggled off. [!DNL Target] removes only the toggled-off attributes from the list when they are deleted or renamed.
+
++++
+
+## Send data to Google Analytics {#google-analytics}
+
+The following sections describe how to send [!DNL Target] data to Google Analytics 4. Data sent by response tokens can also be sent to other third-party integrations.
+
+### ![AEP badge](/help/main/assets/platform.png) Sending data to Google Analytics via Platform Web SDK {#ga-platform-web-sdk}
+
+Data can be sent to Google Analytics via [!DNL Platform Web SDK] version 2.6.0 (or later) by adding the following code to the HTML page.
 
 >[!NOTE]
 >
->Make sure the response token key value pair are under the `alloy("sendEvent"` object.
+>Make sure that the response token key-value pair is under the `alloy("sendEvent"` object.
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -289,9 +314,9 @@ Google Analytics can be sent data via Platform Web SDK version 2.6.0 (or later) 
 </script>
 ```
 
-### ![at.js badge](/help/main/assets/atjs.png) Sending data to Google Analytics via at.js {#section_04AA830826D94D4EBEC741B7C4F86156}
+### ![at.js badge](/help/main/assets/atjs.png) Sending data to Google Analytics via at.js {#ga-atjs}
 
-Google Analytics can be sent data via at.js by adding the following code in the HTML page:
+Data can be sent to Google Analytics via at.js by adding the following code to the HTML page:
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -341,65 +366,11 @@ Google Analytics can be sent data via at.js by adding the following code in the 
 </script>
 ```
 
-## Debugging
+## Debugging {#debugging}
 
-The following sections provide information about debugging response tokens:
+Response tokens can be debugged with Google Analytics by using the code in [Sending data to Google Analytics via at.js](#ga-atjs).
 
-### ![at.js badge](/help/main/assets/atjs.png) Google Analytics and debugging
-
-The following code lets you debug using Google Analytics:
-
-```javascript
-<script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
-  
-<script type="text/javascript">
-    document.addEventListener(adobe.target.event.REQUEST_SUCCEEDED, function(e) {
-      var tokens = e.detail.responseTokens;
-  
-      if (isEmpty(tokens)) {
-        return;
-      }
-  
-      var activityNames = [];
-      var experienceNames = [];
-      var uniqueTokens = distinct(tokens);
-  
-      uniqueTokens.forEach(function(token) {
-        activityNames.push(token["activity.name"]);
-        experienceNames.push(token["experience.name"]);
-      });
-  
-      gtag('config', 'TAG_ID');
-      gtag('event', 'action_name', {'eventCategory': 'target',
-          'eventAction': experienceNames, 'eventLabel': activityNames
-      });
-    });
-  
-    function isEmpty(val) {
-      return (val === undefined || val == null || val.length <= 0) ? true : false;
-    }
-  
-    function key(obj) {
-       return Object.keys(obj)
-      .map(function(k) { return k + "" + obj[k]; })
-      .join("");
-    }
-  
-    function distinct(arr) {
-      var result = arr.reduce(function(acc, e) {
-        acc[key(e)] = e;
-        return acc;
-      }, {});
-  
-      return Object.keys(result)
-      .map(function(k) { return result[k]; });
-    }
-</script>
-```
-
-### Debugging using the equivalent of the ttMeta plugin
-
-The equivalent of the ttMeta plugin for debugging purposes can be created by adding following code to HTML page:
+The equivalent of the ttMeta plugin for debugging purposes can be created by adding the following code to the HTML page:
 
 ```javascript
 <script type="text/javascript" > 
@@ -449,16 +420,16 @@ The equivalent of the ttMeta plugin for debugging purposes can be created by add
 </script>
 ```
 
-## ![at.js](/help/main/assets/atjs.png) Training Video: Response Tokens and at.js Custom Events {#section_3AA0A6C8DBD94A528337A2525E3E05D5}
+## Training video {#training-video}
 
-The following video explains how to use response tokens and at.js custom events to share profile information from [!DNL Target] to 3rd-party systems.
++++ Response tokens and at.js custom events
 
->[!NOTE]
->
->The [!DNL Target] **[!UICONTROL Administration]** menu UI (formerly **[!UICONTROL Setup]**) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and to improve the user experience across the product. The information in the following video is correct; however, options are in slightly different locations.
->
->The video mentions `option.name` and `option.id`, which have been replaced with `offer.name` and `offer.id`, respectively. 
+The following video explains how to use response tokens and at.js custom events to share profile information from [!DNL Target] to third-party systems.
+
+The [!DNL Target] **[!UICONTROL Administration]** menu UI (formerly **[!UICONTROL Setup]**) has been redesigned to provide improved performance, reduce the maintenance time required when releasing new features, and improve the user experience across the product. The information in the video is correct, but options are in slightly different locations. The video mentions `option.name` and `option.id`, which have been replaced with `offer.name` and `offer.id`, respectively.
 
 >[!VIDEO](https://video.tv.adobe.com/v/23253/)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

@@ -148,7 +148,7 @@ The available options vary depending on the selected activity type. To configure
 
    +++ Environment
 
-   Select the environment (host group) to use for the report. For more information, see [Hosts](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E).
+   Select the environment (host group) to use for the report. For more information, see [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
    If your organization uses [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) to send metrics data to [!DNL Target], the environment in the AEP datastream must match the environment in your [!DNL Target] report settings.
 

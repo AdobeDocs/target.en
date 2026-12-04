@@ -133,7 +133,7 @@ A remote offer created on the **[!UICONTROL Code Offers]** page references conte
 
    A descriptive name helps users locate the offer quickly in the **[!UICONTROL Offers]** library.
 
-1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Select the URL type, **[!UICONTROL Onsite Cached]** or **[!UICONTROL Onsite Dynamic]**. See [Onsite Cached and Onsite Dynamic URLs](#url-type).
 
@@ -161,7 +161,7 @@ A remote offer can also be created while an activity is built in the [Form-Based
 
    A descriptive name helps users locate the offer quickly in the **[!UICONTROL Assets]** library.
 
-1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Select the URL type, **[!UICONTROL Onsite Cached]** or **[!UICONTROL Onsite Dynamic]**. See [Onsite Cached and Onsite Dynamic URLs](#url-type).
 

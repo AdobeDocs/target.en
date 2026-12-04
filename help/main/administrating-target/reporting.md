@@ -1,7 +1,7 @@
 ---
 keywords: report;reports;reporting;experience cloud solution;timezone;time zone;currency;exclude IPs;estimated lift in revenue;revenue;lift in revenue;fine-grained priorities;fine-grained
 description: Use [!DNL Target], [!DNL Adobe Analytics], or [!DNL Adobe Customer Journey Analytics] as the reporting source, specify the default time zone and currency format, add IP addresses to exclude from reporting, and more.
-title: How Do I Configure Reporting in [!DNL Target]?
+title: Configure reporting in [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -26,86 +26,62 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Configure reporting in [!DNL Target]
+# Configure reporting in [!DNL Target] {#reporting}
 
-Configure general settings to use in [!DNL Adobe Target] reporting that apply to your entire [!DNL Target] account.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure the account-wide reporting settings: the reporting solution, the time zone and currency, the IP addresses to exclude, the estimated lift in revenue, and the fine-grained priorities.
+
+>[!ENDSHADEBOX]
+
+Configure the general settings used in [!DNL Adobe Target] reporting. These settings apply to the entire [!DNL Target] account.
 
 {{permissions-update}}
 
 To access the **[!UICONTROL Reporting]** configuration page, click **[!UICONTROL Administration]** > **[!UICONTROL Reporting].**
 
-You can specify the following settings on this page:
-
-* The Adobe Experience Cloud solution to use for reporting
-* The time zone to use for reporting
-* The currency to use for reporting
-* IP addresses to exclude from reporting
-* Whether to show estimated lift in revenue in reporting
-* Whether to enable fine-grained priorities
-
 >[!NOTE]
 >
->Be aware that the time zone, currency, and IP addresses to exclude settings apply to activities that use [!DNL Target] reporting. These settings do not apply to activities that use [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) or [!DNL Customer Journey Analytics] as the reporting source.
+>The time zone, currency, and IP addresses to exclude settings apply to activities that use [!DNL Target] reporting. These settings do not apply to activities that use [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) or [!DNL Customer Journey Analytics] as the reporting source.
 
 ![Reporting page](/help/main/administrating-target/assets/reporting.png)
 
-## Reporting Cloud Solution {#solution}
+The following settings are available on this page, in addition to the [reporting solution](#solution):
 
-Set options that determine what data is used for your results and reports.
+* **Time zone for reporting:** Specify the time zone to use for reporting.
+* **Currency for reporting:** Specify the currency to use for reporting.
+* **IPs to exclude from [!DNL Target] reporting data:** Specify any IP addresses to exclude from the reporting data, entering each IP address on a new line. For example, excluding internal company addresses helps ensure that the reporting data reflects customer interactions on the website.
+* **Show estimated lift in revenue:** The estimated lift in revenue can be shown when a monetary value is entered for the goal. [!DNL Target] can estimate the revenue lift that would be attained if all users view the winning experience. The estimated lift feature is disabled by default.
 
-Select the reporting source for your activities, either [!DNL Target], [!DNL Adobe Analytics], or [!DNL Adobe Customer Journey Analytics]. You can also choose to select the reporting source per activity as part of three-part guided workflow while creating the activity. 
+  Only [!DNL Experience Cloud] Admin users can enable or disable this feature. When estimated lift is disabled, the corresponding fields do not appear in the interface. Disabling the feature does not result in a loss of data, including the data used for the estimates, because the estimates are based on data that is collected whether or not the feature is enabled. For more information, see [Estimate lift in revenue](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
 
-Consider the following information as you choose your reporting source:
+* **Enable fine-grained priorities:** Allows numerical priority entries from 0 to 999. Depending on the settings, the UI and options for **[!UICONTROL Priority]** vary: the legacy settings of Low, Medium, or High are available, or fine-grained priorities from 0 to 999 can be enabled.
 
-* **[!DNL Adobe Target]**: If the reporting source is set to **[!DNL Target]** here, you are not allowed to create or activate an activity that uses [!DNL Analytics] or [!DNL Customer Journey Analytics] as the reporting source. You must change the reporting source to **[!UICONTROL Select per activity]**.
-* **[!DNL Adobe Analytics]**: If the reporting source is set to **[!DNL Analytics]** here, you are not allowed to create or activate an activity that uses [!DNL Target] or [!DNL Customer Journey Analytics] as the reporting source. You must change the reporting source to **[!UICONTROL Select per activity]**.
-* **[!DNL Adobe Customer Journey Analytics]**: If the reporting source is set to **[!DNL Customer Journey Analytics]** here, you are not allowed to create or activate an activity that uses [!DNL Target] or [!DNL Analytics] as the reporting source. You must change the reporting source to **[!UICONTROL Select per activity]**.
-* **Select per activity**: If the reporting source is set to **[!UICONTROL Select per activity]** here, you can create and activate activities that are supported by the selected reporting source.
+  The priority is used if multiple activities are assigned to the same location with the same audience. If two or more activities are assigned to the location, the activity with the highest priority displays.
 
-When determining your reporting source, consider the following information:
+## Reporting solution {#solution}
 
-* **[!DNL Analytics]**: For a matrix of supported activities using [!DNL Analytics] as the reporting source (A4T), see [Supported activity types](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA).
+Set the options that determine what data is used for results and reports.
 
-    **[!UICONTROL Automated Personalization]** (AP) activity creation and activation are allowed irrespective of the reporting source selected. **[!UICONTROL Automated Personalization]** activities are not supported when you choose [Adobe Analytics as the reporting source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md). 
-    
-    Even if you specify [!DNL Analytics] as your reporting source, [!DNL Target] is used as the reporting source for [!DNL Automated Personalization] activities. 
+Select the reporting source for activities: [!DNL Target], [!DNL Adobe Analytics], or [!DNL Adobe Customer Journey Analytics]. The reporting source can also be selected per activity in the three-part guided workflow while creating the activity.
 
-* **[!DNL Customer Journey Analytics]**: For a matrix of supported activities using [!DNL Target] reporting in [!DNL Customer Journey Analytics], see [Supported activity types](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities).
+The account-level setting determines which activities can be created and activated:
 
-    **[!UICONTROL Automated Personalization]** (AP) and **[!UICONTROL Auto-Target]** activity creation and activation are allowed irrespective of the reporting source selected at the account level. These activity types are not supported when you choose [Adobe Customer Journey Analytics as the reporting source](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) for an activity.
-    
-    Even if you specify [!DNL Customer Journey Analytics] as your reporting source at the account level, [!DNL Target] is used as the reporting source for [!DNL Automated Personalization] activities. 
-    
-    **[!UICONTROL Auto-Allocate]** activities can use [!DNL Customer Journey Analytics] as the reporting source. See [Create an activity that uses [!DNL Customer Journey Analytics] as the reporting source](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source). If you specify [!DNL Customer Journey Analytics] as your reporting source for **[!UICONTROL Auto-Target]** activities, [!DNL Target] or [!DNL Analytics] can be used as the reporting source. 
+|Account-level setting|Activities that can be created and activated|
+|---|---|
+|**[!DNL Adobe Target]**|Activities that use [!DNL Target] reporting|
+|**[!DNL Adobe Analytics]**|Activities that use [!DNL Analytics] (A4T) reporting|
+|**[!DNL Adobe Customer Journey Analytics]**|Activities that use [!DNL Customer Journey Analytics] reporting|
+|**[!UICONTROL Select per activity]**|Any activity that is supported by the reporting source selected for it|
 
-## Timezone for Reporting
+To use an activity with a different reporting source than the account-level setting, change the setting to **[!UICONTROL Select per activity]**.
 
-Specify the time zone to use for reporting.
+Some activity types have exceptions:
 
-## Currency for Reporting
+* **[!UICONTROL Automated Personalization]** (AP): Creation and activation are allowed irrespective of the reporting source selected. AP activities are not supported when [!DNL Analytics] ([Adobe Analytics as the reporting source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)) or [!DNL Customer Journey Analytics] ([Adobe Customer Journey Analytics as the reporting source](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)) is chosen for an activity. Even when either of them is specified as the reporting source, [!DNL Target] is used as the reporting source for AP activities.
+* **[!UICONTROL Auto-Target]**: Creation and activation are allowed irrespective of the reporting source selected at the account level. Auto-Target activities are not supported when [!DNL Customer Journey Analytics] is chosen as the reporting source for an activity. When [!DNL Customer Journey Analytics] is specified as the reporting source for Auto-Target activities, [!DNL Target] or [!DNL Analytics] can be used as the reporting source.
+* **[!UICONTROL Auto-Allocate]**: These activities can use [!DNL Customer Journey Analytics] as the reporting source. See [Create an activity that uses [!DNL Customer Journey Analytics] as the reporting source](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source).
 
-Specify the currency to use for reporting.
-
-## IPs to exclude from [!DNL Target] reporting data
-
-Specify any IP addresses that you want to exclude from reporting data. For example, excluding internal company addresses is a good way to ensure that your reporting data reflects customer interactions on your website.
-
-Enter each IP address on a new line.
-
-## Show estimated lift in revenue
-
-You can choose to show the estimated lift in revenue if you enter a monetary value for your goal. [!DNL Target] can estimate the revenue lift you would attain if all users view the winning experience. The estimated lift feature is disabled by default.
-
-Only [!DNL Experience Cloud] Admin users can enable or disable this feature. If estimated lift is disabled, the corresponding fields do not appear in the interface. Disabling the feature does not result in a loss of data, including the data used for your estimates. The estimates are based on data that is collected whether or not the feature is enabled.
-
-For detailed information, see [Estimating Lift in Revenue](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
-
-## Enable fine-grained priorities
-
-Allow numerical entries for priority ranging from 0-999.
-
-Depending on your settings, the UI and options for Priority  vary. You can use the legacy settings of Low, Medium, or High, or you can enable fine-grained priorities from 0 to 999.
-
-The priority is used if multiple activities are assigned to the same location with the same audience. If two or more activities are assigned to the location, the activity with the highest priority displays.
+For a matrix of the supported activities, see [Supported activity types](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) for [!DNL Analytics] (A4T) and [Supported activity types](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) for [!DNL Customer Journey Analytics].
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

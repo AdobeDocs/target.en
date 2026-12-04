@@ -163,7 +163,7 @@ As a best practice, update the activity by using the same method (UI or API) tha
 After you are added as a user in [!DNL Target], you need the **[!UICONTROL Approver]** role to create activities.
 
 * Ask the administrator of your account to make you an approver.
-* If you are the administrator, give yourself the **[!UICONTROL Approver]** role from **[!UICONTROL Administration]** > **[!UICONTROL Users]** in [!DNL Target]. See [Assign yourself the Approver role](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7).
+* If you are the administrator, give yourself the **[!UICONTROL Approver]** role from **[!UICONTROL Administration]** > **[!UICONTROL Users]** in [!DNL Target]. See [Assign yourself the Approver role](/help/main/administrating-target/start-target.md#assign-approver).
 
 +++
 

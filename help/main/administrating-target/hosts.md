@@ -1,7 +1,7 @@
 ---
 keywords: host;hosts;host group;troubleshooting;best practices;ubox;redirects;redirect;whitelist;allowlist;blacklist;blocklist
-description: Learn how to organize your websites and pre-production environments for easy management and separated reporting in Adobe Target.
-title: What are Hosts and How Do I Use Them?
+description: Learn how to organize the websites and pre-production environments for easy management and separated reporting in Adobe [!DNL Target].
+title: Hosts
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -37,70 +37,89 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Hosts
+# Hosts {#hosts}
 
-Organize your sites and pre-production environments for easy management and separated reporting in [!DNL Adobe Target].
+>[!BEGINSHADEBOX]
 
-The primary goal of host management is to ensure that no inactive content accidentally appears on websites. Host management also lets you separate report data by [environment](/help/main/administrating-target/environments.md).
+**On this page:** Learn how [!DNL Target] recognizes hosts, how to manage them with sorting, searching, allowlists, and deletion, and how to troubleshoot common host problems.
+
+>[!ENDSHADEBOX]
+
+Organize the sites and pre-production environments for easy management and separated reporting in [!DNL Adobe Target]. The primary goal of host management is to ensure that no inactive content accidentally appears on websites. Host management also separates report data by [environment](/help/main/administrating-target/environments.md).
 
 A host is any domain from which a [!DNL Target] request is made. On a website, it is usually the `location.hostname` property of the URL making the [!DNL Target] request.
 
-By default, [!DNL Target] does not limit a host that can make [!DNL Target] requests and receive [!DNL Target] responses. When new hosts make requests, they automatically work. This process also enables testing on different domains you do not know or cannot anticipate. If you want to override this default behavior, you can set up an allowlist or blocklist to limit which hosts work with [!DNL Target].
+By default, [!DNL Target] does not limit the hosts that can make [!DNL Target] requests and receive [!DNL Target] responses. When new hosts make requests, they automatically work. This process also enables testing on different domains that are unknown or cannot be anticipated. To override this default behavior, set up an allowlist or denylist to limit which hosts work with [!DNL Target].
 
 {{permissions-update}}
 
 To manage hosts, click **[!UICONTROL Administration]** > **[!UICONTROL Hosts]**.
 
-## Recognizing hosts {#concept_0D4B43E23AA9408F8B28A57ED754BF65}
+## Recognize hosts {#recognizing-hosts}
+
+>[!NOTE]
+>
+>The **[!UICONTROL Production]** environment cannot be deleted, even if it is renamed. It is assumed that this environment is where the final, active activities and tests are served. The default environment does not allow inactive campaigns to be viewed.
 
 To recognize a host and add it to the **[!UICONTROL Hosts]** list, the following conditions must be met:
 
-* At least one [!DNL Target] request must exist on the host 
-* A page on the host must have the following:
+* At least one [!DNL Target] request must exist on the host.
+* A page on the host must have an accurate at.js reference and a [!DNL Target] request or an auto-generated global [!DNL Target] request.
+* The page with the [!DNL Target] request must be viewed in a browser.
 
-    * An accurate at.js reference 
-    * A [!DNL Target] request or an auto-generated global [!DNL Target] request
+After the page is viewed, the host is listed in the **[!UICONTROL Hosts]** list. This allows the host to be managed in an environment, and activities and tests to be previewed and launched. This includes any personal development servers.
 
-* The page with the [!DNL Target] request must be viewed in a browser
+To make sure that a host is recognized after it is added to the **[!UICONTROL Hosts]** list:
 
-After the page is viewed, the host is listed in the **[!UICONTROL Hosts]** list, allowing you to manage it in an environment, and preview and launch activities and tests.
+1. Click **[!UICONTROL Administration]** > **[!UICONTROL Hosts]**.
 
->[!NOTE]
->
->This includes any personal development servers.
+    ![Host menu](assets/hosts.png)
 
-After a host is added to the **[!UICONTROL Host]** list, make sure that the host is recognized.
-
-1. Click **[!UICONTROL Administration]** > **[!UICONTROL Hosts]**. 
-1. If your host is not listed, refresh your browser.
+1. If the host is not listed, refresh the browser.
 
    By default, a newly recognized host is placed in the **[!UICONTROL Production]** environment. The **[!UICONTROL Production]** environment is the safest environment because it does not allow inactive activities to be viewed from these hosts.
 
-1. (Conditional) Click the **[!UICONTROL Move]** icon ( ![move icon](/help/main/assets/icons/MoveTo.svg) ) to move the host into the **[!UICONTROL Development]**, **[!UICONTROL Staging]**, or other environment.
+1. If needed, click the **[!UICONTROL Move]** icon ( ![move icon](/help/main/assets/icons/MoveTo.svg) ) to move the host into the **[!UICONTROL Development]**, **[!UICONTROL Staging]**, or other environment.
 
->[!NOTE]
+1. To sort the **[!UICONTROL Hosts]** list, click any column header (**[!UICONTROL Name]**, **[!UICONTROL Environment]**, or **[!UICONTROL Last Requested]**) to sort the list in ascending or descending order.
+
+1. To search the **[!UICONTROL Hosts]** list, type a search term in the **[!UICONTROL Search Hosts]** box.
+
+1. From the **[!UICONTROL Hosts]** list, click the **[!UICONTROL Delete]** icon ( ![Delete icon](/help/main/assets/icons/DeleteOutline.svg) ).
+
+1. Click **[!UICONTROL Delete]** to confirm the deletion.
+
+    >[!NOTE]
+    >
+    >The host is listed again if anyone browses to a page that contains a [!DNL Target] request on the host.
+
+## Create an allowlist {#allowlist}
+
+An allowlist specifies the hosts (domains) that are authorized to send [!DNL Target] requests to [!DNL Target]. All other hosts generating requests get a commented-out authorization error response.
+
+By default, any host that contains a [!DNL Target] request registers with [!DNL Target] in the **[!UICONTROL Production]** environment and has access to all active and approved activities. When this approach is not desired, use the allowlist to record the specific hosts that are eligible to make [!DNL Target] requests and receive [!DNL Target] content. All hosts continue to display in the **[!UICONTROL Hosts]** list, and environments can still group these hosts and assign different levels to each, such as whether the host can see active and inactive activities.
+
+>[!IMPORTANT]
 >
->The **[!UICONTROL Production]** environment cannot be deleted, even if you rename it. It is assumed that this environment is where you serve final, active activities and tests. The default environment does not allow inactive campaigns to be viewed.
-
-## Sort or search the Hosts list {#section_068B23C9D8224EB78BC3B7C8580251B0}
-
-To sort the **[!UICONTROL Hosts]** list, click any column header (**[!UICONTROL Name]**, **[!UICONTROL Environment]**, or **[!UICONTROL Last Requested]**) to sort the list in ascending or descending order.
-
-To search the **[!UICONTROL Hosts]** list, type a search term in the **[!UICONTROL Search Hosts]** box.
-
-## Create allowlists that specify hosts that are authorized to send [!DNL Target] requests to [!DNL Target]. {#allowlist}
-
-You can create an allowlist that specifies hosts (domains) that are authorized to send [!DNL Target] requests to [!DNL Target]. All other hosts generating requests get a commented-out authorization error response. By default, any host that contains a [!DNL Target] request registers with [!DNL Target] in the **[!UICONTROL Production]** environment and has access to all active and approved activities. If this approach is not desired, you can instead use the allowlist to record specific hosts that are eligible to make [!DNL Target] requests and receive [!DNL Target] content. All hosts continue to display in the **[!UICONTROL Hosts]** list, and environments can still be used to group these hosts and assign different levels to each, such as whether the host can see active and/or inactive activities.
+>**Security best practices:** When the ubox functionality of [!DNL Target] is used, this allowlist also controls the list of domains to which the [redirectors](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank} can navigate. Add any domains to which redirects are wanted when ubox is part of the implementation. If the allowlist is left unspecified, [!DNL Adobe] is not able to verify the redirect URLs and protect against potential malicious redirects.
+>
+>The allowlist takes precedence over environments. Clear out all hosts before using the allowlist feature, so that only the hosts allowed by the allowlist appear in the hosts list. The hosts can then be moved into the desired environment.
 
 To create an allowlist:
 
-1. From the **[!UICONTROL Hosts]** list, click **[!UICONTROL Authorize Hosts]**. 
-1. Enable the **[!UICONTROL Enable Authorized Hosts for content delivery]** toggle. 
-1. Add the desired hosts in the **[!UICONTROL Host contains]** box, as desired.
+1. From the **[!UICONTROL Hosts]** list, click **[!UICONTROL Authorize Hosts]**.
+
+    ![Host menu](assets/host_create.png)
+
+1. Enable the **[!UICONTROL Enable Authorized Hosts for content delivery]** toggle.
+
+1. Add the desired hosts in the **[!UICONTROL Host contains]** box.
 
    Multiple hosts can be listed, each on its own line.
 
-1. Add the desired hosts in the **[!UICONTROL Host does not contains]** box, as desired.
+    ![Host menu](assets/host_create_2.png)
+
+1. To create a denylist of hosts (domains) that cannot send [!DNL Target] requests to [!DNL Target], add the desired hosts in the **[!UICONTROL Host does not contain]** box.
 
    Multiple hosts can be listed, each on its own line.
 
@@ -108,49 +127,29 @@ To create an allowlist:
 
 If a [!DNL Target] request is made on an unauthorized host, the call responds with `/* no display - unauthorized mbox host */`.
 
->[!IMPORTANT]
->
->**Security best practices**: If you use ubox functionality of [!DNL Target], this allowlist also controls the list of domains to which your [redirectors](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank} can navigate. Ensure that you add any domains to which you want to redirect when you use ubox as a part of your implementation. If the allowlist is left unspecified, [!DNL Adobe] is not able to verify the redirect URLs and protect from potential malicious redirects.
->
->The allowlist takes precedence over environments. Clear out all hosts before using the allowlist feature, then only the hosts allowed by the allowlist appear in your hosts list. You can then move the hosts into the desired environment.
-
-Sometimes domains from other sites appear in your environments. A domain appears in the list if the domain calls at.js. For example, if somebody copies one of your web pages to their server, that domain appears in your environment. You might also see domains from spider engines, language translator sites, or local disk drives.
-
-In cases where `mboxHost` is passed in an API call, conversion is recorded for the environment that is passed in. If no environment is passed, the host in the call defaults to **[!UICONTROL Production]**.
-
-You can also create a denylist that specifies hosts (domains) that cannot send [!DNL Target] requests to [!DNL Target] by adding the desired hosts in the **[!UICONTROL Host Does Not Contain]** box.
+When `mboxHost` is passed in an API call, the conversion is recorded for the environment that is passed in. If no environment is passed, the host in the call defaults to **[!UICONTROL Production]**.
 
 >[!NOTE]
 >
->The **[!UICONTROL Authorized Hosts]** list is used for both [!DNL Target] hosts and default redirect hosts. Add all existing domains approved to use the [!DNL Adobe Target] JavaScript SDK (at.js) *AND* all domains used in ubox default redirect URLs. Add any new similar domains to the allowlist in the future.
+>The **[!UICONTROL Authorized Hosts]** list is used for both [!DNL Target] hosts and default redirect hosts. Add all existing domains approved to use the [!DNL Adobe Target] JavaScript SDK (at.js) *and* all domains used in ubox default redirect URLs. Add any new similar domains to the allowlist in the future.
 
-## Delete a host {#section_F56355BA4BC54B078A1A8179BC954632}
 
-You can delete a host when it is no longer needed.
+## Troubleshoot hosts {#troubleshooting-hosts}
 
-1. From the **[!UICONTROL Hosts]** list, click the **[!UICONTROL Delete]** icon ( ![Delete icon](/help/main/assets/icons/DeleteOutline.svg) ). 
-1. Click **[!UICONTROL Delete]** to confirm the deletion.
+Try the following troubleshooting tips when problems occur with hosts:
 
->[!NOTE]
->
->The host is listed again if anyone browses to a page that contains a [!DNL Target] request on the host.
+* **The host does not appear in the list for the account.**
 
-## Troubleshooting hosts {#concept_B3D7583FA4BB480382CC7453529FE1B7}
+    * Refresh the **[!UICONTROL Hosts]** page in the browser.
+    * Confirm that the [!DNL Target] request is correct, including the at.js reference.
+    * Try browsing to one of the [!DNL Target] requests on the host. It is possible that no [!DNL Target] request on the host was ever rendered in a browser.
 
-Try the following troubleshooting tips if you experience problems with your hosts:
+* **Random or unknown domains appear in the Hosts list.**
 
-**Host does not appear in the list for your account.**
+  A domain appears in the list when a request to [!DNL Target] is made from the domain, that is, when the domain calls at.js. For example, when somebody copies a web page to another server, that domain appears in the list. Domains from spider engines, language translator sites, or local disk drives might also appear. When the listed domain is not one that the team uses, click **[!UICONTROL Delete]** to remove it.
 
-* Refresh the **[!UICONTROL Hosts]** page in your browser. 
-* Confirm that the [!DNL Target] request is correct, including the at.js reference. 
-* Try browsing to one of the [!DNL Target] requests on the host. It is possible that no [!DNL Target] request on the host was ever rendered in a browser.
+* **A [!DNL Target] request returns `/* no display - unauthorized mbox host */`.**
 
-**Random or unknown domains appear in the [!UICONTROL Host] list.**
-
-A domain appears in this list if a request to [!DNL Target] is made from the domain. Often, you could see domains from spider engines, language translator sites, or local disk drives. If the listed domain is not one your team uses, you can click **[!UICONTROL Delete]** to remove it.
-
-**My [!DNL Target] request returns /&#42; no display - unauthorized mbox host &#42;/.**
-
-If a [!DNL Target] request is made on an unauthorized host, the request responds with /&#42; no display - unauthorized mbox host &#42;/.
+  This response means that the request was made on a host that is not authorized. See [Create an allowlist](#allowlist).
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

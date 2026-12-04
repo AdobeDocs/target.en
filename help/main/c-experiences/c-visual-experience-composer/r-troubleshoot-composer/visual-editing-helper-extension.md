@@ -54,12 +54,12 @@ A website might not open reliably in the VEC for the following reasons:
 * The website is in an iframe.
 * The QA or staging site of the customer is internal and not available outside the network.
 
-The extension solves these site-loading issues, for which customers otherwise rely on the [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) or on third-party extensions such as Requestly.
+The extension solves these site-loading issues, for which customers otherwise rely on the [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) or on third-party extensions such as Requestly.
 
 ## Benefits of the extension
 
 * **Iframe-busting headers removed:** the extension removes headers such as `X-Frame-Options` and `Content-Security-Policy` from the website implicitly, so no complicated Requestly rules are needed.
-* **at.js injection:** when a web page does not yet contain the [!DNL Target] at.js library, the extension can inject it. Experiences can then be authored for the website, and the activities can be created and checked with preview links. With the [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) (EEC), the extension does not inject at.js, but the SameSite cookie functionality remains. To inject at.js on the web page, turn off the EEC.
+* **at.js injection:** when a web page does not yet contain the [!DNL Target] at.js library, the extension can inject it. Experiences can then be authored for the website, and the activities can be created and checked with preview links. With the [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) (EEC), the extension does not inject at.js, but the SameSite cookie functionality remains. To inject at.js on the web page, turn off the EEC.
 * **Mobile viewports:** [mobile viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md) are supported even without the **[!UICONTROL Enhanced Experience Composer]** (EEC).
 * **New [!DNL Target] customers:** the extension makes it possible to experiment with [!DNL Target] even when the IT developers have not yet implemented [!DNL Target] on the website.
 * **Partners:** partners who service the websites and [!DNL Target] accounts of multiple customers get one mechanism to support VEC loading, in place of multiple rules in third-party tools.

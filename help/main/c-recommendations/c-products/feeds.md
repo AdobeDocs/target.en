@@ -312,7 +312,7 @@ The source determines where [!DNL Recommendations] retrieves the entity data tha
 
 1. (Optional) If you want the feed to belong to an environment (host group), select the host group.
 
-   By default the feed belongs to all host groups. This ensures that items in this feed are available in any environment. For more information, see [Hosts](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E).
+   By default the feed belongs to all host groups. This ensures that items in this feed are available in any environment. For more information, see [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
 1. Click **[!UICONTROL Save]**.
 

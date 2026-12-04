@@ -109,7 +109,7 @@ The data can be missing from the report of an activity for the following reasons
 
 | Cause | What to check |
 |--- |--- |
-|The correct environment is not selected in the report settings|Ensure that the correct environment ([host group](/help/main/administrating-target/hosts.md)) is selected in the report settings. Report data might not be available if a development environment is selected. For more information about environments, see [Hosts](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E).|
+|The correct environment is not selected in the report settings|Ensure that the correct environment ([host group](/help/main/administrating-target/hosts.md)) is selected in the report settings. Report data might not be available if a development environment is selected. For more information about environments, see [Hosts](/help/main/administrating-target/hosts.md#hosts).|
 |No traffic is allocated to the control experience|Ensure that you use an experience with traffic as the control experience. For more information about how to update an **[!UICONTROL Automated Personalization]** (AP) activity and change the control experience to an experience that receives traffic, see [Select the control experience](/help/main/c-activities/t-automated-personalization/experience-as-control.md).|
 
 To correct either cause in the report settings:

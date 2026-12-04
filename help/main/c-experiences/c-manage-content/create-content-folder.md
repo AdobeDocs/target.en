@@ -42,7 +42,7 @@ Code offer folders organize the code offers of the **[!UICONTROL Code Offers]** 
     ![Offers page](assets/offers-1.png)
 
 1. Enter a name that describes the folder.
-1. (Conditional) When the account is [Target Premium](/help/main/c-intro/intro.md#premium) and uses [workspaces](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), select the workspace of the folder.
+1. (Conditional) When the account is [Target Premium](/help/main/c-intro/intro.md#premium) and uses [workspaces](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace), select the workspace of the folder.
 1. Click **[!UICONTROL Create]**.
 
 For the tasks available on offers and folders, see [Work with content in the library](/help/main/c-experiences/c-manage-content/assets-working.md).

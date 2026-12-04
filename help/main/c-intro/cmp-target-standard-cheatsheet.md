@@ -285,7 +285,7 @@ Use the [Enhanced Experience Composer option at the activity level](/help/main/c
 
 +++ Why do I not see an option to swap images?
 
-Contact Adobe to [ensure that the account is set up for Scene7](/help/main/administrating-target/scene7-settings.md#task_37AD0768EFBA4E588955FE3D5DD670A5). Once the account is provisioned, images can be swapped with other images.
+Contact Adobe to [ensure that the account is set up for Scene7](/help/main/administrating-target/scene7-settings.md#configure-scene7). Once the account is provisioned, images can be swapped with other images.
 
 +++
 
@@ -385,7 +385,7 @@ The [!DNL Target] reports are designed to be as intuitive as possible, with feat
 
 +++ Can I integrate with a third-party system, such as [!DNL Google Analytics] or [!DNL ClickTale], to pass the activity information delivered to an end user for analysis?
 
-The [Response Tokens feature](/help/main/administrating-target/response-tokens.md#concept_2B21B222F6A344D68CA5929817E836C4) provides this.
+The [Response Tokens feature](/help/main/administrating-target/response-tokens.md#response-tokens) provides this.
 
 +++
 

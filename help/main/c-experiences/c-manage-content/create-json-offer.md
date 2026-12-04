@@ -63,7 +63,7 @@ A JSON offer holds the JSON content that [!DNL Target] decisioning sends to an S
 
 1. Enter a name for the offer.
 
-1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace).
+1. (Conditional) For a [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), select the [workspace](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms).
 1. (Conditional) Select the profile attributes.
 
    Real-Time CDP profile attributes can be shared with [!DNL Target] for use in HTML and JSON offers. See [Share Real-Time CDP Profile Attributes with [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes).

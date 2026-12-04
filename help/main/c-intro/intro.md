@@ -135,7 +135,7 @@ Industry best practices are integrated into [!DNL Target Standard], which makes 
 |[**[!UICONTROL Auto-Target]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md)|Uses advanced machine learning to identify high-performing, marketer-defined experiences. It then delivers the most tailored experience to each visitor, based on individual customer profiles and the behavior of previous visitors with similar profiles. **[!UICONTROL Auto-Target]** helps personalize content and drive conversions.|
 |[**[!UICONTROL Recommendations]**](/help/main/c-recommendations/recommendations.md)|Activities that automatically display products or content that might interest your customers, based on previous user activity. **[!UICONTROL Recommendations]** help direct customers to relevant items that they might otherwise not know about. See [Recommendations examples](#recommendations-examples).|
 |[**[!UICONTROL Recommendations as an offer]**](/help/main/c-recommendations/recommendations-as-an-offer.md)|Lets you include recommendations inside **[!UICONTROL A/B Test]**, **[!UICONTROL Auto-Allocate]**, **[!UICONTROL Auto-Target]**, and **[!UICONTROL Experience Targeting]** (XT) activities. See [Recommendations as an offer](#recommendations-as-an-offer).|
-|[**[!UICONTROL Enterprise User Permissions]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838)|Lets you create different projects and assign different permissions to a single user for each project. See [Enterprise User Permissions](#enterprise-user-permissions).|
+|[**[!UICONTROL Enterprise User Permissions]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions)|Lets you create different projects and assign different permissions to a single user for each project. See [Enterprise User Permissions](#enterprise-user-permissions).|
 
 ### Recommendations examples {#recommendations-examples}
 
@@ -158,7 +158,7 @@ A recommendation determines how a product is suggested to a customer, depending 
 
 ### Enterprise User Permissions {#enterprise-user-permissions}
 
-[**[!UICONTROL Enterprise User Permissions]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838) lets you create different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). You can assign different permissions to a single user to define the access rights of that user for each project.
+[**[!UICONTROL Enterprise User Permissions]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions) lets you create different projects (called "Product Profiles" in the [!DNL Adobe Admin Console for Enterprise]). You can assign different permissions to a single user to define the access rights of that user for each project.
 
 These projects can be compared to the way that report suites work in [!DNL Adobe Analytics]. Each project can have specific users with specific roles that apply to a set of properties. As a result, you can restrict the view, edit, approval, and publish access of your users. You can restrict users based on region, environment (dev/stage/prod), channel, or other custom criteria.
 

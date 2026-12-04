@@ -1,7 +1,7 @@
 ---
 keywords: integration;roles;user permissions;admin console
 description: Learn how to grant existing Adobe I/O integrations access to all workspaces with the desired role in Adobe Target.
-title: How Do I Grant Adobe I/O Access to Workspaces and Assign Roles?
+title: Grant Adobe I/O integrations access to workspaces and assign roles
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Administration & Configuration
 role: Admin
@@ -31,39 +31,33 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Grant Adobe I/O integrations access to workspaces and assign roles
+# Grant Adobe I/O integrations access to workspaces and assign roles {#grant-io-access}
 
-**[!UICONTROL Enterprise Permissions]** allows [!DNL Target] customers to use a single organization, but divide it into workspaces for their different teams or workflows.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to grant existing Adobe I/O integrations access to the workspaces of an organization and assign them a role in [!DNL Target Premium].
+
+>[!ENDSHADEBOX]
+
+**[!UICONTROL Enterprise Permissions]** allows [!DNL Target] customers to use a single organization, but divide it into workspaces for their different teams or workflows. The feature facilitates effective scaling of optimization programs across teams.
 
 >[!NOTE]
 >
 >Properties and Permissions functionality is available as part of the [Target Premium](/help/main/c-intro/intro.md#premium) solution. They are not available in [!DNL Target Standard] without a [!DNL Target Premium] license.
 
-The **[!UICONTROL Enterprise Permissions]** feature facilitates effective scaling of optimization programs across teams. Although the feature was available in the [!DNL Target] UI, the Admin APIs lacked the corresponding support until earlier in 2019. In the [!DNL Target] February 2019 release, Adobe updated the Admin APIs so that you can use the integration account to access all workspaces created in your organization. So, while earlier, Admin APIs were restricted to just the default workspace, the February 2019 update granted access to all workspaces with **[!UICONTROL Approver]** access.
+## Action needed {#action-needed}
 
-With the [!DNL Target] September 2019 release, [!DNL Target] **[!UICONTROL Enterprise Permissions]** provides customers with the following access controls:
-
-* You can choose the workspaces to which the integration can be applied
-* You can apply a role to the Adobe I/O integration: **[!UICONTROL Approver]**, **[!UICONTROL Editor]**, or **[!UICONTROL Observer]**.
-
-This update supports the following use cases:
-
-* Grant the Adobe I/O integration access to all workspaces with the **[!UICONTROL Observer]** role for reporting purposes with no rights to create or edit resources.
-* Grant the Adobe I/O integration the access to select workspaces with the appropriate role to allow a central team to make API-driven changes in only a few workspaces.
-* Allow each team owning its workspace to have its own integration whenever the team is ready to explore APIs and choose the role accordingly.
-* Mix and match any of above scenarios.
-
-**Action Needed**: Those customers who are currently leveraging APIs for CRUD operations on resources (activities, audiences, offers, and reporting) across all workspaces need to grant their existing Adobe I/O integration access to all workspaces with the desired role as per their use case. You can do so by selecting each [!DNL Target] **[!UICONTROL Product Profile]** in the [!DNL Adobe Admin Console] and adding the integration(s) in the **[!UICONTROL Integration]** tab. Prior to the September release, all integrations operated using **[!UICONTROL Approver]** access, regardless of choice made from the **[!UICONTROL Product Role]** drop-down list. You can now choose the desired role.
+Customers who currently use APIs for CRUD operations on resources (activities, audiences, offers, and reporting) across all workspaces need to grant their existing Adobe I/O integration access to all workspaces with the desired role, according to the use case. To do so, select each [!DNL Target] **[!UICONTROL Product Profile]** in the [!DNL Adobe Admin Console] and add the integrations in the **[!UICONTROL Integration]** tab. Before the September release, all integrations operated with **[!UICONTROL Approver]** access, regardless of the choice made from the **[!UICONTROL Product Role]** drop-down list. The desired role can now be chosen.
 
 >[!NOTE]
 >
->If this action is not performed, after the [!DNL Target] September 2019 release, the access controls will activate and you will observe access to just the default workspace if that is how you are currently set up. There is no adverse reaction to setting up integrations in advance. The sooner you make this change, the better. Depending on the number of workspaces in your organization, this process takes only a few clicks to add an existing integration into workspaces with the desired role.
+>If this action is not performed, after the [!DNL Target] September 2019 release, the access controls activate and access is limited to the default workspace, if that is how the organization is currently set up. There is no adverse reaction to setting up integrations in advance, so the sooner this change is made, the better. Depending on the number of workspaces in the organization, this process takes only a few clicks to add an existing integration into workspaces with the desired role.
 
-**To grant Adobe I/O integrations access to workspaces and to assign roles:**
+## Grant access and assign roles {#grant-access}
 
 1. Open the **[Adobe Admin Console](https://adminconsole.adobe.com)**.
 
-1. Click the **[!UICONTROL Products]** tab, then select the name of the desired product.
+1. Click the **[!UICONTROL Products]** tab, and then select the name of the desired product.
 
    ![Choose product in Adobe Admin Console](/help/main/administrating-target/c-user-management/property-channel/assets/io-choose-product.png)
 
@@ -73,17 +67,8 @@ This update supports the following use cases:
 
 1. Click the **[!UICONTROL Integrations]** tab.
 
-   ![Integrations tab](/help/main/administrating-target/c-user-management/property-channel/assets/integrations-tab.png)
+1. (Conditional) To add a new integration, click **[!UICONTROL Add Integration]**, select the desired integration, and then click **[!UICONTROL Save]**.
 
-1. (Conditional) To add a new integration, click **[!UICONTROL Add Integration]**, select the desired integration, then click **[!UICONTROL Save]**.
-
-1. From the **[!UICONTROL Product Role]** drop-down list, select the desired role for that workspace:
-
-   | Role | Description |
-   |--- |--- |
-   |Approver|Can create, edit, and activate or stop activities.|
-   |Editor|Can create and edit activities before they are live, but cannot approve the launch of an activity.|
-   |Observer|Can view activities, but cannot create or edit them.|
-   |Publisher|Similar to the Observer role (can view activities, but cannot create or edit them). However, the Publisher role has the additional permission to activate activities.|
+1. From the **[!UICONTROL Product Role]** drop-down list, select the desired role for that workspace. For the description of each role, see [Terms and definitions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms).
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-configure-adobe-io-integration.md}}

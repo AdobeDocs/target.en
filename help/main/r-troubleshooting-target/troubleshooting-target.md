@@ -125,6 +125,6 @@ The following topics contain troubleshooting information about implementing [!DN
 The following topics help you resolve issues with hosts, users, permissions, and the status of the [!DNL Target] service.
 
 * [Troubleshooting hosts](/help/main/administrating-target/hosts.md)
-* [Troubleshooting user management](/help/main/administrating-target/c-user-management/c-user-management/troubleshooting-user-management.md)
+* [Troubleshoot user management](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#troubleshoot-user-management)
 * [Enterprise user permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)
 * [System status updates](/help/main/r-release-notes/system-status-updates.md)

@@ -1,7 +1,7 @@
 ---
 keywords: add user;manage user;user permissions
-description: Learn how to manage users in Adobe [!DNL Target] Standard and manage enterprise properties and permissions in Adobe [!DNL Target] Premium.
-title: How Do I Configure User Management?
+description: Learn how to manage users in Adobe [!DNL Target] Standard and how to manage enterprise properties and permissions in Adobe [!DNL Target] Premium.
+title: User management
 feature: Administration & Configuration
 role: Admin
 level: Beginner
@@ -22,9 +22,15 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# User management
+# User management {#user-management}
 
-Information about managing users in [!DNL Target] Standard and managing enterprise **[!UICONTROL Properties]** and **[!UICONTROL Permissions]** in [!DNL Target] Premium.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to tell which user management instructions apply to the organization: managing users in [!DNL Target Standard], or managing enterprise **[!UICONTROL Properties]** and **[!UICONTROL Permissions]** in [!DNL Target Premium].
+
+>[!ENDSHADEBOX]
+
+Users are added and their permissions managed in the [!DNL Adobe Admin Console]. The instructions depend on the license of the organization: [!DNL Target Standard] manages users, while [!DNL Target Premium] manages enterprise **[!UICONTROL Properties]** and **[!UICONTROL Permissions]**.
 
 {{permissions-update}}
 
@@ -32,21 +38,12 @@ Information about managing users in [!DNL Target] Standard and managing enterpri
 >
 >**[!UICONTROL Properties]** and **[!UICONTROL Permissions]** functionality is available as part of the [!DNL Target Premium] solution. They are not available in [!DNL Target Standard] without a [!DNL Target Premium] license. For more information about the advanced [!DNL Target] Premium features, see [Target Premium](/help/main/c-intro/intro.md#premium).
 
-You can tell whether your organization has a Standard or Premium license by clicking the **[!UICONTROL Administration]** link at the top of the [!DNL Target] UI.
+To tell whether the organization has a Standard or Premium license, click the **[!UICONTROL Administration]** link at the top of the [!DNL Target] UI:
 
-* **Target Standard Customers:** If your organization has a [!DNL Target] Standard license, you will observe the following in the [!DNL Target] UI:
-
-  * You will see the **[!UICONTROL Users]** tab ( **[!UICONTROL Administration]** > **[!UICONTROL Users]** )
-  * You will *not* see the **[!UICONTROL Properties]** tab ( **[!UICONTROL Administration]** > **[!UICONTROL Properties]** )
-  
-  [!DNL Target] Standard customers should follow the instructions in [Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) to add users and assign permissions in the Adobe Admin Console.
-
-* **Target Premium Customers:** If your organization has a [!DNL Target] Premium license, you will observe the following in the Target UI:
-
-  * You will see the **[!UICONTROL Properties]** tab ( **[!UICONTROL Administration]** > **[!UICONTROL Properties]** )
-  * You will *not* see the **[!UICONTROL Users]** tab ( **[!UICONTROL Administration]** > **[!UICONTROL Users]** )
-
-    [!DNL Target] Premium customers should follow the instructions in [Enterprise User Permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838) and [Configure Enterprise Permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#concept_22F2855DBF0D4754B9460F5D68749C71) to add users and assign permissions in the [!DNL Adobe Admin Console].
+|License|Tabs in the [!DNL Target] UI|Instructions|
+|---|---|---|
+|[!DNL Target Standard]|The **[!UICONTROL Users]** tab appears (**[!UICONTROL Administration]** > **[!UICONTROL Users]**). The **[!UICONTROL Properties]** tab does not appear (**[!UICONTROL Administration]** > **[!UICONTROL Properties]**).|Follow the instructions in [Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) to add users and assign permissions in the [!DNL Adobe Admin Console].|
+|[!DNL Target Premium]|The **[!UICONTROL Properties]** tab appears (**[!UICONTROL Administration]** > **[!UICONTROL Properties]**). The **[!UICONTROL Users]** tab does not appear (**[!UICONTROL Administration]** > **[!UICONTROL Users]**).|Follow the instructions in [Enterprise user permissions](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) and [Configure enterprise permissions](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md) to add users and assign permissions in the [!DNL Adobe Admin Console].|
 
 The following illustration shows the **[!UICONTROL Administration]** page for a [!DNL Target Premium] account:
 
