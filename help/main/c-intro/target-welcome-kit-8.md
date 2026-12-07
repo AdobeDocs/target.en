@@ -49,3 +49,5 @@ When communicating the results, it helps to approach the task as telling a story
 The welcome kit includes an [Executive Summary Results template](/help/main/assets/executive-summary.zip) in Microsoft PowerPoint. Rebrand the template with the color scheme and logo of the organization, and use it to present the results of a first test or personalization activity. Like the Activity Planner, the template is included with the welcome kit as a standalone file. The following image shows the template, with an example of the type of information to include in each area.
 
 ![Executive Summary report](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}
