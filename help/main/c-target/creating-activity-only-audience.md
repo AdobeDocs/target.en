@@ -27,16 +27,18 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Activity-only audiences are created from within the [!DNL Adobe Target] three-step guided workflow while creating an activity. These ad hoc audiences can be used in other places within the same activity, but are not stored in the **[!UICONTROL Audiences Library]** for use in other activities.
+Activity-only audiences are created in the [!DNL Adobe Target] three-step guided workflow while creating an activity. These ad hoc audiences can be reused within the same activity, but they are not stored in the **[!UICONTROL Audiences Library]**, so other activities cannot use them.
 
 Activity-only audiences provide the following benefits:
 
-* An activity-only audience is useful when an audience is needed only once and does not need to be stored in the **[!UICONTROL Audiences Library]**. Activity-only audiences help prevent the **[!UICONTROL Audiences Library]** from being cluttered with audiences that are never used again.
-* Activity-only audiences are not visible in the **[!UICONTROL Audiences Library]**. Because these audiences are not visible in the library, they are shielded from unwanted changes by others in the organization.
+* They are useful when an audience is needed only once. They keep the **[!UICONTROL Audiences Library]** from being cluttered with audiences that are never used again.
+* They are not visible in the **[!UICONTROL Audiences Library]**, so they are shielded from unwanted changes by others in the organization.
 
 ## Create an activity-only audience {#create}
 
-1. While creating an [activity](/help/main/c-activities/activities.md), on the **[!UICONTROL Targeting]** page, select your audience and click **[!UICONTROL Replace Audience]** from the right-pane meny.
+Create an activity-only audience when the audience is needed only in one activity, so that it is not stored in the **[!UICONTROL Audiences Library]** and cannot be changed by others in the organization.
+
+1. While creating an [activity](/help/main/c-activities/activities.md), on the **[!UICONTROL Targeting]** page, select your audience and click **[!UICONTROL Replace Audience]** from the right-pane menu.
 
    ![Replace Audience option](assets/edit_audience.png)
 
@@ -50,23 +52,31 @@ Activity-only audiences provide the following benefits:
 
 1. Drag and drop the desired attributes into the audience builder.
 
-   Rules make it possible to limit the audience to a subset of the site visitors. Each rule type has its own parameters. For more information about configuring each type of audience rule, see [Categories for Audiences](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories).
+   Rules make it possible to limit the audience to a subset of the site visitors. Each rule type has its own parameters. For more information, see [Categories for audiences](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories).
 
 1. Click **[!UICONTROL Done]**.
 
 ## Considerations {#considerations}
 
-Keep the following information in mind when working with activity-only audiences:
+Keep the following information in mind when working with activity-only audiences.
+
+### Where activity-only audiences are created {#where-created}
 
 * Activity-only audiences can be created in the **[!UICONTROL Visual Experience Composer]** (VEC) or in the **[!UICONTROL Form-Based Experience Composer]**. This functionality replaces refinement rules in previous versions of [!DNL Target].
-* An audience can be created to be stored in the **[!UICONTROL Audience Library]** for reuse in other activities, or it can be created as an activity-only audience. After the audience is saved, the audience type cannot be changed.
 * Refinements for existing activities are migrated to activity-only audiences.
-* Activity-only audiences have a status of **[!UICONTROL Used]** or **[!UICONTROL Unused]**. Unused activity-only audiences display until the activity is saved. If an audience is left unused when the activity is saved, a warning message displays to inform that unused activity-only audiences will be deleted.
+* The type of an audience (library or activity-only) cannot be changed after the audience is saved.
+
+### Status and visibility {#status}
+
+* Activity-only audiences have a status of **[!UICONTROL Used]** or **[!UICONTROL Unused]**. Unused activity-only audiences display until the activity is saved. If an audience is left unused when the activity is saved, a warning message states that unused activity-only audiences will be deleted.
 * The audience definition details can be viewed on a pop-up card accessed from the audience picker, without opening the audience.
-* Multiple audiences can be [combined](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) to create activity-only audiences.
+
+### Combine audiences and exclude rules {#combine-exclude}
+
+* Multiple audiences can be [combined](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) to create activity-only audiences.
 * Activity-only audiences do not support exclude rules. The following alternatives allow the use of exclude rules:
 
   * [Create and use a library audience](/help/main/c-target/c-audiences/create-audience.md) instead of an activity-only audience.
-  * [Combine multiple](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) (up to 20) library audiences into an activity-only audience. When combining audiences, include and exclude rules in individual library audiences can be used even when the combined audience is saved as an activity-only audience.
+  * [Combine multiple](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) (up to 20) library audiences into an activity-only audience. When combining audiences, include and exclude rules in individual library audiences can be used even when the combined audience is saved as an activity-only audience.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

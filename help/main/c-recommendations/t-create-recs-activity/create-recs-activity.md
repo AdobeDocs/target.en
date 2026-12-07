@@ -148,7 +148,7 @@ Reviewing the recommendations and the activity flow before saving helps confirm 
 
    The flow diagram covers the audience for the activity, the experiences and the success metrics. From the diagram, the following changes can be made:
 
-   * **Audience**: All visitors see the recommendations by default, but an existing audience can be selected instead. As an alternative to creating a new audience, an [activity-only audience](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) can be created, or [multiple audiences can be combined](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77), to build an ad hoc audience.
+   * **Audience**: All visitors see the recommendations by default, but an existing audience can be selected instead. As an alternative to creating a new audience, an [activity-only audience](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) can be created, or [multiple audiences can be combined](/help/main/c-target/combining-multiple-audiences.md#combine), to build an ad hoc audience.
    * **Criteria**: View the criteria, or change the collection (next to the **[!UICONTROL Criteria]** label).
    * **Control group**: Change the percentage of entrants who see the control experience. In a [!DNL Recommendations] activity, the control group sees the page without any recommendations.
    * **Design**: View the design code, or change or remove the design.

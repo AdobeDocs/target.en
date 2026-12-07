@@ -17,11 +17,15 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# [!UICONTROL Browser]
+# [!UICONTROL Browser] {#browser}
 
-You can target users who use a specific browser or specific browser options when they visit your page.
+>[!BEGINSHADEBOX]
 
-The following browsers can be targeted:
+**On this page:** Learn how to target or exclude visitors in an audience based on the browser they use, its language or its version, and how the iPad and iPhone attributes were updated.
+
+>[!ENDSHADEBOX]
+
+The [!UICONTROL Browser] category of the audience builder targets users who use a specific browser or specific browser options when they visit a page. The following browsers can be targeted:
 
 * **[!UICONTROL Chrome]**
 * **[!UICONTROL Firefox]**
@@ -34,128 +38,73 @@ The following browsers can be targeted:
 
 >[!IMPORTANT]
 >
->Starting with the [!DNL Target] Standard/Premium 24.3.1 (March 4-6, 2024), built-in audiences created using the Target UI, such as `Browser:iPad` and `Browser:iPhone` have been updated to perform proper targeting for [!DNL iPad] and [!DNL iPhone] using `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone`, and `profile.mobile.isTablet`.
->
->This update requires no action on the customers' side. The labels in the [!DNL Target] UI will be changed in the future and will be announced in [[!DNL Target] release notes (current)](/help/main/r-release-notes/release-notes.md) when these changes are made.
->
->For workaround settings, see [Updates for [!DNL iPad] and [!DNL iPhone] in [!UICONTROL Browser] audience attributes (April 30, 2024)](#updates) below.
+>The built-in audiences `Browser:iPad` and `Browser:iPhone` were updated starting with [!DNL Target] Standard/Premium 24.3.1 (March 4-6, 2024). For more information, see [Updates for [!DNL iPad] and [!DNL iPhone] in [!UICONTROL Browser] audience attributes](#updates).
 
-There are two ways to target browsers:
+## Choose how to target browsers {#how-to-target}
 
-* **Pre-built Audience:** Use the pre-built audience if you want to target only visitors who use a specific browser to visit your site. For example, if you are offering a [!DNL Chrome] extension, you would target only [!DNL Chrome] users.
+There are two ways to target browsers.
 
-  1. When setting up your activity, select the browser from the drop-down list.
+### Pre-built audience {#pre-built-audience}
 
-     This option targets the activity only to visitors who use the specified browser.
+Use the pre-built audience to target only visitors who use a specific browser to visit the site. For example, for a [!DNL Chrome] extension, target only [!DNL Chrome] users.
 
-     ![Target Chrome users](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+When setting up the activity, select the browser from the drop-down list. This option targets the activity only to visitors who use the specified browser.
 
-* **Customized Browser Audience Rule:** A customized audience lets you target multiple browsers, or to set up rules or exclusions for specific browsers, browser versions, or browser languages. This functionality provides significant flexibility when targeting an activity based on browser attributes.
+![Target Chrome users](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
-  1. In the [!DNL Target] interface, click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**. 
-  1. Name the audience and add an optional description. 
-  1. Drag and drop **[!UICONTROL Browser]** into the Audience Builder.
+### Customized browser audience rule {#customized-rule}
 
-     ![Rules > Browser](assets/target_browser.png)
+A customized audience targets multiple browsers, or sets up rules or exclusions for specific browsers, browser versions or browser languages. This functionality provides significant flexibility when targeting an activity based on browser attributes.
 
-  1. Click **[!UICONTROL Select]**, then select one of the following options:
+1. In the [!DNL Target] interface, click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**.
 
-     * **Type:** Target or exclude a certain browser. See [Type](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56). 
-     * **Language:** Target or exclude certain browsers that are set to use specific languages. See [Language](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1). 
-     * **Version:** Target or exclude certain browser versions. See [Version](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
+1. Name the audience and add an optional description.
 
-  1. (Optional) Set up additional rules for the audience. 
-  1. Click **[!UICONTROL Done]**.
+1. Drag and drop **[!UICONTROL Browser]** into the audience builder pane.
 
-  The following example shows an audience that includes [!DNL Microsoft Edge] users on versions 91 or 92:
+   ![Rules > Browser](assets/target_browser.png)
 
-  ![Target Edge 91 or 92](assets/target_edge.png)
+1. Click **[!UICONTROL Select]**, then select one of the following options. For more information, see [Browser options](#browser-options).
 
-## Browser options {#concept_221D8EEF53CC45AEACEB17CF336A3658}
+   * **Type:** Target or exclude a certain browser.
+   * **Language:** Target or exclude certain browsers that are set to use specific languages.
+   * **Version:** Target or exclude certain browser versions.
 
-Target or exclude activity entrants based on their browser type, language, or version.
+1. (Optional) Set up additional rules for the audience.
 
-### Type {#section_6ADC758F23F145B3A310151546D83D56}
+1. Click **[!UICONTROL Done]**.
 
-Target or exclude a certain browser.
+The following example shows an audience that includes [!DNL Microsoft Edge] users on versions 91 or 92:
 
-Select **[!UICONTROL Type]**, then choose either equals or does not equal.
+![Target Edge 91 or 92](assets/target_edge.png)
 
-* **[!UICONTROL Equals]**: Target the selected browsers. 
-* **[!UICONTROL Does not equal]**: Exclude the selected browsers.
+## Browser options {#browser-options}
 
-Select one or more browsers. Multiple options are connected with an OR.
+Target or exclude activity entrants based on their browser type, language or version. Multiple options are connected with an OR.
 
-### Language {#section_7520D1AA464A45A6843EABE2D2B431A1}
+| Option | Use it to | Operators |
+| --- | --- | --- |
+| **[!UICONTROL Type]** | Target or exclude a certain browser. Select one or more browsers. | **[!UICONTROL Equals]** targets the selected browsers. **[!UICONTROL Does not equal]** excludes the selected browsers. |
+| **[!UICONTROL Language]** | Target or exclude certain browsers that are set to use specific languages. Select one or more languages. | **[!UICONTROL Equals]** targets the selected browser languages. **[!UICONTROL Does not equal]** excludes the selected browser languages. |
+| **[!UICONTROL Version]** | Target or exclude certain browser versions. | **[!UICONTROL Equals]**, **[!UICONTROL Does not equal]**, **[!UICONTROL Is greater than]**, **[!UICONTROL Is greater than or equal to]**, **[!UICONTROL Is less than]** and **[!UICONTROL Is less than or equal to]** |
 
-Target or exclude certain browsers that are set to use specific languages.
+### Language {#language}
 
-For example, if an offer is available only in English, you might target browsers with their language set to English. Or, if your page is not double-byte enabled, you might exclude browsers set to East Asian languages.
+For example, if an offer is available only in English, target browsers with their language set to English. Or, if a page is not double-byte enabled, exclude browsers set to East Asian languages.
 
-Including or excluding browser language can provide more accurate visitor targeting than targeting based on geography in cases where language is more important than location. For example, if you are offering an article written in English, you could either target English-speaking countries, or you could target browsers that are set to English. Targeting to the browser makes the article available to English speakers in countries where English is not the primary language.
+Including or excluding browser language can provide more accurate visitor targeting than targeting based on geography in cases where language is more important than location. For example, to offer an article written in English, either target English-speaking countries or target browsers that are set to English. Targeting to the browser makes the article available to English speakers in countries where English is not the primary language.
 
-Select **[!UICONTROL Language]**, then choose either equals or does not equal.
+The following browser languages can be targeted or excluded: English, French, German, Japanese, Korean, Portuguese, Russian, Spanish and Traditional Chinese.
 
-* **[!UICONTROL Equals]**: Target the selected browser languages. 
-* **[!UICONTROL Does not equal]**: Exclude the selected browser languages.
+### Version {#version}
 
-Select one or more languages. Multiple options are connected with an OR.
+For example, if a page does not appear correctly in [!DNL Internet Explorer] version 11 or earlier, create an audience that excludes those versions. Set up a rule where the browser type equals [!DNL Internet Explorer] and add a second rule where the version is less than or equal to 11.
 
-The following browser languages can be targeted or excluded:
-
-* English 
-* French 
-* German 
-* Japanese 
-* Korean 
-* Portuguese 
-* Russian 
-* Spanish 
-* Traditional Chinese
-
-### Version {#section_37CC8CE45DA04E8682AE6388321BA6EF}
-
-Target or exclude certain browser versions.
-
-For example, if your page does not appear correctly in [!DNL Internet Explorer] version 11 or earlier, you can create an audience that excludes those versions. In that case, you would set up a rule where the browser type equals [!DNL Internet Explorer] and add a second rule where the version is less than or equal to 11.
-
-Select **[!UICONTROL Version]**, then choose an operator:
-
-* **[!UICONTROL Equals]** 
-* **[!UICONTROL Does not equal]** 
-* **[!UICONTROL Is greater than]** 
-* Is greater than or equal to 
-* **[!UICONTROL Is less than]** 
-* **[!UICONTROL Is less than or equal to]**
-
-Type the version number. Only major versions can be entered in the text field. The specified version includes any minor version of that release. For example, if you specify version 10, visitors on version 10.1 are also included.
-
-Multiple options are connected with an OR. 
-
-## Training video: Creating Audiences ![Tutorial badge](/help/main/assets/tutorial.png)
-
-This video includes information about using audience categories.
-
-* Create audiences 
-* Define audience categories
-
->[!VIDEO](https://video.tv.adobe.com/v/17392)
-
-## Updates for [!DNL iPad] and [!DNL iPhone] in [!UICONTROL Browser] audience attributes (April 30, 2024) {#updates}
-
-[!DNL Adobe Target] lets you [target on any of several category attributes](/help/main/c-target/c-audiences/c-target-rules/target-rules.md), including users who use a specific browser or browser options when they visit your page.
-
-Starting with the [!DNL Target] Standard/Premium 24.3.1 (March 4-6, 2024), built-in audiences created using the Target UI, such as `Browser:iPad` and `Browser:iPhone` have been updated to perform proper targeting for [!DNL iPad] and [!DNL iPhone] using `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` and `profile.mobile.isTablet`. 
-
-Built-in audiences created using the [!DNL Target] UI, such as `Browser:iPad` and `Browser:iPhone`, will be automatically moved over to the new Audience definition and requires no action on the customers' side. However, going forward, you should use the settings [described below](#ui).
-
-If you use `user.browserType` in any profile scripts to check if it is an [!DNL iPhone] or [!DNL iPad] (for example, `user.browserType == 'iphone'` or `user.browserType != 'ipad'`), those profile scripts should be changed as [instructed below](#profile-scripts) before April 30, 2024 to ensure that these audiences continue to function as expected.
-
-JavaScript audiences are legacy audiences using [!DNL Target] expressions that were deprecated with the [!DNL Target Classic] UI. These audiences can be modified via API only. Customers must update these audiences only if continuing to use legacy audiences in activities.
+Only major versions can be entered in the text field. The specified version includes any minor version of that release. For example, if version 10 is specified, visitors on version 10.1 are also included.
 
 ### Audiences created using the [!DNL Target] UI {#ui}
 
-The following settings could be used going forward:
+The following settings can be used going forward:
 
 * **For browser matches [!DNL Apple]**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL matches]** [!DNL Apple]
 
@@ -173,58 +122,36 @@ The following settings could be used going forward:
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
-There are many other possible settings that could be used, for example when conditions are negated. Examples of negated conditions could look like the following:
+Many other settings are possible, for example when conditions are negated. Examples of negated conditions include the following:
 
 * **For browser does not match iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL does not match]** **[!UICONTROL Apple]** with an Or container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Mobile Phone]** is **[!UICONTROL false]**
 
   ![Not mobile phone](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **For browser does not match iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL does not match]** **[!UICONTROL Apple]** with an Or container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]** is **[!UICONTROL false]**.
+* **For browser does not match iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL does not match]** **[!UICONTROL Apple]** with an Or container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]** is **[!UICONTROL false]**
 
   ![Not tablet](/help/main/r-release-notes/assets/tablet-false.png)
 
 ### Audiences created using profile scripts {#profile-scripts}
 
-If you use `user.browserType` in legacy [!DNL Target Classic] audiences or in profile scripts, changes should include the following:
+If `user.browserType` is used in legacy [!DNL Target Classic] audiences or in profile scripts, make the following changes:
 
-* **BrowserType is iPhone**:
+* **BrowserType is iPhone:** Replace `user.browserType=="iphone"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone`.
+* **BrowserType is not iPhone:** Replace `user.browserType!="iphone"` with `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isMobilePhone`.
+* **BrowserType is iPad:** Replace `user.browserType=="ipad"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet`.
+* **BrowserType is not iPad:** Replace `user.browserType!="ipad"` with `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`.
 
-  Replace:
+## Training video {#training-video}
 
-  `user.browserType=="iphone"`
++++ Creating audiences
 
-  With:
+This video includes information about using audience categories:
 
-  `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone`
+* Create audiences
+* Define audience categories
 
-* **BrowserType is not iPhone**:
-  
-  Replace:
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
-  `user.browserType!="iphone"`
-  
-  With:
-
-  `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isMobilePhone`
-
-* **BrowserType is iPad**:
-  
-  Replace:
-
-  `user.browserType=="ipad"`
-
-  With:
-
-  `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet`
-
-* **BrowserType is not iPad**:
-  
-  Replace:
-
-  `user.browserType!="ipad"`
-
-  With:
-
-  `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

@@ -56,7 +56,7 @@ While [creating an **[!UICONTROL Experience Targeting]** activity](/help/main/c-
 
    +++ More about audiences
 
-   The audience library contains audiences that have previously been defined, including some common audiences that are pre-built as a part of [!DNL Target]. You can select an audience from the library or [create a new audience](/help/main/c-target/c-audiences/audiences.md).
+   The audience library contains audiences that have previously been defined, including some common audiences that are pre-built as a part of [!DNL Target]. You can select an audience from the library or [create a new audience](/help/main/c-target/c-audiences/create-audience.md).
 
    In addition to selecting an existing audience, you can combine multiple audiences to create on demand combined audiences rather than creating a new audience. For more information, see [Combining Multiple Audiences](/help/main/c-target/combining-multiple-audiences.md).
 

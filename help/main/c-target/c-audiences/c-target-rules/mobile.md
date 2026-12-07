@@ -24,19 +24,61 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Mobile
+# Mobile {#mobile}
 
-Create audiences in [!DNL Adobe Target] to target mobile devices based on parameters such as mobile device, type of device, device vendor, screen dimensions, and more.
+>[!BEGINSHADEBOX]
 
-For example, you might want to show different content to users who visit your page using a phone than you would show if they visit using a computer. In that case, you could select the **[!UICONTROL Mobile]** audience, then select the **[!UICONTROL Is Mobile Phone]** option. You could then add any specific details that are important to you, such as the type of phone, size of the screen (in pixels), and so on.
+**On this page:** Learn how to target mobile devices in an audience, how mobile targeting works, and what to consider when targeting specific devices.
 
-Mobile targeting is delivered by [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), a service of DotMobi. DeviceAtlas is a comprehensive database of mobile devices built on data compiled from numerous sources, including manufacturers and network operators. This data is then verified, cross-referenced, and validated to build a large and accurate mobile device database available.
+>[!ENDSHADEBOX]
 
-Device detection is accomplished by analyzing User-Agent strings. Some device manufacturers, such as Apple, disable this functionality by not providing enough information in the UA.
+The [!UICONTROL Mobile] category of the audience builder targets mobile devices based on parameters such as mobile device, type of device, device vendor, screen dimensions and more.
 
-For example, Apple devices do not share device model-specific tokens in the UA. The result is that it is not possible to detect iPhone models (such as iPhone 12 Pro, iPhone 12, iPhone 11 Pro Max, and so forth) using a simple keyword-based method.
+For example, to show different content to users who visit a page using a phone than to users who visit using a computer, select the **[!UICONTROL Mobile]** audience, then select the **[!UICONTROL Is Mobile Phone]** option. Specific details that are important for the activity can then be added, such as the type of phone and the size of the screen (in pixels).
 
-To solve this issue, [!DNL Target] collects additional data to accurately detect iPhones and other Apple devices using the following parameters:
+## Create an audience that targets mobile devices {#create}
+
+Create the audience to show different content to visitors based on the device they use.
+
+1. In the [!DNL Target] interface, click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**.
+
+1. Name the audience and add an optional description.
+
+1. Drag and drop **[!UICONTROL Mobile]** into the audience builder pane.
+
+1. Click **[!UICONTROL Select]**, then select one of the following options. More than one mobile device property can be chosen, and multiple selections are joined with an OR operator.
+
+   * Device Marketing Name
+   * Device Model
+   * Device Vendor
+   * Is Mobile Device
+   * Is Mobile Phone
+   * Is Tablet
+   * OS
+   * Screen Height (px)
+   * Screen Width (px)
+
+   >[!NOTE]
+   >
+   >Targeting by mobile device carrier is available in the [Geo settings](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo).
+
+1. (Optional) Set up additional rules for the audience.
+
+1. Click **[!UICONTROL Done]**.
+
+The following illustration shows an audience targeting visitors using devices manufactured by Google that are mobile devices.
+
+![Target mobile devices](assets/target_mobile.png)
+
+## How mobile targeting works {#how-it-works}
+
+Mobile targeting is delivered by [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), a service of DotMobi. DeviceAtlas is a comprehensive database of mobile devices built on data compiled from numerous sources, including manufacturers and network operators. This data is then verified, cross-referenced and validated to build a large and accurate mobile device database.
+
+Device detection is accomplished by analyzing User-Agent strings. Some device manufacturers, such as Apple, disable this functionality by not providing enough information in the UA. For example, Apple devices do not share device model-specific tokens in the UA. As a result, it is not possible to detect iPhone models (such as iPhone 12 Pro, iPhone 12 and iPhone 11 Pro Max) using a simple keyword-based method.
+
+### Parameters collected for Apple devices {#apple-parameters}
+
+To detect iPhones and other Apple devices accurately, [!DNL Target] collects additional data using the following parameters:
 
 | Parameter | Type | Description |
 |--- |--- |--- |
@@ -48,45 +90,17 @@ To solve this issue, [!DNL Target] collects additional data to accurately detect
 >
 >Customers using the Mobile SDK do not need to do anything to apply this functionality. Customers using at.js must [upgrade to at.js version 1.5.0](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} (or later).
 
-You can choose more than one mobile device property. Multiple selections are joined with an OR operator.
-
 Customers who are using a custom integration (not using at.js or the Mobile SDK) can collect these parameters themselves and pass them as mbox parameters.
 
-1. In the [!DNL Target] interface, click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**. 
-1. Name the audience and add an optional description. 
-1. Drag and drop **[!UICONTROL Mobile]** into the audience builder pane.
-1. Click **[!UICONTROL Select]**, then select one of the following options:
+## Considerations {#considerations}
 
-    * Device Marketing Name 
-    * Device Model 
-    * Device Vendor 
-    * Is Mobile Device 
-    * Is Mobile Phone 
-    * Is Tablet 
-    * OS 
-    * Screen Height (px) 
-    * Screen Width (px)
-
-   >[!NOTE]
-   >
-   >You can target by mobile device carrier using the [Geo settings](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670).
-
-1. (Optional) Set up additional rules for the audience. 
-1. Click **[!UICONTROL Done]**.
-
-The following illustration shows an audience targeting visitors using devices manufactured by Google that are mobile devices.
-
-![Target mobile devices](assets/target_mobile.png)
-
-## Considerations
-
-Consider the following information when targeting mobile devices: 
+Consider the following information when targeting mobile devices.
 
 ### Targeting devices running iOS 12.2 or later
 
 Due to the new changes introduced in iOS 12.2, creating an audience with rules defined by **[!UICONTROL Device Marketing Name]** and **[!UICONTROL Device Model]** that specify iPhone Models is impacted. [!DNL Target] can no longer target users who have iPhones with iOS 12.2 (or later) installed on them. However, if those users do not have iOS 12.2 (or later), then the iPhone Model targeting continues to work correctly.
 
-The iOS 12.2 (or later) update does not affect the identification of the following models because these models do not support upgrading to iOS 12.2: iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad / Retina display, iPad Retina (4th Generation), iPod Touch 4, and iPod Touch 5.
+The iOS 12.2 (or later) update does not affect the identification of the following models, because these models do not support upgrading to iOS 12.2: iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad / Retina display, iPad Retina (4th Generation), iPod Touch 4, and iPod Touch 5.
 
 ### Targeting devices running Safari 14.0.2 (or later)
 
@@ -94,19 +108,23 @@ When using mobile rules to target devices running Safari version 14.0.2 (or late
 
 ### Custom scripts that overwrite the user agent {#custom-scripts-overwrite-user-agent}
 
-Since mobile device targeting relies on the User-Agent string, any custom script on your page that modifies `navigator.userAgent` before [!DNL Target] reads it can cause device targeting to fail.
+Mobile device targeting relies on the User-Agent string, so any custom script on the page that modifies `navigator.userAgent` before [!DNL Target] reads it can cause device targeting to fail.
 
-If your website has a custom script that listens for all events instead of the specific event it needs, it could unintentionally intercept a [!DNL Web SDK] event and overwrite `navigator.userAgent`. As a result, [!DNL Target] receives incorrect device information instead of the visitor's actual device, and the expected experience is not delivered.
+If a website has a custom script that listens for all events instead of the specific event it needs, the script could unintentionally intercept a [!DNL Web SDK] event and overwrite `navigator.userAgent`. As a result, [!DNL Target] receives incorrect device information instead of the actual device of the visitor, and the expected experience is not delivered.
 
-If mobile device targeting is not behaving as expected, check whether any custom scripts or event listeners on the page modify `navigator.userAgent`, and scope those listeners as narrowly as possible so they do not unintentionally intercept [!DNL Target] or Web SDK events.
+If mobile device targeting is not behaving as expected, check whether any custom scripts or event listeners on the page modify `navigator.userAgent`, and scope those listeners as narrowly as possible so that they do not unintentionally intercept [!DNL Target] or Web SDK events.
 
-## Training video: Creating Audiences
+## Training video {#training-video}
 
-This video includes information about using audience categories.
++++ Creating audiences
 
-* Create audiences 
+This video includes information about using audience categories:
+
+* Create audiences
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

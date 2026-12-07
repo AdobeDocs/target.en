@@ -27,7 +27,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-The [!UICONTROL Target Library] category of the audience builder targets users of [!DNL Adobe Target] based on pre-built targeting rules. The pre-built audiences in this category are legacy audiences and exist in other categories. For more information and best practices, see [Targets and audiences frequently asked questions](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
+The [!UICONTROL Target Library] category of the audience builder targets users of [!DNL Adobe Target] based on pre-built targeting rules. The pre-built audiences in this category are legacy audiences and exist in other categories. For more information and best practices, see [Targets and audiences frequently asked questions](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#audiences-profiles).
 
 1. In the [!DNL Target] interface, click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**.
 

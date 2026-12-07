@@ -219,19 +219,19 @@ The [Activity-Only Audience feature](/help/main/c-target/creating-activity-only-
 
 +++ How can I target users based on their locations?
 
-[Geo audiences](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) target users based on location. The page also describes the accuracy levels of this feature.
+[Geo audiences](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) target users based on location. The page also describes the accuracy levels of this feature.
 
 +++
 
 +++ Can I target users based on some of the attributes on the page in the session?
 
-The best way is to use mboxes and [custom audiences](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) to deliver the right experience.
+The best way is to use mboxes and [custom audiences](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters) to deliver the right experience.
 
 +++
 
 +++ Can I deliver experiences based on visitor attributes across multiple visits? Can I randomly split the traffic in two buckets?
 
-The [Profile Scripts feature](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) is a powerful way to personalize experiences, although it requires writing code.
+The [Profile Scripts feature](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts) is a powerful way to personalize experiences, although it requires writing code.
 
 +++
 
