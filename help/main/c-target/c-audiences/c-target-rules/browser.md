@@ -36,10 +36,6 @@ The [!UICONTROL Browser] category of the audience builder targets users who use 
 * [!DNL iPad]
 * [!DNL iPhone]
 
->[!IMPORTANT]
->
->The built-in audiences `Browser:iPad` and `Browser:iPhone` were updated starting with [!DNL Target] Standard/Premium 24.3.1 (March 4-6, 2024). For more information, see [Updates for [!DNL iPad] and [!DNL iPhone] in [!UICONTROL Browser] audience attributes](#updates).
-
 ## Choose how to target browsers {#how-to-target}
 
 There are two ways to target browsers.

@@ -399,7 +399,7 @@ The [Response Tokens feature](/help/main/administrating-target/response-tokens.m
 
 +++ How can I know the availability status of [!DNL Target]?
 
-The [Adobe System Status page](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) shows the status of [!DNL Adobe] products and [!DNL Experience Cloud] solutions, including [!DNL Target]. The page helps determine whether a problem is due to system updates or routine maintenance.
+The [Adobe System Status page](/help/main/r-release-notes/system-status-updates.md) shows the status of [!DNL Adobe] products and [!DNL Experience Cloud] solutions, including [!DNL Target]. The page helps determine whether a problem is due to system updates or routine maintenance.
 
 +++
 
