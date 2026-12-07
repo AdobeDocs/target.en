@@ -50,3 +50,5 @@ When special metrics and segments are used with a test, consider creating a user
 For more information, see [Sharing segments](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) and [Sharing calculated metrics](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-a4t-faq-sharing-metrics-audiences-reports.md}}

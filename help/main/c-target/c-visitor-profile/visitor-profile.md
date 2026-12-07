@@ -47,3 +47,5 @@ The following pages contain more information:
 |[Customer attributes](working-with-customer-attributes.md)|How to use enterprise customer data from a customer relationship management (CRM) database for content targeting.|
 |[Real-time profile syncing for mbox3rdPartyID](3rd-party-id.md)|How to use the `mbox3rdPartyId`, the visitor ID of an organization, such as the membership ID of a loyalty program.|
 |[Profile and variable glossary](variables-profiles-parameters-methods.md)|A list of profiles, variables, and parameters that are useful in profile scripts.|
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-visitor-profile.md}}
