@@ -68,7 +68,7 @@ The audience controls who sees your activity. Only visitors who match the audien
 
    To create a new audience that is not already in the **[!UICONTROL Audience Library]**, click **[!UICONTROL Create Audience]**, define the audience, then click **[!UICONTROL Done]**.
 
-   During the [create-audience workflow](/help/main/c-target/c-audiences/audiences.md), you can choose from the following options:
+   During the [create-audience workflow](/help/main/c-target/c-audiences/create-audience.md), you can choose from the following options:
 
    * **[!UICONTROL Audience Library]**: Create an on-demand audience that is saved to the **[!UICONTROL Audience Library]** and can be reused in other activities.
    * **[!UICONTROL This activity only]**: Create an [activity-specific audience](/help/main/c-target/creating-activity-only-audience.md) that is not saved to the **[!UICONTROL Audience Library]** and can be used in the current activity only.

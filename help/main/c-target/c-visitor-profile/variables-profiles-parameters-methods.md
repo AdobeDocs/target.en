@@ -28,15 +28,23 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 ---
-# Profile and variable glossary
+# Profile and variable glossary {#profile-variable-glossary}
 
-This page lists profiles, variables, and parameters that are useful in profile scripts.
+>[!BEGINSHADEBOX]
 
-## Built-In Profiles {#section_2B694370003C4F8E8E29E0B2F6E52045}
+**On this page:** Find the built-in profiles, variables and parameters that are useful in profile scripts in [!DNL Adobe Target].
+
+>[!ENDSHADEBOX]
+
+This page lists profiles, variables and parameters that are useful in profile scripts.
+
+## Built-in profiles {#built-in-profiles}
+
+### User profiles {#user-profiles}
 
 | Profile | Notes |
 |--- |--- |
-|user.activeActivities<br>user.activeCampaigns|Return the campaign ID for all campaigns/activities that the user is in, even if he or she has not interacted with the campaign/activity in the current session.|
+|user.activeActivities<br>user.activeCampaigns|Return the campaign ID for all campaigns/activities that the user is in, even if the user has not interacted with the campaign/activity in the current session.|
 |user.pcId||
 |user.sessionId||
 |user.categoryAffinity||
@@ -45,9 +53,15 @@ This page lists profiles, variables, and parameters that are useful in profile s
 |user.isNewSession||
 |user.daysSinceLastVisit||
 |user.browser|The user agent|
-|user.browserType|Returns the browser type, for example, safari, chrome, and so forth.|
+|user.browserType|Returns the browser type, for example, safari, chrome, and so on.|
+|user.parameter|Persistent profile attributes created from profile scripts. Also references "system" profiles like geolocation, visit count, and so on.|
+
+### Request header profiles {#header-profiles}
+
+| Profile | Notes |
+|--- |--- |
 |user.header|All `user.header` profiles are built-in from mbox request header data|
-|user.header('x-forwarded-for')|The public-facing IP address of the network connection that the visitor is on.<br>You can get this in several ways, for example [whatismyip.com](https://www.whatismyip.com/). The IP address is not the NAT address (internal address), starting with 10., 192.168., or 172.<br>Note: user.header('x-cluster-client-ip') has been deprecated. |
+|user.header('x-forwarded-for')|The public-facing IP address of the network connection that the visitor is on.<br>This address can be obtained in several ways, for example [whatismyip.com](https://www.whatismyip.com/). The IP address is not the NAT address (internal address), starting with 10., 192.168., or 172.<br>Note: user.header('x-cluster-client-ip') has been deprecated. |
 |user.header('host')|Website hostname|
 |user.header('cookie')|Visitor cookie data|
 |user.header('user-agent')|Visitor browser user-agent|
@@ -56,13 +70,22 @@ This page lists profiles, variables, and parameters that are useful in profile s
 |user.header('accept')|Visitor language and character encoding|
 |user.header('connection')|Server connection. For example:  keep-live|
 |user.header('referrer')|Website URL of visitor current page. Does not work for Internet Explorer.|
-|user.getLocal('param_name');|Retrieve the value that you set using `user.setLocal`.|
-|user.setLocal('param_name','value')|Create persisted profile values within a profile script. These values persist just like a profile script, but you only have access to it within the script it was set.|
+
+### Methods {#methods}
+
+| Method | Notes |
+|--- |--- |
+|user.getLocal('param_name');|Retrieve the value that was set using `user.setLocal`.|
+|user.setLocal('param_name','value')|Create persisted profile values within a profile script. These values persist just like a profile script, but they can be accessed only within the script in which they were set.|
 |user.get('param_name')||
-|user.parameter|Persistent profile attributes created from profile scripts. Also references "system" profiles like geolocation, visit count, etc.|
 |profile.get('param_name')|The correct way to obtain a profile parameter to use in a profile script is the profile.get('param_name') method.|
 |profile.param('param_name');||
 |profile.parameter('parameter_name');|Mbox parameters that are made persistent due to their  profile.  prefix.|
+
+### Other profiles {#other-profiles}
+
+| Profile | Notes |
+|--- |--- |
 |profile.browserTime|The visitor's local browser time. For system time, create a new date object in the profile script|
 |profile.averageDaysBetweenVisits||
 |profile.sessionCount||
@@ -70,7 +93,7 @@ This page lists profiles, variables, and parameters that are useful in profile s
 |profile.mobile.isMobilePhone|Visitor device is a mobile phone.<P>**NOTE**: This profile replaces the deprecated legacy Browser is iPhone audience category. See [Browser](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts) for more information.|
 |parameter=|Generic term for additional values passed with an mbox, usually as name/value pairs. Not persistent unless made so with `profile.parameter` or `user.parameter`.|
 
-## URL Variables {#section_8F25958273164EBAA6DC659302993FD3}
+## URL variables {#url-variables}
 
 |  `landing`  | `referrer`  | `page`  |
 |---|---|---|
@@ -80,21 +103,23 @@ This page lists profiles, variables, and parameters that are useful in profile s
 |  `landing.param`  | `referrer.param`  | `page.param`  |
 |  `landing.query`  | `referrer.query`  | `page.query`  |
 
-## Geo and Mobile Carrier Profiles {#section_08441DA42E7346918FBB345818854997}
+## Geo and mobile carrier profiles {#geo-profiles}
 
-* `profile.geolocation.country` 
-* `profile.geolocation.state` 
-* `profile.geolocation.city` 
-* `profile.geolocation.zip` 
-* `profile.geolocation.dma` 
-* `profile.geolocation.domainName` 
-* `profile.geolocation.ispName` 
-* `profile.geolocation.connectionSpeed` 
-* `profile.geolocation.mobileCarrier` 
-* `profile.geolocation.latitude` 
+The following profiles are available. For more information, see [Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md#profile-scripts-tokens).
+
+* `profile.geolocation.country`
+* `profile.geolocation.state`
+* `profile.geolocation.city`
+* `profile.geolocation.zip`
+* `profile.geolocation.dma`
+* `profile.geolocation.domainName`
+* `profile.geolocation.ispName`
+* `profile.geolocation.connectionSpeed`
+* `profile.geolocation.mobileCarrier`
+* `profile.geolocation.latitude`
 * `profile.geolocation.longitude`
 
-## Mbox Variables {#section_C42F0D33BD8044BE812FA0B7905CC0ED}
+## Mbox variables {#mbox-variables}
 
 | Variable | Notes |
 |--- |--- |
@@ -102,12 +127,16 @@ This page lists profiles, variables, and parameters that are useful in profile s
 |mbox.param('param_name')||
 |Parameters automatically passed with every request:<ul><li>mbox.param('browserHeight')</li><li>mbox.param('browserTimeOffset')</li><li>mbox.param('browserWidth')</li><li>mbox.param('colorDepth')</li><li>mbox.param('mboxXDomain')</li><li>mbox.param('mboxTime')</li><li>mbox.param('screenHeight')</li><li>mbox.param('screenWidth')</li></ul>||
 |Parameters passed with order mboxes:<ul><li>mbox.param('orderId')</li><li>mbox.param('orderTotal')</li><li>mbox.param('productPurchasedId')</li></ul>||
-|mbox3rdPartyId|An mbox parameter to sync a customer ID to Target's mboxPCID. A customer ID is an ID your company uses to track visitors, such as a CRM ID, membership ID, or something similar. This ID can then be used to add information via the Profile APIs and [Customer Attributes](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}.|
+|mbox3rdPartyId|An mbox parameter to sync a customer ID to Target's mboxPCID. A customer ID is an ID that a company uses to track visitors, such as a CRM ID, membership ID, or something similar. This ID can then be used to add information via the Profile APIs and [Customer Attributes](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}.|
 |mboxPageValue|In each mbox call the page is assigned a value.|
 |mboxDebug|Only used for debug info. Added to the page url where the at.js looks for it.|
-|mboxOverride.browserIp|Sets a different geo than the actual location so you can test how something would look in another location.<br>**Note:** Using mboxOverride parameters should be used only while testing the activity and not in production. The use of any  mboxOverride  parameters can cause reporting discrepancies when using  [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md)  (A4T). You should use [Activity QA mode](/help/main/c-activities/c-activity-qa/activity-qa.md) while testing to ensure that your activity works as expected before pushing the activity into your live environment.|
+|mboxOverride.browserIp|Sets a different geo than the actual location to test how something would look in another location. See the note below.|
 
-## Customer Attributes {#section_62B4821EB6564FF4A14159A837AD4EDB}
+>[!NOTE]
+>
+>Using `mboxOverride` parameters should be done only while testing the activity and not in production. The use of any `mboxOverride` parameters can cause reporting discrepancies when using [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). Use [Activity QA mode](/help/main/c-activities/c-activity-qa/activity-qa.md) while testing to ensure that the activity works as expected before pushing the activity into the live environment.
+
+## Customer attributes {#customer-attributes}
 
 Customer attributes can be referenced in profile scripts, formatted as `crs.get('<Datasource Name>.<Attribute name>')`.
 

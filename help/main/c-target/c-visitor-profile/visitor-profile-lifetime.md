@@ -1,7 +1,7 @@
 ---
 keywords: Overview and Reference
-description: Learn more about when a visitor profile expires in [!DNL Adobe Target].
-title: What Is the Visitor Profile Lifetime and Can I Extend It?
+description: Learn when a visitor profile expires in Adobe Target and how to extend the profile lifetime.
+title: Visitor profile lifetime
 feature: Audiences
 role: Admin
 level: Beginner
@@ -17,12 +17,20 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Visitor profile lifetime
+# Visitor profile lifetime {#visitor-profile-lifetime}
 
-By default, a visitor profile in [!DNL Adobe Target] expires after 14 days of inactivity for that visitor. This profile lifetime can be extended.
+>[!BEGINSHADEBOX]
 
-[Contact Client Care or your Adobe consultant](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) to extend the profile lifetime at no additional cost. The lifetime can be set to as many as 90 days.
+**On this page:** Learn when a visitor profile expires in [!DNL Adobe Target] and how to extend the profile lifetime.
 
-You do not need to download a new [!DNL Platform Web SDK] file or at.js file if your profile is extended beyond the default.
+>[!ENDSHADEBOX]
 
-The expiration date is not reset for existing profiles. If a previous visitor does not return for 15 days, that profile expires. If a previous visitor returns before the original two-week profile expires, the profile is reset to the extended lifetime. All new visitor profiles are set to the extended profile lifetime.
+By default, a visitor profile in [!DNL Adobe Target] expires after 14 days of inactivity for that visitor. This profile lifetime can be extended to as many as 90 days at no additional cost. To extend it, [contact Client Care or the Adobe consultant](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+Extending the profile lifetime does not require downloading a new [!DNL Platform Web SDK] file or at.js file.
+
+The expiration date is not reset for existing profiles:
+
+* If a previous visitor does not return for 15 days, that profile expires.
+* If a previous visitor returns before the original two-week profile expires, the profile is reset to the extended lifetime.
+* All new visitor profiles are set to the extended profile lifetime.

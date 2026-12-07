@@ -44,7 +44,7 @@ This page answers frequently asked questions about using redirect offers when [!
 
 +++ Support for redirect offers in A4T
 
-[!DNL Analytics for Adobe Target] (A4T) supports [redirect offers](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94) with the following implementations.
+[!DNL Analytics for Adobe Target] (A4T) supports [redirect offers](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) with the following implementations.
 
 | Implementation | Support |
 |---|---|

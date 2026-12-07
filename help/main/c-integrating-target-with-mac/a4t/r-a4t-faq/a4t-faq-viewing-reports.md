@@ -136,7 +136,7 @@ The time that the [!DNL Target] variable persists can be shortened down to a ses
 The same visitor can be counted in multiple experiences in [!DNL Analytics] for the following reasons:
 
 * The [!DNL Target] profile expired but the [!DNL Analytics] cookie is still there. In this situation, [!DNL Target] reevaluates the user but [!DNL Analytics] considers the visitor to be the same person.
-* If the visitor is using the `mbox3rdPartyId`, when the anonymous visitor is merged with the 3rd-party ID profile, [!DNL Target] could put the visitor into a different experience to match up with the 3rd-party ID. For more information, see [Real-Time Profile Syncing for mbox3rdPartyID](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732).
+* If the visitor is using the `mbox3rdPartyId`, when the anonymous visitor is merged with the 3rd-party ID profile, [!DNL Target] could put the visitor into a different experience to match up with the 3rd-party ID. For more information, see [Real-Time Profile Syncing for mbox3rdPartyID](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing).
 * [!DNL Analytics] might track different devices as the same visitor in a different way than [!DNL Target] tracks those devices: the 3rd-party ID setup in [!DNL Target] is different than in [!DNL Analytics].
 
 +++

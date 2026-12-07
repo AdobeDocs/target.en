@@ -1,7 +1,7 @@
 ---
 keywords: Targeting;target categories;target conditions;audience manager;custom profile parameters;visitor profile;custom user parameters;target rules
 description: Learn how to use categories (such as Browser, Geo, Network, Operating System, Visitor Profile) to target content.
-title: What Are the Categories for Audiences?
+title: Get started with categories for audiences
 feature: Audiences
 role: User
 level: Beginner
@@ -17,33 +17,48 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Get started with categories for audiences
+# Get started with categories for audiences {#get-started-categories}
 
-You can target on any of several category attributes using [!DNL Adobe Target]. To create targeting rules (or groups) for each attribute, drag and drop the desired attributes into the Audience Builder pane.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to target visitors with the categories of the audience builder, how rules are combined, and how to search and sort the list of audiences.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] can target on any of several category attributes. To create targeting rules (or groups) for each attribute, drag and drop the desired attributes into the audience builder pane.
 
 ![Attributes for audiences](/help/main/c-target/c-audiences/assets/attributes.png)
 
-When a particular category is selected, you can apply one or more targeting conditions. For example, in the Geo category, define a rule like City=San Francisco. Adding multiple values creates an OR condition. The visitor has to match only one of the values to meet the targeting condition. For AND conditions on the same parameter, create a custom expression target.
+When a particular category is selected, one or more targeting conditions can be applied. For example, in the **[!UICONTROL Geo]** category, define a rule like City=San Francisco. After a rule is created, click **[!UICONTROL Done]**. A summary of the rule displays next to the targeting link for the level that is targeted.
 
-After you have created a rule, click **[!UICONTROL Done]**. A summary of the rule displays next to the targeting link for the level you are targeting.
+## Combine conditions and rules {#combine-rules}
 
-You can further refine a rule by adding more conditions or by creating additional rules in other categories. For example, you can target only Firefox users from San Francisco who access your site from Google. Set the **[!UICONTROL Geo]** category to target users from San Francisco, the **[!UICONTROL Browser]** category to target users using Firefox, and the **[!UICONTROL Traffic Sources]** category to target users coming from **[!UICONTROL From Google]**. The rules created across categories are combined with the AND operator. 
+A rule can be refined by adding more conditions or by creating additional rules in other categories:
 
-To create complex targeting rules that include OR operations across categories, create an expression target.
+* **Multiple values in a category:** Adding multiple values creates an OR condition. The visitor has to match only one of the values to meet the targeting condition. For AND conditions on the same parameter, create a custom expression target.
+* **Rules across categories:** The rules created across categories are combined with the AND operator. For example, to target only Firefox users from San Francisco who access the site from Google, set the **[!UICONTROL Geo]** category to target users from San Francisco, the **[!UICONTROL Browser]** category to target users who use Firefox, and the **[!UICONTROL Traffic Sources]** category to target users who come from **[!UICONTROL From Google]**. To create complex targeting rules that include OR operations across categories, create an expression target.
 
-You can also target custom profile parameters and `user.` parameters. When adding an audience, drag and drop **[!UICONTROL Visitor Profile]**, then choose the parameter you use want to use to target your activity. If the desired parameter does not display, the parameter has not been fired by an mbox.
+## Target profile parameters {#profile-parameters}
 
-Use the search box to search your **[!UICONTROL Audiences]** list. You can search for any part of an audience name, or you can enclose a specific string in quotes.
+Custom profile parameters and `user.` parameters can also be targeted. When adding an audience, drag and drop **[!UICONTROL Visitor Profile]**, and then choose the parameter to use to target the activity. If the desired parameter does not display, the parameter has not been fired by an mbox.
 
-You can sort the **[!UICONTROL Audience]** list by audience name or by the date when it was last modified. To sort by name or date, click the column header, then select to display audiences in ascending or descending order.
+## Search and sort the list of audiences {#search-sort}
 
-## Training video: Creating Audiences ![Tutorial badge](/help/main/assets/tutorial.png)
+Use the search box to search the **[!UICONTROL Audiences]** list. A search can use any part of an audience name, or a specific string enclosed in quotes.
 
-This video includes information about using audience categories.
+The **[!UICONTROL Audience]** list can be sorted by audience name or by the date when it was last modified. To sort by name or date, click the column header, and then select to display audiences in ascending or descending order.
 
-* Create audiences 
+## Training video {#training-video}
+
++++ Creating audiences
+
+This video includes information about using audience categories:
+
+* Create audiences
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

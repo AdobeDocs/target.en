@@ -22,46 +22,64 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Geo
+# Geo {#geo}
 
-Use audiences in [!DNL Adobe Target] to target users based on their geographical location.
+>[!BEGINSHADEBOX]
 
-Geo location parameters let you target activities and experiences based on your visitors' geography. You can include or exclude visitors based on their country, state/province, city, zip/postal code, latitude, longitude, DMA, or mobile carrier. This data is sent with each [!DNL Target] request and is based on the visitor's IP address. Select these parameters just like any targeting values.
+**On this page:** Learn how to target users in an audience based on their geographical location, how accurate geo targeting is, and how to use geo information in profile scripts and tokens.
 
-## Create an audience with geo targeting {#section_49CBFFAAC8694C4AAD3DE4B2DB7B05DE}
+>[!ENDSHADEBOX]
 
-1. In the [!DNL Target] interface, click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**. 
-1. Name the audience and add an optional description. 
+Geo location parameters target activities and experiences based on the geography of visitors. Visitors can be included or excluded based on their country, state/province, city, zip/postal code, latitude, longitude, DMA or mobile carrier. This data is sent with each [!DNL Target] request and is based on the IP address of the visitor. These parameters are selected like any other targeting values.
+
+## Create an audience with geo targeting {#create}
+
+Create the audience to include or exclude visitors based on where they access an activity from.
+
+1. In the [!DNL Target] interface, click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**.
+
+1. Name the audience and add an optional description.
+
 1. Drag and drop **[!UICONTROL Geo]** into the audience builder pane.
 
 1. Click **[!UICONTROL Select]**, then select one of the following options:
 
-   * **[!UICONTROL Country/Region]** 
-   * **[!UICONTROL State]** 
-   * **[!UICONTROL City]** 
-   * **[!UICONTROL Zip Code]** 
+   * **[!UICONTROL Country/Region]**
+   * **[!UICONTROL State]**
+   * **[!UICONTROL City]**
+   * **[!UICONTROL Zip Code]**
    * **[!UICONTROL Longitude]**
-   * **[!UICONTROL Latitude]** 
-   * **[!UICONTROL DMA]** 
+   * **[!UICONTROL Latitude]**
+   * **[!UICONTROL DMA]**
    * **[!UICONTROL Mobile Carrier]**
 
-   A visitor's geo information is determined from the originating IP address of a [!DNL Target] location request (mbox request). The IP-to-geo resolution is done for the first call of a new session. This means, if the IP address of a visitor changes mid session of a visit, the geo information is still based on the IP address of the first call.
-
-   For **[!UICONTROL Mobile Carrier]**, [!DNL Target] uses the IP address registration data (who owns the block of IP addresses) to determine the appropriate mobile carrier using [Mobile Country Codes (MCC) and Mobile Network Codes MNC)](https://www.mcc-mnc.com).
-
 1. Specify an operator and the appropriate value.
-1. (Optional) Set up additional rules for the audience. 
+
+1. (Optional) Set up additional rules for the audience.
+
 1. Click **[!UICONTROL Done]**.
 
 The following illustration shows an audience that targets users accessing the activity from a latitude greater than 44° and a longitude less than 22°.
 
 ![target_geo image](assets/target_geo.png)
 
-## Accuracy {#section_D63D5FFCB49C42F9933AFD0BD7C79DF1}
+### How geo information is determined {#geo-determined}
 
-The accuracy of geo targeting depends on several factors. WiFi connections are more accurate than cellular networks. When a visitor is using a cellular data connection, the accuracy of the geo-lookup can be affected by location, the provider's data relationship with [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), and other factors. Cell tower-based network connections might be less accurate than wired or WiFi connections. Also, a visitor's IP address might be mapped to the visitor's ISP location, which might not be the same as the visitor's actual location. Some mobile geo-location issues can be solved using the [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
+The geo information of a visitor is determined from the originating IP address of a [!DNL Target] location request (mbox request). The IP-to-geo resolution is done for the first call of a new session. This means that if the IP address of a visitor changes during a session, the geo information is still based on the IP address of the first call.
 
-The following table shows the accuracy of IP-based geographical information from [DigitalEnvoy](https://www.digitalelement.com/solutions/) for wired or WiFi Internet connections. DigitalEnvoy provides the most accurate data in the industry. Global accuracy is more than 99.9 percent at the country level and is up to 97 percent accurate at a city level. Accuracy information does not apply to cell tower-based networks.
+For **[!UICONTROL Mobile Carrier]**, [!DNL Target] uses the IP address registration data (who owns the block of IP addresses) to determine the appropriate mobile carrier using [Mobile Country Codes (MCC) and Mobile Network Codes (MNC)](https://www.mcc-mnc.com).
+
+## Accuracy {#accuracy}
+
+The accuracy of geo targeting depends on several factors:
+
+* WiFi connections are more accurate than cellular networks. Cell tower-based network connections might be less accurate than wired or WiFi connections.
+* When a visitor is using a cellular data connection, the accuracy of the geo-lookup can be affected by location, the data relationship of the provider with [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), and other factors.
+* The IP address of a visitor might be mapped to the location of the visitor's ISP, which might not be the same as the actual location of the visitor.
+
+Some mobile geo-location issues can be solved using the [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
+
+The following table shows the accuracy of IP-based geographical information from [DigitalEnvoy](https://www.digitalelement.com/solutions/) for wired or WiFi Internet connections. Global accuracy is more than 99.9 percent at the country level and up to 97 percent at the city level. Accuracy information does not apply to cell tower-based networks.
 
 | Country | State | City | Region |
 |--- |--- |--- |--- |
@@ -76,122 +94,103 @@ The following table shows the accuracy of IP-based geographical information from
 |Japan|99.99%|Mid 90s|Low 90s|
 |Australia|99.99%|94%|91%|
 
-## Use geo-targeting in profile scripts {#section_92C93138542C4A94997E3F4BE3F5DA28}
+## Use geo information in profile scripts and tokens {#profile-scripts-tokens}
 
-You can use geo information for profile scripts.
+Geo information can be used in profile scripts, and the `profile.geolocation` values can be used directly as tokens in offers, plugins and other places.
 
-For example, use:
+| Value | Profile script | Token |
+| --- | --- | --- |
+| Country | `profile.geolocation.country` | `${profile.geolocation.country}` |
+| State | `profile.geolocation.state` | `${profile.geolocation.state}` |
+| City | `profile.geolocation.city` | `${profile.geolocation.city}` |
+| Zip code | `profile.geolocation.zip` | `${profile.geolocation.zip}` |
+| DMA | `profile.geolocation.dma` | `${profile.geolocation.dma}` |
+| Domain name | `profile.geolocation.domainName` | `${profile.geolocation.domainName}` |
+| ISP name | `profile.geolocation.ispName` | `${profile.geolocation.ispName}` |
+| Connection speed | `profile.geolocation.connectionSpeed` | `${profile.geolocation.connectionSpeed}` |
+| Mobile carrier | `profile.geolocation.mobileCarrier` | `${profile.geolocation.mobileCarrier}` |
+| Latitude | | `${profile.geolocation.latitude}` |
+| Longitude | | `${profile.geolocation.longitude}` |
 
-* `profile.geolocation.country` 
-* `profile.geolocation.state` 
-* `profile.geolocation.city` 
-* `profile.geolocation.zip` 
-* `profile.geolocation.dma` 
-* `profile.geolocation.domainName` 
-* `profile.geolocation.ispName` 
-* `profile.geolocation.connectionSpeed` 
-* `profile.geolocation.mobileCarrier`
-
-So, you can write a target expression called "From North America" with the following code:
+For example, a target expression called "From North America" can be written with the following code:
 
 `return profile.geolocation.country == 'united states' || profile.geolocation.country == 'canada' || profile.geolocation.country == 'mexico';`
 
-## Use geo-targeting values as tokens {#section_E7F7FDF62C3B4934A6565D04B24655F6}
+## Geo-targeting FAQ {#faq}
 
-You can use `profile.geolocation` values directly as tokens in offers, plugins, and so forth.
+The following questions are frequently asked about geo-targeting.
 
-For example, use:
++++ How do I specify latitude and longitude?
 
-* `${profile.geolocation.country}` 
-* `${profile.geolocation.state}` 
-* `${profile.geolocation.city}` 
-* `${profile.geolocation.zip}` 
-* `${profile.geolocation.dma}` 
-* `${profile.geolocation.domainName}` 
-* `${profile.geolocation.ispName}` 
-* `${profile.geolocation.connectionSpeed}` 
-* `${profile.geolocation.mobileCarrier}` 
-* `${profile.geolocation.latitude}` 
-* `${profile.geolocation.longitude}`
-
-## Geo-targeting FAQ {#section_DD308A53AF0F48FA8C81423580561FE7}
-
-The following questions are frequently asked about geo-targeting:
-
-### How do I specify latitude and longitude?
-
-+++See details
-* The value for latitude and longitude should be a numeric value in degrees. 
-* The value for latitude and longitude can have a maximum precision of five decimal places. 
-* The value for latitude should be between -90 and 90. 
+* The value for latitude and longitude should be a numeric value in degrees.
+* The value for latitude and longitude can have a maximum precision of five decimal places.
+* The value for latitude should be between -90 and 90.
 * The value for longitude should be between -180 and 180.
 
 +++
 
-### How does geo-targeting work for mobile devices?
++++ How does geo-targeting work for mobile devices?
 
-+++See details
-Most mobile device users access content via WiFi, which means [!DNL Target]'s IP-based geo targeting is as accurate as on a desktop. Cell tower-based connections might be less accurate because the visitor's IP address is based on the tower where the signal is being picked up. Some mobile geo-location issues can be solved using the [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
-
-+++
-
-### How does geo feature handle visitors from AOL?
-
-+++See details
-Due to the way AOL proxies its traffic, [!DNL Target] can only target them at a country level. For example, a campaign targeted to France successfully targets AOL users in France. But a campaign targeted to Paris does not successfully target AOL users in Paris. If your intent is to specifically target AOL users, you can set the region field to "aol." In fact, you can target US AOL users by specifying two targeting conditions: country exactly matches "united states" and region exactly matches "aol."
+Most mobile device users access content via WiFi, which means [!DNL Target]'s IP-based geo targeting is as accurate as on a desktop. Cell tower-based connections might be less accurate because the IP address of the visitor is based on the tower where the signal is being picked up. Some mobile geo-location issues can be solved using the [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
 
 +++
 
-### What location granularity does geo-targeting provide?
++++ How does geo feature handle visitors from AOL?
 
-+++See details
-* Country - global 
-* State/province/region - global 
-* City - global 
-* Zip/postal code - US, Germany, Canada 
-* DMA/ITV (UK) - US, UK 
+Due to the way AOL proxies its traffic, [!DNL Target] can only target them at a country level. For example, a campaign targeted to France successfully targets AOL users in France. But a campaign targeted to Paris does not successfully target AOL users in Paris. To target AOL users specifically, set the region field to "aol." For example, US AOL users can be targeted by specifying two targeting conditions: country exactly matches "united states" and region exactly matches "aol."
+
++++
+
++++ What location granularity does geo-targeting provide?
+
+* Country - global
+* State/province/region - global
+* City - global
+* Zip/postal code - US, Germany, Canada
+* DMA/ITV (UK) - US, UK
 * Mobile carrier - global
 
 +++
 
-### How can I test my activities as if I'm a user coming from a different location?
++++ How can activities be tested as if the visitor comes from a different location?
 
-+++See details
-* **at.js 1.*x***: You can override your IP address with an IP address from a different location and use the `mboxOverride.browserIp url` parameter. For example, if your company is in the UK, but your global campaign targets visitors in Auckland, New Zealand, use this style of URL assuming that `60.234.0.39` is an IP address in Auckland:
+* **at.js 1.*x***: Override the IP address with an IP address from a different location by using the `mboxOverride.browserIp` URL parameter. For example, if a company is in the UK, but its global campaign targets visitors in Auckland, New Zealand, use this style of URL, assuming that `60.234.0.39` is an IP address in Auckland:
 
   `https://www.mycompany.com?mboxOverride.browserIp=60.234.0.39`
 
-  Clear your cookies before doing testing the activity.
+  Clear the cookies before testing the activity.
 
   >[!NOTE]
   >
   >`mboxOverride.browserIp` is supported in at.js 1.*x* only. This functionality is not supported in at.js 2.*x*.
 
-* **at.js 2.*x***: To override your IP address with at.js 2.*x*, install a browser extension/plugin (such as X-Forwarded-For Header for Chrome or Firefox). This extension lets you pass the x-forwarded-for header in your page requests.
+* **at.js 2.*x***: To override the IP address with at.js 2.*x*, install a browser extension/plugin (such as X-Forwarded-For Header for Chrome or Firefox). This extension passes the x-forwarded-for header in page requests.
 
 +++
 
-### How are territories, such as Puerto Rico and Hong Kong, mapped into the geo-targeting structure?
++++ How are territories, such as Puerto Rico and Hong Kong, mapped into the geo-targeting structure?
 
-+++See details
 Puerto Rico, Hong Kong, and other territories are treated as separate "Country" values.
 
 +++
 
-### Does [!DNL Target] capture (and store) information such as Zip Code when activity is targeted with geo-location targeting capabilities?
++++ Does [!DNL Target] capture (and store) information such as Zip Code when activity is targeted with geo-location targeting capabilities?
 
-+++See details
 No, [!DNL Target] uses geo data during the session only, then the data is discarded.
 
 +++
 
-## Training video: Creating Audiences ![Tutorial badge](/help/main/assets/tutorial.png)
+## Training video {#training-video}
 
-This video includes information about using audience categories.
++++ Creating audiences
 
-* Create audiences 
+This video includes information about using audience categories:
+
+* Create audiences
 * Define audience categories
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: Overview and Reference
-description: Learn about visitor profiles that contain information about how your visitors use your pages and other optimized content locations.
-title: What Are Visitor Profiles?
+description: Learn what visitor profiles in Adobe Target contain and where to find more information about them.
+title: Get started with visitor profiles
 feature: Audiences
 role: User
 level: Beginner
@@ -23,19 +23,29 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Get started with visitor profiles
+# Get started with visitor profiles {#get-started-visitor-profiles}
 
-Visitor profiles in [!DNL Adobe Target] contain information about how your visitors use your pages and other optimized content locations.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn what visitor profiles contain, where [!DNL Target] stores them, and where to find more information about them.
+
+>[!ENDSHADEBOX]
+
+Visitor profiles in [!DNL Adobe Target] contain information about how visitors use the pages and other optimized content locations of a brand.
 
 If [!DNL Target] is used with other [!DNL Adobe Experience Cloud] solutions, such as [!DNL Adobe Analytics], [!DNL Experience Cloud Audiences] shares visitor information across solutions.
 
 By default, [!DNL Target] profile information is stored in a single first-party cookie. The configuration can easily be changed to serve third-party cookies as well.
 
-The following sections contain more information:
+The following pages contain more information:
 
-- [Visitor profile lifetime](visitor-profile-lifetime.md)
-- [Profile attributes](profile-parameters.md)
-- [Category affinity](category-affinity.md)
-- [Customer attributes](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
-- [Real-time profile syncing for mbox3rdPartyID](3rd-party-id.md)
-- [Profile and variable glossary](variables-profiles-parameters-methods.md)
+|Page|Description|
+|---|---|
+|[Visitor profile lifetime](visitor-profile-lifetime.md)|When a visitor profile expires and how to extend the profile lifetime.|
+|[Profile attributes](profile-parameters.md)|Parameters that are specific to a visitor, stored in the visitor profile, and used in activities to personalize content.|
+|[Category affinity](category-affinity.md)|How [!DNL Target] captures the categories that a visitor views and calculates the affinity of the visitor for each category, so that it can be targeted and segmented on.|
+|[Customer attributes](working-with-customer-attributes.md)|How to use enterprise customer data from a customer relationship management (CRM) database for content targeting.|
+|[Real-time profile syncing for mbox3rdPartyID](3rd-party-id.md)|How to use the `mbox3rdPartyId`, the visitor ID of an organization, such as the membership ID of a loyalty program.|
+|[Profile and variable glossary](variables-profiles-parameters-methods.md)|A list of profiles, variables, and parameters that are useful in profile scripts.|
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-visitor-profile.md}}

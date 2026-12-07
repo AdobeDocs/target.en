@@ -21,60 +21,72 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Create a profile attribute comparison audience
+# Create a profile attribute comparison audience {#profile-attribute-comparison-audience}
 
-Define an audience in [!DNL Adobe Target] to compare two profile attributes for your [Audience library](/help/main/c-target/c-audiences/audiences.md) or in an [activity-only audience](/help/main/c-target/creating-activity-only-audience.md). Using operators, such as greater than, less than, or equal to, define an audience to dynamically compare the values of two different profile attributes.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define an audience that dynamically compares the values of two profile attributes.
+
+>[!ENDSHADEBOX]
+
+Define an audience in [!DNL Adobe Target] to compare two profile attributes, either for the [Audiences library](/help/main/c-target/c-audiences/audiences.md) or as an [activity-only audience](/help/main/c-target/creating-activity-only-audience.md). Operators such as greater than, less than or equal to dynamically compare the values of two different profile attributes.
 
 >[!NOTE]
 >
->This functionality is available for the [[!UICONTROL Visitor Profile]](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md#concept_E972690B9A4C4372A34229FA37EDA38E) category only.
+>This functionality is available for the [**[!UICONTROL Visitor Profile]**](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md#visitor-profile) category only.
 
-## Overview {#section_303CBC78194D49A2A004945D425441E1}
+## When to use a profile attribute comparison {#when-to-use}
 
-Audiences are defined by rules that determine who is included or excluded from a [!DNL Target] activity. An audience definition can include multiple rules, and each rule can include multiple parameters. If one of the rules you include uses the **[!UICONTROL Visitor Profile]** category, you can define a rule based on a visitor profile attribute's specific value or compare the value of that attribute to another visitor profile attribute.
+If one of the rules of an audience uses the **[!UICONTROL Visitor Profile]** category, the rule can be based on a specific value of a visitor profile attribute, or it can compare the value of that attribute to another visitor profile attribute.
 
-For example, let's assume you work for a furniture company and uploaded two customer propensity scores into [!DNL Target]:
+For example, a furniture company has uploaded two customer propensity scores into [!DNL Target]:
 
-* Likelihood to buy dining room furniture in the next 90 days 
+* Likelihood to buy dining room furniture in the next 90 days
 * Likelihood to buy living room furniture in the next 90 days
 
-You could create an audience defined as the propensity to buy dining room furniture is greater than the propensity to buy living room furniture. [!DNL Target] would then dynamically compare the dining room and living room propensity scores for a specific visitor to determine if that visitor qualifies for this audience.
+An audience can be defined as the propensity to buy dining room furniture being greater than the propensity to buy living room furniture. [!DNL Target] then dynamically compares the dining room and living room propensity scores of a specific visitor to determine whether that visitor qualifies for this audience.
 
-For more information, see [Methods to get Data into Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}.
+For more information, see [Methods to get data into Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}.
 
-## Create a profile attribute comparison audience {#section_7A62FD47D5C74C3EBC3417ACDBB85013}
+## Create a profile attribute comparison audience {#create}
+
+Create the audience to compare two attributes of the visitor profile dynamically, so that visitors qualify based on how their own values relate to each other.
 
 1. Click **[!UICONTROL Audiences]** > **[!UICONTROL Create Audience]**.
-1. Name the audience and add an optional description. 
+1. Name the audience and add an optional description.
 1. Drag and drop **[!UICONTROL Visitor Profile]** into the audience builder pane.
-1. From the **[!UICONTROL Visitor Profile]** drop-down list, choose an attribute:
+1. From the **[!UICONTROL Visitor Profile]** drop-down list, choose an attribute.
 
    ![Propensity Score 1](assets/propensity_score_1.png)
 
-1. Choose your Evaluator:
+1. Choose the evaluator.
 
    ![Propensity Score 2](assets/propensity_score_2.png)
 
 1. From the **[!UICONTROL Choose Comparison Type]** drop-down list, choose **[!UICONTROL Attribute]**.
 
-   The "static value" comparison type lets you compare your visitor profile attribute to specific values.
+   The "static value" comparison type compares the visitor profile attribute to specific values.
 
    ![Propensity Score 3](assets/propensity_score_3.png)
 
    >[!NOTE]
    >
-   >If you are using one of the default visitor profile categories (for example, New Visitor or Returning Visitor), you can choose only the static value option. The dynamic comparison options are not available for default categories. Other examples where the dynamic comparison options are not available include "First page of session," "Not in other tests," "Not first page of session," and "Category Affinity."
+   >The default visitor profile categories, for example New Visitor or Returning Visitor, support only the static value option. The dynamic comparison options are not available for default categories. Other examples where the dynamic comparison options are not available include "First page of session," "Not in other tests," "Not first page of session," and "Category Affinity."
 
-1. Choose the additional attribute you want to compare to your initial attribute.
+1. Choose the additional attribute to compare to the initial attribute.
 
    ![propensity_score_4 image](assets/propensity_score_4.png)
 
 1. Click **[!UICONTROL Done]**.
 
-## Training video ![Overview badge](/help/main/assets/overview.png) {#section_3BB8DBF3418F4520B3E274B6F40AF8F3}
+## Training video {#training-video}
 
-Watch the following video for more information and a scenario in which you could use this feature:
++++ Comparing profile attributes
+
+Watch the following video for more information and a scenario in which this feature can be used:
 
 >[!VIDEO](https://video.tv.adobe.com/v/23218/)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}
