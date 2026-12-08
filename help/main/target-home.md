@@ -70,53 +70,147 @@ Use the **[!UICONTROL AI insights]** menu of the **[!UICONTROL Activity Overview
 
 >[!ENDTABS]
 
-## Explore by audience {#explore}
+## Explore by topic {#explore}
 
-The following sections point you to useful links in this guide, arranged by intended audience based on typical job functions:
+### Get started and build {#build}
 
-- [All Target users](#all)
-- [Marketers](#marketers)
-- [Developers](#developers)
-- [Target and Adobe Experience Cloud admins](#admins)
-- [Analysts](#analysts)
-- [QA engineers](#qa)
+::::landing-cards-container
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
-## All [!DNL Target] users {#all}
+Introduction to Target
 
-Marketers, developers, administrators, analysts, and quality assurance engineers.
+Explains the core concepts of [!DNL Target].
 
-- [[!DNL Target] release notes](r-release-notes/release-notes.md): Contains information about the current release, information about known issues that affect [!DNL Target], a list of important changes to this documentation, and an archive of past release notes.
-- [Introduction to [!DNL Target]](c-intro/intro.md): Explains the core concepts of [!DNL Target].
-- [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md): Helps you get familiarized with [!DNL Target] and provides links for more in-depth information and step-by-step instructions.
-- Integrate [!DNL Target] with the [!DNL Adobe Experience Cloud]: Explains how to integrate [!DNL Target] with other [!DNL Experience Cloud] solutions, including [[!UICONTROL Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), [[!DNL Experience Cloud Audiences]](/help/main/c-integrating-target-with-mac/mmp.md), and [[!DNL Adobe Campaign]](/help/main/c-integrating-target-with-mac/campaign-and-target.md).
-- [[!DNL Adobe Target] Tutorials](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html): Provides tutorials and videos to help you get the most out of [!DNL Target].
-- [Troubleshooting [!DNL Target]](r-troubleshooting-target/troubleshooting-target.md): Provides links to troubleshooting information contained in this guide, including information about the character limits and other limits (offer size, audiences, profiles, values, parameters, and so forth) that affect activities and other elements in [!DNL Target].
-- [[!DNL Target] for mobile apps](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/overview.html){target=_blank}: Explains how [!DNL Target] can be used for mobile app optimization and personalization.
-- [Resources and contact information](cmp-resources-and-contact-information.md): Provides information about more resources to help you learn about [!DNL Target] features and how to contact [!DNL Adobe] should you need help.
+[Explore the introduction](c-intro/intro.md)
+:::
 
-## Marketers {#marketers}
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
-- [[!UICONTROL Activities]](c-activities/activities.md): Explains how to set up, manage, and QA [!DNL Target] activities.
-- [[!UICONTROL Audiences]](c-target/target.md): Explains how to determine who sees content and experiences in targeted activities.
-- [Experiences and offers](c-experiences/experiences.md): Explains how to specify which content displays when a visitor meets the audience criteria for an activity.
-- [[!DNL Recommendations]](c-recommendations/recommendations.md): Explains how [!DNL Recommendations] activities automatically display products or content that might interest your customers based on previous user activity or other algorithms.
+Understand the Target UI
 
-## Developers {#developers}
+Helps you get familiarized with [!DNL Target] and provides links for more in-depth information and step-by-step instructions.
 
-- [[!UICONTROL Adobe Target Developer Guide]](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}: This guide provides resources and guides for [!DNL Adobe Target] developers, including API and SDK documentation to implement [!DNL Target].
+[Understand the UI](c-intro/understand-the-target-ui.md)
+:::
 
-## [!DNL Target] and [!DNL Adobe Experience Cloud] admins {#admins}
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/vial.svg)
 
-- [Administer [!DNL Target]](administrating-target/administrating-target.md): Explains how to add users and configure your [!DNL Target] account.
+Activities
 
-## Analysts {#analysts}
+Explains how to set up, manage, and QA [!DNL Target] activities.
 
-- [[!UICONTROL Audiences]](c-target/target.md): Explains how to determine who sees content and experiences in targeted activities.
-- [[!UICONTROL Reports]](c-reports/reports.md): Explains how to interpret the performance of your activities.
+[Explore activities](c-activities/activities.md)
+:::
 
-## QA engineers {#qa}
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg)
 
-- [[!UICONTROL Activities]](c-activities/activities.md): Explains how to set up, manage, and QA [!DNL Target] activities.
+Experiences and offers
+
+Explains how to specify which content displays when a visitor meets the audience criteria for an activity.
+
+[Explore experiences and offers](c-experiences/experiences.md)
+:::
+
+::::
+
+### Personalize and target {#personalize}
+
+::::landing-cards-container
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/users.svg)
+
+Audiences
+
+Explains how to determine who sees content and experiences in targeted activities.
+
+[Explore audiences](c-target/target.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+
+Recommendations
+
+Explains how [!DNL Recommendations] activities automatically display products or content that might interest your customers based on previous user activity or other algorithms.
+
+[Explore Recommendations](c-recommendations/recommendations.md)
+:::
+
+::::
+
+### Report and integrate {#report}
+
+::::landing-cards-container
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+
+Reports
+
+Explains how to interpret the performance of your activities.
+
+[Explore reports](c-reports/reports.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+
+Integrate with the Experience Cloud
+
+Explains how to integrate [!DNL Target] with other [!DNL Experience Cloud] solutions, including [!UICONTROL Analytics for Target] (A4T), [!DNL Experience Cloud Audiences], and [!DNL Adobe Campaign].
+
+[Explore Analytics for Target](c-integrating-target-with-mac/a4t/a4t.md)
+:::
+
+::::
+
+### Administer, develop, and get help {#admin}
+
+::::landing-cards-container
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+
+Administer Target
+
+Explains how to add users and configure your [!DNL Target] account.
+
+[Administer Target](administrating-target/administrating-target.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
+
+Adobe Target Developer Guide
+
+Provides resources and guides for [!DNL Adobe Target] developers, including API and SDK documentation to implement [!DNL Target].
+
+[Explore the Developer Guide](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg)
+
+Troubleshooting Target
+
+Provides links to troubleshooting information contained in this guide, including information about the character limits and other limits that affect activities and other elements in [!DNL Target].
+
+[Troubleshoot Target](r-troubleshooting-target/troubleshooting-target.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg)
+
+Resources and contact information
+
+Provides information about more resources to help you learn about [!DNL Target] features and how to contact [!DNL Adobe] should you need help.
+
+[Explore resources](cmp-resources-and-contact-information.md)
+:::
+
+::::
 
 ## Additional Resources {#additional}
 
