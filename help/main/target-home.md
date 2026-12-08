@@ -187,7 +187,7 @@ Adobe Target Developer Guide
 
 Provides resources and guides for [!DNL Adobe Target] developers, including API and SDK documentation to implement [!DNL Target].
 
-[Explore the Developer Guide](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank)
+[Explore the Developer Guide](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}
 :::
 
 :::
