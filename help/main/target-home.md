@@ -34,37 +34,31 @@ topic_v2:
 
 **Last Updated: June 17, 2026 ( [see what changed](r-release-notes/doc-change.md) )**
 
+## What is new {#whats-new}
+
+Get a glimpse of the newest enhancements in [!DNL Adobe Target] product and documentation. For a comprehensive list of features, improvements, and fixes, see the [Release Notes](r-release-notes/release-notes.md).
+
 >[!BEGINTABS]
 
->[!TAB What's new]
+>[!TAB Coworker in Adobe Target]
 
-**[!DNL Adobe Target] MCP server (Public Beta)**
+If your organization has access to [!DNL Coworker], the **Audiences** library and the **Offers** library now have an **Ask Coworker** menu for each audience and each code offer. The **Activities** list includes a **Review my live tests** button and an **Ask Coworker** menu for each activity.
 
-[!DNL Adobe Target] now provides an MCP (Model Context Protocol) server that surfaces experimentation, personalization, and reporting operations directly inside any MCP-compatible application, including Claude, Cursor, and ChatGPT.
-
-[![Learn More icon](/help/main/assets/learn-more.svg)](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)
-
->[!TAB Updated Target UI]
-
-**Explore [!DNL Target] with ease**
-
-The UI is designed for clarity and efficiency, helping you get the most from [!DNL Target]. Explore resources to help you get up to speed fast, with direct links to detailed articles and step-by-step instructions.
-
-[![Learn More icon](/help/main/assets/learn-more.svg)](/help/main/c-intro/understand-the-target-ui.md)
-
-*[!DNL *Targe]t UI update FAQs**
-
-This FAQ addresses common questions about the new [!DNL Target] UI and **[!UICONTROL Visual Experience Composer]** (VEC), including navigation changes, feature locations, and the deprecation of the temporary UI version toggle. Whether you are a marketer, developer, or admin, this FAQ helps you transition smoothly and make the most of the updated UI.
-
-[![Learn More icon](/help/main/assets/learn-more.svg)](/help/main/c-intro/updated-ui-faq.md)
-
->[!TAB AI Coworker]
-
-**Meet [!DNL Coworker] in [!DNL Adobe Experience Platform]**
-
-[!DNL Coworker] is your smart guide to navigating [!DNL Adobe Experience Cloud]. Available in products like [!DNL Target], [!DNL Coworker] helps you quickly understand key concepts and features&mdash;right from the interface.
+For more information, see [Use Coworker from the Audiences list](/help/main/c-target/c-audiences/audiences.md#coworker), [Use Coworker from the Code Offers library](/help/main/c-experiences/c-manage-content/assets-working.md#coworker) and [Use Coworker from the Activities list](/help/main/c-activities/activities.md#coworker).
 
 [![Learn More icon](/help/main/assets/learn-more.svg)](/help/main/c-intro/coworker-skills.md)
+
+>[!TAB Sample Size Calculator (Beta)]
+
+Use the [!DNL Adobe Target] Sample Size Calculator to estimate the traffic, duration, number of experiences, or minimum detectable effect for an A/B test.
+
+[![Learn More icon](/help/main/assets/learn-more.svg)](/help/main/c-activities/sample-size-calculator.md)
+
+>[!TAB AI insights (Beta)]
+
+Use the **[!UICONTROL AI insights]** menu of the **[!UICONTROL Activity Overview]** to review experiment learnings, compare treatments, and identify optimization opportunities.
+
+[![Learn More icon](/help/main/assets/learn-more.svg)](/help/main/c-activities/ai-insights.md)
 
 >[!TAB Target resources]
 
@@ -75,6 +69,8 @@ This FAQ addresses common questions about the new [!DNL Target] UI and **[!UICON
 [![Learn More icon](/help/main/assets/learn-more.svg)](/help/main/r-release-notes/target-documentation.md)
 
 >[!ENDTABS]
+
+## Explore by audience {#explore}
 
 The following sections point you to useful links in this guide, arranged by intended audience based on typical job functions:
 
@@ -92,7 +88,6 @@ Marketers, developers, administrators, analysts, and quality assurance engineers
 - [[!DNL Target] release notes](r-release-notes/release-notes.md): Contains information about the current release, information about known issues that affect [!DNL Target], a list of important changes to this documentation, and an archive of past release notes.
 - [Introduction to [!DNL Target]](c-intro/intro.md): Explains the core concepts of [!DNL Target].
 - [Understand the [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md): Helps you get familiarized with [!DNL Target] and provides links for more in-depth information and step-by-step instructions.
-- [Coworker skills for Adobe Target](/help/main/c-intro/coworker-skills.md): Learn about Coworker skills for exploring activities and audiences, creating tests, analyzing performance, and troubleshooting Recommendations in [!DNL Adobe Target].
 - Integrate [!DNL Target] with the [!DNL Adobe Experience Cloud]: Explains how to integrate [!DNL Target] with other [!DNL Experience Cloud] solutions, including [[!UICONTROL Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), [[!DNL Experience Cloud Audiences]](/help/main/c-integrating-target-with-mac/mmp.md), and [[!DNL Adobe Campaign]](/help/main/c-integrating-target-with-mac/campaign-and-target.md).
 - [[!DNL Adobe Target] Tutorials](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html): Provides tutorials and videos to help you get the most out of [!DNL Target].
 - [Troubleshooting [!DNL Target]](r-troubleshooting-target/troubleshooting-target.md): Provides links to troubleshooting information contained in this guide, including information about the character limits and other limits (offer size, audiences, profiles, values, parameters, and so forth) that affect activities and other elements in [!DNL Target].
