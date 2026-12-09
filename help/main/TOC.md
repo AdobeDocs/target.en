@@ -285,7 +285,9 @@ feature-set: Target
       + [Get started with entities](c-recommendations/c-products/products.md)
       + [Entity attributes](c-recommendations/c-products/entity-attributes.md)
       + [Custom entity attributes](c-recommendations/c-products/custom-entity-attributes.md)
-      + [Feeds](c-recommendations/c-products/feeds.md)
+      + Feeds {#feeds} 
+         + [Create Feeds](c-recommendations/c-products/feeds.md)
+         + [Feed statuses and upload errors](c-recommendations/c-products/feed-statuses.md)
       + [Catalog search](c-recommendations/c-products/catalog-search.md)
       + [Collections](c-recommendations/c-products/collections.md)
       + [Exclusions](c-recommendations/c-products/exclusions.md)
