@@ -65,7 +65,7 @@ The **[!UICONTROL Feeds]** list (**[!UICONTROL Recommendations]** > **[!UICONTRO
 | Column | Description |
 |---|---|
 | **Name** | The name of the feed specified during creation. To edit the name of a feed, you must edit the feed itself. When you save the feed with the new name, the feed is refreshed. |
-| **Status** | The feed's current status <!--[status](/help/main/c-recommendations/c-products/feed-statuses.md)-->. Feeds with a problem display **[!UICONTROL Upload failed]** or **[!UICONTROL Partially imported]**. Select the feed to open its details dialog. <!--See [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **Status** | The feed's current status. Feeds with a problem display **[!UICONTROL Upload failed]** or **[!UICONTROL Partially imported]**. Select the feed to open its details dialog. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Type** | Types include [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF), and [Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Items** | Displays the number of items in the feed. |
 | **Schedule** | Displays the update schedule for the feed: **[!UICONTROL Daily]**, **[!UICONTROL Weekly]**, **[!DNL Every 2 Weeks]**, or **[!UICONTROL Never]**. |
