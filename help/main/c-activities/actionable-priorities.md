@@ -10,7 +10,7 @@ level: Beginner
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use **[!UICONTROL Actionable priorities]** to review the signals that [!DNL Adobe Target] raises about your A/B tests, locations, and audiences, and how to diagnose them with Coworker.
+**On this page:** Learn how to use **[!UICONTROL Actionable priorities]** to review the signals that [!DNL Adobe Target] raises about your live tests, locations, and audiences, and how to diagnose them with Coworker.
 
 >[!ENDSHADEBOX]
 
@@ -22,11 +22,11 @@ To access this menu, select **[!UICONTROL Activities]** > **[!UICONTROL Actionab
 
 ## [!UICONTROL Needs attention]
 
-The **[!UICONTROL Needs attention]** tab helps you monitor your live A/B tests without reviewing each report. Two situations cost you conversions or traffic. When a test already has a winning experience but continues to split traffic, part of your visitors still see the experiences that convert less. When a test receives too little traffic for its number of experiences, it might never reach a conclusive result, and the traffic that it receives brings no learning. This tab identifies these tests, so that you can roll out the winning experience, adjust the test, or modify its traffic allocation.
+The **[!UICONTROL Needs attention]** tab helps you monitor your live tests without reviewing each report. Two situations cost you conversions or traffic. When a test already has a winning experience but continues to split traffic, part of your visitors still see the experiences that convert less. When a test receives too little traffic for its number of experiences, it might never reach a conclusive result, and the traffic that it receives brings no learning. This tab identifies these tests, so that you can roll out the winning experience, adjust the test, or modify its traffic allocation.
 
 ![](assets/actionable-priorities-2.png)
 
-Each live A/B test is evaluated against the following signals: 
+Each live test is evaluated against the following signals: 
 
 * [Decision ready](#decision-ready) for a test that has a winning experience.
 * [Trending to winner](#trending-to-winner) for a test whose leading experience approaches the confidence threshold.
