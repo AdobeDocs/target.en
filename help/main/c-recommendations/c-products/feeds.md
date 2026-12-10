@@ -65,7 +65,7 @@ The **[!UICONTROL Feeds]** list (**[!UICONTROL Recommendations]** > **[!UICONTRO
 | Column | Description |
 |---|---|
 | **Name** | The name of the feed specified during creation. To edit the name of a feed, you must edit the feed itself. When you save the feed with the new name, the feed is refreshed. |
-| **Status** | The feed's current [status](/help/main/c-recommendations/c-products/feed-statuses.md). Feeds with a problem display **[!UICONTROL Upload failed]** or **[!UICONTROL Partially imported]**. Select the feed to open its details dialog. See [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors). |
+| **Status** | The feed's current status <!--[status](/help/main/c-recommendations/c-products/feed-statuses.md)-->. Feeds with a problem display **[!UICONTROL Upload failed]** or **[!UICONTROL Partially imported]**. Select the feed to open its details dialog. <!--See [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Type** | Types include [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF), and [Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Items** | Displays the number of items in the feed. |
 | **Schedule** | Displays the update schedule for the feed: **[!UICONTROL Daily]**, **[!UICONTROL Weekly]**, **[!DNL Every 2 Weeks]**, or **[!UICONTROL Never]**. |
@@ -293,11 +293,13 @@ The source determines where [!DNL Recommendations] retrieves the entity data tha
 
 1. (Conditional) If you selected **[!UICONTROL Analytics Classifications]**, choose the report suite from the drop-down list.
 
+<!--
 1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
 
     Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
 
     ![Create Feed page](../assets/feeds_9.png)
+-->
 
 1. Click the **[!UICONTROL Next]** arrow to display the **[!UICONTROL Schedule]** options and select an update option:
 
@@ -322,7 +324,9 @@ The source determines where [!DNL Recommendations] retrieves the entity data tha
 
 1. Click **[!UICONTROL Save]**.
 
+<!--
 After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 During indexing, products and feed headers appear before individual values, so you can already search for products and create collections, exclusions, designs, and activities.
 
