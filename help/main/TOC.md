@@ -287,7 +287,7 @@ feature-set: Target
       + [Custom entity attributes](c-recommendations/c-products/custom-entity-attributes.md)
       + Feeds {#feeds} 
          + [Create Feeds](c-recommendations/c-products/feeds.md)
-         + [Feed statuses and upload errors](c-recommendations/c-products/feed-statuses.md)
+         + {hide-from-toc} [Feed statuses and upload errors](c-recommendations/c-products/feed-statuses.md)
       + [Catalog search](c-recommendations/c-products/catalog-search.md)
       + [Collections](c-recommendations/c-products/collections.md)
       + [Exclusions](c-recommendations/c-products/exclusions.md)

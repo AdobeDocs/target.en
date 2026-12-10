@@ -6,6 +6,8 @@ badgePremium: label="Premium" type="Positive" url="https://experienceleague.adob
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
+hide: true
+hidefromtoc: true
 exl-id: 2068cbdb-da07-4013-94fe-e28d8c1b4d68
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -86,23 +88,29 @@ When a feed fails to upload or imports only some of its items, the **[!UICONTROL
 
 After you find the reason, click **[!UICONTROL Edit feed]**, change the feed configuration or the feed file, then click **[!UICONTROL Save]**.
 
-<!--
 For the causes of common errors, see [Troubleshoot feed upload errors](#troubleshoot-upload-errors).
 
 
 ## Troubleshoot feed upload errors {#troubleshoot-upload-errors}
 
-The following table lists common feed failures and how to fix them.
+The following table lists the errors that can occur when a feed fails to upload or imports only some of its items, and how to fix them.
 
-| Error | What to do |
+| Error | Solution |
 |---|---|
-| 404 or 403 | Check that the feed URL is correct and that the file is available and accessible to [!DNL Target]. |
-| DNS or host not found | Check the host name of the feed location. |
-| Connection refused or timeout | Check that the server is running and reachable from the internet. For SFTP, see the [supported SFTP server settings](/help/main/c-recommendations/c-products/feeds.md#steps). |
-| FTP or SFTP directory not found, or file not found | Check the directory and the file name. |
-| Bad credentials | Click **[!UICONTROL Update credentials]**, then enter the correct user name and password or private key. |
-| Malformed CSV or unknown file format | Check that the file follows the [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA) or [!DNL Google] format. |
+| **File not found (404)** | No file was found at the feed URL. Check that the file path is correct and that the file still exists. |
+| **Access denied (403)** | The server that hosts the file denied access. Make sure that the file is publicly accessible or that [!DNL Target] is allowed to download it. |
+| **Authentication failed (401 or credentials)** | [!DNL Target] could not sign in to the server that hosts the file. Update the user name and password of the feed. |
+| **Server not found (DNS)** | The server address could not be found. Check the host name in the feed URL. |
+| **Connection refused or timed out** | [!DNL Target] could not connect to the server that hosts the file. Make sure that the server is online and accepting connections. |
+| **Customer server error** | The server that hosts the file returned an error. Check that your server is working correctly. |
+| **FTP or FTPS download failed** | [!DNL Target] could not download the file from your FTP server. Check the FTP host, the file path, and the credentials. |
+| **File could not be retrieved** | [!DNL Target] could not retrieve the file. Check that the feed URL is correct and reachable. |
+| **Unsupported file format** | The file is not in a supported format. Feeds must be CSV or [!DNL Google Product Feed] files. |
+| **Missing or invalid header** | The header row is missing or incomplete. Make sure that the first line contains all the required column names. See the [CSV format](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA). |
+| **FTP folder not found** | The FTP folder in the feed settings could not be found. Check the folder path. |
+| **Analytics classification not found** | [!DNL Target] could not find the [!DNL Analytics] classification that the feed uses. Check the classification in the feed settings. |
+| **Partially imported** | Some rows were skipped because they were invalid, so [!DNL Recommendations] might miss some items. Review the failed items, then correct the source file. See the [CSV format](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA). |
+| **Flush failed** | Something went wrong on the [!DNL Adobe] side while saving the feed. Create a Customer Care ticket. |
+| **Any other error** | If your organization has access to Coworker, click **[!UICONTROL Ask coworker for help]** to troubleshoot the error. |
 
-After you fix the problem, use **[!UICONTROL Test Connection]** to confirm that [!DNL Target] can reach the feed, then save the feed.
-
--->
+After you fix the problem, edit the feed and use **[!UICONTROL Test Connection]** to confirm that [!DNL Target] can reach the feed, then save the feed.
