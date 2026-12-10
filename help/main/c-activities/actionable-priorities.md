@@ -28,9 +28,11 @@ The **[!UICONTROL Needs attention]** tab helps you monitor your live A/B tests w
 
 Each live A/B test is evaluated against the following signals: 
 
-* [Decision ready](#decision-ready) for a test that has a winning experience, 
-* [Trending to winner](#trending-to-winner) for a test whose leading experience approaches the confidence threshold,
-* [At risk](#at-risk) for a test that is unlikely to produce a conclusive result. Each test receives at most one of these signals.
+* [Decision ready](#decision-ready) for a test that has a winning experience.
+* [Trending to winner](#trending-to-winner) for a test whose leading experience approaches the confidence threshold.
+* [At risk](#at-risk) for a test that is unlikely to produce a conclusive result.
+
+Each test receives at most one of these signals.
 
 The signals of this tab apply only to the following A/B tests:
 
