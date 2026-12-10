@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how feeds import entities into [!DNL Adobe Target Recommendations], which source types are available, and how to create and monitor a feed.
+**On this page:** Learn how feeds import entities into [!DNL Adobe Target Recommendations], which source types are available, and how to create and test a feed.
 
 >[!ENDSHADEBOX]
 
@@ -65,7 +65,7 @@ The **[!UICONTROL Feeds]** list (**[!UICONTROL Recommendations]** > **[!UICONTRO
 | Column | Description |
 |---|---|
 | **Name** | The name of the feed specified during creation. To edit the name of a feed, you must edit the feed itself. When you save the feed with the new name, the feed is refreshed. |
-| **Status** | The feed's current [status](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0). |
+| **Status** | The feed's current status. Feeds with a problem display **[!UICONTROL Upload failed]** or **[!UICONTROL Partially imported]**. Select the feed to open its details dialog. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Type** | Types include [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF), and [Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Items** | Displays the number of items in the feed. |
 | **Schedule** | Displays the update schedule for the feed: **[!UICONTROL Daily]**, **[!UICONTROL Weekly]**, **[!DNL Every 2 Weeks]**, or **[!UICONTROL Never]**. |
@@ -73,7 +73,7 @@ The **[!UICONTROL Feeds]** list (**[!UICONTROL Recommendations]** > **[!UICONTRO
 
 * Click the **[!UICONTROL Customize Table]** icon ( ![Customize Table icon](/help/main/assets/icons/ColumnSetting.svg) ) to select or deselect columns that you want to display.
 * Click the **[!UICONTROL Information]** icon ( ![Info icon](/help/main/assets/icons/InfoOutline.svg) ) to display a card that displays the last upload date and the feed's URL.
-* Click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ) to access the following actions: **[!UICONTROL Deactivate]**, **[!DNL Edit]**, **[!UICONTROL Copy]**, and **[!UICONTROL Delete]**.
+* Click the **[!UICONTROL More Actions]** icon ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ) to access the following actions: **[!UICONTROL Deactivate]**, **[!DNL Edit]**, **[!UICONTROL View upload history]**, **[!UICONTROL Copy]**, and **[!UICONTROL Delete]**.
 
 ## Source types {#source-types}
 
@@ -293,6 +293,14 @@ The source determines where [!DNL Recommendations] retrieves the entity data tha
 
 1. (Conditional) If you selected **[!UICONTROL Analytics Classifications]**, choose the report suite from the drop-down list.
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. Click the **[!UICONTROL Next]** arrow to display the **[!UICONTROL Schedule]** options and select an update option:
 
    * **[!UICONTROL Daily]**
@@ -316,74 +324,13 @@ The source determines where [!DNL Recommendations] retrieves the entity data tha
 
 1. Click **[!UICONTROL Save]**.
 
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feeds.md#status).
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 During indexing, products and feed headers appear before individual values, so you can already search for products and create collections, exclusions, designs, and activities.
 
 The "Success" status means that the file was found and parsed correctly. Its data is available only after indexing, which takes longer for larger files. A failure can result from an incorrect URL or FTP information, a missing file, or a parsing error.
-
-## Feed statuses and indicators {#concept_E475986720D1400999868B3DFD14A7A0}
-
-This section describes the possible feed statuses and their indicators.
-
-### Feed statuses {#status}
-
-The following are possible statuses for a feed:
-
-| Status | Description |
-|--- |--- |
-|**[!UICONTROL Syncing]**|Feed setup details are being saved to [!DNL Target].|
-|**[!UICONTROL Sync Failed]**|Feed setup details could not be saved to [!DNL Target]. Try again.|
-|**[!UICONTROL No Feed Run]**|You have created a feed but it has not been scheduled (the frequency is set to Never).|
-|Scheduled at *date and time*|The feed has not been run, but is scheduled to run at the specified date and time.|
-|**[!UICONTROL Waiting for Download]**|[!DNL Target] is preparing to download the feed file.|
-|**[!UICONTROL Downloading Feed File]**|[!DNL Target] is downloading the feed file.|
-|**[!UICONTROL Importing Items]**|[!DNL Target] is importing items from the feed file.|
-|Feed Imported Successfully at *time*|[!DNL Target] has imported the feed file into its content delivery system. Changes to item attributes have been made in the content delivery system and will soon be reflected in delivered recommendations. If you do not see the expected changes, try again and refresh the page containing recommendations.<br>Notes:<ul><li>If changes to an item's attributes result in an item being excluded from recommendations, the exclusion is immediately reflected. If an item is newly added, or changes to attributes result in an item being *no longer* excluded from recommendations, it is not reflected until the next algorithm update, which occurs within 24 hours.</li><li>When this status is displayed, updates might not yet be reflected in the **[!UICONTROL Catalog Search]** UI. A separate status is listed in **[!UICONTROL Catalog Search]** indicating the last time that the searchable catalog was updated.</li></ul>|
-|Partial Import Failed|Not all rows of the feed file were uploaded. See [Partial import failed](#partial-import-failed).|
-|**[!UICONTROL Failed to Index]**|The index operation failed. Try again.|
-|**[!UICONTROL Server Not Found]**|FTP, SFTP or URL locations are invalid or otherwise unreachable.|
-
-#### Partial import failed {#partial-import-failed}
-
-Previously, when not all rows were uploaded, the feed was still marked as success. This gave the false impression that all rows had been uploaded. The message now states what happened: the feed is marked as partial import failed instead of success.
-
-The following scenario shows why a partial feed import can occur:
-
-* You uploaded a feed file for the production environment, for example 100 rows.
-* The feed ran and uploaded 80 out of those rows and dropped 20 rows due to incorrect formatting, field exceeded characters, and so forth.
-* The feed was marked as success in the UI, giving you the impression that all 100 rows were uploaded.
-* You are expecting some of those 20 products in the delivery of an activity but it is not happening.
-* The feed that you uploaded has the product details for the products in question, but you do not see them in the back end when you query via the Entity API, which shows that they are not in the back end.
-
-To update a feed (for example, to make changes to your feed configuration or feed file), open the feed, make any desired changes, and click **[!UICONTROL Save]**. Uploaded entities expire after 61 days. See the note in [Feeds overview](#concept_D1E9C7347C5D4583AA69B02E79607890) for the upload frequency.
-
-### Feed status indicators {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-The following feed status indicators display in the **[!UICONTROL Status]** column:
-
-| Status Indicator | Description |
-|--- |--- |
-|Green status indicator|When a feed successfully finishes indexing, a green status dot indicates that the feed is in a successful state.|
-|Yellow status indicator|When a feed or feed index is delayed by 25% of the feed frequency, a yellow status dot displays. For example, a yellow dot displays for a feed set to run daily if the index has not completed six hours after the scheduled time. Note: Once the feed status is "Waiting for Index Queue," the newly updated values are available in delivery and criteria processing.|
-|White status indicator|When a feed is not scheduled, a white status dot indicates that the feed has not run yet.|
-|Red status indicator|If the feed fails to upload data to the server, a red status indicator is shown.|
-
-Consider the following examples: 
-
-**Example 1:** 
-
-* Day one: daily feed processes at 9:00 a.m. PST.
-* Day two: it is 3:30 p.m. and the feed has not run since yesterday at 9:00 a.m. 
-
-The status should be yellow because the index should have run roughly 6.5 hours ago. 6.5 hours +24 is 127% of the feed window. 
-
-**Example 2:** 
-
-* January 1: monthly feed processes at 9:00 a.m. PST.
-* February 3: it is 10:00 a.m. and the feed has not run for one month, one day, and one hour ago. 
-
-The status should be yellow because the index should have run roughly one day and one hour ago. Although this is only (31+(1/25))/30 = 1.03% of frequency setting, it surpassed the maximum of one-day delay. 
 
 ## Training videos
 
