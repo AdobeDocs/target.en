@@ -6,8 +6,6 @@ badgePremium: label="Premium" type="Positive" url="https://experienceleague.adob
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
-hide: true
-hidefromtoc: true
 exl-id: 2068cbdb-da07-4013-94fe-e28d8c1b4d68
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
