@@ -62,7 +62,8 @@ The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 </tbody>
 </table>
 
-<!--table>
+<!--
+<table>
 <thead>
 <tr>
 <th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
@@ -82,7 +83,8 @@ The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 </td>
 </tr>
 </tbody>
-</table-->
+</table>
+-->
 
 <table>
 <thead>
