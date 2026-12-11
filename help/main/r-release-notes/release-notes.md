@@ -57,34 +57,31 @@ The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 <p>To access this page, select <strong>Activities</strong> &gt; <strong>Actionable priorities</strong>.</p>
 <p>For more information, refer to <a href="../c-activities/actionable-priorities.md">Actionable priorities page</a>.</p>
 <p>Issue reference: TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
 </td>
 </tr>
 </tbody>
 </table>
 
-<!--
+
 <table>
 <thead>
 <tr>
-<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+<th><strong>Recommendations added to AI Insights banner</strong><br/></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
-<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
-<ul>
-<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
-<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
-<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
-</ul>
+<p>The <strong>Activity status</strong> banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. </p>
 <p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>For more information, refer to <a href="../c-activities/ai-insights.md">AI Insights page</a>.</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
 <p>Issue reference: TOP-6063</p>
 </td>
 </tr>
 </tbody>
 </table>
--->
 
 <table>
 <thead>
