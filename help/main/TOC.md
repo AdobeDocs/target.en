@@ -113,6 +113,7 @@ feature-set: Target
 + Activities {#activities}
    + [Get started with activities](c-activities/activities.md)
    + [Insights Dashboard](c-activities/insights-dashboard.md)
+   + [Actionable priorities](c-activities/actionable-priorities.md)
    + [Sample Size Calculator](c-activities/sample-size-calculator.md)
    + [Target activity types](c-activities/target-activities-guide.md)
    + [Edit an activity](c-activities/edit-activity.md)

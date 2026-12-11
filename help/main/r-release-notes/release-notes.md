@@ -36,7 +36,84 @@ Explore the latest features, enhancements, and fixes in [!DNL Adobe Target]. The
 
 The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 
-## [!DNL Target Standard/Premium] 26.12.1 (December 10, 2026)
+## [!DNL Target Standard/Premium] 26.12.2 (December 11, 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Actionable priorities added to the Activities menu</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The new <strong>Actionable priorities</strong> page centralizes the situations in your [!DNL Target] account that require a decision or an action, which removes the need to review each activity individually. [!DNL Target] analyzes the data of your account daily and displays each situation detected as a card that describes it and recommends the next step.</p>
+<ul>
+<li>The <strong>Needs attention</strong> tab identifies the live tests that are ready for a decision, that are trending to a winner, or that are unlikely to produce a conclusive result.</li>
+<li>The <strong>Test Candidates</strong> tab identifies high-traffic locations that no activity uses, and personalization capabilities that your account does not use yet.</li>
+<li>The <strong>Cleanup</strong> tab lists the saved audiences that are no longer modified or used, so that you can reuse or delete them.</li>
+<li>From the cards, you can diagnose a test, design a test, or review the unused audiences with [!DNL Coworker].</li>
+</ul>
+<p>To access this page, select <strong>Activities</strong> &gt; <strong>Actionable priorities</strong>.</p>
+<p>For more information, refer to <a href="../c-activities/actionable-priorities.md">Actionable priorities page</a>.</p>
+<p>Issue reference: TGT-56868</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!--
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
+<ul>
+<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
+<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
+<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
+</ul>
+<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>Issue reference: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+-->
+
+<table>
+<thead>
+<tr>
+<th><strong>Test Connection and upload error messaging added to Recommendations feeds</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] now provides more detailed feedback on [!DNL Recommendations] feed uploads. When an upload fails or is only partially imported, the [!DNL Target] UI indicates the cause of the issue and the recommended next step, which helps you resolve feed problems before they affect your recommendations.</p>
+<ul>
+<li>A <strong>Test Connection</strong> button checks that [!DNL Target] can reach the feed before it is saved.</li>
+<li>The Feed details show the last upload attempt, the failed items of a partial import with the reason for each failure, and the upload history of the feed.</li>
+<li>If your organization has access to [!DNL Coworker], <strong>Ask coworker for help</strong> helps you fix the error.</li>
+</ul>
+<p>For more information, refer to <a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">Find out why a feed failed</a>.</p>
+<p>Issue reference: TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+|Area|Change|Issue|
+|---|---|---|
+|[!UICONTROL Reports]|**Segments overlap in the side panel of automated segment reports**<br>Fixed an issue where the segment details in the side panel of the automated segments report overlapped, which made them unreadable.|TGT-56780|
+
+## [!DNL Target Standard/Premium] 26.12.1 (December 3, 2026)
 
 <table>
 <thead>
