@@ -3,6 +3,8 @@ keywords: faq;frequently asked questions;analytics for target;a4T;inflated;visit
 description: Find answers to questions about inflated visit and visitor counts when using Analytics for [!DNL Target] (A4T). Learn how to minimize "partial data."
 title: Where Can I Find FAQs About Inflated Visit and Visitor Counts with A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: e936b1f6-dc72-4ab2-9bb5-169d1710edbe
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a

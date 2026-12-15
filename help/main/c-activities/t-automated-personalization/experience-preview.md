@@ -4,6 +4,8 @@ description: Learn how to use experience preview URLs for Adobe [!DNL Target] Au
 title: How Can I Use Experience Preview URLS in Automated Personalization Activities?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 9f329b8a-5f86-4cae-a3be-eed24fa0a9cd
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -15,17 +17,23 @@ subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
 ---
-# Preview Automated Personalization activities with experience preview URLs
+# Preview Automated Personalization activities with experience preview URLs {#experience-preview}
 
-Experience preview URLs can be generated for [!DNL Target] [!UICONTROL Automated Personalization] activities to see experience content directly on your site before the activity is live for preview and QA purposes. Experience preview URLs bypass targeting to force viewing of a particular experience.
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to generate experience preview URLs for **[!UICONTROL Automated Personalization]** activities to view the experiences on your site before the activity is live.
+
+>[!ENDSHADEBOX]
+
+Experience preview URLs can be generated for [!DNL Target] **[!UICONTROL Automated Personalization]** activities to see experience content directly on your site before the activity is live for preview and QA purposes. Experience preview URLs bypass targeting to force viewing of a particular experience.
 
 >[!NOTE]
 >
->You can create experience preview URLs for other types of [!DNL Target] activities. However, the process is slightly different. For more information, see [Activity QA](/help/main/c-activities/c-activity-qa/activity-qa.md#preview).
+>You can create experience preview URLs for other types of [!DNL Target] activities. However, the process is slightly different. For more information, see [Activity QA](/help/main/c-activities/c-activity-qa/activity-qa.md#section_1C59BAA247B247BDB125D1BE8EAD4547).
 
 Use experience preview URLs to share experiences with team members and to QA experiences across browsers and environments, without creating a separate QA activity. This feature is particularly useful if a site is complex, or if your security policies do not allow the site to be viewed in a simulator. 
 
-1. Create an [Automated Personalization activity](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#task_8AAF837796D74CF893CA2F88BA1491C9) or click the activity to open it.
+1. Create an [Automated Personalization activity](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) or click the activity to open it.
 
    The activity does not have to be live to preview an experience.
 
@@ -33,8 +41,8 @@ Use experience preview URLs to share experiences with team members and to QA exp
 
 1. Review and/or specify your URLs.
 
-   * If you are using the [!UICONTROL Visual Experience Composer] (VEC), the default URL you specified for the activity is entered automatically and a link is generated for each experience in your activity. You can change this URL and add others, if desired. 
-   * If you are using the [!UICONTROL Form-Based Experience Composer], no default URL is entered automatically. If you have not previously created experience preview URLs, click **Add New URL**. You must specify all URLs you want to preview as well as a name for each URL.
+   * If you are using the **[!UICONTROL Visual Experience Composer]** (VEC), the default URL you specified for the activity is entered automatically and a link is generated for each experience in your activity. You can change this URL and add others, if desired. 
+   * If you are using the **[!UICONTROL Form-Based Experience Composer]**, no default URL is entered automatically. If you have not previously created experience preview URLs, click **Add New URL**. You must specify all URLs you want to preview as well as a name for each URL.
 
    You can add multiple URLs, which is useful when running a multi-page test or a template test and you want to preview the activity on more than one page.
 
@@ -74,9 +82,11 @@ Use experience preview URLs to share experiences with team members and to QA exp
 
 * The preview functions for any saved activity, as long as the page has not changed. 
 * The experience preview URL is available whether the activity is active or inactive. 
-* You cannot preview an experience that is in [!UICONTROL Draft] status.
+* You cannot preview an experience that is in **[!UICONTROL Draft]** status.
 * Reporting is not impacted by viewing experience preview URLs.
 
 **Troubleshooting Experience Preview URLs**
 
 * If you are not able to see the preview in the new tab (due to browser cache), try refreshing two or three times or copy the link and open it in new browser, new session, or in a private-browser mode.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-preview.md}}

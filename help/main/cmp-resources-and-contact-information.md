@@ -38,9 +38,9 @@ Information about additional resources to help you learn about Target features a
 
 ## [!UICONTROL Target Community Forum] {#concept_9C203A8AED054DFFA9A504811DB6BA42}
 
-Discover the [!UICONTROL Adobe Target Community]: Your hub for insights and collaboration.
+Discover the **[!UICONTROL Adobe Target Community]**: Your hub for insights and collaboration.
 
-The [!UICONTROL Adobe Target Community Forum ]is your go-to destination for everything [!DNL Adobe Targe]t. Whether you are just getting started or you are a seasoned practitioner, the community offers valuable opportunities to:
+The **[!UICONTROL Adobe Target Community Forum ]**is your go-to destination for everything [!DNL Adobe Targe]t. Whether you are just getting started or you are a seasoned practitioner, the community offers valuable opportunities to:
 
 * **Explore [!DNL Target] features**: Learn best practices and discover new ways to use [!DNL Target].
 * **Connect and collaborate**: Engage with peers and [!DNL Adobe] experts to share insights and solve challenges together.
@@ -53,7 +53,7 @@ Visit the [Target Community Forum](https://experienceleaguecommunities.adobe.com
 ## Target Basics Webinar Series {#concept_11902FAC95C64479AABE020557A7EEE4}
 
 +++See details
-Explore the [[Target Basics Webinar Series]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, a Customer Success initiative brought to you by the [!UICONTROL Adobe Target Community]. Access registration details for upcoming sessions and browse recordings of previous webinars to deepen your understanding of [!DNL Target] features, best practices, and real-world use cases.
+Explore the [[Target Basics Webinar Series]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, a Customer Success initiative brought to you by the **[!UICONTROL Adobe Target Community]**. Access registration details for upcoming sessions and browse recordings of previous webinars to deepen your understanding of [!DNL Target] features, best practices, and real-world use cases.
 
 +++
 
@@ -138,7 +138,7 @@ Dependent on your solution configuration, some options described in this documen
 
 ### Feedback {#section_8154D6D712054220A90D85FA8E92933E}
 
-We welcome any suggestions or feedback regarding this solution. Enhancement ideas and suggestions can be added to the [Adobe Target Experience League Community](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community). Click the [!UICONTROL Ideas] tab.
+We welcome any suggestions or feedback regarding this solution. Enhancement ideas and suggestions can be added to the [Adobe Target Experience League Community](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community). Click the **[!UICONTROL Ideas]** tab.
 
 ### Legal {#section_A6E1844D4AC2485CADBF6D05116E3D59}
 

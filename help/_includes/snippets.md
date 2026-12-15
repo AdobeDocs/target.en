@@ -30,4 +30,10 @@
 >
 >* [[!DNL Target] UI update FAQs](/help/main/c-intro/updated-ui-faq.md): This FAQ addresses common questions about the new [!DNL Target] UI and [!UICONTROL Visual Experience Composer] (VEC), including navigation changes, feature locations, and the deprecation of the temporary UI version toggle. Whether you are a marketer, developer, or admin, this FAQ helps you transition smoothly and make the most of the updated UI.
 
+## Activity name rules {#activity-name-rules}
 
+The activity name cannot begin with `=`, `+`, `-`, or `@`. The activity name also cannot contain any of the following character sequences: `;=`, `;+`, `;-`, `;@`, `,=`, `,+`, `,-`, `,@`, `["`, or `"]`.
+
+## Visitor matching into activities {#visitor-matching}
+
+A visitor who is already in an **[!UICONTROL A/B Test]** or **[!UICONTROL Multivariate Test]** activity matches into that activity until they convert. A visitor who was previously in an **[!UICONTROL Experience Targeting]** activity must match into it again. If the visitor meets the audience rules, they fall into those activities and into specific experiences.

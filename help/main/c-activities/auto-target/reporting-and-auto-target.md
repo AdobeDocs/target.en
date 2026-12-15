@@ -4,6 +4,8 @@ description: Learn how to interpret [!UICONTROL Auto-Target] activity reports in
 title: How Do I Interpret an [!UICONTROL Auto-Target] Report?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: df3f2d91-13f8-4acb-ba31-68f91500610b
 TQID: 'https://experienceleague.adobe.com/kULapGCJA-c5IUDhu-2opyah6rRuU4l91KetAJ-oHYs'
 product_v2:
@@ -27,16 +29,22 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 ---
-# Reporting and [!UICONTROL Auto-Target]
+# Reporting and [!UICONTROL Auto-Target] {#reporting-and-auto-target}
 
-Information about how to interpret the [!UICONTROL Auto-Target Summary] reports in [!DNL Adobe Target], including the [!UICONTROL Automated Segments] and [!UICONTROL Important Attributes] reports.
+>[!BEGINSHADEBOX]
 
-For more information about each report, see the following topics:
+**On this page:** Learn which reports help you interpret the results of an **[!UICONTROL Auto-Target]** activity.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] provides three reports to interpret the results of an **[!UICONTROL Auto-Target]** activity: the **[!UICONTROL Auto-Target Summary]** report, the **[!UICONTROL Automated Segments]** report and the **[!UICONTROL Important Attributes]** report. For more information about each report, see the following topics:
 
 |Report|Details|
 | --- | --- |
-|[Auto-Target Summary report](/help/main/c-reports/personalization-reports/auto-target-summary-report.md)|The [!UICONTROL Auto-Target Summary] report lets you view reporting metrics in a table view or in a graph view.<P>This report lets you see metrics for [!UICONTROL Visits], [!UICONTROL Conversion Rate], [!UICONTROL Average Lift and Confidence Interval], and [!UICONTROL Confidence].|
-|[Automated Segments report](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)|The [!UICONTROL Automated Segments] report shows how different visitors respond differently to the offers/experiences in your [!UICONTROL Auto-Target] activity. This report shows how different automated segments defined by [!DNL Target]'s personalization models responded to the offers/experiences in the activity.|
-|[Important Attributes report](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)|The [!UICONTROL Important Attributes] report shows how, in different activities, different attributes are more (or less) important to how the model decides to personalize. This report shows the top attributes that influenced the model and their relative importance.|
+|[Auto-Target Summary report](/help/main/c-reports/personalization-reports/auto-target-summary-report.md)|The **[!UICONTROL Auto-Target Summary]** report lets you view reporting metrics in a table view or in a graph view.<P>This report lets you see metrics for **[!UICONTROL Visits]**, **[!UICONTROL Conversion Rate]**, **[!UICONTROL Average Lift and Confidence Interval]**, and **[!UICONTROL Confidence]**.|
+|[Automated Segments report](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)|The **[!UICONTROL Automated Segments]** report shows how different visitors respond differently to the offers and experiences in your **[!UICONTROL Auto-Target]** activity. It shows how the automated segments defined by the personalization models of [!DNL Target] responded to the offers and experiences in the activity.|
+|[Important Attributes report](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)|The **[!UICONTROL Important Attributes]** report shows how, in different activities, different attributes are more (or less) important to how the model decides to personalize. It shows the top attributes that influenced the model and their relative importance.|
 
 For general reporting information, see [Reports](/help/main/c-reports/reports.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

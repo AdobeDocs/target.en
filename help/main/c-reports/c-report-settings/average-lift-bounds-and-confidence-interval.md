@@ -3,6 +3,8 @@ keywords: Target;reports;report settings;environment;lift;lift bound;variance;co
 description: Learn how to interpret Adobe [!DNL Target] reports, that include data points and visualization representations to help you understand the lift bounds and confidence level of your activities.
 title: How Do I View Average Lift, Lift Bounds, and Confidence Interval?
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -17,11 +19,11 @@ Reports include several data points and visualization representations that help 
 
 >[!NOTE]
 >
->This feature is available only when viewing reports in [!UICONTROL Table] View. This feature is not available for activities that use [Analytics as the reporting source (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE).
+>This feature is available only when viewing reports in **[!UICONTROL Table]** View. This feature is not available for activities that use [Analytics as the reporting source (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
 
 ## Interpret the data {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-The following illustration shows [!UICONTROL Lift Bounds and Confidence Level] information:
+The following illustration shows **[!UICONTROL Lift Bounds and Confidence Level]** information:
 
 ![Average Lift and Confidence Level report](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -116,4 +118,6 @@ Therefore, the lift bounds for Experience B would be:
 In certain cases, [!DNL Target] does not display lift bounds:
 
 * For any activity, when the total number of visits or visitors is fewer than 30. 
-* For [!UICONTROL Auto-Allocate] activities, no lift bounds are displayed until one experience has attained 60% confidence.
+* For **[!UICONTROL Auto-Allocate]** activities, no lift bounds are displayed until one experience has attained 60% confidence.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

@@ -19,7 +19,7 @@ role_v2:
 
 Information to help you administer [!DNL Adobe Target], including configuration settings for the Visual Experience Composer (VEC), reporting, Scene7 configuration, implementation, hosts, environments, response tokens, and users.
 
-To access the [!UICONTROL Administration] menu items, click **[!UICONTROL Administration]** in the top menu bar, then click the desired tab along the left side:
+To access the **[!UICONTROL Administration]** menu items, click **[!UICONTROL Administration]** in the top menu bar, then click the desired tab along the left side:
 
 * [Visual Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md)
 * [Reporting](/help/main/administrating-target/reporting.md)
@@ -29,6 +29,6 @@ To access the [!UICONTROL Administration] menu items, click **[!UICONTROL Admini
 * [Hosts](/help/main/administrating-target/hosts.md)
 * [Environments](/help/main/administrating-target/environments.md)
 * [Response Tokens](/help/main/administrating-target/response-tokens.md)
-* [Users](/help/main/administrating-target/c-user-management/user-management.md)
+* [Users](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)
 
 ![Adobe Target Administration menu](/help/main/administrating-target/assets/administration.png)

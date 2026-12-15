@@ -3,9 +3,17 @@ keywords: AI insights;Experimentation Accelerator;opportunities;activity overvie
 description: Learn how to use AI-generated insights and optimization opportunities from Experimentation Accelerator in the Adobe Target Activity Overview.
 title: AI insights in the Activity Overview
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
 ---
-# AI insights
+# AI insights {#ai-insights}
+
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the **[!UICONTROL AI insights]** menu of the [!DNL Adobe Target] **[!UICONTROL Activity Overview]** to review experiment learnings, compare treatments, and identify optimization opportunities.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -14,6 +22,16 @@ badge: label="Beta" type="Informative"
 >The **[!UICONTROL AI insights]** section is available only for **[!UICONTROL A/B Test]** activities with **[!UICONTROL Manual]** traffic allocation.
 
 The **[!UICONTROL AI insights]** menu in your **[!UICONTROL Activity Overview]** provides access to insights and optimization opportunities. Use this tab to review experiment learnings, compare treatments, and identify changes that might improve conversion rates.
+
+The **[!UICONTROL Activity status]** banner of the **[!UICONTROL AI insights]** tab displays the status of the activity, recommendations, and warnings to help you decide on the next step:
+
+* **Status**: The statistical significance, the leading experience, and the estimated time to significance.
+* **[!UICONTROL Recommendation]**: The suggested next step, for example stopping the activity and deploying the winning experience, or stopping an activity that is unlikely to reach significance.
+* **Warnings**: Issues such as missing views or outcomes, slowed traffic, or high negative lift.
+
+The recommendations are informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.
+
+![](assets/ai-insights-activity-status.png)
 
 ## Setup for AI insights and opportunities
 
@@ -132,3 +150,4 @@ The **[!UICONTROL Opportunities]** panel shows AI-generated recommendations desi
 
     ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

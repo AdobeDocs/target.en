@@ -3,6 +3,8 @@ keywords: partial data;partial-data;A4T;discrepancies;analytics for target;orpha
 description: Learn how to minimize the effects of inflated Visit and Visitor counts when using Analytics for [!DNL Target] (A4t). Learn what "partial data" is and how to reduce it.
 title: How Do I Minimize Inflated Visit and Visitor Counts in A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -43,8 +45,8 @@ The identified causes of partial data include the following:
 * **Misaligned report suite IDs (Implementation):** The report suite specified during activity setup does not match the report suite on the page where the test is delivered. The data cannot be reconciled on [!DNL Analytics] servers, so it looks like partial data. 
 * **Slow pages:** [!DNL Target] calls are at the top of the page and [!DNL Analytics] calls are typically at the bottom of the page. If the page loads slowly, it increases the likelihood of a visitor leaving the page after the [!DNL Target] call fires, but before the [!DNL Analytics] call. Slow pages can be especially problematic on mobile web sites where connections are often slower. 
 * **Page errors:** If there are JavaScript errors or other scenarios where each of the touch points do not fire (Experience Cloud ID service, Target, and Analytics), partial data results. 
-* **Redirect offers in [!DNL Target] activity:** For redirect offers in activities using A4T, your implementation must meet certain minimum requirements. In addition, there is important information that you must know. For more information, see [Redirect Offers - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#section_FA9384C2AA9D41EDBCE263FFFD1D9B58).
-* **Old versions of the libraries:** Over the past year Adobe has made several improvements to the JavaScript libraries ( [!DNL appMeasurement.js], `at.js`, and `visitorAPI.js`) to make sure that data is sent as efficiently as possible. To learn more about implementation requirements, see [Before You Implement](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#concept_046BC89C03044417A30B63CE34C22543).
+* **Redirect offers in [!DNL Target] activity:** For redirect offers in activities using A4T, your implementation must meet certain minimum requirements. In addition, there is important information that you must know. For more information, see [Redirect Offers - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#a4t-faq-redirect-offers).
+* **Old versions of the libraries:** Over the past year Adobe has made several improvements to the JavaScript libraries ( [!DNL appMeasurement.js], `at.js`, and `visitorAPI.js`) to make sure that data is sent as efficiently as possible. To learn more about implementation requirements, see [Before You Implement](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#before-implement-a4t).
 
 ## What are the best practices to reduce partial data? {#section_065C38501527451C8058278054A1818D}
 
@@ -71,7 +73,7 @@ In most situations, a [!DNL Target] hit is stitched with an  [!DNL Analytics] hi
 
 **Partial-data hits:** Users sometimes do not remain on a page long enough to send an [!DNL Analytics] call, but [!DNL Target] has a proper MCID. This scenario results in partial-data hits (hits with no [!DNL Analytics] page view). If these users come back to your site and view a page containing [!DNL Analytics] code, they are properly counted as returning visitors. These hits would have been lost if you had only [!DNL Analytics] code on the page. Some clients do not want data for these hits because they inflate certain metrics (visits) and deflate other metrics (page views per visit, time per visit, and so forth). You also see visits without any page views. However, there are still valid reasons for keeping this data.
 
-To minimize partial-data hits, you can make your page load faster, update to the latest versions of the libraries, or create a [virtual report suite](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html) that excludes those hits. For step-by-step instructions, see [Create virtual report suites](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html) in the *Analytics Components Guide*.
+To minimize partial-data hits, you can make your page load faster, update to the latest versions of the libraries, or create a [virtual report suite](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html) that excludes those hits. For step-by-step instructions, see [Create virtual report suites](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html).
 
 The following illustration shows for the segment definition for the virtual report suite:
 
@@ -97,3 +99,5 @@ To minimize these "orphaned" hits, you can create a [virtual report suite](https
 ## What does this mean for my [!DNL Target] reporting? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Once this change occurs, you might see a decrease in new visitors and visits to live tests because [!DNL Adobe] does not process incoming partial data. Conversions and hits to other [!DNL Analytics] metrics will not change.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}
