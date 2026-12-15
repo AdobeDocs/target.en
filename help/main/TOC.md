@@ -318,7 +318,7 @@ feature-set: Target
       + [Add promotions](c-recommendations/t-create-recs-activity/adding-promotions.md)
       + [Recommendations activity settings](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
       + {hide-from-toc} [Preview and launch your Recommendations activity](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
-   + [Recommendations as an offer](c-recommendations/recommendations-as-an-offer.md)
+   + {hide-from-toc}[Recommendations as an offer](c-recommendations/recommendations-as-an-offer.md)
    + [Deliver market-specific recommendations](c-recommendations/deliver-market-specific-recommendations.md)
    + Frequently asked questions {#recommendations-faq}
       + [Recommendations FAQ](c-recommendations/c-recommendations-faq/recommendations-faq.md)
