@@ -3,6 +3,7 @@ keywords: recommendations;market;multi-market;region;regional;environment;collec
 description: Learn how to show visitors recommendations that match their market in Adobe Target Recommendations.
 title: Deliver market-specific recommendations
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="See what's included in Target Premium."
+hide: hide-from-toc
 feature: Recommendations
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
