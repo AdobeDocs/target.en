@@ -153,8 +153,6 @@ The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 </tbody>
 </table>
 
-## [!DNL Target Standard/Premium] 26.10.2 (October 15, 2026)
-
 <table>
 <thead>
 <tr>
@@ -192,9 +190,25 @@ The issue numbers, such as TGT-12345, are for internal [!DNL Adobe] use.
 >
 >For time-sensitive updates related to [!DNL Adobe Target] and your implementation, [!DNL Adobe] provides detailed release notes and documentation through [!UICONTROL Experience League]. Review the following key highlights, which are relevant to your implementation.
 
-### [!DNL Target] UI version toggle deprecation
+New capabilities and enhancements from the latest releases.
 
-For more information, see [[!DNL Target] UI update FAQs](/help/main/c-intro/updated-ui-faq.md).
+<table>
+<thead>
+<tr>
+<th>[!BADGE New]{type=Positive} <strong>Safari support added to Adobe Target</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
+<p>Use [!DNL Target] in the [!DNL Safari] browser. Visual Experience Composer and [!DNL Enhanced Experience Composer] still require [!DNL Chrome], and an overlay in the [!DNL VEC] now guides users to switch.</p>
+<p>For more information, refer to the <a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">browser requirements</a>.</p>
+<p>Release 26.10.2 | October 15, 2026</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Additional resources
 
