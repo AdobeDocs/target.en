@@ -81,7 +81,7 @@ Modifications are added from the **[!UICONTROL Modifications]** panel for the ex
     | Modification Type | Details |
     |--- |--- |
     |CSS Selector|In the **[!UICONTROL CSS Element Selector]** box, specify the CSS element to modify, select an action type (**[!UICONTROL Set Content]** or **[!UICONTROL Set Attribute]**), then fill in the required information and the desired content.|
-    |Mbox|Specify the mbox name and the desired content.|
+    |Mbox|Specify the mbox name and the desired content.<br>The selector differs between two options of the **[!UICONTROL More Actions]** menu ( ![More Actions icon](/help/main/assets/icons/MoreSmallList.svg) ). **[!UICONTROL Info]** shows the saved selector (the auto-generated DOM path), while **[!UICONTROL Edit]** shows the mbox name. This difference is expected.|
     |Custom Code|Specify an optional name, select or deselect the **[!UICONTROL Add Code in the `<HEAD>` Section]** check box, as desired, then add the custom code. For more information, see [Custom code](#custom-code).|
 
    >[!NOTE]
