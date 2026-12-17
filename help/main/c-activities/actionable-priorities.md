@@ -39,7 +39,8 @@ The signals of this tab apply only to the following A/B tests:
 * Manual A/B tests that are live, that were first activated at least 14 days ago, and that have no end date or an end date in the future.
 * Tests that use the standard [!DNL Target] statistical method. Tests that use Bayesian reporting are excluded.
 * Tests with a conversion or revenue goal metric.
-* Tests that use [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) as their reporting source are evaluated on [!DNL Analytics] data. Tests that use [!DNL Customer Journey Analytics] as their reporting source are excluded.
+* Tests that use [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) as their reporting source are evaluated on [!DNL Analytics] data. 
+* Tests that use [[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md) as their reporting source are evaluated on [!DNL Customer Journey Analytics] data.
 
 An experience is compared with the control only once it has received at least 1,000 visitors.
 
