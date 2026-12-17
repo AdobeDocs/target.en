@@ -76,7 +76,7 @@ A visitor profile attribute representing the visitor's selected market.
 
 1. Choose **[!UICONTROL Popularity based]** as your **[!UICONTROL Algorithm type]**.
 
-1. From the **[!UICONTROL Algorithm]** drop-down,, select **[!UICONTROL Most Viewed by Item Attribute]** or **[!UICONTROL Top Sellers by Item Attribute]**.
+1. From the **[!UICONTROL Algorithm]** drop-down, select **[!UICONTROL Most Viewed by Item Attribute]** or **[!UICONTROL Top Sellers by Item Attribute]**.
 
     ![](assets/uc-reco-4.png)
 
@@ -182,7 +182,7 @@ It relies on the **[!UICONTROL Most Viewed by Profile Attribute]** and **[!UICON
 
 1. Create and activate a profile script that captures the market. The script name must start with `recsAttribute`, for example `recsAttributeRegion`, and [!DNL Target] stores the result as `user.recsAttributeRegion`. The value can come from a request parameter, a cookie, or any other source that the script can read. Return consistent values.
 
-1. If the value comes from a request parameter, adapt the script example under [!UICONTROL Most Viewed by Profile Attribute] in [Create criteria](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md).
+1. If the value comes from a request parameter, adapt the script example in [Profile attribute algorithms](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#profile-attribute-algorithms).
 
 1. Access **[!UICONTROL Recommendations]** > **[!UICONTROL Criteria]** menu and select **[!UICONTROL Create Criteria]**.
 
@@ -190,7 +190,7 @@ It relies on the **[!UICONTROL Most Viewed by Profile Attribute]** and **[!UICON
 
 1. Choose **[!UICONTROL Popularity based]** as your **[!UICONTROL Algorithm type]**.
 
-1. From the **[!UICONTROL Algorithm]** drop-down,, select **[!UICONTROL Most Viewed by Profile Attribute]** or **[!UICONTROL Top Sellers by Profile Attribute]**.
+1. From the **[!UICONTROL Algorithm]** drop-down, select **[!UICONTROL Most Viewed by Profile Attribute]** or **[!UICONTROL Top Sellers by Profile Attribute]**.
 
     ![](assets/uc-reco-4.png)
 

@@ -124,15 +124,21 @@ For example, viewing category A then category B in one session results in A: 9, 
 For example, the following script, named `recsAttributeRegion`, bases recommendations on the region of the visitor:
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 Similarly, the following script, named `recsAttributeLoyaltyTier`, bases recommendations on the loyalty tier of the visitor:
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 After the script is created and activated, the corresponding **[!UICONTROL Region]** or **[!UICONTROL Loyalty Tier]** entry becomes available in the profile attribute drop-down of the create criteria window. The `recsAttribute` prefix itself is not shown in the drop-down.
