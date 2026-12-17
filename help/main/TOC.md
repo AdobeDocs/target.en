@@ -29,7 +29,11 @@ feature-set: Target
       + [Glossary](c-intro/glossary.md)
    + Get started {#get-started}
       + [Access Target from the Adobe Experience Cloud](c-intro/target-access-from-mac.md)
-      + [Coworker skills for Adobe Target](c-intro/coworker-skills.md)
+      + Coworker {#coworker}
+         + [Use Coworker in Adobe Target](c-intro/coworker-skills.md)
+         + {hide-from-toc}[Use Coworker in Adobe Target](c-intro/coworker-skills-gs.md)
+         + {hide-from-toc}[Coworker for Adobe Target](c-intro/coworker-target-plugin-skills.md)
+         + {hide-from-toc}[Coworker for Experience Optimization](c-intro/coworker-experience-optimization-skills.md)
       + Adobe Target welcome kit {#welcome}
          + [Get started with the Target welcome kit](/help/main/c-intro/target-welcome-kit.md)
          + [Chapter 1: Introduction](/help/main/c-intro/target-welcome-kit-1.md)
