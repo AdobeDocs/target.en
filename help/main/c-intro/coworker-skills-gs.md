@@ -16,6 +16,12 @@ hide: true
 
 >[!ENDSHADEBOX]
 
+**Coworker pages:**
+
+* **Coworker skills for Adobe Target**
+* [Coworker for Experience Optimization](/help/main/c-intro/coworker-experience-optimization-skills.md)
+* [Coworker for Adobe Target](/help/main/c-intro/coworker-target-plugin-skills.md)
+
 Coworker skills help Adobe Target practitioners use natural language to explore their testing and personalization programs, create and configure activities, analyze results, and resolve delivery issues. The skills are grouped in two plugins: **Experience Optimization** and **Adobe Target**. In Coworker Chat, describe the task, then review the returned recommendations, configuration, or analysis before taking action.
 
 [!DNL Adobe Target] MCP tools and Coworker are documented separately and provide different capabilities:

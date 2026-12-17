@@ -16,6 +16,12 @@ hide: true
 
 >[!ENDSHADEBOX]
 
+**Coworker pages:**
+
+* [Coworker skills for Adobe Target](/help/main/c-intro/coworker-skills-gs.md)
+* **Coworker for Experience Optimization**
+* [Coworker for Adobe Target](/help/main/c-intro/coworker-target-plugin-skills.md)
+
 >[!IMPORTANT]
 >
 >Several skills were renamed, merged, or split. To find the skill that replaces a previous one, see [Previous skills and their replacements](/help/main/c-intro/coworker-skills.md#previous-skills).
