@@ -22,7 +22,7 @@ hide: true
 * [Coworker for Experience Optimization](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * **Coworker for Adobe Target**
 
-Use the skills of the **Adobe Target** plugin to browse your Target resources, retrieve activity reports, and manage your activities, audiences, offers, and Recommendations. Describe your task in Coworker Chat, then review the returned recommendations, configuration, or analysis before taking action. To find the skill that replaces a previous one, see [Previous skills and their replacements](/help/main/c-intro/coworker-skills.md#previous-skills).
+Use the skills of the **Adobe Target** plugin to browse your Target resources, retrieve activity reports, and manage your activities, audiences, offers, and Recommendations. Describe your task in Coworker Chat, then review the returned recommendations, configuration, or analysis before taking action. To find the skill that replaces a previous one, see [Previous skills and their replacements](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 | Skill | What it does |
 | --- | --- |

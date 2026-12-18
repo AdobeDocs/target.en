@@ -35,6 +35,7 @@ The following table is a high-level comparison of related capabilities.
 |Create a Target VEC activity, Experience Targeting activity, or A/B test|Yes|Yes|
 |Create a Target Recommendations activity|Yes|Yes|
 |Create an HTML or JSON offer in Target|Yes|Yes|
+|Find a page element described in plain language and preview a change before saving|No|Yes|
 |Use an AEM Content Fragment in a Target activity|No|Yes|
 |Recommend what is working and what to test next|No or generic advice|Yes|
 
@@ -47,7 +48,8 @@ The following skills are available under the **Target** plugin.
 |**Browse Target Entities**|Provides read-only discovery, inspection, and counting of Target entities, including activities, audiences, offers, and related configuration.|"List my active activities."<br>"How many activities are currently running?"<br>"Show me the audiences and offers used by this activity."|
 |**Target Activity Verdict**|Determines whether an activity is ready to ship, should wait for more data, should stop, or needs a fix, using significance calculations and configuration checks.|"Should I ship this test?"<br>"Is this activity ready to stop?"<br>"Does the current activity configuration have any issues?"|
 |**Manage Target Entities**|Creates and configures activities and offers, generates QA URLs, and authors or optimizes offer content.|"Create an A/B test for the homepage."<br>"Create an offer for the returning visitor experience."<br>"Generate a QA URL for this activity."|
-|**Target Visual Experience Composer**|Creates and edits Visual Experience Composer activities and their page-delivery audiences.|"Create a VEC A/B test for the homepage."<br>"Edit the hero headline in my VEC activity."<br>"Create a page-delivery audience for this VEC activity."|
+|**Target Visual Experience Composer**|Creates and edits Visual Experience Composer activities and their page-delivery audiences, with before and after previews.|"Create a VEC A/B test for the homepage."<br>"Edit the hero headline in my VEC activity."<br>"Create a page-delivery audience for this VEC activity."|
+|**Target Page**|Reads a web page, finds the elements you describe, and plans changes with a before and after preview and your approval before saving.|"What is on `<URL>`?"<br>"Find the main homepage CTA."<br>"Change the hero CTA text to Shop Summer."|
 |**Set Up Target Activity**|Guides complete A/B, Experience Targeting, or Visual Experience Composer activity creation, including prerequisites, scheduling, QA, and activation.|"Help me create my first test."<br>"What do I need before I create an Experience Targeting activity?"<br>"Walk me through scheduling, QA, and activating this activity."|
 |**Target Intelligence**|Audits Target programs for risks, collisions, misconfigurations, hygiene issues, and quick wins.|"Audit my Target activities."<br>"Find collisions or configuration risks across my activities."<br>"What quick wins can improve the hygiene of my Target program?"|
 |**Target Strategy**|Analyzes historical Target data for winning patterns and recommends future tests.|"What should I test next based on past results?"<br>"What patterns appear in my highest-performing tests?"<br>"Recommend a follow-up test based on this activity's results."|
