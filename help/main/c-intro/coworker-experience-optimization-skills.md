@@ -24,7 +24,7 @@ hide: true
 
 >[!IMPORTANT]
 >
->Several skills were renamed, merged, or split. To find the skill that replaces a previous one, see [Previous skills and their replacements](/help/main/c-intro/coworker-skills.md#previous-skills).
+>Several skills were renamed, merged, or split. To find the skill that replaces a previous one, see [Previous skills and their replacements](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 Use the skills of the **Experience Optimization** plugin to plan, evaluate, and improve your tests across Adobe Target and Experimentation Accelerator (Adobe Journey Optimizer experiments). Describe your task in Coworker Chat, then review the returned recommendations or analysis before taking action.
 
